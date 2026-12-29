@@ -13,6 +13,7 @@ otherwise.
 |---|---|---|
 | [disc-and-compression.md](disc-and-compression.md) | Prior work, disc layout, EXE headers, 7 `.A` archive tables, chunk containers, Philip Gage BPE compression | verified |
 | [text.md](text.md) | Shift-JIS encoding, dual text engines (`FONTX2GALMARUF` 12×12 + `_BATTLE.P` 8×11), control codes, 7 battle placeholder kanji, `A/SN.A` scenario format, `BATTLE.B`, EXE pointer tables & text ranges | verified |
+| [english.md](english.md) | Phase 5 marker disc, ASCII rendering, measured windows, in-place records and RAM constraints | verified on the marker routes |
 | [memory-and-freespace.md](memory-and-freespace.md) | RAM map, `$gp`, BSS, double-ended bump allocator, EXE zero-run audit, free-space strategy, critical buffer limits, PAR addresses for Phase 2 | verified |
 | [graphics.md](graphics.md) | Full graphics-text survey across standalone `.TI`/`.P`, `A/EV.A`, `A/MP.A`, `A/MN.A`, `A/PT.A`, `A/CH.A`, and `MOV/END.STR` ending credits | verified |
 

@@ -67,26 +67,32 @@ def verify_identity(folder):
             raise ValueError("unexpected data after track 2")
 
 
-def build(*, identity=False):
+def build(*, identity=False, marker=False):
+    records = []
     check_rom.check()
     output = ROOT / "build"
     output.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=output) as tmp:
         folder = Path(tmp)
         unpack(folder)
-        # Future patch steps go here, only for non-identity builds.
+        if marker and not identity:
+            import markers
+            records = markers.patch(folder)
         pack(folder)
         if identity:
             verify_identity(folder)
         for filename in ("pal_en.bin", "pal_en.cue"):
             (folder / filename).replace(output / filename)
     print("Built build/pal_en.cue + build/pal_en.bin")
+    return records
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--identity", action="store_true", help="skip edits and verify both tracks and cue indexes")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--identity", action="store_true", help="skip edits and verify both tracks and cue indexes")
+    mode.add_argument("--marker", action="store_true", help="insert engine and Phase 5 test strings")
     try:
-        build(identity=parser.parse_args().identity)
+        build(**vars(parser.parse_args()))
     except (OSError, RuntimeError, ValueError) as error:
         parser.exit(1, f"build failed: {error}\n")

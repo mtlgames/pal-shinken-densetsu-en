@@ -101,6 +101,7 @@ end
 --         "field_diamond", "items", "equip", "status", "magic",
 --         "battle_cmd", "battle_dog", "battle_magic", "battle_items", "gameover")
 local SCENES = {
+  travel = { scenario = "USI_MENU", gear = true },
   -- Title & Attract
   title               = { kind = "title" },
   attract_demo        = { kind = "attract" },

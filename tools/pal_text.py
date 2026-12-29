@@ -222,7 +222,13 @@ def exe_fields(exe):
     def field(pos, raw, box, fixed=None):
         ram = BASE + pos
         reason = ""
-        if not raw.replace(b"\x81@", b""):
+        if ram == 0x80087527:
+            reason = "scenario symbol table"
+        elif ram == 0x8008E358:
+            reason = "status name scratch"
+        elif ram == 0x800B7960:
+            reason = "target macro only"
+        elif not raw.replace(b"\x81@", b""):
             reason = "padding"
         elif box in ("stats", "counter") and not re.sub(rb"\x82O|\x81[@^]", b"", raw):
             reason = "numeric template"

@@ -14,7 +14,7 @@ SCRIPT = ROOT / "script"
 # Independent totals for this revision, including blanks and internal records.
 # Fields, payload bytes, references, non-text records.
 EXPECTED = {
-    "SLPS": (946, 24025, 456, 21),
+    "SLPS": (946, 24025, 456, 24),
     "BATTLE": (815, 27133, 0, 43),
     "SN": (29362, 577568, 40822, 4249),
 }

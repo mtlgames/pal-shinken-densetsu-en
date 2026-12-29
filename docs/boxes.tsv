@@ -1,0 +1,17 @@
+# group	wrap	line_max	shot	note
+choice	px	22	work/qa/marker/travel/final.png	8 visible rows, x24 to x160, one line per option.
+story	self	36	work/qa/marker/attract_demo/final.png	4 rows at x36, width 216, 14 px pitch. Speaker and continuation operands share the same box.
+dialogue	self	36	work/qa/marker/view/sheet.png	4 rows at x36, 216 px. Keep resets and waits.
+combat	self	36	work/qa/marker/battle_cmd/battle3100.png	Window 0, 216 px x 4 rows including expansions.
+insert	self	10	work/qa/marker/battle_cmd/battle3000.png	Inline in combat text. Fixed names require a final 8140. Suffix pairs use 2 bytes each.
+item	px	12	work/qa/marker/menu_items/final.png	3 columns, x24 to x96 before quantity. Even storage, 16 bytes before padding.
+effect	px	16	work/qa/marker/menu_items/final.png	3 separate rows, x73 to x173 before the target icons.
+party	px	10	work/qa/marker/menu_status/final.png	Status name x81 to x145. Copied into the 17-byte scratch field.
+equipment	px	10	work/qa/marker/menu_status/final.png	Status gear x215 to x280, one row.
+target	px	18	work/qa/marker/battle_cmd/battle2400.png	Auto-sized 6 px each plus 2 x 6 px margin. Name 16 bytes plus 2-byte suffix.
+config-key	px	8	work/qa/marker/menu_config/final.png	Single row. x36 to x88 and x244 to x296.
+config-help	self	36	work/qa/marker/menu_config/final.png	Window 1, x40 to x256, 1 row.
+card-prompt	self	40	work/qa/marker/menu_save/card2640.png	Window 0, x40 to x280. 3 rows of 16 px.
+location	self	16	work/qa/marker/menu_save/card2640.png	Slot title, x133 to x229. Formatter reserves 22 bytes before level.
+card-title	none	38	work/qa/marker/menu_save/card2640.png	Card directory backing buffer, 19 fullwidth characters. Only 7 are persistent.
+card-format	self	26	work/qa/marker/menu_save/card2640.png	Directory location and level, generated into the last 24 bytes.

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. The current build is the unedited Japanese disc.
+- **Phase:** 6. Translation and graphics redraws are next. The current disc is the diagnostic marker build.
 - **Done:**
   - Phase 0 (setup): repo wired, tools fetched, original disc boots headless to the title menu (`tools/routes/boot.txt`), emulator self-check passes, guard hook verified.
   - Phase 1 (research & recon): full RE notes recorded and verified in `docs/re/` (`disc-and-compression.md`, `text.md`, `memory-and-freespace.md`, `graphics.md`, indexed in `docs/re/README.md`).
@@ -14,6 +14,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3 (identity build): `python -X utf8 tools/build.py --identity` exits 0. Both tracks match byte for byte in `build/pal_en.bin` (SHA-1 `28a22bf90202b65cb4cbb5ecdd1be35bad91cdd1`), and `build/pal_en.cue` has the correct single-file indexes. PCSX-Redux cold boot reached the title menu (`work/qa/smoke/final.png`). `tools/check.py` passed all 8 tests, including a staged edit reaching the rebuilt disc.
   - Phase 4 (extract): `python -X utf8 tools/extract.py --check` exits 0. Fresh unpack, coverage scan and exact byte round trips for 31,123 records (628,726 bytes) in 881 JSON files under `script/`. 26,810 translation candidates, 4,313 marked data. All 40,822 scenario references and 456 SLPS table pointers resolve. See `docs/re/text.md` for field layout, exclusions and limits.
     - Fixed the viewer's enemy and fixed-width SLPS name boundaries. All IDs resolve to the original bytes. PCSX-Redux displayed three samples (`work/qa/extract/sheet.png`). `tools/check.py` passed with 13 tests.
-- **Next:** Phase 5. Read the skill's marker and PS1 notes. Address the 32-byte scenario read buffer and arena limits (`docs/re/memory-and-freespace.md`), implement the English font/renderer and insert markers for non-data IDs. Cold boot and check each text group in game. Refine the provisional box groups, exclude any remaining non-text, and run the width gate before translation. Keep the identity path intact.
+  - Phase 5 (engine and markers): `python -X utf8 tools/check_phase5.py` exited 0. The marker build boots, writes a save and renders all 95 printable ASCII glyphs in both fonts. Ten cold-boot routes, three viewer pages and 16 measured groups passed with zero box problems. Reclassified three SLPS rows as data. Current totals are 26,807 candidates and 4,316 data rows. `tools/check.py` passed all 17 tests.
+    - `tools/build.py --marker` inserts markers and the engine. The plain build is still Japanese. See `docs/re/english.md`, `docs/boxes.tsv` and the generated ID-to-group export `work/qa/marker/ids.tsv`. The 256-byte reader and rebuilt SN archive used a peak single-file pool of 10,726/13,312 bytes. Recheck combined arena usage with final translations.
+- **Next:** Phase 6. Read the skill's translation and graphics notes. Prepare batches using the measured groups, glossary and controls, redraw the graphics survey, run codex reviews and the chapter story gate. Keep the marker path separate from final insertion.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) physical keyboard input in the PCSX-Redux window is unconfirmed: this run was unattended and only scripted input was tested, which works. To check: open `tools/pcsx/pcsx-redux.exe`, load the disc and press Enter (Start) at the title.
