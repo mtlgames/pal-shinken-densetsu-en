@@ -351,4 +351,10 @@ Then the tree is about to bear fruit again, and a voice calls "・・・Pal?"
 scripts: USI_MENU TYOURO AAA04_* EV_TEST SELECT
 
 USI_MENU: Ushirogami's warp menu, the place and shop names used as destinations (keep them the same as elsewhere, and short) and her reasons for not warping. TYOURO: the Elder's legend, a shorter version of SIR01_03; keep the wording the same.
+## 22. Battle text
+scripts: BATTLE0 BATTLE1 BATTLE2
+
+BATTLE0: the effects of food (a meal, then its result). BATTLE1: items used in battle. BATTLE2: moves of enemies and party, then the speeches of the story battles, whose speaker's name is written in the text (from about BATTLE:2:366: the stewardess on the plane, the Resistance, Nostradamus in his escape craft, the committee's bosses, Zeus).
+
+## Notes on chapter 21
 AAA04_01: a leftover test room with "Clone Suzuki", who offers memories by map name, minigames and scrolls. EV_TEST and SELECT: debug text (map codes, sound effect names). Players normally never see the last three. Translate them plainly.

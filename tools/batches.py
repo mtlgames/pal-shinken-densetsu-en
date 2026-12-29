@@ -428,13 +428,14 @@ def chapters(synopsis, out):
     out.mkdir(parents=True, exist_ok=True)
     placed, written = set(), set()
     for n, (name, entries) in enumerate(story(synopsis), 1):
-        slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
+        slug = re.sub(r"[^a-z0-9]+", "_", re.sub(r"^\d+\.", "", name).lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows = [f">> {entry_key(e)} | {speaker_of(e)} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
+    # Menus, names and item lists have no story order; the batch review covers them.
+    lost = [k for k, e in index().items() if e.get("jp") and k not in placed and not k.startswith(("NAME:", "SLPS:", "BATTLE:3:"))]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:

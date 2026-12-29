@@ -57,7 +57,8 @@ flattened: no text.
 ## 3. English redraws (phase 6)
 
 Every row above is redrawn. `tools/gfx_draw.py` draws `gfx/en/<name>.png` and writes `gfx/rects.tsv` (what each redraw may change);
-`tools/gfx_credits.py` draws the credits cards. `python -X utf8 tools/gfx.py check` proves each picture against the original.
+`tools/gfx_credits.py` draws the credits cards. The pictures hold original art around the English, so git has only the cards: on a clone run
+`tools/gfx.py export` and `tools/gfx_draw.py` first. `python -X utf8 tools/gfx.py check` proves each picture against the original.
 Nothing is in the build yet: that is phase 7. All of them pack smaller than the originals (`tools/gfx.py sizes`), so each can go back in place.
 
 | Row | Picture | English |

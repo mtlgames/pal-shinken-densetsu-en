@@ -6,3 +6,9 @@
 - `references/platform-ps1.md` — Pal's 12 px sprites had a 14 px default advance. Compare the ink after spaces as well as on a row of solid letters. The space branch halves the advance.
 - `references/pipeline.md` — A two-byte newline drew the old blank atlas slot zero. Adding an exclamation mark there exposed a stray glyph before each menu row.
 - `references/platform-ps1.md` — Check for single-byte writes to the inside of a string. Pal rewrites the second byte of a Japanese particle during damage calculation.
+- `references/translation.md` - When a game stores one operand per window line, `batches.py` needs whole boxes: assemble units first (`tools/units.py`), deduplicate them, and keep the operand references on each unit.
+- `assets/batches.py` - `story()` sees only the files its adapter names. Lists with no story order (names, menus) must be left out of the "in no chapter" count, or `chapters` never exits 0.
+- `assets/batches.py` - The leading-blank rule rejects a line whose hanging indent under a dropped opening quote is dropped as well.
+- `scripts/review_agent.py` - Codex takes about 160 s for 120 entries at high effort. A pool of 16 at once ran without errors; a report without "### Assessment" is a cut-off run.
+- `references/translation.md` - Ask reviewers for `suggested EN: "whole line"`: findings then become `batches.py fix` rows with no retyping, and Minor findings cost nothing to apply at once.
+- `references/graphics.md` - A redrawn tileset still carries the original art. Keep it out of git and commit the script that draws it.

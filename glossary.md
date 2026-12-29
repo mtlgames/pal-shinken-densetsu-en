@@ -118,6 +118,19 @@ Speaker labels are translated once, in `messages/_speakers.json`; jokes and unen
 | ひこうきかいじん | Airplane Fiend | | | |
 | こまいぬ | Komainu | | guardian dog statue, save point | |
 | セーブいぬ | Save Dog | | | |
+| きょうそさま | Holy Founder | | Kaoru, in the cult's eyes | holy leader |
+| メタルソルジャー | Metal Soldier | | robot | |
+| ウォーターガン | water gun | | | |
+| ゆうれいサーカス | ghost circus | | | |
+| りゅうぐうどう | Dragon Palace Hall | | shop, Land of the Gods | |
+| ステータスや | Status Shop | | shop, Land of the Gods | |
+| ダンジョンマニア | dungeon maniac | | | |
+| スチュワーデス | stewardess | | | |
+| ひかりのじゅつ | Art of Light | | every element: "the Art of X" | |
+| ほのおのじゅつ | Art of Fire | | | |
+| ふなつきば | pier | | | |
+| さいせんばこ | offering box | | | |
+| げかい | world below | | the gods' word for Earth | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -138,6 +151,13 @@ Speaker labels are translated once, in `messages/_speakers.json`; jokes and unen
 | ピロランド | Piro Land | | | |
 | シイラ | Shiira | | city on the sea floor | |
 | アネスカ | Anesca | | | |
+| サクランちょう | Sakuran Town | | | |
+| サクランタワー | Sakuran Tower | | | |
+| まよいのもり | Forest of Confusion | | | |
+| りゅうのたき | Dragon Falls | | | |
+| モグラのあなほりどうくつ | Mole's Digging Tunnel | | | |
+| カミシマけいさつ | Kamishima Police | | Station where the building is meant | |
+| カミシマけんせつ | Kamishima Construction | | | |
 | ザッショさばく | Zassho Desert | | | |
 | どうぶつのまち | Animal Town | | | |
 | どうぶつこうえん | Animal Park | | | |

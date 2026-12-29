@@ -64,7 +64,7 @@ def fixes(kind, names):
         folder = ROOT/"work/review" if kind == "batch" else STORY/"reports"
         for report in sorted(folder.glob(f"{name}*.md")):
             rows = []
-            print(f"== {report.stem}")
+            print(f"== {report.stem}" + ("" if done(report) else ": NOT FINISHED"))
             for key, level, remark, en in suggestions(report.read_text(encoding="utf-8")):
                 if en is None or key not in known:
                     print(f"{level[0]} {key} BY HAND: {remark}")

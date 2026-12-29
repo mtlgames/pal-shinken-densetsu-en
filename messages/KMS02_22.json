@@ -46,7 +46,7 @@
   "speaker": "てんいん",
   "by": "てんいん",
   "jp": "「{var:01075601}っすね？",
-  "en": "{var:01075601}, right?",
+  "en": "{var:01075601}, is it?",
   "pre": "",
   "post": "{wait}{reset}",
   "refs": [
@@ -64,7 +64,7 @@
   "speaker": "",
   "by": "てんいん",
   "jp": "{var:01085601}にんまえで / ￥{var:01095601}に / なりやすが　かまいやせんか？",
-  "en": "Servings: {var:01085601}. That'll be ￥{var:01095601}. That okay with you?",
+  "en": "An order for {var:01085601} will be ￥{var:01095601}. That okay with you?",
   "pre": "",
   "post": "",
   "refs": [
@@ -104,7 +104,7 @@
   "speaker": "",
   "by": "",
   "jp": "おなかがいっぱいになった",
-  "en": "Pal and the others are full.",
+  "en": "Pal and the others ate their fill.",
   "pre": "",
   "post": "{wait}{page}",
   "refs": [
