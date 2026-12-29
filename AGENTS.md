@@ -8,7 +8,10 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (dump hash, tests, lint; the pre-commit hook runs this)
 - Build:    `python -X utf8 tools/build.py`  -> build/pal_en.cue + .bin (written in phase 3; it runs `tools/check_rom.py` first)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/pal_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (original: `"rom/Pal - Shinken Densetsu (Japan).cue"`)
-- Warp:     `python -X utf8 tools/skill.py emu.py build/pal_en.cue --out work/qa/warp --debugger --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (written in phase 2; names: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/skill.py emu.py build/pal_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 2500 --sheet` (names: `tools/debug/scenes.tsv`; cheats: `GOD=1`, `NOENC=1`, `FAST=1`; never ask the user to play to a scene)
+- States:   `python -X utf8 tools/debug/check_phase2.py [--rom build/pal_en.cue] [--resume]` (regenerates `work/saves/*.mcd`, `work/states/*.sstate` + proof shots via `scene_states.py regen`, and tests the string viewer)
+- Save:     `python -X utf8 tools/debug/save.py edit work/saves/base.mcd work/saves/out.mcd --money 999999 --level 99 --all-items 9` (layout: `tools/debug/save_layout.md`; generate base: `save.py make-base`)
+- Viewer:   `python -X utf8 tools/debug/view_strings.py --out work/qa/sv --id SLPS:0x80010E20 --id BATTLE:0:0 --id SN:KMS01_01.BIN:2 --sheet`
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py`  (lists rebuildable/downloadable files; `--yes` deletes)
 

@@ -35,15 +35,24 @@
 4. **`BATTLE.B` enemy names (Part 3, `0x63CC`):** Fixed **17-byte stride** (16 bytes + `0x0A`). Check reader (`0x800496BC`) before changing stride or switching to 1-byte ASCII.
 5. **EXE inline status/element tables:** `0x8008B5B0` (stride 9) and `0x8008B5CC` (stride 10) — enforce length or switch to pointer table / 1-byte ASCII in Phase 5.
 
-## Useful RAM addresses for Phase 2 debug tool
-- **Verified from `SLPS_003.46`:**
+## Useful RAM addresses for Phase 2 debug tool (all verified)
+- **Main state & dispatch (`SLPS_003.46`):**
   - `$gp`: `0x800B6E60`
-  - Money (`u32`): `0x800B7870` (verified by code at `0x80060E7C` and PAR cheat)
-  - Text window structs (5 × `0x458`): `0x800D7420` (active flag `+0x03`, wait flag `+0x04`, decoded text `+0x24`)
-  - Loaded scenario filename ptr: `0x800B72C4` (`0x80014768`)
+  - Main game mode (`u8`): `0x800B78EC` (`0`=title, `1`=field, `2`=battle, `9`=config, `10`=event/menu; jump table `0x80012C3C`)
+  - Title controls: brightness `0x800B772C` (`u16`, `0x80` ready), confirm `0x800B772E` (`u8`), cursor `0x800B772F` (`1`=START, `2`=CONTINUE/`SELECT`, `3`=CONFIG)
+  - Initial scenario ptr: `0x800B72C4` (`0x464($gp)` -> `0x80010DE4` `"KMS01_01"`); active scenario name buffer `0x80082EF0`
+  - Exit / ending / game-over flag (`u32`): `0x800B6F28` (`10` + `0x800B7614=-1` = Game Over; `0x64` = `LoadExec("cdrom:\MOVIE.EXE;1")`; `MOVIE.EXE` loads `0x03` at `0x8001B1C4` vs `0x00` in `SLPS_003.46`)
+  - Field / menu / battle sub-handler ptr (`u32`): `0x800B81F4` (`0x8002C8B4`=field, `0x8002CA7C`=field diamond, `0x80033E7C`/`0x8003402C`=items/equip/status, `0x80039574`/`0x80039724`=magic, `0x8002E668`=battle party, `0x8002E850`=battle commands)
+  - Overlay callback (`u32`): `0x800B731C` (`0x80026A24`=Save/Load screen; `0x800B725C` `0`=Save, `1`=Load)
+  - NPC / Gate triggers on field: `0x800B6F6A` (NPC ID), `0x800B6F6B` (Gate ID), busy flag `0x800B7954`
+  - Current map ID (`u8`): `0x800B7E34`; active item/status tab (`u16`): `0x800B8108` (`0`..`4` items/equip, `5`=Status)
+  - Random encounter enables (`u32`): `0x800B7904`, `0x800B7908` (set both to `0` for `NOENC`)
+  - Text windows (5 × `0x458`): `0x800D7420` (active `+0x03`, wait `+0x04`, typing speed `+0x08` `<0` = instant, cur/total `+0x1C/+0x20`, decoded text `+0x24`); config text speed `0x800B7891` (`0`=fastest); dialogue prep hook `0x8002D060(str_ptr)`
   - Peak minimum free heap: `0x800B7B04` (`0xCA4($gp)`)
-  - Current map ID / loader: `0x800B7E34` (`0xFD4($gp)`, `0x8002067C`)
-- **From Japanese PAR codes (guess — verify in Phase 2):**
-  - Pal stats block: `0x8008B1EC` (Max HP `+0`, Max MP `+2`, Base Atk/Def/Spd/Dex `+4..+A`, Cur HP `+C`, Cur MP `+E`, Atk/Def/Spd/Dex `+10..+16`, Level `0x8008B215`, EXP `0x8008B218`)
-  - Pal magic scroll levels: `0x8008A45C..0x8008A461` (Light, Fire, Ice, Gold, Thunder, Earth), `0x800B75A4` (Onigami), `0x800B75A5` (Tasukegami).
-  - Save file header: `bu00:BISLPS-00346PAL1` (`0x800106B4`), title string `0x800106CC`.
+- **Party, inventory, and save state (verified by `save_pack` `0x800246E8` & live saves):**
+  - Money (`u32`): `0x800B7870`
+  - Active party flags (`u8[4]`, stride 4): `0x800D8648`
+  - Party stats (4 × `0x48` = `0x120` B): `0x8008B1EC` (combat copy `0x801BE6DC`): MaxHP `+0x00`, MaxMP `+0x02`, Base Atk/Def/Spd/Dex `+0x04..+0x0A`, CurHP `+0x0C`, CurMP `+0x0E`, Eff Atk/Def/Spd/Dex `+0x10..+0x16`, Level `+0x29`, EXP `+0x2C`, NextEXP `+0x30`
+  - Item quantities (`u8[284]`, stride 8): `0x8008918D` (indices `0`, `201`, `283` are `0xFF` sentinels)
+  - Magic scroll unlock/level (`u8[6]`): `0x8008A474` / `0x8008A45C` (Light, Fire, Ice, Gold, Thunder, Earth); summon god levels `0x800B75A4..0x800B75A9`
+  - Save file header: `bu00:BISLPS-00346PAL1..3` (`0x800106B4`), full layout in `tools/debug/save_layout.md` (no game-level checksum; PS1 card directory XOR only).

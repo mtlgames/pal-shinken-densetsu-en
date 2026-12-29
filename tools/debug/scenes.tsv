@@ -1,0 +1,61 @@
+# Pal: Shinken Densetsu (SLPS-00346) debug warp scenes
+# Format: scene<TAB>addr=val[<TAB>frames]  (addresses and values in hex; "#" comments)
+
+# Title & Attract Demo
+title	800B772C=80	2150
+attract_demo	800B7E34=23	1860
+
+# Menus & Submenus (full party, max stats, all items/scrolls/gods)
+menu_config	800B78EC=09	2200
+menu_load	800B731C=24	2300
+menu_save	800B731C=24	2550
+menu_field_diamond	800B81F4=7C	2350
+menu_items	800B81F4=2C	2450
+menu_equip	800B8108=01	2500
+menu_status	800B8108=05	2450
+menu_magic	800B81F4=24	2500
+
+# Shops & Services
+shop_stall	800B78EC=0A	2450
+shop_equip	800B7E34=FE	2550
+shop_food	800B7E34=8F	2550
+
+# Battles, Commands, Skills, Bosses, Game Over
+battle_party	800B81F4=68	2200
+battle_cmd	800B81F4=50	2300
+battle_dog_skills	800B78EC=02	2400
+battle_magic	800B78EC=02	2400
+battle_items	800B78EC=02	2400
+battle_boss	800B78EC=02	2350
+battle_late_boss	800B78EC=02	2350
+game_over	800B7614=FF	2300
+
+# Minigames
+mg04_scale	800B78EC=0A	2350
+mg11_clock	800B78EC=0A	2350
+mg15_game	800B78EC=0A	2350
+mg22_game	800B7E34=FD	2350
+mg30_game	800B7E34=0F	2350
+
+# Story Chapters / Major Regions
+ch01_kamishima_intro	800B78EC=0A	2350
+ch02_kamishima_town	800B7E34=03	2350
+ch03_fuji_village	800B7E34=08	2350
+ch04_arman_island	800B7E34=0B	2350
+ch05_anesca_city	800B7E34=16	2350
+ch06_animal_town	800B7E34=19	2350
+ch07_haruma	800B7E34=27	2350
+ch08_hyakudachi	800B7E34=26	2350
+ch09_ice_factory	800B7E34=E6	2350
+ch10_inba	800B7E34=12	2350
+ch11_kami_no_kuni	800B7E34=05	2350
+ch12_pirate_ship	800B7E34=7D	2350
+ch13_port_town	800B7E34=0E	2350
+ch14_piro_land	800B7E34=13	2350
+ch15_sakuran	800B7E34=07	2350
+ch16_zassho_desert	800B7E34=18	2350
+ch17_shumisen	800B7E34=07	2350
+
+# Ending & Staff Credits Movie
+ending_epilogue	800B7E34=31	2350
+ending_credits	8001B1C4=03	4200
