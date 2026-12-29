@@ -1,0 +1,201 @@
+[
+ {
+  "id": "SN:EV_004B.BIN:0",
+  "offset": 543233,
+  "size": 1,
+  "ptr": [
+   11,
+   22,
+   27,
+   62
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_004B.BIN:1",
+  "offset": 543251,
+  "size": 5,
+  "ptr": [
+   39
+  ],
+  "jp": "パレ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:2",
+  "offset": 543261,
+  "size": 19,
+  "ptr": [
+   38
+  ],
+  "jp": "「なぁなぁ　カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:3",
+  "offset": 543285,
+  "size": 22,
+  "ptr": [
+   37
+  ],
+  "jp": "　オレのおみやげは？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:4",
+  "offset": 543312,
+  "size": 23,
+  "ptr": [
+   42
+  ],
+  "jp": "　ほんのサンマのホネで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:5",
+  "offset": 543340,
+  "size": 20,
+  "ptr": [
+   41
+  ],
+  "jp": "　いいんだけどさぁ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:6",
+  "offset": 543365,
+  "size": 31,
+  "ptr": [
+   45
+  ],
+  "jp": "　オレには　おみやげないってか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:7",
+  "offset": 543401,
+  "size": 16,
+  "ptr": [
+   44
+  ],
+  "jp": "　・・・ちぇっ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:8",
+  "offset": 543422,
+  "size": 15,
+  "ptr": [
+   51
+  ],
+  "jp": "　まぁ　いいや{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:9",
+  "offset": 543442,
+  "size": 26,
+  "ptr": [
+   50
+  ],
+  "jp": "　おまえのもらったからな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:10",
+  "offset": 543473,
+  "size": 25,
+  "ptr": [
+   54
+  ],
+  "jp": "　とにかく　げんきだせよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:11",
+  "offset": 543503,
+  "size": 30,
+  "ptr": [
+   53
+  ],
+  "jp": "　また　あそびに　くるからさ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:12",
+  "offset": 543538,
+  "size": 7,
+  "ptr": [
+   70
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_004B.BIN:13",
+  "offset": 543550,
+  "size": 28,
+  "ptr": [
+   69
+  ],
+  "jp": "「パレ　もういっちゃうの？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

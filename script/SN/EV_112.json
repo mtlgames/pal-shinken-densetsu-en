@@ -1,0 +1,1409 @@
+[
+ {
+  "id": "SN:EV_112.BIN:0",
+  "offset": 995659,
+  "size": 5,
+  "ptr": [
+   1
+  ],
+  "jp": "こえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:1",
+  "offset": 995669,
+  "size": 16,
+  "ptr": [
+   0
+  ],
+  "jp": "「まちたまえ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:2",
+  "offset": 995690,
+  "size": 1,
+  "ptr": [
+   6,
+   24,
+   29,
+   174,
+   345,
+   354,
+   374
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_112.BIN:3",
+  "offset": 995720,
+  "size": 15,
+  "ptr": [
+   63,
+   87,
+   103,
+   119,
+   135,
+   151,
+   167,
+   183,
+   195,
+   238,
+   424
+  ],
+  "jp": "ガリレオたいさ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:4",
+  "offset": 995780,
+  "size": 25,
+  "ptr": [
+   62
+  ],
+  "jp": "「・・・おまえが　ここに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:5",
+  "offset": 995810,
+  "size": 29,
+  "ptr": [
+   61
+  ],
+  "jp": "　もどってきた　ということは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:6",
+  "offset": 995844,
+  "size": 32,
+  "ptr": [
+   60
+  ],
+  "jp": "　キュリーはしくじったか・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:7",
+  "offset": 995881,
+  "size": 25,
+  "ptr": [
+   67
+  ],
+  "jp": "　おちょうしものだったが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:8",
+  "offset": 995911,
+  "size": 23,
+  "ptr": [
+   66
+  ],
+  "jp": "　キュリーを　たおした{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:9",
+  "offset": 995939,
+  "size": 22,
+  "ptr": [
+   65
+  ],
+  "jp": "　その　ちから・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:10",
+  "offset": 995966,
+  "size": 11,
+  "ptr": [
+   70
+  ],
+  "jp": "　すなおに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:11",
+  "offset": 995982,
+  "size": 26,
+  "ptr": [
+   69
+  ],
+  "jp": "　みとめようではないか！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:12",
+  "offset": 996013,
+  "size": 33,
+  "ptr": [
+   86
+  ],
+  "jp": "「パルよ　じつのところ　わたしは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:13",
+  "offset": 996051,
+  "size": 27,
+  "ptr": [
+   85
+  ],
+  "jp": "　おまえのような　おとこが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:14",
+  "offset": 996083,
+  "size": 18,
+  "ptr": [
+   84
+  ],
+  "jp": "　だいすきなのだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:15",
+  "offset": 996106,
+  "size": 31,
+  "ptr": [
+   102
+  ],
+  "jp": "「もくてきに　むかい　ひたすら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:16",
+  "offset": 996142,
+  "size": 33,
+  "ptr": [
+   101
+  ],
+  "jp": "　つきすすむ　てつのような　いし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:17",
+  "offset": 996180,
+  "size": 16,
+  "ptr": [
+   100
+  ],
+  "jp": "　そして・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:18",
+  "offset": 996201,
+  "size": 31,
+  "ptr": [
+   118
+  ],
+  "jp": "「はがねのように　きたえられた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:19",
+  "offset": 996237,
+  "size": 25,
+  "ptr": [
+   117
+  ],
+  "jp": "　そのからだ　ひさびさに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:20",
+  "offset": 996267,
+  "size": 30,
+  "ptr": [
+   116
+  ],
+  "jp": "　ほねのあるヤツに　であえた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:21",
+  "offset": 996302,
+  "size": 27,
+  "ptr": [
+   134
+  ],
+  "jp": "「そんなヤツと　やりあえる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:22",
+  "offset": 996334,
+  "size": 27,
+  "ptr": [
+   133
+  ],
+  "jp": "　そうおもうと　うれしくて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:23",
+  "offset": 996366,
+  "size": 20,
+  "ptr": [
+   132
+  ],
+  "jp": "　しかたがないのだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:24",
+  "offset": 996391,
+  "size": 13,
+  "ptr": [
+   150
+  ],
+  "jp": "「そこでだ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:25",
+  "offset": 996409,
+  "size": 29,
+  "ptr": [
+   149
+  ],
+  "jp": "　そんなおまえに　ささやかな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:26",
+  "offset": 996443,
+  "size": 28,
+  "ptr": [
+   148
+  ],
+  "jp": "　プレゼントを　よういした{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:27",
+  "offset": 996476,
+  "size": 23,
+  "ptr": [
+   166
+  ],
+  "jp": "「わたしとのたたかいで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:28",
+  "offset": 996504,
+  "size": 25,
+  "ptr": [
+   165
+  ],
+  "jp": "　もし　おまえが　かてば{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:29",
+  "offset": 996534,
+  "size": 24,
+  "ptr": [
+   164
+  ],
+  "jp": "　プレゼントを　やろう{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:30",
+  "offset": 996563,
+  "size": 29,
+  "ptr": [
+   182
+  ],
+  "jp": "「おまえのいちばんほしいもの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:31",
+  "offset": 996597,
+  "size": 28,
+  "ptr": [
+   181
+  ],
+  "jp": "　カオルを　かえしてやろう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:32",
+  "offset": 996630,
+  "size": 7,
+  "ptr": [
+   186
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:33",
+  "offset": 996642,
+  "size": 18,
+  "ptr": [
+   185
+  ],
+  "jp": "「なんだって！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:34",
+  "offset": 996665,
+  "size": 11,
+  "ptr": [
+   190
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:35",
+  "offset": 996681,
+  "size": 25,
+  "ptr": [
+   189
+  ],
+  "jp": "「カオルを　かえすって！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:36",
+  "offset": 996711,
+  "size": 32,
+  "ptr": [
+   188
+  ],
+  "jp": "　カオルは　ここに　いるんだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:37",
+  "offset": 996748,
+  "size": 21,
+  "ptr": [
+   194
+  ],
+  "jp": "「ふふん　われわれは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:38",
+  "offset": 996774,
+  "size": 33,
+  "ptr": [
+   193
+  ],
+  "jp": "　ノストラダムスさま　じきじきの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:39",
+  "offset": 996812,
+  "size": 16,
+  "ptr": [
+   192
+  ],
+  "jp": "　ごめいれいで{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:40",
+  "offset": 996833,
+  "size": 33,
+  "ptr": [
+   199
+  ],
+  "jp": "　カオルを　ノストラダムスさまの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:41",
+  "offset": 996871,
+  "size": 23,
+  "ptr": [
+   198
+  ],
+  "jp": "　もとまで　ごそうする{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:42",
+  "offset": 996899,
+  "size": 24,
+  "ptr": [
+   197
+  ],
+  "jp": "　とちゅうだったのだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:43",
+  "offset": 996928,
+  "size": 9,
+  "ptr": [
+   204
+  ],
+  "jp": "　しかし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:44",
+  "offset": 996942,
+  "size": 31,
+  "ptr": [
+   203
+  ],
+  "jp": "　がっこうから　アネスカまでの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:45",
+  "offset": 996978,
+  "size": 27,
+  "ptr": [
+   202
+  ],
+  "jp": "　ごそうという　あまりにも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:46",
+  "offset": 997010,
+  "size": 24,
+  "ptr": [
+   201
+  ],
+  "jp": "　かんたんな　にんむに{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:47",
+  "offset": 997039,
+  "size": 23,
+  "ptr": [
+   207
+  ],
+  "jp": "　つねに　ぜんりょくで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:48",
+  "offset": 997067,
+  "size": 28,
+  "ptr": [
+   206
+  ],
+  "jp": "　しめいをはたす　わたしも{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:49",
+  "offset": 997100,
+  "size": 21,
+  "ptr": [
+   210
+  ],
+  "jp": "　ここにきて　すこし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:50",
+  "offset": 997126,
+  "size": 32,
+  "ptr": [
+   209
+  ],
+  "jp": "　きが　ゆるんできていた・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:51",
+  "offset": 997163,
+  "size": 19,
+  "ptr": [
+   214
+  ],
+  "jp": "　そこへ　ようやく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:52",
+  "offset": 997187,
+  "size": 25,
+  "ptr": [
+   213
+  ],
+  "jp": "　おまえが　あらわれたと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:53",
+  "offset": 997217,
+  "size": 14,
+  "ptr": [
+   212
+  ],
+  "jp": "　いうわけだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:54",
+  "offset": 997236,
+  "size": 28,
+  "ptr": [
+   216
+  ],
+  "jp": "　ついでに　おしえてやろう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:55",
+  "offset": 997269,
+  "size": 11,
+  "ptr": [
+   219
+  ],
+  "jp": "　カオルを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:56",
+  "offset": 997285,
+  "size": 22,
+  "ptr": [
+   218
+  ],
+  "jp": "　つれさる　さくせん{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:57",
+  "offset": 997312,
+  "size": 23,
+  "ptr": [
+   222
+  ],
+  "jp": "　あれは　このわたしが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:58",
+  "offset": 997340,
+  "size": 32,
+  "ptr": [
+   221
+  ],
+  "jp": "　じきじきに　おこなったものだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:59",
+  "offset": 997377,
+  "size": 29,
+  "ptr": [
+   226
+  ],
+  "jp": "　あのときの　イヌとネコには{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:60",
+  "offset": 997411,
+  "size": 29,
+  "ptr": [
+   225
+  ],
+  "jp": "　かわいそうなことをしたがな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:61",
+  "offset": 997445,
+  "size": 16,
+  "ptr": [
+   224
+  ],
+  "jp": "　・・・・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:62",
+  "offset": 997466,
+  "size": 19,
+  "ptr": [
+   231
+  ],
+  "jp": "　どんな　ささいな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:63",
+  "offset": 997490,
+  "size": 15,
+  "ptr": [
+   230
+  ],
+  "jp": "　じゃまものも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:64",
+  "offset": 997510,
+  "size": 25,
+  "ptr": [
+   229
+  ],
+  "jp": "　わたしは　ぜんりょくで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:65",
+  "offset": 997540,
+  "size": 20,
+  "ptr": [
+   228
+  ],
+  "jp": "　はいじょする！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:66",
+  "offset": 997565,
+  "size": 13,
+  "ptr": [
+   235
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:67",
+  "offset": 997583,
+  "size": 11,
+  "ptr": [
+   234
+  ],
+  "jp": "「まったく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:68",
+  "offset": 997599,
+  "size": 32,
+  "ptr": [
+   233
+  ],
+  "jp": "　よく　くちがまわるやろうだな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:69",
+  "offset": 997636,
+  "size": 28,
+  "ptr": [
+   237
+  ],
+  "jp": "「ザコは　だまっていろ！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:70",
+  "offset": 997669,
+  "size": 22,
+  "ptr": [
+   240
+  ],
+  "jp": "　さぁ　パルよ・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:71",
+  "offset": 997696,
+  "size": 19,
+  "ptr": [
+   245
+  ],
+  "jp": "　これで　おまえも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:72",
+  "offset": 997720,
+  "size": 21,
+  "ptr": [
+   244
+  ],
+  "jp": "　ほんきで　わたしを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:73",
+  "offset": 997746,
+  "size": 13,
+  "ptr": [
+   243
+  ],
+  "jp": "　たおすきに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:74",
+  "offset": 997764,
+  "size": 20,
+  "ptr": [
+   242
+  ],
+  "jp": "　なったことだろう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:75",
+  "offset": 997789,
+  "size": 29,
+  "ptr": [
+   249
+  ],
+  "jp": "　さぁ　われわれのたたかいに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:76",
+  "offset": 997823,
+  "size": 23,
+  "ptr": [
+   248
+  ],
+  "jp": "　ふさわしい　ぶたいは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:77",
+  "offset": 997851,
+  "size": 18,
+  "ptr": [
+   247
+  ],
+  "jp": "　よういされた！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:78",
+  "offset": 997874,
+  "size": 23,
+  "ptr": [
+   252
+  ],
+  "jp": "　あとは　ぜんりょくで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:79",
+  "offset": 997902,
+  "size": 24,
+  "ptr": [
+   251
+  ],
+  "jp": "　ぶつかりあうのみ！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:80",
+  "offset": 997931,
+  "size": 29,
+  "ptr": [
+   255
+  ],
+  "jp": "　ノストラダムスいいんかいで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:81",
+  "offset": 997965,
+  "size": 30,
+  "ptr": [
+   254
+  ],
+  "jp": "　もっとも　まるい　おとこ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:82",
+  "offset": 998000,
+  "size": 25,
+  "ptr": [
+   259
+  ],
+  "jp": "　この　ガリレオたいさが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:83",
+  "offset": 998030,
+  "size": 15,
+  "ptr": [
+   258
+  ],
+  "jp": "　おまえたちを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:84",
+  "offset": 998050,
+  "size": 24,
+  "ptr": [
+   257
+  ],
+  "jp": "　まるめこんでやる！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:85",
+  "offset": 998079,
+  "size": 11,
+  "ptr": [
+   263
+  ],
+  "jp": "　いでよ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:86",
+  "offset": 998095,
+  "size": 25,
+  "ptr": [
+   262
+  ],
+  "jp": "　わが　せいえいぶたい！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:87",
+  "offset": 998125,
+  "size": 26,
+  "ptr": [
+   261
+  ],
+  "jp": "　ガリレオしてんのう！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:88",
+  "offset": 998156,
+  "size": 6,
+  "ptr": [
+   266
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_112.BIN:89",
+  "offset": 998167,
+  "size": 6,
+  "ptr": [
+   269
+  ],
+  "jp": "E143.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_112.BIN:90",
+  "offset": 998178,
+  "size": 3,
+  "ptr": [
+   278
+  ],
+  "jp": "fce",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_112.BIN:91",
+  "offset": 998186,
+  "size": 3,
+  "ptr": [
+   272,
+   276
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_112.BIN:92",
+  "offset": 998198,
+  "size": 3,
+  "ptr": [
+   274
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_112.BIN:93",
+  "offset": 998206,
+  "size": 3,
+  "ptr": [
+   286,
+   303,
+   320
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_112.BIN:94",
+  "offset": 998222,
+  "size": 2,
+  "ptr": [
+   297,
+   314,
+   331
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_112.BIN:95",
+  "offset": 998237,
+  "size": 19,
+  "ptr": [
+   420
+  ],
+  "jp": "ガリレオしてんのう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:96",
+  "offset": 998261,
+  "size": 32,
+  "ptr": [
+   419
+  ],
+  "jp": "「ガリレオン・メカ　はっしん！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:97",
+  "offset": 998298,
+  "size": 21,
+  "ptr": [
+   423
+  ],
+  "jp": "「パル・・・ザコども{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_112.BIN:98",
+  "offset": 998324,
+  "size": 20,
+  "ptr": [
+   422
+  ],
+  "jp": "　かかってこい！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

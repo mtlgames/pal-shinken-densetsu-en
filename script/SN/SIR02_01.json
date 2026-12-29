@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "SN:SIR02_01.BIN:0",
+  "offset": 2867942,
+  "size": 4,
+  "ptr": [
+   3
+  ],
+  "jp": "PC01",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:1",
+  "offset": 2867951,
+  "size": 4,
+  "ptr": [
+   2,
+   16
+  ],
+  "jp": "M003",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:2",
+  "offset": 2867964,
+  "size": 4,
+  "ptr": [
+   17
+  ],
+  "jp": "PC02",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:3",
+  "offset": 2867973,
+  "size": 4,
+  "ptr": [
+   31
+  ],
+  "jp": "PC03",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:4",
+  "offset": 2867982,
+  "size": 4,
+  "ptr": [
+   30
+  ],
+  "jp": "M004",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:5",
+  "offset": 2867991,
+  "size": 4,
+  "ptr": [
+   45
+  ],
+  "jp": "PC04",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:6",
+  "offset": 2868000,
+  "size": 4,
+  "ptr": [
+   44,
+   58,
+   72,
+   100
+  ],
+  "jp": "K003",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:7",
+  "offset": 2868021,
+  "size": 4,
+  "ptr": [
+   59
+  ],
+  "jp": "PC05",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:8",
+  "offset": 2868030,
+  "size": 4,
+  "ptr": [
+   73
+  ],
+  "jp": "PC06",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:9",
+  "offset": 2868039,
+  "size": 4,
+  "ptr": [
+   87
+  ],
+  "jp": "P404",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:10",
+  "offset": 2868048,
+  "size": 4,
+  "ptr": [
+   86
+  ],
+  "jp": "M005",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:11",
+  "offset": 2868057,
+  "size": 4,
+  "ptr": [
+   101
+  ],
+  "jp": "PC07",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:12",
+  "offset": 2868066,
+  "size": 6,
+  "ptr": [
+   116
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:13",
+  "offset": 2868077,
+  "size": 6,
+  "ptr": [
+   119
+  ],
+  "jp": "SE1.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:14",
+  "offset": 2868088,
+  "size": 6,
+  "ptr": [
+   125
+  ],
+  "jp": "SEA1_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:15",
+  "offset": 2868099,
+  "size": 6,
+  "ptr": [
+   124
+  ],
+  "jp": "SEA1_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:16",
+  "offset": 2868110,
+  "size": 6,
+  "ptr": [
+   123
+  ],
+  "jp": "SEA1_3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:17",
+  "offset": 2868121,
+  "size": 0,
+  "ptr": [
+   122
+  ],
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "empty"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:18",
+  "offset": 2868126,
+  "size": 4,
+  "ptr": [
+   267,
+   422
+  ],
+  "jp": "M016",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:19",
+  "offset": 2868139,
+  "size": 13,
+  "ptr": [
+   334,
+   353,
+   366,
+   381,
+   397,
+   921,
+   1031
+  ],
+  "jp": "かいていじん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:20",
+  "offset": 2868181,
+  "size": 29,
+  "ptr": [
+   333
+  ],
+  "jp": "「おや！　また　りくのひとが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:21",
+  "offset": 2868215,
+  "size": 28,
+  "ptr": [
+   332
+  ],
+  "jp": "　つれてこられたのか・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:22",
+  "offset": 2868248,
+  "size": 33,
+  "ptr": [
+   339
+  ],
+  "jp": "　しかし　さきほどのトンネルでの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:23",
+  "offset": 2868286,
+  "size": 19,
+  "ptr": [
+   338
+  ],
+  "jp": "　ばくはつさわぎで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:24",
+  "offset": 2868310,
+  "size": 15,
+  "ptr": [
+   337
+  ],
+  "jp": "　このシイラが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:25",
+  "offset": 2868330,
+  "size": 30,
+  "ptr": [
+   336
+  ],
+  "jp": "　うみのうえに　ういてしまい{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:26",
+  "offset": 2868365,
+  "size": 27,
+  "ptr": [
+   342
+  ],
+  "jp": "　われわれも　りくのひとと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:27",
+  "offset": 2868397,
+  "size": 22,
+  "ptr": [
+   341
+  ],
+  "jp": "　なってしまったのだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:28",
+  "offset": 2868424,
+  "size": 36,
+  "ptr": [
+   352
+  ],
+  "jp": "「あら　おにいさん　いいおとこねぇ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:29",
+  "offset": 2868465,
+  "size": 31,
+  "ptr": [
+   365
+  ],
+  "jp": "「おや　こんにちは　りくのひと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:30",
+  "offset": 2868501,
+  "size": 9,
+  "ptr": [
+   364
+  ],
+  "jp": "　ここは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:31",
+  "offset": 2868515,
+  "size": 34,
+  "ptr": [
+   363
+  ],
+  "jp": "　うみのそこに　あったまちシイラ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:32",
+  "offset": 2868554,
+  "size": 29,
+  "ptr": [
+   369
+  ],
+  "jp": "　りくにあっても　ゆうがさが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:33",
+  "offset": 2868588,
+  "size": 14,
+  "ptr": [
+   368
+  ],
+  "jp": "　あるまちだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:34",
+  "offset": 2868607,
+  "size": 15,
+  "ptr": [
+   380
+  ],
+  "jp": "「おにいちゃん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:35",
+  "offset": 2868627,
+  "size": 24,
+  "ptr": [
+   379
+  ],
+  "jp": "　ここってりくだよね？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:36",
+  "offset": 2868656,
+  "size": 11,
+  "ptr": [
+   385
+  ],
+  "jp": "　りくって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:37",
+  "offset": 2868672,
+  "size": 31,
+  "ptr": [
+   384
+  ],
+  "jp": "　おもしろいって　きいてたけど{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:38",
+  "offset": 2868708,
+  "size": 30,
+  "ptr": [
+   383
+  ],
+  "jp": "　あんまり　おもしろくないね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:39",
+  "offset": 2868743,
+  "size": 19,
+  "ptr": [
+   396
+  ],
+  "jp": "「わたしがあんまり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:40",
+  "offset": 2868767,
+  "size": 36,
+  "ptr": [
+   395
+  ],
+  "jp": "　かわいいから　こえをかけたのね！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:41",
+  "offset": 2868808,
+  "size": 11,
+  "ptr": [
+   408,
+   420,
+   427
+  ],
+  "jp": "セーブいぬ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:42",
+  "offset": 2868832,
+  "size": 20,
+  "ptr": [
+   407
+  ],
+  "jp": "「セーブするワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:43",
+  "offset": 2868857,
+  "size": 4,
+  "ptr": [
+   416
+  ],
+  "jp": "S012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:44",
+  "offset": 2868866,
+  "size": 28,
+  "ptr": [
+   419
+  ],
+  "jp": "「セーブが　おわったワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:45",
+  "offset": 2868899,
+  "size": 30,
+  "ptr": [
+   426
+  ],
+  "jp": "「セーブを　しなかったワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:46",
+  "offset": 2868934,
+  "size": 9,
+  "ptr": [
+   439
+  ],
+  "jp": "ホッター{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:47",
+  "offset": 2868948,
+  "size": 13,
+  "ptr": [
+   438
+  ],
+  "jp": "「このいけに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:48",
+  "offset": 2868966,
+  "size": 22,
+  "ptr": [
+   437
+  ],
+  "jp": "　こおりがはっていて{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:49",
+  "offset": 2868993,
+  "size": 13,
+  "ptr": [
+   442
+  ],
+  "jp": "　えんとつを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:50",
+  "offset": 2869011,
+  "size": 24,
+  "ptr": [
+   441
+  ],
+  "jp": "　ふさいでいたんですよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:51",
+  "offset": 2869040,
+  "size": 5,
+  "ptr": [
+   455
+  ],
+  "jp": "カジ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:52",
+  "offset": 2869050,
+  "size": 23,
+  "ptr": [
+   454
+  ],
+  "jp": "「せっかく　えんとつが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:53",
+  "offset": 2869078,
+  "size": 25,
+  "ptr": [
+   453
+  ],
+  "jp": "　なおったのに　こんどは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:54",
+  "offset": 2869108,
+  "size": 20,
+  "ptr": [
+   452
+  ],
+  "jp": "　いえがこわれたよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:55",
+  "offset": 2869133,
+  "size": 16,
+  "ptr": [
+   457
+  ],
+  "jp": "　トホホ・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:56",
+  "offset": 2869154,
+  "size": 11,
+  "ptr": [
+   485
+  ],
+  "jp": "みたことが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:57",
+  "offset": 2869170,
+  "size": 28,
+  "ptr": [
+   484
+  ],
+  "jp": "あるようないけがある・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:58",
+  "offset": 2869203,
+  "size": 13,
+  "ptr": [
+   490,
+   500,
+   583,
+   1089,
+   1102
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:59",
+  "offset": 2869237,
+  "size": 21,
+  "ptr": [
+   489
+  ],
+  "jp": "「パル！　このいけは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:60",
+  "offset": 2869263,
+  "size": 31,
+  "ptr": [
+   488,
+   498
+  ],
+  "jp": "　つりをしている　おやじがいた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:61",
+  "offset": 2869303,
+  "size": 26,
+  "ptr": [
+   487
+  ],
+  "jp": "　しまのいけじゃねぇか？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:62",
+  "offset": 2869334,
+  "size": 7,
+  "ptr": [
+   495,
+   588,
+   1047,
+   1057
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:63",
+  "offset": 2869358,
+  "size": 21,
+  "ptr": [
+   494
+  ],
+  "jp": "「ねえ　このいけって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:64",
+  "offset": 2869384,
+  "size": 22,
+  "ptr": [
+   493
+  ],
+  "jp": "　ひょっとして・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:65",
+  "offset": 2869411,
+  "size": 15,
+  "ptr": [
+   499
+  ],
+  "jp": "「おお！　あの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:66",
+  "offset": 2869431,
+  "size": 18,
+  "ptr": [
+   497
+  ],
+  "jp": "　しまのいけか！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:67",
+  "offset": 2869454,
+  "size": 25,
+  "ptr": [
+   504
+  ],
+  "jp": "　でも　まわりのけしきが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:68",
+  "offset": 2869484,
+  "size": 19,
+  "ptr": [
+   503
+  ],
+  "jp": "　ずいぶんちがうし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:69",
+  "offset": 2869508,
+  "size": 22,
+  "ptr": [
+   502
+  ],
+  "jp": "　おやじも　いないぞ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:70",
+  "offset": 2869535,
+  "size": 11,
+  "ptr": [
+   509,
+   1067,
+   1076
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:71",
+  "offset": 2869559,
+  "size": 13,
+  "ptr": [
+   508
+  ],
+  "jp": "「うん　でも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:72",
+  "offset": 2869577,
+  "size": 25,
+  "ptr": [
+   507
+  ],
+  "jp": "　おなじ　みずのにおいが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:73",
+  "offset": 2869607,
+  "size": 10,
+  "ptr": [
+   506
+  ],
+  "jp": "　するよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:74",
+  "offset": 2869622,
+  "size": 9,
+  "ptr": [
+   513
+  ],
+  "jp": "　きっと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:75",
+  "offset": 2869636,
+  "size": 31,
+  "ptr": [
+   512
+  ],
+  "jp": "　シイラがふじょうした　ときに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:76",
+  "offset": 2869672,
+  "size": 28,
+  "ptr": [
+   511
+  ],
+  "jp": "　ちけいが　かわったんだよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:77",
+  "offset": 2869705,
+  "size": 27,
+  "ptr": [
+   516
+  ],
+  "jp": "　りくちと　つながったから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:78",
+  "offset": 2869737,
+  "size": 34,
+  "ptr": [
+   515
+  ],
+  "jp": "　あのひとも　かえったんだろうね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:79",
+  "offset": 2869776,
+  "size": 26,
+  "ptr": [
+   547
+  ],
+  "jp": "パルはいけのみずをのんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:80",
+  "offset": 2869807,
+  "size": 17,
+  "ptr": [
+   554,
+   595
+  ],
+  "jp": "つめたい　みずが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:81",
+  "offset": 2869833,
+  "size": 20,
+  "ptr": [
+   553,
+   594
+  ],
+  "jp": "すごく　おいしい！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:82",
+  "offset": 2869862,
+  "size": 7,
+  "ptr": [
+   557,
+   598
+  ],
+  "jp": "SYS_BTL",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:83",
+  "offset": 2869878,
+  "size": 7,
+  "ptr": [
+   568
+  ],
+  "jp": "パルの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:84",
+  "offset": 2869890,
+  "size": 20,
+  "ptr": [
+   567,
+   608
+  ],
+  "jp": "つかれが　とれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:85",
+  "offset": 2869919,
+  "size": 7,
+  "ptr": [
+   572,
+   613
+  ],
+  "jp": "SYS_FLD",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:86",
+  "offset": 2869935,
+  "size": 27,
+  "ptr": [
+   582
+  ],
+  "jp": "「ちょっと　ここのみずでも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:87",
+  "offset": 2869967,
+  "size": 28,
+  "ptr": [
+   581
+  ],
+  "jp": "　のんで　ひといきつこうぜ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:88",
+  "offset": 2870000,
+  "size": 21,
+  "ptr": [
+   587
+  ],
+  "jp": "「ちょっと　のどでも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:89",
+  "offset": 2870026,
+  "size": 16,
+  "ptr": [
+   586
+  ],
+  "jp": "　うるおそうよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:90",
+  "offset": 2870047,
+  "size": 11,
+  "ptr": [
+   609
+  ],
+  "jp": "パルたちの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:91",
+  "offset": 2870063,
+  "size": 1,
+  "ptr": [
+   648,
+   705
+  ],
+  "jp": "O",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:92",
+  "offset": 2870073,
+  "size": 1,
+  "ptr": [
+   748,
+   769,
+   932
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SIR02_01.BIN:93",
+  "offset": 2870087,
+  "size": 9,
+  "ptr": [
+   776,
+   795,
+   818,
+   877,
+   881,
+   938,
+   987,
+   991
+  ],
+  "jp": "てんいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:94",
+  "offset": 2870129,
+  "size": 29,
+  "ptr": [
+   775
+  ],
+  "jp": "「これは　いらっしゃいませ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:95",
+  "offset": 2870163,
+  "size": 30,
+  "ptr": [
+   774
+  ],
+  "jp": "　と　いいたいとこなのですが{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:96",
+  "offset": 2870198,
+  "size": 19,
+  "ptr": [
+   780
+  ],
+  "jp": "　な　な　なんと！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:97",
+  "offset": 2870222,
+  "size": 17,
+  "ptr": [
+   779,
+   806
+  ],
+  "jp": "　ダンジョンやが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:98",
+  "offset": 2870248,
+  "size": 30,
+  "ptr": [
+   778
+  ],
+  "jp": "　なくなっちゃったんですよ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:99",
+  "offset": 2870283,
+  "size": 27,
+  "ptr": [
+   784
+  ],
+  "jp": "　これから　どうしてゆけば{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:100",
+  "offset": 2870315,
+  "size": 19,
+  "ptr": [
+   783
+  ],
+  "jp": "　よいのでしょう？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:101",
+  "offset": 2870339,
+  "size": 12,
+  "ptr": [
+   782
+  ],
+  "jp": "　とほほほ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:102",
+  "offset": 2870356,
+  "size": 22,
+  "ptr": [
+   794
+  ],
+  "jp": "「いらっしゃいませ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:103",
+  "offset": 2870383,
+  "size": 27,
+  "ptr": [
+   799
+  ],
+  "jp": "　とうてんでは　あたらしく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:104",
+  "offset": 2870415,
+  "size": 29,
+  "ptr": [
+   798
+  ],
+  "jp": "　サービスメニューのセットを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:105",
+  "offset": 2870449,
+  "size": 32,
+  "ptr": [
+   797
+  ],
+  "jp": "　ていきょうさせていただきます{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:106",
+  "offset": 2870486,
+  "size": 17,
+  "ptr": [
+   802
+  ],
+  "jp": "　Ｂセットなどは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:107",
+  "offset": 2870508,
+  "size": 22,
+  "ptr": [
+   801
+  ],
+  "jp": "　いかがでしょうか？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:108",
+  "offset": 2870535,
+  "size": 23,
+  "ptr": [
+   807
+  ],
+  "jp": "　といっても　ちかくの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:109",
+  "offset": 2870563,
+  "size": 23,
+  "ptr": [
+   805
+  ],
+  "jp": "　なくなっちゃいました{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:110",
+  "offset": 2870591,
+  "size": 16,
+  "ptr": [
+   804
+  ],
+  "jp": "　とほほ・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:111",
+  "offset": 2870612,
+  "size": 24,
+  "ptr": [
+   817,
+   937
+  ],
+  "jp": "「いらっしゃいませ！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:112",
+  "offset": 2870645,
+  "size": 18,
+  "ptr": [
+   876,
+   986
+  ],
+  "jp": "「また　どうぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:113",
+  "offset": 2870672,
+  "size": 17,
+  "ptr": [
+   880
+  ],
+  "jp": "「{var:01565601}ですね？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:114",
+  "offset": 2870694,
+  "size": 12,
+  "ptr": [
+   885
+  ],
+  "jp": "　{var:01575601}こで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:115",
+  "offset": 2870711,
+  "size": 12,
+  "ptr": [
+   884
+  ],
+  "jp": "　￥{var:01585601}に{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:116",
+  "offset": 2870728,
+  "size": 30,
+  "ptr": [
+   883,
+   993
+  ],
+  "jp": "　なりますが　よろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:117",
+  "offset": 2870767,
+  "size": 20,
+  "ptr": [
+   900,
+   1010
+  ],
+  "jp": "　まいど　どうも！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:118",
+  "offset": 2870796,
+  "size": 15,
+  "ptr": [
+   905,
+   1015
+  ],
+  "jp": "　おきゃくさん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:119",
+  "offset": 2870820,
+  "size": 15,
+  "ptr": [
+   904,
+   1014
+  ],
+  "jp": "　ちょっと￥が{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:120",
+  "offset": 2870844,
+  "size": 22,
+  "ptr": [
+   903,
+   1013
+  ],
+  "jp": "　たりないようですね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:121",
+  "offset": 2870875,
+  "size": 25,
+  "ptr": [
+   909,
+   1019
+  ],
+  "jp": "　おきゃくさん　ちょっと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:122",
+  "offset": 2870909,
+  "size": 26,
+  "ptr": [
+   908,
+   1018
+  ],
+  "jp": "　もちきれないようですね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:123",
+  "offset": 2870944,
+  "size": 33,
+  "ptr": [
+   920
+  ],
+  "jp": "「うーーん　このウォーターガンの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:124",
+  "offset": 2870982,
+  "size": 36,
+  "ptr": [
+   919
+  ],
+  "jp": "　かがやきといったら　たまらない！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:125",
+  "offset": 2871023,
+  "size": 31,
+  "ptr": [
+   926
+  ],
+  "jp": "　ピュッとでる　みずのでかたも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:126",
+  "offset": 2871059,
+  "size": 19,
+  "ptr": [
+   925
+  ],
+  "jp": "　もうしぶんない！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:127",
+  "offset": 2871083,
+  "size": 15,
+  "ptr": [
+   924
+  ],
+  "jp": "　あいかわらず{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:128",
+  "offset": 2871103,
+  "size": 30,
+  "ptr": [
+   923
+  ],
+  "jp": "　いいしごと　してますなぁ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:129",
+  "offset": 2871138,
+  "size": 17,
+  "ptr": [
+   990
+  ],
+  "jp": "「{var:01565601}ですね？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:130",
+  "offset": 2871160,
+  "size": 12,
+  "ptr": [
+   995
+  ],
+  "jp": "　{var:01575601}こで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:131",
+  "offset": 2871177,
+  "size": 12,
+  "ptr": [
+   994
+  ],
+  "jp": "　￥{var:01585601}に{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:132",
+  "offset": 2871194,
+  "size": 27,
+  "ptr": [
+   1030
+  ],
+  "jp": "「あら　あなた　おさかなを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:133",
+  "offset": 2871226,
+  "size": 18,
+  "ptr": [
+   1029
+  ],
+  "jp": "　かいにきたの？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:134",
+  "offset": 2871249,
+  "size": 13,
+  "ptr": [
+   1036
+  ],
+  "jp": "　わたしもよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:135",
+  "offset": 2871267,
+  "size": 25,
+  "ptr": [
+   1035
+  ],
+  "jp": "　りくにあがったおかげで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:136",
+  "offset": 2871297,
+  "size": 27,
+  "ptr": [
+   1034
+  ],
+  "jp": "　サクラを　やるひつようが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:137",
+  "offset": 2871329,
+  "size": 18,
+  "ptr": [
+   1033
+  ],
+  "jp": "　なくなったのよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:138",
+  "offset": 2871352,
+  "size": 25,
+  "ptr": [
+   1046
+  ],
+  "jp": "「カオルを　おってきたら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:139",
+  "offset": 2871382,
+  "size": 21,
+  "ptr": [
+   1045
+  ],
+  "jp": "　こんなにも　ながく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:140",
+  "offset": 2871408,
+  "size": 20,
+  "ptr": [
+   1044
+  ],
+  "jp": "　たびをしたんだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:141",
+  "offset": 2871433,
+  "size": 23,
+  "ptr": [
+   1051
+  ],
+  "jp": "　ほんとのたびだったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:142",
+  "offset": 2871461,
+  "size": 31,
+  "ptr": [
+   1050
+  ],
+  "jp": "　まちのあちこちを　ゆっくりと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:143",
+  "offset": 2871497,
+  "size": 26,
+  "ptr": [
+   1049
+  ],
+  "jp": "　みてまわってみたいのに{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:144",
+  "offset": 2871528,
+  "size": 27,
+  "ptr": [
+   1056
+  ],
+  "jp": "「はやく　ザッショへゆこう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:145",
+  "offset": 2871560,
+  "size": 25,
+  "ptr": [
+   1055
+  ],
+  "jp": "　なにか　だいじなものが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:146",
+  "offset": 2871590,
+  "size": 22,
+  "ptr": [
+   1054
+  ],
+  "jp": "　あるみたいだからさ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:147",
+  "offset": 2871617,
+  "size": 21,
+  "ptr": [
+   1066
+  ],
+  "jp": "「にんげんのせかいも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:148",
+  "offset": 2871643,
+  "size": 16,
+  "ptr": [
+   1065
+  ],
+  "jp": "　かわったねえ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:149",
+  "offset": 2871664,
+  "size": 29,
+  "ptr": [
+   1071
+  ],
+  "jp": "　でも　にんげんのすることは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:150",
+  "offset": 2871698,
+  "size": 19,
+  "ptr": [
+   1070
+  ],
+  "jp": "　いつのじだいでも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:151",
+  "offset": 2871722,
+  "size": 24,
+  "ptr": [
+   1069
+  ],
+  "jp": "　かわりゃしないんだね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:152",
+  "offset": 2871751,
+  "size": 29,
+  "ptr": [
+   1075
+  ],
+  "jp": "「なにを　ボーッとしてんだい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:153",
+  "offset": 2871785,
+  "size": 30,
+  "ptr": [
+   1074
+  ],
+  "jp": "　ザッショへ　いそぐよ　パル{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:154",
+  "offset": 2871820,
+  "size": 21,
+  "ptr": [
+   1079
+  ],
+  "jp": "　せっかく　みんなが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:155",
+  "offset": 2871846,
+  "size": 30,
+  "ptr": [
+   1078
+  ],
+  "jp": "　てをかしてくれるんだからさ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:156",
+  "offset": 2871881,
+  "size": 19,
+  "ptr": [
+   1088
+  ],
+  "jp": "「ケッ！　み～んな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:157",
+  "offset": 2871905,
+  "size": 24,
+  "ptr": [
+   1087
+  ],
+  "jp": "　セコセコしやがって！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:158",
+  "offset": 2871934,
+  "size": 17,
+  "ptr": [
+   1093
+  ],
+  "jp": "　しょうめんから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:159",
+  "offset": 2871956,
+  "size": 23,
+  "ptr": [
+   1092
+  ],
+  "jp": "　いいんかいのヤツラを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:160",
+  "offset": 2871984,
+  "size": 18,
+  "ptr": [
+   1091
+  ],
+  "jp": "　ぶっとばしてさ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:161",
+  "offset": 2872007,
+  "size": 19,
+  "ptr": [
+   1096
+  ],
+  "jp": "　さっさとカオルを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:162",
+  "offset": 2872031,
+  "size": 28,
+  "ptr": [
+   1095
+  ],
+  "jp": "　たすけにいこうぜ　パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:163",
+  "offset": 2872064,
+  "size": 27,
+  "ptr": [
+   1101
+  ],
+  "jp": "「ザッショにゆくんだったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:164",
+  "offset": 2872096,
+  "size": 25,
+  "ptr": [
+   1100
+  ],
+  "jp": "　うしろがみでもつかって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:165",
+  "offset": 2872126,
+  "size": 18,
+  "ptr": [
+   1099
+  ],
+  "jp": "　パーッと・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:166",
+  "offset": 2872149,
+  "size": 23,
+  "ptr": [
+   1105
+  ],
+  "jp": "　いけないんだったっけ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SIR02_01.BIN:167",
+  "offset": 2872177,
+  "size": 26,
+  "ptr": [
+   1104
+  ],
+  "jp": "　あさぢえだった　スマン{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

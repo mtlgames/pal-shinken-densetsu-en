@@ -1,0 +1,926 @@
+[
+ {
+  "id": "SN:SMS01_02.BIN:0",
+  "offset": 3014968,
+  "size": 7,
+  "ptr": [
+   10,
+   23,
+   37
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:1",
+  "offset": 3014988,
+  "size": 16,
+  "ptr": [
+   9
+  ],
+  "jp": "「きちゃダメ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:2",
+  "offset": 3015009,
+  "size": 22,
+  "ptr": [
+   22
+  ],
+  "jp": "「パル　きちゃダメ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:3",
+  "offset": 3015036,
+  "size": 21,
+  "ptr": [
+   36
+  ],
+  "jp": "「パル　ダメったら！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:4",
+  "offset": 3015062,
+  "size": 16,
+  "ptr": [
+   35
+  ],
+  "jp": "　きちゃダメ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:5",
+  "offset": 3015083,
+  "size": 1,
+  "ptr": [
+   44,
+   90,
+   125,
+   160,
+   195,
+   230
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:6",
+  "offset": 3015109,
+  "size": 4,
+  "ptr": [
+   72,
+   283
+  ],
+  "jp": "M041",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:7",
+  "offset": 3015122,
+  "size": 13,
+  "ptr": [
+   95,
+   130,
+   165,
+   200,
+   235
+  ],
+  "jp": "ゼウスのこえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:8",
+  "offset": 3015156,
+  "size": 22,
+  "ptr": [
+   94
+  ],
+  "jp": "「じじいが　のぞみか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:9",
+  "offset": 3015183,
+  "size": 18,
+  "ptr": [
+   98,
+   133,
+   168,
+   203,
+   238
+  ],
+  "jp": "　おろかな・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:10",
+  "offset": 3015222,
+  "size": 26,
+  "ptr": [
+   108,
+   143,
+   178,
+   213,
+   248
+  ],
+  "jp": "　・・・すきにするがよい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:11",
+  "offset": 3015269,
+  "size": 20,
+  "ptr": [
+   129
+  ],
+  "jp": "「ムシが　のぞみか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:12",
+  "offset": 3015294,
+  "size": 28,
+  "ptr": [
+   164
+  ],
+  "jp": "「サラリーマンが　のぞみか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:13",
+  "offset": 3015327,
+  "size": 30,
+  "ptr": [
+   199
+  ],
+  "jp": "「じょしこうせいが　のぞみか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:14",
+  "offset": 3015362,
+  "size": 26,
+  "ptr": [
+   234
+  ],
+  "jp": "「モンスターが　のぞみか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:15",
+  "offset": 3015393,
+  "size": 4,
+  "ptr": [
+   265
+  ],
+  "jp": "M024",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:16",
+  "offset": 3015402,
+  "size": 4,
+  "ptr": [
+   278,
+   296
+  ],
+  "jp": "M032",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:17",
+  "offset": 3015415,
+  "size": 31,
+  "ptr": [
+   293
+  ],
+  "jp": "ゼウスが　その　しんのすがたを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:18",
+  "offset": 3015451,
+  "size": 14,
+  "ptr": [
+   292
+  ],
+  "jp": "あらわした！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:19",
+  "offset": 3015470,
+  "size": 4,
+  "ptr": [
+   300
+  ],
+  "jp": "M002",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:20",
+  "offset": 3015479,
+  "size": 13,
+  "ptr": [
+   305,
+   1404
+  ],
+  "jp": "やさしいこえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:21",
+  "offset": 3015501,
+  "size": 23,
+  "ptr": [
+   304
+  ],
+  "jp": "「パルよ　めをさまして{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:22",
+  "offset": 3015529,
+  "size": 16,
+  "ptr": [
+   303
+  ],
+  "jp": "　ごらんなさい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:23",
+  "offset": 3015550,
+  "size": 6,
+  "ptr": [
+   312
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:24",
+  "offset": 3015561,
+  "size": 6,
+  "ptr": [
+   315
+  ],
+  "jp": "E383.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:25",
+  "offset": 3015572,
+  "size": 3,
+  "ptr": [
+   372
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:26",
+  "offset": 3015580,
+  "size": 3,
+  "ptr": [
+   326,
+   330,
+   334,
+   370,
+   376,
+   378,
+   382,
+   386,
+   388,
+   392,
+   394,
+   398,
+   400,
+   402,
+   404,
+   406
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:27",
+  "offset": 3015648,
+  "size": 2,
+  "ptr": [
+   342,
+   344,
+   346,
+   348,
+   350,
+   352,
+   354,
+   366,
+   368,
+   412,
+   422
+  ],
+  "jp": "al",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:28",
+  "offset": 3015695,
+  "size": 3,
+  "ptr": [
+   328,
+   332,
+   338,
+   380,
+   384,
+   390,
+   408
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:29",
+  "offset": 3015727,
+  "size": 3,
+  "ptr": [
+   396
+  ],
+  "jp": "TC1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:30",
+  "offset": 3015735,
+  "size": 3,
+  "ptr": [
+   430,
+   454,
+   478,
+   502,
+   526,
+   550,
+   574,
+   598,
+   622,
+   646,
+   670,
+   694,
+   718,
+   742,
+   766,
+   783,
+   800,
+   817,
+   834,
+   851,
+   868,
+   885,
+   902,
+   919,
+   936,
+   953,
+   970,
+   987,
+   1004,
+   1021,
+   1038,
+   1055,
+   1079,
+   1103,
+   1127,
+   1151,
+   1175,
+   1199,
+   1223,
+   1247,
+   1271,
+   1295,
+   1319,
+   1343,
+   1360,
+   1377
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:31",
+  "offset": 3015923,
+  "size": 2,
+  "ptr": [
+   441,
+   465,
+   489,
+   513,
+   537,
+   561,
+   585,
+   609,
+   633,
+   657,
+   681,
+   705,
+   729,
+   753,
+   777,
+   794,
+   811,
+   828,
+   845,
+   862,
+   879,
+   896,
+   913,
+   930,
+   947,
+   964,
+   981,
+   998,
+   1015,
+   1032,
+   1049,
+   1066,
+   1090,
+   1114,
+   1138,
+   1162,
+   1186,
+   1210,
+   1234,
+   1258,
+   1282,
+   1306,
+   1330,
+   1354,
+   1371,
+   1388
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:32",
+  "offset": 3016110,
+  "size": 2,
+  "ptr": [
+   448,
+   472,
+   496,
+   520,
+   544,
+   568,
+   592,
+   616,
+   640,
+   664,
+   688,
+   712,
+   736,
+   760,
+   1073,
+   1097,
+   1121,
+   1145,
+   1169,
+   1193,
+   1217,
+   1241,
+   1265,
+   1289,
+   1313,
+   1337
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SMS01_02.BIN:33",
+  "offset": 3016217,
+  "size": 31,
+  "ptr": [
+   1403
+  ],
+  "jp": "「わたしは　ときを　つかさどる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:34",
+  "offset": 3016253,
+  "size": 14,
+  "ptr": [
+   1402
+  ],
+  "jp": "　モノ・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:35",
+  "offset": 3016272,
+  "size": 29,
+  "ptr": [
+   1407
+  ],
+  "jp": "　あなたたちのことを　ずっと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:36",
+  "offset": 3016306,
+  "size": 16,
+  "ptr": [
+   1406
+  ],
+  "jp": "　みてきました{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:37",
+  "offset": 3016327,
+  "size": 21,
+  "ptr": [
+   1411
+  ],
+  "jp": "　そして　パル・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:38",
+  "offset": 3016353,
+  "size": 33,
+  "ptr": [
+   1410
+  ],
+  "jp": "　あなたに　もういちど　いのちを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:39",
+  "offset": 3016391,
+  "size": 24,
+  "ptr": [
+   1409
+  ],
+  "jp": "　あたえることにします{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:40",
+  "offset": 3016420,
+  "size": 29,
+  "ptr": [
+   1415
+  ],
+  "jp": "　あなたのとった　おこないが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:41",
+  "offset": 3016454,
+  "size": 27,
+  "ptr": [
+   1414
+  ],
+  "jp": "　ただしかったか　どうかは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:42",
+  "offset": 3016486,
+  "size": 26,
+  "ptr": [
+   1413
+  ],
+  "jp": "　わたしは　わかりません{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:43",
+  "offset": 3016517,
+  "size": 23,
+  "ptr": [
+   1419
+  ],
+  "jp": "　・・・わたしは　ただ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:44",
+  "offset": 3016545,
+  "size": 33,
+  "ptr": [
+   1418
+  ],
+  "jp": "　あなたのじゅんすいな　こころに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:45",
+  "offset": 3016583,
+  "size": 26,
+  "ptr": [
+   1417
+  ],
+  "jp": "　むねを　うたれたのです{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:46",
+  "offset": 3016614,
+  "size": 30,
+  "ptr": [
+   1421
+  ],
+  "jp": "　わたしだけでは　ありません{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:47",
+  "offset": 3016649,
+  "size": 31,
+  "ptr": [
+   1424
+  ],
+  "jp": "　あなたを　おもいつづけている{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:48",
+  "offset": 3016685,
+  "size": 26,
+  "ptr": [
+   1423
+  ],
+  "jp": "　ひとが　たくさんいます{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:49",
+  "offset": 3016716,
+  "size": 25,
+  "ptr": [
+   1427
+  ],
+  "jp": "　そのひとたちのようすを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:50",
+  "offset": 3016746,
+  "size": 16,
+  "ptr": [
+   1426
+  ],
+  "jp": "　みてみますか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:51",
+  "offset": 3016767,
+  "size": 25,
+  "ptr": [
+   1434
+  ],
+  "jp": "　ほんとうに　みなくても{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:52",
+  "offset": 3016797,
+  "size": 20,
+  "ptr": [
+   1433
+  ],
+  "jp": "　よろしいのですね？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SMS01_02.BIN:53",
+  "offset": 3016822,
+  "size": 4,
+  "ptr": [
+   1480
+  ],
+  "jp": "M031",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

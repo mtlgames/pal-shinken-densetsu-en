@@ -1,0 +1,545 @@
+[
+ {
+  "id": "SN:ALM02_15.BIN:0",
+  "offset": 88705,
+  "size": 1,
+  "ptr": [
+   4,
+   50,
+   91,
+   127,
+   183,
+   214,
+   245,
+   301,
+   310
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM02_15.BIN:1",
+  "offset": 88743,
+  "size": 9,
+  "ptr": [
+   329,
+   354,
+   362
+  ],
+  "jp": "てんいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:2",
+  "offset": 88765,
+  "size": 22,
+  "ptr": [
+   328
+  ],
+  "jp": "「いらっしゃいませ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:3",
+  "offset": 88792,
+  "size": 11,
+  "ptr": [
+   333
+  ],
+  "jp": "　ぜんぶで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:4",
+  "offset": 88808,
+  "size": 12,
+  "ptr": [
+   332
+  ],
+  "jp": "　￥{var:01125601}に{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:5",
+  "offset": 88825,
+  "size": 12,
+  "ptr": [
+   331
+  ],
+  "jp": "　なります{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:6",
+  "offset": 88842,
+  "size": 18,
+  "ptr": [
+   335
+  ],
+  "jp": "　よろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:7",
+  "offset": 88865,
+  "size": 23,
+  "ptr": [
+   347
+  ],
+  "jp": "　おかいあげ　まことに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:8",
+  "offset": 88893,
+  "size": 24,
+  "ptr": [
+   346
+  ],
+  "jp": "　ありがとうございます{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:9",
+  "offset": 88922,
+  "size": 19,
+  "ptr": [
+   350
+  ],
+  "jp": "　またの　おこしを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:10",
+  "offset": 88946,
+  "size": 22,
+  "ptr": [
+   349
+  ],
+  "jp": "　おまちしております{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:11",
+  "offset": 88973,
+  "size": 22,
+  "ptr": [
+   353,
+   361
+  ],
+  "jp": "「いらっしゃいませ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:12",
+  "offset": 89004,
+  "size": 31,
+  "ptr": [
+   366
+  ],
+  "jp": "　おきゃくさま　ざんねんながら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:13",
+  "offset": 89040,
+  "size": 28,
+  "ptr": [
+   365
+  ],
+  "jp": "　しょじきん　オーバーです{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:14",
+  "offset": 89073,
+  "size": 21,
+  "ptr": [
+   369
+  ],
+  "jp": "　しょじきんのなかで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:15",
+  "offset": 89099,
+  "size": 22,
+  "ptr": [
+   368
+  ],
+  "jp": "　おかいあげください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:16",
+  "offset": 89126,
+  "size": 4,
+  "ptr": [
+   387
+  ],
+  "jp": "M019",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM02_15.BIN:17",
+  "offset": 89135,
+  "size": 7,
+  "ptr": [
+   395
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:18",
+  "offset": 89147,
+  "size": 19,
+  "ptr": [
+   394
+  ],
+  "jp": "「やまのかみさんが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:19",
+  "offset": 89171,
+  "size": 27,
+  "ptr": [
+   393
+  ],
+  "jp": "　オロオロするところなんて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:20",
+  "offset": 89203,
+  "size": 28,
+  "ptr": [
+   392
+  ],
+  "jp": "　あのとき　はじめてみたよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:21",
+  "offset": 89236,
+  "size": 9,
+  "ptr": [
+   405
+  ],
+  "jp": "せんいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:22",
+  "offset": 89250,
+  "size": 19,
+  "ptr": [
+   404
+  ],
+  "jp": "「・・・てつだうよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:23",
+  "offset": 89274,
+  "size": 28,
+  "ptr": [
+   403
+  ],
+  "jp": "　みんなで　がんばろ・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:24",
+  "offset": 89307,
+  "size": 11,
+  "ptr": [
+   411
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:25",
+  "offset": 89323,
+  "size": 25,
+  "ptr": [
+   410
+  ],
+  "jp": "「アタイは　がんばるよ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:26",
+  "offset": 89353,
+  "size": 21,
+  "ptr": [
+   409
+  ],
+  "jp": "　メソメソしてたって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:27",
+  "offset": 89379,
+  "size": 30,
+  "ptr": [
+   408
+  ],
+  "jp": "　なにも　はじまらないからさ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:28",
+  "offset": 89414,
+  "size": 25,
+  "ptr": [
+   414
+  ],
+  "jp": "　おんなは　こんじょう！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:29",
+  "offset": 89444,
+  "size": 18,
+  "ptr": [
+   413
+  ],
+  "jp": "　さあ　いくよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:30",
+  "offset": 89467,
+  "size": 11,
+  "ptr": [
+   425
+  ],
+  "jp": "ふくちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:31",
+  "offset": 89483,
+  "size": 33,
+  "ptr": [
+   424
+  ],
+  "jp": "「あっしたちも　がんばるでやんす{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:32",
+  "offset": 89521,
+  "size": 21,
+  "ptr": [
+   423
+  ],
+  "jp": "　だから　めげないで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:33",
+  "offset": 89547,
+  "size": 18,
+  "ptr": [
+   422
+  ],
+  "jp": "　ほしいでやんす{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:34",
+  "offset": 89570,
+  "size": 13,
+  "ptr": [
+   431
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:35",
+  "offset": 89588,
+  "size": 27,
+  "ptr": [
+   430
+  ],
+  "jp": "「テヘヘヘ・・・すまねぇ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:36",
+  "offset": 89620,
+  "size": 25,
+  "ptr": [
+   429
+  ],
+  "jp": "　しんぱいかけたな　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM02_15.BIN:37",
+  "offset": 89650,
+  "size": 28,
+  "ptr": [
+   428
+  ],
+  "jp": "　ほんっと　めんぼくない！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

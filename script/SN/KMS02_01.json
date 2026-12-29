@@ -1,0 +1,686 @@
+[
+ {
+  "id": "SN:KMS02_01.BIN:0",
+  "offset": 2221473,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:1",
+  "offset": 2221484,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "KS2.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:2",
+  "offset": 2221495,
+  "size": 5,
+  "ptr": [
+   10
+  ],
+  "jp": "KS2_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:3",
+  "offset": 2221505,
+  "size": 5,
+  "ptr": [
+   9
+  ],
+  "jp": "KS2_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:4",
+  "offset": 2221515,
+  "size": 5,
+  "ptr": [
+   8
+  ],
+  "jp": "KS2_3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:5",
+  "offset": 2221525,
+  "size": 5,
+  "ptr": [
+   7
+  ],
+  "jp": "KS2_E",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:6",
+  "offset": 2221535,
+  "size": 4,
+  "ptr": [
+   282
+  ],
+  "jp": "P001",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:7",
+  "offset": 2221544,
+  "size": 4,
+  "ptr": [
+   281
+  ],
+  "jp": "M006",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:8",
+  "offset": 2221553,
+  "size": 4,
+  "ptr": [
+   296
+  ],
+  "jp": "P002",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:9",
+  "offset": 2221562,
+  "size": 4,
+  "ptr": [
+   295,
+   309,
+   323,
+   393
+  ],
+  "jp": "M005",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:10",
+  "offset": 2221583,
+  "size": 4,
+  "ptr": [
+   310
+  ],
+  "jp": "P003",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:11",
+  "offset": 2221592,
+  "size": 4,
+  "ptr": [
+   324
+  ],
+  "jp": "P004",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:12",
+  "offset": 2221601,
+  "size": 4,
+  "ptr": [
+   338
+  ],
+  "jp": "P005",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:13",
+  "offset": 2221610,
+  "size": 4,
+  "ptr": [
+   337,
+   351,
+   365,
+   379,
+   407,
+   421
+  ],
+  "jp": "M004",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:14",
+  "offset": 2221639,
+  "size": 4,
+  "ptr": [
+   352
+  ],
+  "jp": "P006",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:15",
+  "offset": 2221648,
+  "size": 4,
+  "ptr": [
+   366
+  ],
+  "jp": "P007",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:16",
+  "offset": 2221657,
+  "size": 4,
+  "ptr": [
+   380
+  ],
+  "jp": "P008",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:17",
+  "offset": 2221666,
+  "size": 4,
+  "ptr": [
+   394
+  ],
+  "jp": "P009",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:18",
+  "offset": 2221675,
+  "size": 4,
+  "ptr": [
+   408
+  ],
+  "jp": "P010",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:19",
+  "offset": 2221684,
+  "size": 4,
+  "ptr": [
+   422
+  ],
+  "jp": "P011",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:20",
+  "offset": 2221693,
+  "size": 6,
+  "ptr": [
+   438
+  ],
+  "jp": "KAMIS2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:21",
+  "offset": 2221704,
+  "size": 4,
+  "ptr": [
+   600
+  ],
+  "jp": "M028",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:22",
+  "offset": 2221713,
+  "size": 1,
+  "ptr": [
+   608
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:23",
+  "offset": 2221719,
+  "size": 13,
+  "ptr": [
+   614,
+   626,
+   703
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:24",
+  "offset": 2221745,
+  "size": 13,
+  "ptr": [
+   613
+  ],
+  "jp": "「なぁ　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:25",
+  "offset": 2221763,
+  "size": 28,
+  "ptr": [
+   612
+  ],
+  "jp": "　これから　どうするんだ？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:26",
+  "offset": 2221796,
+  "size": 11,
+  "ptr": [
+   618
+  ],
+  "jp": "　そうだ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:27",
+  "offset": 2221812,
+  "size": 33,
+  "ptr": [
+   617
+  ],
+  "jp": "　カオルのいえに　いってみねぇか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:28",
+  "offset": 2221850,
+  "size": 30,
+  "ptr": [
+   616
+  ],
+  "jp": "　なにか　わかるかもしれんぞ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:29",
+  "offset": 2221885,
+  "size": 11,
+  "ptr": [
+   622,
+   629,
+   697
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:30",
+  "offset": 2221909,
+  "size": 21,
+  "ptr": [
+   621
+  ],
+  "jp": "「アンタも　たまには{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:31",
+  "offset": 2221935,
+  "size": 18,
+  "ptr": [
+   620
+  ],
+  "jp": "　いいこというね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:32",
+  "offset": 2221958,
+  "size": 25,
+  "ptr": [
+   625
+  ],
+  "jp": "「たまにはは　よけいだろ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:33",
+  "offset": 2221988,
+  "size": 22,
+  "ptr": [
+   624
+  ],
+  "jp": "　いつもだろ　いつも{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:34",
+  "offset": 2222015,
+  "size": 14,
+  "ptr": [
+   628
+  ],
+  "jp": "「はい　はい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:35",
+  "offset": 2222034,
+  "size": 20,
+  "ptr": [
+   642
+  ],
+  "jp": "あなを　みつけた！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:36",
+  "offset": 2222059,
+  "size": 26,
+  "ptr": [
+   644
+  ],
+  "jp": "ちいさくて　はいれない！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:37",
+  "offset": 2222090,
+  "size": 4,
+  "ptr": [
+   662
+  ],
+  "jp": "M032",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_01.BIN:38",
+  "offset": 2222099,
+  "size": 7,
+  "ptr": [
+   691
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:39",
+  "offset": 2222111,
+  "size": 21,
+  "ptr": [
+   690
+  ],
+  "jp": "「ところでさあ　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:40",
+  "offset": 2222137,
+  "size": 29,
+  "ptr": [
+   689
+  ],
+  "jp": "　カオルとは　ほんとのところ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:41",
+  "offset": 2222171,
+  "size": 30,
+  "ptr": [
+   688
+  ],
+  "jp": "　どういう　しりあいなんだい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:42",
+  "offset": 2222206,
+  "size": 21,
+  "ptr": [
+   696
+  ],
+  "jp": "「パル　げんきだしな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:43",
+  "offset": 2222232,
+  "size": 25,
+  "ptr": [
+   695
+  ],
+  "jp": "　きっと　カオルってコは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:44",
+  "offset": 2222262,
+  "size": 14,
+  "ptr": [
+   694
+  ],
+  "jp": "　みつかるよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:45",
+  "offset": 2222281,
+  "size": 33,
+  "ptr": [
+   702
+  ],
+  "jp": "「ここが　パルがうまれたところか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:46",
+  "offset": 2222319,
+  "size": 19,
+  "ptr": [
+   701
+  ],
+  "jp": "　ふーん　なんだか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_01.BIN:47",
+  "offset": 2222343,
+  "size": 24,
+  "ptr": [
+   700
+  ],
+  "jp": "　セカセカしたまちだな{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

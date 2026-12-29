@@ -1,0 +1,142 @@
+[
+ {
+  "id": "SN:EV_117.BIN:0",
+  "offset": 1012006,
+  "size": 13,
+  "ptr": [
+   30
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117.BIN:1",
+  "offset": 1012024,
+  "size": 23,
+  "ptr": [
+   29
+  ],
+  "jp": "「はなしは　きいてたぜ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117.BIN:2",
+  "offset": 1012052,
+  "size": 25,
+  "ptr": [
+   28
+  ],
+  "jp": "　あいつ　なんだってんだ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117.BIN:3",
+  "offset": 1012082,
+  "size": 18,
+  "ptr": [
+   27
+  ],
+  "jp": "　いったい・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117.BIN:4",
+  "offset": 1012105,
+  "size": 11,
+  "ptr": [
+   34
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117.BIN:5",
+  "offset": 1012121,
+  "size": 33,
+  "ptr": [
+   33
+  ],
+  "jp": "「のぼせあがって　わけわかんなく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117.BIN:6",
+  "offset": 1012159,
+  "size": 16,
+  "ptr": [
+   32
+  ],
+  "jp": "　なってんだよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117.BIN:7",
+  "offset": 1012180,
+  "size": 31,
+  "ptr": [
+   37
+  ],
+  "jp": "　ひとばん　ねむれば　あたまも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117.BIN:8",
+  "offset": 1012216,
+  "size": 18,
+  "ptr": [
+   36
+  ],
+  "jp": "　さめるだろうさ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117.BIN:9",
+  "offset": 1012239,
+  "size": 32,
+  "ptr": [
+   39
+  ],
+  "jp": "　パル　アタイたちも　やすもう{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

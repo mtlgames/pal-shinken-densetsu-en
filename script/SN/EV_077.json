@@ -1,0 +1,44 @@
+[
+ {
+  "id": "SN:EV_077.BIN:0",
+  "offset": 829583,
+  "size": 11,
+  "ptr": [
+   2
+  ],
+  "jp": "かんりにん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_077.BIN:1",
+  "offset": 829599,
+  "size": 19,
+  "ptr": [
+   1
+  ],
+  "jp": "「つぎは　こちらの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_077.BIN:2",
+  "offset": 829623,
+  "size": 20,
+  "ptr": [
+   0
+  ],
+  "jp": "　かいぞくせんです{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "SN:EV_MG13.BIN:0",
+  "offset": 1642845,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG13.BIN:1",
+  "offset": 1642856,
+  "size": 6,
+  "ptr": [
+   7
+  ],
+  "jp": "MG13.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG13.BIN:2",
+  "offset": 1642867,
+  "size": 3,
+  "ptr": [
+   44
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG13.BIN:3",
+  "offset": 1642875,
+  "size": 3,
+  "ptr": [
+   20,
+   22,
+   24,
+   26,
+   42
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG13.BIN:4",
+  "offset": 1642899,
+  "size": 2,
+  "ptr": [
+   14,
+   16,
+   18,
+   28,
+   30,
+   32,
+   34,
+   36,
+   38,
+   40
+  ],
+  "jp": "al",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG13.BIN:5",
+  "offset": 1642942,
+  "size": 3,
+  "ptr": [
+   10,
+   12
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

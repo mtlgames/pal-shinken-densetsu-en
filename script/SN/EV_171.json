@@ -1,0 +1,185 @@
+[
+ {
+  "id": "SN:EV_171.BIN:0",
+  "offset": 1178367,
+  "size": 4,
+  "ptr": [
+   35
+  ],
+  "jp": "M022",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_171.BIN:1",
+  "offset": 1178376,
+  "size": 7,
+  "ptr": [
+   41
+  ],
+  "jp": "スズキ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:2",
+  "offset": 1178388,
+  "size": 21,
+  "ptr": [
+   40
+  ],
+  "jp": "「おう　きづいたかい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:3",
+  "offset": 1178414,
+  "size": 29,
+  "ptr": [
+   39
+  ],
+  "jp": "　うんよく　パトロールしてた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:4",
+  "offset": 1178448,
+  "size": 26,
+  "ptr": [
+   38
+  ],
+  "jp": "　なかまが　みつけたんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:5",
+  "offset": 1178479,
+  "size": 11,
+  "ptr": [
+   46
+  ],
+  "jp": "　まったく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:6",
+  "offset": 1178495,
+  "size": 19,
+  "ptr": [
+   45
+  ],
+  "jp": "　たった　４にんで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:7",
+  "offset": 1178519,
+  "size": 19,
+  "ptr": [
+   44
+  ],
+  "jp": "　むかってくなんて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:8",
+  "offset": 1178543,
+  "size": 18,
+  "ptr": [
+   43
+  ],
+  "jp": "　ムチャすぎるぜ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:9",
+  "offset": 1178566,
+  "size": 31,
+  "ptr": [
+   50
+  ],
+  "jp": "　ま　きょうは　やすんでいきな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:10",
+  "offset": 1178602,
+  "size": 25,
+  "ptr": [
+   49
+  ],
+  "jp": "　みせは　しめてあるから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:11",
+  "offset": 1178632,
+  "size": 22,
+  "ptr": [
+   48
+  ],
+  "jp": "　ゆっくりしてくれや{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_171.BIN:12",
+  "offset": 1178659,
+  "size": 1,
+  "ptr": [
+   74,
+   83
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

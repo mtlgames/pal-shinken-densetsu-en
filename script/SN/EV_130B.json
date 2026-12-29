@@ -1,0 +1,142 @@
+[
+ {
+  "id": "SN:EV_130B.BIN:0",
+  "offset": 1057379,
+  "size": 4,
+  "ptr": [
+   20
+  ],
+  "jp": "S011",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_130B.BIN:1",
+  "offset": 1057388,
+  "size": 6,
+  "ptr": [
+   32
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_130B.BIN:2",
+  "offset": 1057399,
+  "size": 6,
+  "ptr": [
+   35
+  ],
+  "jp": "E159.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_130B.BIN:3",
+  "offset": 1057410,
+  "size": 3,
+  "ptr": [
+   40
+  ],
+  "jp": "fc1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_130B.BIN:4",
+  "offset": 1057418,
+  "size": 3,
+  "ptr": [
+   38
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_130B.BIN:5",
+  "offset": 1057426,
+  "size": 3,
+  "ptr": [
+   48
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_130B.BIN:6",
+  "offset": 1057434,
+  "size": 2,
+  "ptr": [
+   59
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_130B.BIN:7",
+  "offset": 1057441,
+  "size": 15,
+  "ptr": [
+   78
+  ],
+  "jp": "スチュワーデス{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_130B.BIN:8",
+  "offset": 1057461,
+  "size": 23,
+  "ptr": [
+   77
+  ],
+  "jp": "「では　しつれい・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_130B.BIN:9",
+  "offset": 1057489,
+  "size": 30,
+  "ptr": [
+   76
+  ],
+  "jp": "　シ　ツ　レ　イ　シ　マ　ス{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

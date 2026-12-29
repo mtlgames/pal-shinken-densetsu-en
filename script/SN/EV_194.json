@@ -1,0 +1,358 @@
+[
+ {
+  "id": "SN:EV_194.BIN:0",
+  "offset": 1278305,
+  "size": 6,
+  "ptr": [
+   44,
+   351
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:1",
+  "offset": 1278320,
+  "size": 6,
+  "ptr": [
+   47
+  ],
+  "jp": "E360.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:2",
+  "offset": 1278331,
+  "size": 3,
+  "ptr": [
+   72,
+   363
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:3",
+  "offset": 1278343,
+  "size": 3,
+  "ptr": [
+   50,
+   56,
+   60,
+   64,
+   66,
+   70
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:4",
+  "offset": 1278371,
+  "size": 3,
+  "ptr": [
+   54,
+   68,
+   357,
+   361
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:5",
+  "offset": 1278391,
+  "size": 3,
+  "ptr": [
+   62
+  ],
+  "jp": "TC1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:6",
+  "offset": 1278399,
+  "size": 2,
+  "ptr": [
+   58
+  ],
+  "jp": "tl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:7",
+  "offset": 1278406,
+  "size": 2,
+  "ptr": [
+   52,
+   359
+  ],
+  "jp": "fe",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:8",
+  "offset": 1278417,
+  "size": 3,
+  "ptr": [
+   80,
+   104,
+   121,
+   138,
+   155,
+   172,
+   189,
+   206,
+   371,
+   395
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:9",
+  "offset": 1278461,
+  "size": 2,
+  "ptr": [
+   91,
+   115,
+   132,
+   149,
+   166,
+   183,
+   200,
+   217,
+   228,
+   239,
+   250,
+   261,
+   382,
+   406
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:10",
+  "offset": 1278520,
+  "size": 2,
+  "ptr": [
+   98,
+   389
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:11",
+  "offset": 1278531,
+  "size": 25,
+  "ptr": [
+   291
+  ],
+  "jp": "みんなのこえが　きこえる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:12",
+  "offset": 1278561,
+  "size": 25,
+  "ptr": [
+   290
+  ],
+  "jp": "びんぼうがみ　やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:13",
+  "offset": 1278591,
+  "size": 22,
+  "ptr": [
+   289
+  ],
+  "jp": "ユキト　ピーコ・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:14",
+  "offset": 1278618,
+  "size": 22,
+  "ptr": [
+   293
+  ],
+  "jp": "・・・そして　カオル{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:15",
+  "offset": 1278645,
+  "size": 26,
+  "ptr": [
+   295
+  ],
+  "jp": "みんなのこえが　きこえる{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:16",
+  "offset": 1278676,
+  "size": 5,
+  "ptr": [
+   298
+  ],
+  "jp": "こえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:17",
+  "offset": 1278686,
+  "size": 12,
+  "ptr": [
+   297
+  ],
+  "jp": "「パルッ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:18",
+  "offset": 1278703,
+  "size": 19,
+  "ptr": [
+   302
+  ],
+  "jp": "みんなの　おもいが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:19",
+  "offset": 1278727,
+  "size": 29,
+  "ptr": [
+   301
+  ],
+  "jp": "きょうじんな　よろいとなって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:20",
+  "offset": 1278761,
+  "size": 24,
+  "ptr": [
+   300
+  ],
+  "jp": "パルを　つつみこんだ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_194.BIN:21",
+  "offset": 1278790,
+  "size": 1,
+  "ptr": [
+   306
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_194.BIN:22",
+  "offset": 1278796,
+  "size": 6,
+  "ptr": [
+   354
+  ],
+  "jp": "E364.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

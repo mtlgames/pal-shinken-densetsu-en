@@ -1,0 +1,407 @@
+[
+ {
+  "id": "SN:ANS02_06.BIN:0",
+  "offset": 245255,
+  "size": 1,
+  "ptr": [
+   13,
+   25,
+   37,
+   49,
+   62,
+   76,
+   89,
+   104,
+   132,
+   188
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS02_06.BIN:1",
+  "offset": 245297,
+  "size": 7,
+  "ptr": [
+   19,
+   31,
+   68,
+   83,
+   96
+  ],
+  "jp": "おとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:2",
+  "offset": 245325,
+  "size": 12,
+  "ptr": [
+   18
+  ],
+  "jp": "「いいぞー{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:3",
+  "offset": 245342,
+  "size": 16,
+  "ptr": [
+   30
+  ],
+  "jp": "「ヒューヒュー{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:4",
+  "offset": 245363,
+  "size": 7,
+  "ptr": [
+   43
+  ],
+  "jp": "おんな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:5",
+  "offset": 245375,
+  "size": 18,
+  "ptr": [
+   42
+  ],
+  "jp": "「おもしろいわ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:6",
+  "offset": 245398,
+  "size": 11,
+  "ptr": [
+   56
+  ],
+  "jp": "おんなのこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:7",
+  "offset": 245414,
+  "size": 25,
+  "ptr": [
+   55
+  ],
+  "jp": "「ふん！　こんなのこども{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:8",
+  "offset": 245444,
+  "size": 18,
+  "ptr": [
+   54
+  ],
+  "jp": "　だましじゃない{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:9",
+  "offset": 245467,
+  "size": 12,
+  "ptr": [
+   67
+  ],
+  "jp": "「うぅ～む{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:10",
+  "offset": 245484,
+  "size": 12,
+  "ptr": [
+   70
+  ],
+  "jp": "　すごい！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:11",
+  "offset": 245501,
+  "size": 11,
+  "ptr": [
+   82
+  ],
+  "jp": "「ほほぉう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:12",
+  "offset": 245517,
+  "size": 18,
+  "ptr": [
+   81
+  ],
+  "jp": "　なかなか・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:13",
+  "offset": 245540,
+  "size": 17,
+  "ptr": [
+   95
+  ],
+  "jp": "「Ｚｚｚｚｚ・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:14",
+  "offset": 245562,
+  "size": 8,
+  "ptr": [
+   94
+  ],
+  "jp": "　は！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:15",
+  "offset": 245575,
+  "size": 32,
+  "ptr": [
+   98
+  ],
+  "jp": "　つい　うとうとしてしまった！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:16",
+  "offset": 245612,
+  "size": 11,
+  "ptr": [
+   110
+  ],
+  "jp": "おとこのこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:17",
+  "offset": 245628,
+  "size": 24,
+  "ptr": [
+   109
+  ],
+  "jp": "「わぁーいわぁーい！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:18",
+  "offset": 245657,
+  "size": 7,
+  "ptr": [
+   228
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:19",
+  "offset": 245669,
+  "size": 25,
+  "ptr": [
+   227
+  ],
+  "jp": "「そういえば　じゅけんが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:20",
+  "offset": 245699,
+  "size": 23,
+  "ptr": [
+   226
+  ],
+  "jp": "　ひかえていたんだよな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:21",
+  "offset": 245727,
+  "size": 20,
+  "ptr": [
+   225
+  ],
+  "jp": "　どうしよう・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:22",
+  "offset": 245752,
+  "size": 11,
+  "ptr": [
+   233
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:23",
+  "offset": 245768,
+  "size": 17,
+  "ptr": [
+   232
+  ],
+  "jp": "「パル　まだまだ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:24",
+  "offset": 245790,
+  "size": 22,
+  "ptr": [
+   231
+  ],
+  "jp": "　がんばんないとね！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:25",
+  "offset": 245817,
+  "size": 13,
+  "ptr": [
+   238
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:26",
+  "offset": 245835,
+  "size": 31,
+  "ptr": [
+   237
+  ],
+  "jp": "「きを　ひきしめてかかろうぜ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_06.BIN:27",
+  "offset": 245871,
+  "size": 16,
+  "ptr": [
+   236
+  ],
+  "jp": "　なぁ　パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

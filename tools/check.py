@@ -13,7 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     steps = []
     if any((ROOT / "rom").glob("*.bin")):
-        steps.append(["tools/check_rom.py"])
+        # The extraction check verifies the dump hash before unpacking.
+        steps.append(["tools/extract.py", "--check"])
     else:
         print("no dump in rom/: hash check skipped")
     steps.append(["-m", "pytest", "-q", "tests"])

@@ -1,0 +1,424 @@
+[
+ {
+  "id": "SN:EV_123.BIN:0",
+  "offset": 1027252,
+  "size": 10,
+  "ptr": [
+   9
+  ],
+  "jp": "{callback:012D}カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:1",
+  "offset": 1027267,
+  "size": 16,
+  "ptr": [
+   8
+  ],
+  "jp": "「ユキトくん！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:2",
+  "offset": 1027288,
+  "size": 7,
+  "ptr": [
+   53
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:3",
+  "offset": 1027300,
+  "size": 33,
+  "ptr": [
+   52
+  ],
+  "jp": "「ボクは　きみのためを　おもって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:4",
+  "offset": 1027338,
+  "size": 22,
+  "ptr": [
+   51
+  ],
+  "jp": "　こうどうしてるんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:5",
+  "offset": 1027365,
+  "size": 25,
+  "ptr": [
+   56
+  ],
+  "jp": "　きみも　かってなことは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:6",
+  "offset": 1027395,
+  "size": 16,
+  "ptr": [
+   55
+  ],
+  "jp": "　やめてくれ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:7",
+  "offset": 1027416,
+  "size": 27,
+  "ptr": [
+   60
+  ],
+  "jp": "　ボクは　これが　いちばん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:8",
+  "offset": 1027448,
+  "size": 27,
+  "ptr": [
+   59
+  ],
+  "jp": "　あんぜんな　ほうほうだと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:9",
+  "offset": 1027480,
+  "size": 18,
+  "ptr": [
+   58
+  ],
+  "jp": "　しんじてるんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:10",
+  "offset": 1027503,
+  "size": 24,
+  "ptr": [
+   62
+  ],
+  "jp": "　じゃましないでくれ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:11",
+  "offset": 1027532,
+  "size": 11,
+  "ptr": [
+   154,
+   173
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:12",
+  "offset": 1027552,
+  "size": 23,
+  "ptr": [
+   153
+  ],
+  "jp": "「たいへんだよ　パル！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:13",
+  "offset": 1027580,
+  "size": 30,
+  "ptr": [
+   152
+  ],
+  "jp": "　ユキトは　だまされてんだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:14",
+  "offset": 1027615,
+  "size": 28,
+  "ptr": [
+   156
+  ],
+  "jp": "　まちのひとに　きいたらさ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:15",
+  "offset": 1027648,
+  "size": 19,
+  "ptr": [
+   160
+  ],
+  "jp": "　このくうこうから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:16",
+  "offset": 1027672,
+  "size": 29,
+  "ptr": [
+   159
+  ],
+  "jp": "　カミシマへのひこうきなんて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:17",
+  "offset": 1027706,
+  "size": 30,
+  "ptr": [
+   158
+  ],
+  "jp": "　でてないって　いうんだよ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:18",
+  "offset": 1027741,
+  "size": 13,
+  "ptr": [
+   165,
+   178
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:19",
+  "offset": 1027763,
+  "size": 25,
+  "ptr": [
+   164
+  ],
+  "jp": "「よく　かんがえてみろ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:20",
+  "offset": 1027793,
+  "size": 25,
+  "ptr": [
+   163
+  ],
+  "jp": "　だいいち　カミシマには{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:21",
+  "offset": 1027823,
+  "size": 30,
+  "ptr": [
+   162
+  ],
+  "jp": "　くうこうなんて　ねぇだろ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:22",
+  "offset": 1027858,
+  "size": 11,
+  "ptr": [
+   168
+  ],
+  "jp": "　とにかく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:23",
+  "offset": 1027874,
+  "size": 30,
+  "ptr": [
+   167
+  ],
+  "jp": "　ユキトを　おいかけようぜ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:24",
+  "offset": 1027909,
+  "size": 33,
+  "ptr": [
+   172
+  ],
+  "jp": "「アタイは　ここで　まっているよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:25",
+  "offset": 1027947,
+  "size": 29,
+  "ptr": [
+   171
+  ],
+  "jp": "　ユキトが　もどってくるかも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:26",
+  "offset": 1027981,
+  "size": 18,
+  "ptr": [
+   170
+  ],
+  "jp": "　しれないからね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:27",
+  "offset": 1028004,
+  "size": 11,
+  "ptr": [
+   177
+  ],
+  "jp": "「そうだな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:28",
+  "offset": 1028020,
+  "size": 31,
+  "ptr": [
+   176
+  ],
+  "jp": "　じゃ　パル　はやく　ユキトを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_123.BIN:29",
+  "offset": 1028056,
+  "size": 22,
+  "ptr": [
+   175
+  ],
+  "jp": "　さがしにいこうぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

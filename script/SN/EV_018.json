@@ -1,0 +1,114 @@
+[
+ {
+  "id": "SN:EV_018.BIN:0",
+  "offset": 592041,
+  "size": 5,
+  "ptr": [
+   10
+  ],
+  "jp": "パレ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018.BIN:1",
+  "offset": 592051,
+  "size": 9,
+  "ptr": [
+   9
+  ],
+  "jp": "「パル！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018.BIN:2",
+  "offset": 592065,
+  "size": 25,
+  "ptr": [
+   8
+  ],
+  "jp": "　おまえも　しゅぎょうを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018.BIN:3",
+  "offset": 592095,
+  "size": 20,
+  "ptr": [
+   7
+  ],
+  "jp": "　やりとげたのか！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018.BIN:4",
+  "offset": 592120,
+  "size": 15,
+  "ptr": [
+   13
+  ],
+  "jp": "　よかったな！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018.BIN:5",
+  "offset": 592140,
+  "size": 20,
+  "ptr": [
+   12
+  ],
+  "jp": "　パル　やったな！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018.BIN:6",
+  "offset": 592165,
+  "size": 23,
+  "ptr": [
+   16
+  ],
+  "jp": "　ふたりで　いっしょに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018.BIN:7",
+  "offset": 592193,
+  "size": 28,
+  "ptr": [
+   15
+  ],
+  "jp": "　カオルを　たすけようぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

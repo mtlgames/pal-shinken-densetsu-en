@@ -1,0 +1,451 @@
+[
+ {
+  "id": "SN:PLD01_03.BIN:0",
+  "offset": 2730726,
+  "size": 9,
+  "ptr": [
+   10,
+   29
+  ],
+  "jp": "カミさま{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:1",
+  "offset": 2730744,
+  "size": 27,
+  "ptr": [
+   9
+  ],
+  "jp": "「ん？　なんだおまえは！？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:2",
+  "offset": 2730776,
+  "size": 28,
+  "ptr": [
+   8
+  ],
+  "jp": "　まあいい　みていってくれ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:3",
+  "offset": 2730809,
+  "size": 25,
+  "ptr": [
+   14
+  ],
+  "jp": "　ながい　じかんをかけて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:4",
+  "offset": 2730839,
+  "size": 15,
+  "ptr": [
+   13
+  ],
+  "jp": "　かんせいした{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:5",
+  "offset": 2730859,
+  "size": 34,
+  "ptr": [
+   12
+  ],
+  "jp": "　おれの　じまんのゲージュツを！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:6",
+  "offset": 2730898,
+  "size": 23,
+  "ptr": [
+   18
+  ],
+  "jp": "　どれくらい　じかんを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:7",
+  "offset": 2730926,
+  "size": 17,
+  "ptr": [
+   17
+  ],
+  "jp": "　かけたかって？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:8",
+  "offset": 2730948,
+  "size": 34,
+  "ptr": [
+   16
+  ],
+  "jp": "　ざっと　１まんねんぐらいかなぁ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:9",
+  "offset": 2730987,
+  "size": 36,
+  "ptr": [
+   28
+  ],
+  "jp": "「あいつは　ヒマな　カミだよ・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:10",
+  "offset": 2731028,
+  "size": 1,
+  "ptr": [
+   37
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:PLD01_03.BIN:11",
+  "offset": 2731034,
+  "size": 29,
+  "ptr": [
+   44
+  ],
+  "jp": "この　ちょうぞうをみていると{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:12",
+  "offset": 2731068,
+  "size": 9,
+  "ptr": [
+   43
+  ],
+  "jp": "せなかが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:13",
+  "offset": 2731082,
+  "size": 20,
+  "ptr": [
+   42
+  ],
+  "jp": "ムズムズしてくる！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:14",
+  "offset": 2731107,
+  "size": 27,
+  "ptr": [
+   56
+  ],
+  "jp": "なんだか　よくわからないが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:15",
+  "offset": 2731139,
+  "size": 19,
+  "ptr": [
+   55
+  ],
+  "jp": "これが　げいじゅつ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:16",
+  "offset": 2731163,
+  "size": 18,
+  "ptr": [
+   54
+  ],
+  "jp": "なのかもしれない{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:17",
+  "offset": 2731186,
+  "size": 4,
+  "ptr": [
+   79
+  ],
+  "jp": "M028",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:PLD01_03.BIN:18",
+  "offset": 2731195,
+  "size": 7,
+  "ptr": [
+   87
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:19",
+  "offset": 2731207,
+  "size": 29,
+  "ptr": [
+   86
+  ],
+  "jp": "「こんなに　ふしぎなところを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:20",
+  "offset": 2731241,
+  "size": 27,
+  "ptr": [
+   85
+  ],
+  "jp": "　たてつづけに　みたんじゃ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:21",
+  "offset": 2731273,
+  "size": 20,
+  "ptr": [
+   84
+  ],
+  "jp": "　みが　もたないよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:22",
+  "offset": 2731298,
+  "size": 11,
+  "ptr": [
+   93
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:23",
+  "offset": 2731314,
+  "size": 11,
+  "ptr": [
+   92
+  ],
+  "jp": "「こんどは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:24",
+  "offset": 2731330,
+  "size": 21,
+  "ptr": [
+   91
+  ],
+  "jp": "　パルたちと　ここで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:25",
+  "offset": 2731356,
+  "size": 28,
+  "ptr": [
+   90
+  ],
+  "jp": "　のんびりしたいもんだわ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:26",
+  "offset": 2731389,
+  "size": 13,
+  "ptr": [
+   98
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:27",
+  "offset": 2731407,
+  "size": 23,
+  "ptr": [
+   97
+  ],
+  "jp": "「フン！　かかあのやつ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:28",
+  "offset": 2731435,
+  "size": 20,
+  "ptr": [
+   96
+  ],
+  "jp": "　はしゃぎすぎだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:29",
+  "offset": 2731460,
+  "size": 19,
+  "ptr": [
+   102
+  ],
+  "jp": "　カオルにあえない{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:30",
+  "offset": 2731484,
+  "size": 17,
+  "ptr": [
+   101
+  ],
+  "jp": "　パルのきもちも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:PLD01_03.BIN:31",
+  "offset": 2731506,
+  "size": 34,
+  "ptr": [
+   100
+  ],
+  "jp": "　ちょっとは　かんがえろってんだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

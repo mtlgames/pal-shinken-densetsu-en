@@ -1,0 +1,398 @@
+[
+ {
+  "id": "SN:SKR02_09.BIN:0",
+  "offset": 2964582,
+  "size": 9,
+  "ptr": [
+   16,
+   57,
+   61,
+   98
+  ],
+  "jp": "てんいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:1",
+  "offset": 2964608,
+  "size": 22,
+  "ptr": [
+   15,
+   97
+  ],
+  "jp": "「いらっしゃいませ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:2",
+  "offset": 2964639,
+  "size": 20,
+  "ptr": [
+   18
+  ],
+  "jp": "　なににしましょう？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:3",
+  "offset": 2964664,
+  "size": 18,
+  "ptr": [
+   56
+  ],
+  "jp": "「また　どうぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:4",
+  "offset": 2964687,
+  "size": 17,
+  "ptr": [
+   60
+  ],
+  "jp": "「{var:01075601}ですね？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:5",
+  "offset": 2964709,
+  "size": 18,
+  "ptr": [
+   65
+  ],
+  "jp": "　{var:01085601}にんまえで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:6",
+  "offset": 2964732,
+  "size": 12,
+  "ptr": [
+   64
+  ],
+  "jp": "　￥{var:01095601}に{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:7",
+  "offset": 2964749,
+  "size": 30,
+  "ptr": [
+   63
+  ],
+  "jp": "　なりますが　よろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:8",
+  "offset": 2964784,
+  "size": 28,
+  "ptr": [
+   76
+  ],
+  "jp": "　ありがとうございました！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:9",
+  "offset": 2964817,
+  "size": 26,
+  "ptr": [
+   78
+  ],
+  "jp": "おなかがいっぱいになった{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:10",
+  "offset": 2964848,
+  "size": 15,
+  "ptr": [
+   87
+  ],
+  "jp": "　おきゃくさん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:11",
+  "offset": 2964868,
+  "size": 15,
+  "ptr": [
+   86
+  ],
+  "jp": "　ちょっと￥が{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:12",
+  "offset": 2964888,
+  "size": 22,
+  "ptr": [
+   85
+  ],
+  "jp": "　たりないようですね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:13",
+  "offset": 2964915,
+  "size": 4,
+  "ptr": [
+   118
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_09.BIN:14",
+  "offset": 2964924,
+  "size": 7,
+  "ptr": [
+   125
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:15",
+  "offset": 2964936,
+  "size": 19,
+  "ptr": [
+   124
+  ],
+  "jp": "「みんな　じぶんを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:16",
+  "offset": 2964960,
+  "size": 28,
+  "ptr": [
+   123
+  ],
+  "jp": "　とりもどせた　みたいだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:17",
+  "offset": 2964993,
+  "size": 27,
+  "ptr": [
+   128
+  ],
+  "jp": "　ボクらも　はやくカオルを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:18",
+  "offset": 2965025,
+  "size": 18,
+  "ptr": [
+   127
+  ],
+  "jp": "　さがしだそう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:19",
+  "offset": 2965048,
+  "size": 11,
+  "ptr": [
+   133
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:20",
+  "offset": 2965064,
+  "size": 17,
+  "ptr": [
+   132
+  ],
+  "jp": "「もう　じしんは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:21",
+  "offset": 2965086,
+  "size": 20,
+  "ptr": [
+   131
+  ],
+  "jp": "　おきないだろうね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:22",
+  "offset": 2965111,
+  "size": 25,
+  "ptr": [
+   136
+  ],
+  "jp": "　アタイ　じしんてえのは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:23",
+  "offset": 2965141,
+  "size": 30,
+  "ptr": [
+   135
+  ],
+  "jp": "　あんまり　すきになれないよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:24",
+  "offset": 2965176,
+  "size": 13,
+  "ptr": [
+   142
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:25",
+  "offset": 2965194,
+  "size": 31,
+  "ptr": [
+   141
+  ],
+  "jp": "「なんだか　みんな　しょうきに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:26",
+  "offset": 2965230,
+  "size": 23,
+  "ptr": [
+   140
+  ],
+  "jp": "　もどった　みたいだな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_09.BIN:27",
+  "offset": 2965258,
+  "size": 22,
+  "ptr": [
+   139
+  ],
+  "jp": "　よかった　よかった{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

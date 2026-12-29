@@ -1,0 +1,86 @@
+[
+ {
+  "id": "SN:EV_078B.BIN:0",
+  "offset": 835651,
+  "size": 19,
+  "ptr": [
+   1
+  ],
+  "jp": "アルキメデスほうし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_078B.BIN:1",
+  "offset": 835675,
+  "size": 30,
+  "ptr": [
+   0
+  ],
+  "jp": "「なに　もう　きちゃったの？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_078B.BIN:2",
+  "offset": 835710,
+  "size": 15,
+  "ptr": [
+   4
+  ],
+  "jp": "　まぁ　いいや{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_078B.BIN:3",
+  "offset": 835730,
+  "size": 32,
+  "ptr": [
+   3
+  ],
+  "jp": "　おフロにも　はいれたし・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_078B.BIN:4",
+  "offset": 835767,
+  "size": 25,
+  "ptr": [
+   7
+  ],
+  "jp": "　ちのいけじごくだろうと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_078B.BIN:5",
+  "offset": 835797,
+  "size": 20,
+  "ptr": [
+   6
+  ],
+  "jp": "　かんけいないや！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

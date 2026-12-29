@@ -1,0 +1,285 @@
+[
+ {
+  "id": "SN:DBM01_11.BIN:0",
+  "offset": 465465,
+  "size": 4,
+  "ptr": [
+   17
+  ],
+  "jp": "S002",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:DBM01_11.BIN:1",
+  "offset": 465474,
+  "size": 7,
+  "ptr": [
+   22,
+   30
+  ],
+  "jp": "パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:2",
+  "offset": 465490,
+  "size": 15,
+  "ptr": [
+   21,
+   29
+  ],
+  "jp": "ものほしざおを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:3",
+  "offset": 465514,
+  "size": 14,
+  "ptr": [
+   20
+  ],
+  "jp": "てにいれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:4",
+  "offset": 465533,
+  "size": 4,
+  "ptr": [
+   24,
+   51
+  ],
+  "jp": "M030",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:DBM01_11.BIN:5",
+  "offset": 465546,
+  "size": 10,
+  "ptr": [
+   28
+  ],
+  "jp": "みつけた{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:6",
+  "offset": 465561,
+  "size": 32,
+  "ptr": [
+   32
+  ],
+  "jp": "しかし　もてないのであきらめた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:7",
+  "offset": 465598,
+  "size": 1,
+  "ptr": [
+   38
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:DBM01_11.BIN:8",
+  "offset": 465604,
+  "size": 7,
+  "ptr": [
+   59
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:9",
+  "offset": 465616,
+  "size": 25,
+  "ptr": [
+   58
+  ],
+  "jp": "「まったく　ツイてないよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:10",
+  "offset": 465646,
+  "size": 25,
+  "ptr": [
+   57
+  ],
+  "jp": "　ほんとうなら　いまごろ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:11",
+  "offset": 465676,
+  "size": 30,
+  "ptr": [
+   56
+  ],
+  "jp": "　ヒャクダチに　ついてたのに{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:12",
+  "offset": 465711,
+  "size": 11,
+  "ptr": [
+   64
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:13",
+  "offset": 465727,
+  "size": 25,
+  "ptr": [
+   63
+  ],
+  "jp": "「ヒャクダチは　ここから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:14",
+  "offset": 465757,
+  "size": 18,
+  "ptr": [
+   62
+  ],
+  "jp": "　とおいのかねぇ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:15",
+  "offset": 465780,
+  "size": 13,
+  "ptr": [
+   69
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:16",
+  "offset": 465798,
+  "size": 29,
+  "ptr": [
+   68
+  ],
+  "jp": "「まったく　カッタリイことに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:17",
+  "offset": 465832,
+  "size": 18,
+  "ptr": [
+   67
+  ],
+  "jp": "　なっちまったな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:18",
+  "offset": 465855,
+  "size": 21,
+  "ptr": [
+   72
+  ],
+  "jp": "　とかいの　キレイな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DBM01_11.BIN:19",
+  "offset": 465881,
+  "size": 34,
+  "ptr": [
+   71
+  ],
+  "jp": "　ねえちゃんたちが　なつかしいぜ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

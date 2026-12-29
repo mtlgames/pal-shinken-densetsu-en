@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SN:EV_026.BIN:0",
+  "offset": 647252,
+  "size": 11,
+  "ptr": [
+   6
+  ],
+  "jp": "アナウンス{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026.BIN:1",
+  "offset": 647268,
+  "size": 31,
+  "ptr": [
+   5
+  ],
+  "jp": "「ちょうとっきゅう　ウララごう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026.BIN:2",
+  "offset": 647304,
+  "size": 32,
+  "ptr": [
+   4
+  ],
+  "jp": "　フジゆきが　とうちゃくします{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026.BIN:3",
+  "offset": 647341,
+  "size": 33,
+  "ptr": [
+   9
+  ],
+  "jp": "　はくせんより　うしろにさがって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026.BIN:4",
+  "offset": 647379,
+  "size": 18,
+  "ptr": [
+   8
+  ],
+  "jp": "　おまちください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

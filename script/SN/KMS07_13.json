@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SN:KMS07_13.BIN:0",
+  "offset": 2576668,
+  "size": 13,
+  "ptr": [
+   11
+  ],
+  "jp": "いえのあるじ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_13.BIN:1",
+  "offset": 2576686,
+  "size": 25,
+  "ptr": [
+   10
+  ],
+  "jp": "「けいきは　よくないけど{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_13.BIN:2",
+  "offset": 2576716,
+  "size": 29,
+  "ptr": [
+   9
+  ],
+  "jp": "　やっと　ねんがんのわがやを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_13.BIN:3",
+  "offset": 2576750,
+  "size": 26,
+  "ptr": [
+   8
+  ],
+  "jp": "　もてたよ！　でも・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_13.BIN:4",
+  "offset": 2576781,
+  "size": 32,
+  "ptr": [
+   13
+  ],
+  "jp": "　おヨメさんがまだなんだ・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

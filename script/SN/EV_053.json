@@ -1,0 +1,185 @@
+[
+ {
+  "id": "SN:EV_053.BIN:0",
+  "offset": 733604,
+  "size": 7,
+  "ptr": [
+   32
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:1",
+  "offset": 733616,
+  "size": 21,
+  "ptr": [
+   31
+  ],
+  "jp": "「びんぼうがみさんは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:2",
+  "offset": 733642,
+  "size": 15,
+  "ptr": [
+   30
+  ],
+  "jp": "　ああみえても{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:3",
+  "offset": 733662,
+  "size": 22,
+  "ptr": [
+   29
+  ],
+  "jp": "　きょうさいか・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:4",
+  "offset": 733689,
+  "size": 23,
+  "ptr": [
+   35
+  ],
+  "jp": "　いや　あいさいかだと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:5",
+  "offset": 733717,
+  "size": 14,
+  "ptr": [
+   34
+  ],
+  "jp": "　おもうんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:6",
+  "offset": 733736,
+  "size": 27,
+  "ptr": [
+   38
+  ],
+  "jp": "　かんたんに　こころがわり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:7",
+  "offset": 733768,
+  "size": 32,
+  "ptr": [
+   37
+  ],
+  "jp": "　するなんて　なにかおかしいよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:8",
+  "offset": 733805,
+  "size": 29,
+  "ptr": [
+   41
+  ],
+  "jp": "　どうも　あのおんなのひとが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:9",
+  "offset": 733839,
+  "size": 20,
+  "ptr": [
+   40
+  ],
+  "jp": "　きになるな・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:10",
+  "offset": 733864,
+  "size": 27,
+  "ptr": [
+   44
+  ],
+  "jp": "　ボク　ちょっと　ようすを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:11",
+  "offset": 733896,
+  "size": 18,
+  "ptr": [
+   43
+  ],
+  "jp": "　さぐってくるよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_053.BIN:12",
+  "offset": 733919,
+  "size": 1,
+  "ptr": [
+   50,
+   62
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

@@ -1,0 +1,350 @@
+[
+ {
+  "id": "SN:EV_211.BIN:0",
+  "offset": 1341471,
+  "size": 6,
+  "ptr": [
+   21
+  ],
+  "jp": "ENDING",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_211.BIN:1",
+  "offset": 1341482,
+  "size": 7,
+  "ptr": [
+   26
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:2",
+  "offset": 1341494,
+  "size": 7,
+  "ptr": [
+   25
+  ],
+  "jp": "「！！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:3",
+  "offset": 1341506,
+  "size": 10,
+  "ptr": [
+   24
+  ],
+  "jp": "　パルッ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:4",
+  "offset": 1341521,
+  "size": 13,
+  "ptr": [
+   32
+  ],
+  "jp": "ゼウスのこえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:5",
+  "offset": 1341539,
+  "size": 18,
+  "ptr": [
+   31
+  ],
+  "jp": "「いかりは　ない{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:6",
+  "offset": 1341562,
+  "size": 20,
+  "ptr": [
+   34
+  ],
+  "jp": "　にくしみも　ない{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:7",
+  "offset": 1341587,
+  "size": 29,
+  "ptr": [
+   38
+  ],
+  "jp": "　ただ　わたしは　わたしより{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:8",
+  "offset": 1341621,
+  "size": 23,
+  "ptr": [
+   37
+  ],
+  "jp": "　つよいものが　いたと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:9",
+  "offset": 1341649,
+  "size": 16,
+  "ptr": [
+   36
+  ],
+  "jp": "　おもうだけだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:10",
+  "offset": 1341670,
+  "size": 29,
+  "ptr": [
+   41
+  ],
+  "jp": "　わたしのちせいは　ふたたび{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:11",
+  "offset": 1341704,
+  "size": 18,
+  "ptr": [
+   40
+  ],
+  "jp": "　かたちを　もつ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:12",
+  "offset": 1341727,
+  "size": 29,
+  "ptr": [
+   44
+  ],
+  "jp": "　そして　あらたなせいめいを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:13",
+  "offset": 1341761,
+  "size": 14,
+  "ptr": [
+   43
+  ],
+  "jp": "　つくりだす{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:14",
+  "offset": 1341780,
+  "size": 21,
+  "ptr": [
+   48
+  ],
+  "jp": "　そのほしにも・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:15",
+  "offset": 1341806,
+  "size": 23,
+  "ptr": [
+   47
+  ],
+  "jp": "　また　ヒトと　イヌを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:16",
+  "offset": 1341834,
+  "size": 16,
+  "ptr": [
+   46
+  ],
+  "jp": "　つくってやる{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_211.BIN:17",
+  "offset": 1341855,
+  "size": 6,
+  "ptr": [
+   61
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_211.BIN:18",
+  "offset": 1341866,
+  "size": 6,
+  "ptr": [
+   64
+  ],
+  "jp": "E382.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_211.BIN:19",
+  "offset": 1341877,
+  "size": 3,
+  "ptr": [
+   75
+  ],
+  "jp": "fc2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_211.BIN:20",
+  "offset": 1341885,
+  "size": 3,
+  "ptr": [
+   69,
+   71,
+   73
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_211.BIN:21",
+  "offset": 1341901,
+  "size": 3,
+  "ptr": [
+   67
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_211.BIN:22",
+  "offset": 1341909,
+  "size": 3,
+  "ptr": [
+   83,
+   100,
+   117,
+   134
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_211.BIN:23",
+  "offset": 1341929,
+  "size": 2,
+  "ptr": [
+   94,
+   111,
+   128,
+   145,
+   156,
+   167,
+   178,
+   189
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

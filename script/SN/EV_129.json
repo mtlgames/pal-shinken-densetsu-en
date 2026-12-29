@@ -1,0 +1,454 @@
+[
+ {
+  "id": "SN:EV_129.BIN:0",
+  "offset": 1046645,
+  "size": 15,
+  "ptr": [
+   2,
+   283,
+   335,
+   358
+  ],
+  "jp": "スチュワーデス{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:1",
+  "offset": 1046677,
+  "size": 27,
+  "ptr": [
+   1
+  ],
+  "jp": "「おきゃくさまの　おせきは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:2",
+  "offset": 1046709,
+  "size": 22,
+  "ptr": [
+   0
+  ],
+  "jp": "　こちらに　なります{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:3",
+  "offset": 1046736,
+  "size": 33,
+  "ptr": [
+   6
+  ],
+  "jp": "　まもなく　りりくいたしますので{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:4",
+  "offset": 1046774,
+  "size": 27,
+  "ptr": [
+   5
+  ],
+  "jp": "　おせきに　おかけになって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:5",
+  "offset": 1046806,
+  "size": 18,
+  "ptr": [
+   4
+  ],
+  "jp": "　おまちください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:6",
+  "offset": 1046829,
+  "size": 1,
+  "ptr": [
+   20,
+   32,
+   50,
+   66,
+   81,
+   99,
+   117,
+   141,
+   163,
+   185,
+   197,
+   210,
+   219,
+   349,
+   372
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:7",
+  "offset": 1046891,
+  "size": 6,
+  "ptr": [
+   236
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:8",
+  "offset": 1046902,
+  "size": 6,
+  "ptr": [
+   239
+  ],
+  "jp": "E157.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:9",
+  "offset": 1046913,
+  "size": 3,
+  "ptr": [
+   244
+  ],
+  "jp": "m10",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:10",
+  "offset": 1046921,
+  "size": 3,
+  "ptr": [
+   242
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:11",
+  "offset": 1046929,
+  "size": 3,
+  "ptr": [
+   252
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:12",
+  "offset": 1046937,
+  "size": 2,
+  "ptr": [
+   263,
+   274
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:13",
+  "offset": 1046948,
+  "size": 30,
+  "ptr": [
+   282
+  ],
+  "jp": "「これから　りりくいたします{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:14",
+  "offset": 1046983,
+  "size": 23,
+  "ptr": [
+   288
+  ],
+  "jp": "　ぜんぽうの　ランプが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:15",
+  "offset": 1047011,
+  "size": 21,
+  "ptr": [
+   287
+  ],
+  "jp": "　みどりにかわるまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:16",
+  "offset": 1047037,
+  "size": 33,
+  "ptr": [
+   286
+  ],
+  "jp": "　せきを　おたちになりませぬよう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:17",
+  "offset": 1047075,
+  "size": 22,
+  "ptr": [
+   285
+  ],
+  "jp": "　おねがいいたします{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:18",
+  "offset": 1047102,
+  "size": 6,
+  "ptr": [
+   292
+  ],
+  "jp": "KAMIS1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:19",
+  "offset": 1047113,
+  "size": 5,
+  "ptr": [
+   322
+  ],
+  "jp": "HIKOU",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:20",
+  "offset": 1047123,
+  "size": 4,
+  "ptr": [
+   329
+  ],
+  "jp": "M025",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_129.BIN:21",
+  "offset": 1047132,
+  "size": 29,
+  "ptr": [
+   334
+  ],
+  "jp": "「ただいま　あんていひこうに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:22",
+  "offset": 1047166,
+  "size": 13,
+  "ptr": [
+   333
+  ],
+  "jp": "　なりました{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:23",
+  "offset": 1047184,
+  "size": 34,
+  "ptr": [
+   332
+  ],
+  "jp": "　ごゆっくり　おくつろぎください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:24",
+  "offset": 1047223,
+  "size": 33,
+  "ptr": [
+   357
+  ],
+  "jp": "「しつれいですが　おきゃくさまは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:25",
+  "offset": 1047261,
+  "size": 34,
+  "ptr": [
+   356
+  ],
+  "jp": "　パルさまで　いらっしゃいますね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:26",
+  "offset": 1047300,
+  "size": 25,
+  "ptr": [
+   362
+  ],
+  "jp": "　もうしわけありませんが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:27",
+  "offset": 1047330,
+  "size": 27,
+  "ptr": [
+   361
+  ],
+  "jp": "　しょうしょう　おじかんを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:28",
+  "offset": 1047362,
+  "size": 30,
+  "ptr": [
+   360
+  ],
+  "jp": "　いただきたいのですが・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:29",
+  "offset": 1047397,
+  "size": 21,
+  "ptr": [
+   365
+  ],
+  "jp": "　こちらに　いらして{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_129.BIN:30",
+  "offset": 1047423,
+  "size": 12,
+  "ptr": [
+   364
+  ],
+  "jp": "　ください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

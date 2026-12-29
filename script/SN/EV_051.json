@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SN:EV_051.BIN:0",
+  "offset": 727957,
+  "size": 1,
+  "ptr": [
+   18,
+   109,
+   118
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_051.BIN:1",
+  "offset": 727971,
+  "size": 6,
+  "ptr": [
+   35
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_051.BIN:2",
+  "offset": 727982,
+  "size": 6,
+  "ptr": [
+   38
+  ],
+  "jp": "E217.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_051.BIN:3",
+  "offset": 727993,
+  "size": 3,
+  "ptr": [
+   43
+  ],
+  "jp": "fce",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_051.BIN:4",
+  "offset": 728001,
+  "size": 3,
+  "ptr": [
+   41
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_051.BIN:5",
+  "offset": 728009,
+  "size": 3,
+  "ptr": [
+   51
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_051.BIN:6",
+  "offset": 728017,
+  "size": 2,
+  "ptr": [
+   62
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_051.BIN:7",
+  "offset": 728024,
+  "size": 5,
+  "ptr": [
+   66
+  ],
+  "jp": "KAIZO",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_051.BIN:8",
+  "offset": 728034,
+  "size": 13,
+  "ptr": [
+   105
+  ],
+  "jp": "なぞのおんな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_051.BIN:9",
+  "offset": 728052,
+  "size": 15,
+  "ptr": [
+   104
+  ],
+  "jp": "「あなたたち！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_051.BIN:10",
+  "offset": 728072,
+  "size": 19,
+  "ptr": [
+   103
+  ],
+  "jp": "　いますぐ　ここを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_051.BIN:11",
+  "offset": 728096,
+  "size": 20,
+  "ptr": [
+   102
+  ],
+  "jp": "　でていきなさい！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

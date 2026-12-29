@@ -1,0 +1,114 @@
+[
+ {
+  "id": "SN:EV_100B.BIN:0",
+  "offset": 942306,
+  "size": 15,
+  "ptr": [
+   1
+  ],
+  "jp": "あやしいおとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100B.BIN:1",
+  "offset": 942326,
+  "size": 26,
+  "ptr": [
+   0
+  ],
+  "jp": "「おっと　また　あったな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100B.BIN:2",
+  "offset": 942357,
+  "size": 27,
+  "ptr": [
+   4
+  ],
+  "jp": "　ほんとうに　ここのめしは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100B.BIN:3",
+  "offset": 942389,
+  "size": 12,
+  "ptr": [
+   3
+  ],
+  "jp": "　うまいわ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100B.BIN:4",
+  "offset": 942406,
+  "size": 33,
+  "ptr": [
+   8
+  ],
+  "jp": "　おっと　またいいにおいが・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100B.BIN:5",
+  "offset": 942444,
+  "size": 11,
+  "ptr": [
+   7
+  ],
+  "jp": "　すまんが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100B.BIN:6",
+  "offset": 942460,
+  "size": 26,
+  "ptr": [
+   6
+  ],
+  "jp": "　これで　しつれいするぞ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100B.BIN:7",
+  "offset": 942491,
+  "size": 1,
+  "ptr": [
+   13
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

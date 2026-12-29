@@ -1,0 +1,44 @@
+[
+ {
+  "id": "SN:EV_MG04.BIN:0",
+  "offset": 1624243,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG04.BIN:1",
+  "offset": 1624254,
+  "size": 6,
+  "ptr": [
+   7
+  ],
+  "jp": "MG04.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG04.BIN:2",
+  "offset": 1624265,
+  "size": 3,
+  "ptr": [
+   10
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

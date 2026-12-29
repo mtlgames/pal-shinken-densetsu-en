@@ -1,0 +1,305 @@
+[
+ {
+  "id": "SN:EV_064C.BIN:0",
+  "offset": 778029,
+  "size": 1,
+  "ptr": [
+   23,
+   28,
+   44,
+   53,
+   62,
+   78,
+   87,
+   189,
+   199
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:1",
+  "offset": 778067,
+  "size": 6,
+  "ptr": [
+   104,
+   217
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:2",
+  "offset": 778082,
+  "size": 6,
+  "ptr": [
+   107
+  ],
+  "jp": "E230.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:3",
+  "offset": 778093,
+  "size": 3,
+  "ptr": [
+   114
+  ],
+  "jp": "fc0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:4",
+  "offset": 778101,
+  "size": 3,
+  "ptr": [
+   112
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:5",
+  "offset": 778109,
+  "size": 3,
+  "ptr": [
+   110,
+   229
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:6",
+  "offset": 778121,
+  "size": 3,
+  "ptr": [
+   122,
+   139,
+   239,
+   256,
+   273,
+   290
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:7",
+  "offset": 778149,
+  "size": 2,
+  "ptr": [
+   133,
+   150,
+   250,
+   267,
+   284,
+   301
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:8",
+  "offset": 778176,
+  "size": 2,
+  "ptr": [
+   157
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:9",
+  "offset": 778183,
+  "size": 11,
+  "ptr": [
+   172,
+   214
+  ],
+  "jp": "せんちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064C.BIN:10",
+  "offset": 778203,
+  "size": 25,
+  "ptr": [
+   171
+  ],
+  "jp": "「よくやったな　パルくん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064C.BIN:11",
+  "offset": 778233,
+  "size": 23,
+  "ptr": [
+   170
+  ],
+  "jp": "　ぜんいん　ぶじだった{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064C.BIN:12",
+  "offset": 778261,
+  "size": 22,
+  "ptr": [
+   169
+  ],
+  "jp": "　みてぇ　じゃねぇか{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064C.BIN:13",
+  "offset": 778288,
+  "size": 32,
+  "ptr": [
+   174
+  ],
+  "jp": "　みんな　そろって　なによりだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064C.BIN:14",
+  "offset": 778325,
+  "size": 21,
+  "ptr": [
+   184
+  ],
+  "jp": "　おい　やろうども！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064C.BIN:15",
+  "offset": 778351,
+  "size": 28,
+  "ptr": [
+   183
+  ],
+  "jp": "　しゅっぱつのじゅんびだ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064C.BIN:16",
+  "offset": 778384,
+  "size": 30,
+  "ptr": [
+   213
+  ],
+  "jp": "「しおかぜが　しょっぱいぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064C.BIN:17",
+  "offset": 778419,
+  "size": 6,
+  "ptr": [
+   220
+  ],
+  "jp": "E240.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:18",
+  "offset": 778430,
+  "size": 3,
+  "ptr": [
+   231
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064C.BIN:19",
+  "offset": 778438,
+  "size": 2,
+  "ptr": [
+   223,
+   225,
+   227
+  ],
+  "jp": "al",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

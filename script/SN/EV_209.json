@@ -1,0 +1,223 @@
+[
+ {
+  "id": "SN:EV_209.BIN:0",
+  "offset": 1334365,
+  "size": 7,
+  "ptr": [
+   1,
+   34
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_209.BIN:1",
+  "offset": 1334381,
+  "size": 10,
+  "ptr": [
+   0
+  ],
+  "jp": "「パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_209.BIN:2",
+  "offset": 1334396,
+  "size": 1,
+  "ptr": [
+   24,
+   103
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_209.BIN:3",
+  "offset": 1334406,
+  "size": 33,
+  "ptr": [
+   33
+  ],
+  "jp": "「パル　わたしのことはもういいの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_209.BIN:4",
+  "offset": 1334444,
+  "size": 29,
+  "ptr": [
+   32
+  ],
+  "jp": "　・・・おねがいだから　もう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_209.BIN:5",
+  "offset": 1334478,
+  "size": 20,
+  "ptr": [
+   31
+  ],
+  "jp": "　きずつかないで！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_209.BIN:6",
+  "offset": 1334503,
+  "size": 6,
+  "ptr": [
+   37,
+   123
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_209.BIN:7",
+  "offset": 1334518,
+  "size": 6,
+  "ptr": [
+   40
+  ],
+  "jp": "E325.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_209.BIN:8",
+  "offset": 1334529,
+  "size": 3,
+  "ptr": [
+   47
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_209.BIN:9",
+  "offset": 1334537,
+  "size": 3,
+  "ptr": [
+   43,
+   45,
+   131
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_209.BIN:10",
+  "offset": 1334553,
+  "size": 3,
+  "ptr": [
+   55,
+   72,
+   141,
+   158
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_209.BIN:11",
+  "offset": 1334573,
+  "size": 2,
+  "ptr": [
+   66,
+   83,
+   152,
+   169
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_209.BIN:12",
+  "offset": 1334592,
+  "size": 6,
+  "ptr": [
+   126
+  ],
+  "jp": "E381.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_209.BIN:13",
+  "offset": 1334603,
+  "size": 3,
+  "ptr": [
+   133
+  ],
+  "jp": "fc2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_209.BIN:14",
+  "offset": 1334611,
+  "size": 3,
+  "ptr": [
+   129
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

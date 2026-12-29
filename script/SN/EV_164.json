@@ -1,0 +1,158 @@
+[
+ {
+  "id": "SN:EV_164.BIN:0",
+  "offset": 1159584,
+  "size": 1,
+  "ptr": [
+   11,
+   16,
+   54
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_164.BIN:1",
+  "offset": 1159598,
+  "size": 13,
+  "ptr": [
+   31
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_164.BIN:2",
+  "offset": 1159616,
+  "size": 34,
+  "ptr": [
+   30
+  ],
+  "jp": "「なんか　ようすが　ヘンだったな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_164.BIN:3",
+  "offset": 1159655,
+  "size": 7,
+  "ptr": [
+   36
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_164.BIN:4",
+  "offset": 1159667,
+  "size": 19,
+  "ptr": [
+   35
+  ],
+  "jp": "「うん　３になって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_164.BIN:5",
+  "offset": 1159691,
+  "size": 21,
+  "ptr": [
+   34
+  ],
+  "jp": "　でなおしてこいって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_164.BIN:6",
+  "offset": 1159717,
+  "size": 24,
+  "ptr": [
+   33
+  ],
+  "jp": "　どういういみだろう？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_164.BIN:7",
+  "offset": 1159746,
+  "size": 11,
+  "ptr": [
+   41
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_164.BIN:8",
+  "offset": 1159762,
+  "size": 19,
+  "ptr": [
+   40
+  ],
+  "jp": "「３って　すうじに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_164.BIN:9",
+  "offset": 1159786,
+  "size": 31,
+  "ptr": [
+   39
+  ],
+  "jp": "　なにか　とくべつな　いみでも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_164.BIN:10",
+  "offset": 1159822,
+  "size": 30,
+  "ptr": [
+   38
+  ],
+  "jp": "　あるのかねぇ？{callback:0265}{callback:0266}{callback:0267}{callback:0268}{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

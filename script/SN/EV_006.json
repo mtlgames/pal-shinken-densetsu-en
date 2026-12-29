@@ -1,0 +1,100 @@
+[
+ {
+  "id": "SN:EV_006.BIN:0",
+  "offset": 547021,
+  "size": 27,
+  "ptr": [
+   1
+  ],
+  "jp": "　・・・とにかく　さんぽに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_006.BIN:1",
+  "offset": 547053,
+  "size": 14,
+  "ptr": [
+   0
+  ],
+  "jp": "　いきましょ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_006.BIN:2",
+  "offset": 547072,
+  "size": 1,
+  "ptr": [
+   12
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_006.BIN:3",
+  "offset": 547078,
+  "size": 7,
+  "ptr": [
+   22
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_006.BIN:4",
+  "offset": 547090,
+  "size": 25,
+  "ptr": [
+   21
+  ],
+  "jp": "「つれていける　さんぽは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_006.BIN:5",
+  "offset": 547120,
+  "size": 25,
+  "ptr": [
+   20
+  ],
+  "jp": "　これが　さいごになるね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_006.BIN:6",
+  "offset": 547150,
+  "size": 14,
+  "ptr": [
+   19
+  ],
+  "jp": "　・・・パル{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

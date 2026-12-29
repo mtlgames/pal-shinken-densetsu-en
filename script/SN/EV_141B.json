@@ -1,0 +1,267 @@
+[
+ {
+  "id": "SN:EV_141B.BIN:0",
+  "offset": 1091571,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_141B.BIN:1",
+  "offset": 1091582,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "E172.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_141B.BIN:2",
+  "offset": 1091593,
+  "size": 3,
+  "ptr": [
+   31
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_141B.BIN:3",
+  "offset": 1091601,
+  "size": 3,
+  "ptr": [
+   7,
+   17,
+   27,
+   29
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_141B.BIN:4",
+  "offset": 1091621,
+  "size": 3,
+  "ptr": [
+   39,
+   56,
+   73,
+   90,
+   107,
+   124,
+   141,
+   158,
+   175,
+   192,
+   209,
+   226
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_141B.BIN:5",
+  "offset": 1091673,
+  "size": 2,
+  "ptr": [
+   50,
+   67,
+   84,
+   101,
+   118,
+   135,
+   152,
+   169,
+   186,
+   203,
+   220,
+   237,
+   248,
+   259
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_141B.BIN:6",
+  "offset": 1091732,
+  "size": 19,
+  "ptr": [
+   287
+  ],
+  "jp": "ダーウィンせんにん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:7",
+  "offset": 1091756,
+  "size": 15,
+  "ptr": [
+   286
+  ],
+  "jp": "「わ　わたしが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:8",
+  "offset": 1091776,
+  "size": 27,
+  "ptr": [
+   285
+  ],
+  "jp": "　なぜ　こんなひよわそうな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:9",
+  "offset": 1091808,
+  "size": 16,
+  "ptr": [
+   284
+  ],
+  "jp": "　ヤツに・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:10",
+  "offset": 1091829,
+  "size": 31,
+  "ptr": [
+   291
+  ],
+  "jp": "　こんな　なまいきそうなガキと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:11",
+  "offset": 1091865,
+  "size": 31,
+  "ptr": [
+   290
+  ],
+  "jp": "　ちゅうねんのつがい　ごときに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:12",
+  "offset": 1091901,
+  "size": 34,
+  "ptr": [
+   289
+  ],
+  "jp": "　はいぼくせねば　ならんのだぁ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:13",
+  "offset": 1091940,
+  "size": 19,
+  "ptr": [
+   307
+  ],
+  "jp": "{callback:0165}{callback:0166}{callback:0167}{callback:0168}ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:14",
+  "offset": 1091964,
+  "size": 27,
+  "ptr": [
+   306
+  ],
+  "jp": "「どうくつが　くずれそうだ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:15",
+  "offset": 1091996,
+  "size": 32,
+  "ptr": [
+   305
+  ],
+  "jp": "　はやく　だっしゅつしようよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_141B.BIN:16",
+  "offset": 1092033,
+  "size": 4,
+  "ptr": [
+   365
+  ],
+  "jp": "keep",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

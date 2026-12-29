@@ -1,0 +1,86 @@
+[
+ {
+  "id": "SN:EV_019B.BIN:0",
+  "offset": 602227,
+  "size": 13,
+  "ptr": [
+   9
+  ],
+  "jp": "ゼウスのこえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_019B.BIN:1",
+  "offset": 602245,
+  "size": 15,
+  "ptr": [
+   8
+  ],
+  "jp": "「・・・パルよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_019B.BIN:2",
+  "offset": 602265,
+  "size": 21,
+  "ptr": [
+   7
+  ],
+  "jp": "　おまえを　このまま{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_019B.BIN:3",
+  "offset": 602291,
+  "size": 28,
+  "ptr": [
+   6
+  ],
+  "jp": "　みすてるわけには　ゆかぬ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_019B.BIN:4",
+  "offset": 602324,
+  "size": 29,
+  "ptr": [
+   12
+  ],
+  "jp": "　いまいちど　たたかいのばへ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_019B.BIN:5",
+  "offset": 602358,
+  "size": 20,
+  "ptr": [
+   11
+  ],
+  "jp": "　ふっかつするのだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

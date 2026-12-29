@@ -1,0 +1,647 @@
+[
+ {
+  "id": "SN:EV_140I.BIN:0",
+  "offset": 1085782,
+  "size": 7,
+  "ptr": [
+   2,
+   48
+  ],
+  "jp": "ネズミ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:1",
+  "offset": 1085798,
+  "size": 33,
+  "ptr": [
+   1
+  ],
+  "jp": "「いま　だいじな　かいぎチューだ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:2",
+  "offset": 1085836,
+  "size": 26,
+  "ptr": [
+   0
+  ],
+  "jp": "　はなしかけないでほしい{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:3",
+  "offset": 1085867,
+  "size": 5,
+  "ptr": [
+   6
+  ],
+  "jp": "ウシ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:4",
+  "offset": 1085877,
+  "size": 27,
+  "ptr": [
+   5
+  ],
+  "jp": "「モウ　はなしは　いいから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:5",
+  "offset": 1085909,
+  "size": 22,
+  "ptr": [
+   4
+  ],
+  "jp": "　さっさと　きめよう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:6",
+  "offset": 1085936,
+  "size": 5,
+  "ptr": [
+   10
+  ],
+  "jp": "トラ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:7",
+  "offset": 1085946,
+  "size": 27,
+  "ptr": [
+   9
+  ],
+  "jp": "「ガーッと　ステーキにして{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:8",
+  "offset": 1085978,
+  "size": 28,
+  "ptr": [
+   8
+  ],
+  "jp": "　くっちまえば　いいんだよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:9",
+  "offset": 1086011,
+  "size": 7,
+  "ptr": [
+   15
+  ],
+  "jp": "ウサギ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:10",
+  "offset": 1086023,
+  "size": 31,
+  "ptr": [
+   14
+  ],
+  "jp": "「あたしは　ベジタリアンだから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:11",
+  "offset": 1086059,
+  "size": 25,
+  "ptr": [
+   13
+  ],
+  "jp": "　べつに　にんげんなんて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:12",
+  "offset": 1086089,
+  "size": 26,
+  "ptr": [
+   12
+  ],
+  "jp": "　たべなくてもいいピョン{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:13",
+  "offset": 1086120,
+  "size": 5,
+  "ptr": [
+   19
+  ],
+  "jp": "ヘビ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:14",
+  "offset": 1086130,
+  "size": 21,
+  "ptr": [
+   18
+  ],
+  "jp": "「たべられるほうには{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:15",
+  "offset": 1086156,
+  "size": 34,
+  "ptr": [
+   17
+  ],
+  "jp": "　けっこうヘビーな　もんだいだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:16",
+  "offset": 1086195,
+  "size": 5,
+  "ptr": [
+   23
+  ],
+  "jp": "ウマ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:17",
+  "offset": 1086205,
+  "size": 25,
+  "ptr": [
+   22
+  ],
+  "jp": "「でも　たべるんだったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:18",
+  "offset": 1086235,
+  "size": 28,
+  "ptr": [
+   21
+  ],
+  "jp": "　ヒンよく　たべなきゃなぁ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:19",
+  "offset": 1086268,
+  "size": 7,
+  "ptr": [
+   28
+  ],
+  "jp": "ヒツジ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:20",
+  "offset": 1086280,
+  "size": 27,
+  "ptr": [
+   27
+  ],
+  "jp": "「それはそうと　メェうえの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:21",
+  "offset": 1086312,
+  "size": 23,
+  "ptr": [
+   26
+  ],
+  "jp": "　タツさんは　いったい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:22",
+  "offset": 1086340,
+  "size": 34,
+  "ptr": [
+   25
+  ],
+  "jp": "　どこにいって　いらっしゃるの？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:23",
+  "offset": 1086379,
+  "size": 5,
+  "ptr": [
+   32
+  ],
+  "jp": "サル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:24",
+  "offset": 1086389,
+  "size": 25,
+  "ptr": [
+   31
+  ],
+  "jp": "「キーッ　まどろっこしい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:25",
+  "offset": 1086419,
+  "size": 24,
+  "ptr": [
+   30
+  ],
+  "jp": "　はやく　おわらせよう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:26",
+  "offset": 1086448,
+  "size": 9,
+  "ptr": [
+   36
+  ],
+  "jp": "ニワトリ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:27",
+  "offset": 1086462,
+  "size": 21,
+  "ptr": [
+   35
+  ],
+  "jp": "「そうそう　かいぎは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:28",
+  "offset": 1086488,
+  "size": 18,
+  "ptr": [
+   34
+  ],
+  "jp": "　もう　ケッコー{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:29",
+  "offset": 1086511,
+  "size": 5,
+  "ptr": [
+   39
+  ],
+  "jp": "イヌ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:30",
+  "offset": 1086521,
+  "size": 34,
+  "ptr": [
+   38
+  ],
+  "jp": "「タツのことなんか　ほっとけワン{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:31",
+  "offset": 1086560,
+  "size": 9,
+  "ptr": [
+   43
+  ],
+  "jp": "イノシシ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:32",
+  "offset": 1086574,
+  "size": 21,
+  "ptr": [
+   42
+  ],
+  "jp": "「ウリウリ　ぎちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:33",
+  "offset": 1086600,
+  "size": 22,
+  "ptr": [
+   41
+  ],
+  "jp": "　はやく　きめようよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:34",
+  "offset": 1086627,
+  "size": 23,
+  "ptr": [
+   47
+  ],
+  "jp": "「それでは　けつをとる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:35",
+  "offset": 1086655,
+  "size": 31,
+  "ptr": [
+   46
+  ],
+  "jp": "　にんげんたちを　たべてしまう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:36",
+  "offset": 1086691,
+  "size": 26,
+  "ptr": [
+   45
+  ],
+  "jp": "　これに　さんせいのもの{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:37",
+  "offset": 1086722,
+  "size": 29,
+  "ptr": [
+   51
+  ],
+  "jp": "　・・・ぜんいん　さんせいか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:38",
+  "offset": 1086756,
+  "size": 30,
+  "ptr": [
+   50
+  ],
+  "jp": "　・・・いや　ひとりたりない{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:39",
+  "offset": 1086791,
+  "size": 9,
+  "ptr": [
+   54
+  ],
+  "jp": "　やはり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:40",
+  "offset": 1086805,
+  "size": 34,
+  "ptr": [
+   53
+  ],
+  "jp": "　タツがいなければ　きめられない{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:41",
+  "offset": 1086844,
+  "size": 21,
+  "ptr": [
+   57
+  ],
+  "jp": "　こまった　こまった{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:42",
+  "offset": 1086870,
+  "size": 30,
+  "ptr": [
+   56
+  ],
+  "jp": "　タツは　どこにいったんだ？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:43",
+  "offset": 1086905,
+  "size": 13,
+  "ptr": [
+   61
+  ],
+  "jp": "　ほんとうに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:44",
+  "offset": 1086923,
+  "size": 23,
+  "ptr": [
+   60
+  ],
+  "jp": "　りゅうのたきのいえは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140I.BIN:45",
+  "offset": 1086951,
+  "size": 26,
+  "ptr": [
+   59
+  ],
+  "jp": "　るすチューだったのか？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

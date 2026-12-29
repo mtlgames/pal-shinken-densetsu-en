@@ -1,0 +1,991 @@
+[
+ {
+  "id": "SN:DJY01_02.BIN:0",
+  "offset": 512816,
+  "size": 13,
+  "ptr": [
+   11,
+   22
+  ],
+  "jp": "かいていじん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:1",
+  "offset": 512838,
+  "size": 29,
+  "ptr": [
+   10
+  ],
+  "jp": "「こんどのてきは　まえよりも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:2",
+  "offset": 512872,
+  "size": 17,
+  "ptr": [
+   9
+  ],
+  "jp": "　きょうりょくよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:3",
+  "offset": 512894,
+  "size": 30,
+  "ptr": [
+   8
+  ],
+  "jp": "　あなたも　きをつけることね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:4",
+  "offset": 512929,
+  "size": 28,
+  "ptr": [
+   21
+  ],
+  "jp": "「ウワー！　てってきだー！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:5",
+  "offset": 512962,
+  "size": 13,
+  "ptr": [
+   24
+  ],
+  "jp": "{callback:0707}　・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:6",
+  "offset": 512980,
+  "size": 25,
+  "ptr": [
+   28
+  ],
+  "jp": "　なんだ　おどかすなよ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:7",
+  "offset": 513010,
+  "size": 21,
+  "ptr": [
+   27
+  ],
+  "jp": "　しぬほど　ビックリ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:8",
+  "offset": 513036,
+  "size": 20,
+  "ptr": [
+   26
+  ],
+  "jp": "　したじゃないか！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:9",
+  "offset": 513061,
+  "size": 4,
+  "ptr": [
+   63,
+   101,
+   139,
+   177,
+   211,
+   245
+  ],
+  "jp": "S002",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:DJY01_02.BIN:10",
+  "offset": 513090,
+  "size": 7,
+  "ptr": [
+   68,
+   77,
+   106,
+   115,
+   144,
+   153,
+   182,
+   191,
+   216,
+   225,
+   250,
+   259
+  ],
+  "jp": "パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:11",
+  "offset": 513146,
+  "size": 11,
+  "ptr": [
+   67,
+   76
+  ],
+  "jp": "つりざおを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:12",
+  "offset": 513166,
+  "size": 14,
+  "ptr": [
+   66,
+   104,
+   142,
+   180,
+   214,
+   248
+  ],
+  "jp": "てにいれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:13",
+  "offset": 513205,
+  "size": 4,
+  "ptr": [
+   71,
+   109,
+   147,
+   185,
+   219,
+   253
+  ],
+  "jp": "M030",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:DJY01_02.BIN:14",
+  "offset": 513234,
+  "size": 10,
+  "ptr": [
+   75,
+   113,
+   151,
+   189,
+   223,
+   257
+  ],
+  "jp": "みつけた{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:15",
+  "offset": 513269,
+  "size": 32,
+  "ptr": [
+   79,
+   117,
+   155,
+   193,
+   227,
+   261
+  ],
+  "jp": "しかし　もてないのであきらめた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:16",
+  "offset": 513326,
+  "size": 13,
+  "ptr": [
+   105,
+   114
+  ],
+  "jp": "ドライヤーを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:17",
+  "offset": 513348,
+  "size": 13,
+  "ptr": [
+   143,
+   152
+  ],
+  "jp": "ネックレスを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:18",
+  "offset": 513370,
+  "size": 17,
+  "ptr": [
+   181,
+   190
+  ],
+  "jp": "ハイレグみずぎを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:19",
+  "offset": 513396,
+  "size": 13,
+  "ptr": [
+   215,
+   224
+  ],
+  "jp": "ベビーカーを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:20",
+  "offset": 513418,
+  "size": 17,
+  "ptr": [
+   249,
+   258
+  ],
+  "jp": "ミニピラミッドを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:21",
+  "offset": 513444,
+  "size": 1,
+  "ptr": [
+   267,
+   277
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:DJY01_02.BIN:22",
+  "offset": 513454,
+  "size": 9,
+  "ptr": [
+   287,
+   437
+  ],
+  "jp": "ホッター{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:23",
+  "offset": 513472,
+  "size": 30,
+  "ptr": [
+   286
+  ],
+  "jp": "「ここにくると　ボスが・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:24",
+  "offset": 513507,
+  "size": 12,
+  "ptr": [
+   316
+  ],
+  "jp": "{callback:0768}ホッター{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:25",
+  "offset": 513524,
+  "size": 20,
+  "ptr": [
+   315
+  ],
+  "jp": "「ゴ　ゴーレムゥ？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:26",
+  "offset": 513549,
+  "size": 21,
+  "ptr": [
+   320
+  ],
+  "jp": "　し　しかし　これで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:27",
+  "offset": 513575,
+  "size": 27,
+  "ptr": [
+   319
+  ],
+  "jp": "　ねんがんの　ダンジョンが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:28",
+  "offset": 513607,
+  "size": 22,
+  "ptr": [
+   318
+  ],
+  "jp": "　クリアーできるんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:29",
+  "offset": 513634,
+  "size": 30,
+  "ptr": [
+   322
+  ],
+  "jp": "　いきましょう！　パルさん！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:30",
+  "offset": 513669,
+  "size": 16,
+  "ptr": [
+   327
+  ],
+  "jp": "{callback:0168}びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:31",
+  "offset": 513690,
+  "size": 23,
+  "ptr": [
+   326
+  ],
+  "jp": "「おっ！　なんかあるぜ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:32",
+  "offset": 513718,
+  "size": 18,
+  "ptr": [
+   325
+  ],
+  "jp": "　もらっちまおう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:33",
+  "offset": 513741,
+  "size": 11,
+  "ptr": [
+   330,
+   370,
+   380,
+   445
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:34",
+  "offset": 513769,
+  "size": 24,
+  "ptr": [
+   329
+  ],
+  "jp": "「ちょっとアンタ・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:35",
+  "offset": 513798,
+  "size": 7,
+  "ptr": [
+   367,
+   429
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:36",
+  "offset": 513814,
+  "size": 28,
+  "ptr": [
+   366
+  ],
+  "jp": "「ゴ　ゴ　ゴ　ゴーレムぅ？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:37",
+  "offset": 513847,
+  "size": 28,
+  "ptr": [
+   369
+  ],
+  "jp": "「ほら　いわんこっちゃない{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:38",
+  "offset": 513880,
+  "size": 13,
+  "ptr": [
+   374,
+   383,
+   454
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:39",
+  "offset": 513906,
+  "size": 21,
+  "ptr": [
+   373
+  ],
+  "jp": "「こいつがボスだな？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:40",
+  "offset": 513932,
+  "size": 24,
+  "ptr": [
+   372
+  ],
+  "jp": "　ふっ　よわそうなヤツ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:41",
+  "offset": 513961,
+  "size": 21,
+  "ptr": [
+   377
+  ],
+  "jp": "　ってことでぇ・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:42",
+  "offset": 513987,
+  "size": 20,
+  "ptr": [
+   376
+  ],
+  "jp": "　あとは　よろしく{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:43",
+  "offset": 514012,
+  "size": 30,
+  "ptr": [
+   379
+  ],
+  "jp": "「アンタも　たたかうんだよ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:44",
+  "offset": 514047,
+  "size": 16,
+  "ptr": [
+   382
+  ],
+  "jp": "「トホホ・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:45",
+  "offset": 514068,
+  "size": 11,
+  "ptr": [
+   386
+  ],
+  "jp": "ゴーレムが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:46",
+  "offset": 514084,
+  "size": 14,
+  "ptr": [
+   385
+  ],
+  "jp": "あらわれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:47",
+  "offset": 514103,
+  "size": 11,
+  "ptr": [
+   428
+  ],
+  "jp": "「なんだか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:48",
+  "offset": 514119,
+  "size": 28,
+  "ptr": [
+   427
+  ],
+  "jp": "　テレビゲーム　みたいだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:49",
+  "offset": 514152,
+  "size": 33,
+  "ptr": [
+   432
+  ],
+  "jp": "　こんなのが　カミシマにあったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:50",
+  "offset": 514190,
+  "size": 16,
+  "ptr": [
+   431
+  ],
+  "jp": "　いいのになぁ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:51",
+  "offset": 514211,
+  "size": 9,
+  "ptr": [
+   436
+  ],
+  "jp": "「う～ん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:52",
+  "offset": 514225,
+  "size": 26,
+  "ptr": [
+   435
+  ],
+  "jp": "　このしめった　におい！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:53",
+  "offset": 514256,
+  "size": 27,
+  "ptr": [
+   440
+  ],
+  "jp": "　やっぱし　ダンジョンやの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:54",
+  "offset": 514288,
+  "size": 30,
+  "ptr": [
+   439
+  ],
+  "jp": "　なかは　いいかんじですなぁ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:55",
+  "offset": 514323,
+  "size": 17,
+  "ptr": [
+   444
+  ],
+  "jp": "「なんだい　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:56",
+  "offset": 514345,
+  "size": 28,
+  "ptr": [
+   443
+  ],
+  "jp": "　いさましいかおしちゃって{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:57",
+  "offset": 514378,
+  "size": 21,
+  "ptr": [
+   449
+  ],
+  "jp": "　ひょっとして・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:58",
+  "offset": 514404,
+  "size": 21,
+  "ptr": [
+   448
+  ],
+  "jp": "　ダンジョンやにきて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:59",
+  "offset": 514430,
+  "size": 34,
+  "ptr": [
+   447
+  ],
+  "jp": "　そのきに　なっちゃったのかい？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:60",
+  "offset": 514469,
+  "size": 19,
+  "ptr": [
+   453
+  ],
+  "jp": "「おう！　けっこう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:61",
+  "offset": 514493,
+  "size": 26,
+  "ptr": [
+   452
+  ],
+  "jp": "　おもしろいじゃないか！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:62",
+  "offset": 514524,
+  "size": 19,
+  "ptr": [
+   457
+  ],
+  "jp": "　ほかの　カミにも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:63",
+  "offset": 514548,
+  "size": 18,
+  "ptr": [
+   456
+  ],
+  "jp": "　おしえてやろう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:64",
+  "offset": 514571,
+  "size": 19,
+  "ptr": [
+   461
+  ],
+  "jp": "　げかいのやつらも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:65",
+  "offset": 514595,
+  "size": 17,
+  "ptr": [
+   460
+  ],
+  "jp": "　おもしろいもん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:DJY01_02.BIN:66",
+  "offset": 514617,
+  "size": 26,
+  "ptr": [
+   459
+  ],
+  "jp": "　かんがえるじゃねぇか！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

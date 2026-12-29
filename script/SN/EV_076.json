@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SN:EV_076.BIN:0",
+  "offset": 827550,
+  "size": 14,
+  "ptr": [
+   2
+  ],
+  "jp": "{callback:0833}かんりにん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_076.BIN:1",
+  "offset": 827569,
+  "size": 19,
+  "ptr": [
+   1
+  ],
+  "jp": "「・・・い　いやぁ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_076.BIN:2",
+  "offset": 827593,
+  "size": 32,
+  "ptr": [
+   0
+  ],
+  "jp": "　あなたたち　おつよいですねぇ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_076.BIN:3",
+  "offset": 827630,
+  "size": 32,
+  "ptr": [
+   4
+  ],
+  "jp": "　さっ　どんどん　いきましょう{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_076.BIN:4",
+  "offset": 827667,
+  "size": 1,
+  "ptr": [
+   9
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

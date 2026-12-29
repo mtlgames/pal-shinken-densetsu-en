@@ -1,0 +1,86 @@
+[
+ {
+  "id": "SN:EV_158.BIN:0",
+  "offset": 1145362,
+  "size": 7,
+  "ptr": [
+   45
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_158.BIN:1",
+  "offset": 1145374,
+  "size": 25,
+  "ptr": [
+   44
+  ],
+  "jp": "「やっぱり　きみか・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_158.BIN:2",
+  "offset": 1145404,
+  "size": 21,
+  "ptr": [
+   43
+  ],
+  "jp": "　きみと　ボクらとは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_158.BIN:3",
+  "offset": 1145430,
+  "size": 20,
+  "ptr": [
+   42
+  ],
+  "jp": "　かんけいないんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_158.BIN:4",
+  "offset": 1145455,
+  "size": 31,
+  "ptr": [
+   48
+  ],
+  "jp": "　これいじょう　ついてこないで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_158.BIN:5",
+  "offset": 1145491,
+  "size": 16,
+  "ptr": [
+   47
+  ],
+  "jp": "　ほしいんだ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

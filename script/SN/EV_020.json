@@ -1,0 +1,402 @@
+[
+ {
+  "id": "SN:EV_020.BIN:0",
+  "offset": 606076,
+  "size": 1,
+  "ptr": [
+   12,
+   266,
+   275,
+   291,
+   297
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:1",
+  "offset": 606098,
+  "size": 6,
+  "ptr": [
+   27,
+   96,
+   149,
+   186
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:2",
+  "offset": 606121,
+  "size": 6,
+  "ptr": [
+   30
+  ],
+  "jp": "E068.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:3",
+  "offset": 606132,
+  "size": 3,
+  "ptr": [
+   37,
+   104,
+   157,
+   194
+  ],
+  "jp": "fc1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:4",
+  "offset": 606152,
+  "size": 3,
+  "ptr": [
+   35,
+   102,
+   155,
+   192
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:5",
+  "offset": 606172,
+  "size": 3,
+  "ptr": [
+   33
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:6",
+  "offset": 606180,
+  "size": 3,
+  "ptr": [
+   45,
+   62,
+   112,
+   165,
+   202
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:7",
+  "offset": 606204,
+  "size": 2,
+  "ptr": [
+   56,
+   73,
+   123,
+   176,
+   213
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:8",
+  "offset": 606227,
+  "size": 7,
+  "ptr": [
+   86,
+   314
+  ],
+  "jp": "かんり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:9",
+  "offset": 606243,
+  "size": 20,
+  "ptr": [
+   85
+  ],
+  "jp": "「しょうぶあった！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:10",
+  "offset": 606268,
+  "size": 34,
+  "ptr": [
+   88
+  ],
+  "jp": "　このしょうぶ　パルのかちとする{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:11",
+  "offset": 606307,
+  "size": 6,
+  "ptr": [
+   99
+  ],
+  "jp": "E069.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:12",
+  "offset": 606318,
+  "size": 5,
+  "ptr": [
+   132
+  ],
+  "jp": "パレ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:13",
+  "offset": 606328,
+  "size": 16,
+  "ptr": [
+   131
+  ],
+  "jp": "「・・・パル！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:14",
+  "offset": 606349,
+  "size": 19,
+  "ptr": [
+   135
+  ],
+  "jp": "　やくそくしてくれ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:15",
+  "offset": 606373,
+  "size": 34,
+  "ptr": [
+   134
+  ],
+  "jp": "　かならず　カオルを　たすけると{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:16",
+  "offset": 606412,
+  "size": 29,
+  "ptr": [
+   138
+  ],
+  "jp": "　あのやさしかった　カオルを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:17",
+  "offset": 606446,
+  "size": 14,
+  "ptr": [
+   137
+  ],
+  "jp": "　たすけると{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:18",
+  "offset": 606465,
+  "size": 25,
+  "ptr": [
+   141
+  ],
+  "jp": "　・・・そうか　やくそく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:19",
+  "offset": 606495,
+  "size": 16,
+  "ptr": [
+   140
+  ],
+  "jp": "　してくれるか{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:20",
+  "offset": 606516,
+  "size": 27,
+  "ptr": [
+   145
+  ],
+  "jp": "　パル　すべて　まかせたぞ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:21",
+  "offset": 606548,
+  "size": 29,
+  "ptr": [
+   144
+  ],
+  "jp": "　いつのひか　うまれかわった{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:22",
+  "offset": 606582,
+  "size": 32,
+  "ptr": [
+   143
+  ],
+  "jp": "　おまえのすがたを　みせてくれ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:23",
+  "offset": 606619,
+  "size": 6,
+  "ptr": [
+   152
+  ],
+  "jp": "E070.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:24",
+  "offset": 606630,
+  "size": 6,
+  "ptr": [
+   189
+  ],
+  "jp": "E074.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_020.BIN:25",
+  "offset": 606641,
+  "size": 21,
+  "ptr": [
+   313
+  ],
+  "jp": "「しょうしゃ　パルよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_020.BIN:26",
+  "offset": 606667,
+  "size": 30,
+  "ptr": [
+   312
+  ],
+  "jp": "　このおくへと　すすむがよい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,144 @@
+[
+ {
+  "id": "SN:EV_142C.BIN:0",
+  "offset": 1102882,
+  "size": 1,
+  "ptr": [
+   2,
+   7,
+   136,
+   141,
+   152,
+   157
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_142C.BIN:1",
+  "offset": 1102908,
+  "size": 6,
+  "ptr": [
+   18
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_142C.BIN:2",
+  "offset": 1102919,
+  "size": 6,
+  "ptr": [
+   21
+  ],
+  "jp": "E170.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_142C.BIN:3",
+  "offset": 1102930,
+  "size": 3,
+  "ptr": [
+   34
+  ],
+  "jp": "fc1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_142C.BIN:4",
+  "offset": 1102938,
+  "size": 3,
+  "ptr": [
+   28,
+   32
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_142C.BIN:5",
+  "offset": 1102950,
+  "size": 3,
+  "ptr": [
+   24,
+   26,
+   30
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_142C.BIN:6",
+  "offset": 1102966,
+  "size": 3,
+  "ptr": [
+   42,
+   59,
+   76,
+   93,
+   110
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_142C.BIN:7",
+  "offset": 1102990,
+  "size": 2,
+  "ptr": [
+   53,
+   70,
+   87,
+   104,
+   121
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_142C.BIN:8",
+  "offset": 1103013,
+  "size": 4,
+  "ptr": [
+   128
+  ],
+  "jp": "keep",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

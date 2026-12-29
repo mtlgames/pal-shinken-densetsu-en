@@ -1,0 +1,86 @@
+[
+ {
+  "id": "SN:KKU02_08.BIN:0",
+  "offset": 2187784,
+  "size": 14,
+  "ptr": [
+   9
+  ],
+  "jp": "やすみますか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKU02_08.BIN:1",
+  "offset": 2187803,
+  "size": 7,
+  "ptr": [
+   14
+  ],
+  "jp": "パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKU02_08.BIN:2",
+  "offset": 2187815,
+  "size": 21,
+  "ptr": [
+   13
+  ],
+  "jp": "びんぼうがみのいえで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKU02_08.BIN:3",
+  "offset": 2187841,
+  "size": 18,
+  "ptr": [
+   12
+  ],
+  "jp": "ゆっくりやすんだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKU02_08.BIN:4",
+  "offset": 2187864,
+  "size": 4,
+  "ptr": [
+   17
+  ],
+  "jp": "S006",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KKU02_08.BIN:5",
+  "offset": 2187873,
+  "size": 4,
+  "ptr": [
+   29
+  ],
+  "jp": "K001",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

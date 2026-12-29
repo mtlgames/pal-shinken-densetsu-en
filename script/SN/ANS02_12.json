@@ -1,0 +1,359 @@
+[
+ {
+  "id": "SN:ANS02_12.BIN:0",
+  "offset": 265717,
+  "size": 1,
+  "ptr": [
+   6,
+   57,
+   62,
+   80,
+   85,
+   190
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS02_12.BIN:1",
+  "offset": 265743,
+  "size": 11,
+  "ptr": [
+   36,
+   70,
+   118
+  ],
+  "jp": "かかりいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:2",
+  "offset": 265767,
+  "size": 27,
+  "ptr": [
+   35
+  ],
+  "jp": "「おきゃくさま　チケットを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:3",
+  "offset": 265799,
+  "size": 18,
+  "ptr": [
+   34
+  ],
+  "jp": "　はいけんします{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:4",
+  "offset": 265822,
+  "size": 17,
+  "ptr": [
+   44
+  ],
+  "jp": "　はい　たしかに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:5",
+  "offset": 265844,
+  "size": 32,
+  "ptr": [
+   43
+  ],
+  "jp": "　どうぞ　ごとうじょうください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:6",
+  "offset": 265881,
+  "size": 15,
+  "ptr": [
+   69
+  ],
+  "jp": "「おきゃくさま{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:7",
+  "offset": 265901,
+  "size": 25,
+  "ptr": [
+   68
+  ],
+  "jp": "　このつうろを　まっすぐ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:8",
+  "offset": 265931,
+  "size": 20,
+  "ptr": [
+   67
+  ],
+  "jp": "　おすすみください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:9",
+  "offset": 265956,
+  "size": 33,
+  "ptr": [
+   91
+  ],
+  "jp": "　チケットを　おもちでないかたは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:10",
+  "offset": 265994,
+  "size": 26,
+  "ptr": [
+   90
+  ],
+  "jp": "　ごとうじょうできません{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:11",
+  "offset": 266025,
+  "size": 21,
+  "ptr": [
+   117
+  ],
+  "jp": "「おつかれさまでした{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:12",
+  "offset": 266051,
+  "size": 21,
+  "ptr": [
+   116
+  ],
+  "jp": "　またの　ごりようを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:13",
+  "offset": 266077,
+  "size": 26,
+  "ptr": [
+   115
+  ],
+  "jp": "　おまちいたしております{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:14",
+  "offset": 266108,
+  "size": 4,
+  "ptr": [
+   176
+  ],
+  "jp": "K010",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS02_12.BIN:15",
+  "offset": 266117,
+  "size": 7,
+  "ptr": [
+   212
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:16",
+  "offset": 266129,
+  "size": 25,
+  "ptr": [
+   211
+  ],
+  "jp": "「そういえば　じゅけんが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:17",
+  "offset": 266159,
+  "size": 23,
+  "ptr": [
+   210
+  ],
+  "jp": "　ひかえていたんだよな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:18",
+  "offset": 266187,
+  "size": 20,
+  "ptr": [
+   209
+  ],
+  "jp": "　どうしよう・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:19",
+  "offset": 266212,
+  "size": 11,
+  "ptr": [
+   217
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:20",
+  "offset": 266228,
+  "size": 17,
+  "ptr": [
+   216
+  ],
+  "jp": "「パル　まだまだ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:21",
+  "offset": 266250,
+  "size": 22,
+  "ptr": [
+   215
+  ],
+  "jp": "　がんばんないとね！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:22",
+  "offset": 266277,
+  "size": 13,
+  "ptr": [
+   222
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:23",
+  "offset": 266295,
+  "size": 31,
+  "ptr": [
+   221
+  ],
+  "jp": "「きを　ひきしめてかかろうぜ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS02_12.BIN:24",
+  "offset": 266331,
+  "size": 16,
+  "ptr": [
+   220
+  ],
+  "jp": "　なぁ　パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

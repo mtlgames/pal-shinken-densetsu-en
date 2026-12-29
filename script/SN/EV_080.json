@@ -1,0 +1,162 @@
+[
+ {
+  "id": "SN:EV_080.BIN:0",
+  "offset": 842105,
+  "size": 6,
+  "ptr": [
+   8
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_080.BIN:1",
+  "offset": 842116,
+  "size": 6,
+  "ptr": [
+   11
+  ],
+  "jp": "E110.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_080.BIN:2",
+  "offset": 842127,
+  "size": 3,
+  "ptr": [
+   50
+  ],
+  "jp": "m10",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_080.BIN:3",
+  "offset": 842135,
+  "size": 3,
+  "ptr": [
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   48
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_080.BIN:4",
+  "offset": 842179,
+  "size": 3,
+  "ptr": [
+   32,
+   34,
+   36,
+   38,
+   40,
+   42,
+   44,
+   46
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_080.BIN:5",
+  "offset": 842215,
+  "size": 3,
+  "ptr": [
+   58,
+   75,
+   92,
+   109,
+   126,
+   143,
+   160,
+   177,
+   194,
+   211,
+   228,
+   245,
+   262,
+   279,
+   296,
+   313,
+   330
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_080.BIN:6",
+  "offset": 842287,
+  "size": 2,
+  "ptr": [
+   69,
+   86,
+   103,
+   120,
+   137,
+   154,
+   171,
+   188,
+   205,
+   222,
+   239,
+   256,
+   273,
+   290,
+   307,
+   324,
+   341
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_080.BIN:7",
+  "offset": 842358,
+  "size": 4,
+  "ptr": [
+   445
+  ],
+  "jp": "keep",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

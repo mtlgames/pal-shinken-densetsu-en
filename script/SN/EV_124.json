@@ -1,0 +1,174 @@
+[
+ {
+  "id": "SN:EV_124.BIN:0",
+  "offset": 1028759,
+  "size": 6,
+  "ptr": [
+   11
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_124.BIN:1",
+  "offset": 1028770,
+  "size": 6,
+  "ptr": [
+   14
+  ],
+  "jp": "E150.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_124.BIN:2",
+  "offset": 1028781,
+  "size": 3,
+  "ptr": [
+   23
+  ],
+  "jp": "m10",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_124.BIN:3",
+  "offset": 1028789,
+  "size": 3,
+  "ptr": [
+   17,
+   21
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_124.BIN:4",
+  "offset": 1028801,
+  "size": 3,
+  "ptr": [
+   19
+  ],
+  "jp": "fce",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_124.BIN:5",
+  "offset": 1028809,
+  "size": 3,
+  "ptr": [
+   30,
+   53
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_124.BIN:6",
+  "offset": 1028821,
+  "size": 2,
+  "ptr": [
+   41,
+   64
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_124.BIN:7",
+  "offset": 1028832,
+  "size": 2,
+  "ptr": [
+   48,
+   71
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_124.BIN:8",
+  "offset": 1028843,
+  "size": 13,
+  "ptr": [
+   92
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_124.BIN:9",
+  "offset": 1028861,
+  "size": 32,
+  "ptr": [
+   91
+  ],
+  "jp": "「いま　なにか　おっこったぞ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_124.BIN:10",
+  "offset": 1028898,
+  "size": 24,
+  "ptr": [
+   94
+  ],
+  "jp": "　あれは　まさか・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_124.BIN:11",
+  "offset": 1028927,
+  "size": 32,
+  "ptr": [
+   96
+  ],
+  "jp": "　とにかく　いってみよう　パル{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

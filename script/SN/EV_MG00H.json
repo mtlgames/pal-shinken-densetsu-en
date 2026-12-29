@@ -1,0 +1,82 @@
+[
+ {
+  "id": "SN:EV_MG00H.BIN:0",
+  "offset": 1596933,
+  "size": 1,
+  "ptr": [
+   28,
+   33,
+   250,
+   272
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG00H.BIN:1",
+  "offset": 1596951,
+  "size": 3,
+  "ptr": [
+   47,
+   64,
+   81,
+   98,
+   115,
+   132
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG00H.BIN:2",
+  "offset": 1596979,
+  "size": 2,
+  "ptr": [
+   58,
+   75,
+   92,
+   109,
+   126,
+   143,
+   160,
+   177,
+   194,
+   211,
+   228,
+   245
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG00H.BIN:3",
+  "offset": 1597030,
+  "size": 4,
+  "ptr": [
+   149,
+   166,
+   183,
+   200,
+   217,
+   234
+  ],
+  "jp": "ANMM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

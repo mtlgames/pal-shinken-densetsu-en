@@ -1,0 +1,199 @@
+[
+ {
+  "id": "SN:ALM01_02.BIN:0",
+  "offset": 39319,
+  "size": 4,
+  "ptr": [
+   16
+  ],
+  "jp": "M019",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM01_02.BIN:1",
+  "offset": 39328,
+  "size": 7,
+  "ptr": [
+   29,
+   34
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:2",
+  "offset": 39344,
+  "size": 31,
+  "ptr": [
+   28
+  ],
+  "jp": "「ボクの　りょうりはどうだい？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:3",
+  "offset": 39380,
+  "size": 25,
+  "ptr": [
+   27
+  ],
+  "jp": "　なかなか　いけるだろ？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:4",
+  "offset": 39410,
+  "size": 34,
+  "ptr": [
+   26
+  ],
+  "jp": "　そのうち　もっとうまくなるよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:5",
+  "offset": 39449,
+  "size": 29,
+  "ptr": [
+   33
+  ],
+  "jp": "「すごく　ショックだったんだ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:6",
+  "offset": 39483,
+  "size": 18,
+  "ptr": [
+   32
+  ],
+  "jp": "　やまのかみさん{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:7",
+  "offset": 39506,
+  "size": 11,
+  "ptr": [
+   39
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:8",
+  "offset": 39522,
+  "size": 31,
+  "ptr": [
+   38
+  ],
+  "jp": "「なんとも　あやしいところだね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:9",
+  "offset": 39558,
+  "size": 30,
+  "ptr": [
+   37
+  ],
+  "jp": "　きを　ひきしめてかかるよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:10",
+  "offset": 39593,
+  "size": 11,
+  "ptr": [
+   45
+  ],
+  "jp": "せんちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:11",
+  "offset": 39609,
+  "size": 31,
+  "ptr": [
+   44
+  ],
+  "jp": "「おれたちゃ　うみのおとこよ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:12",
+  "offset": 39645,
+  "size": 19,
+  "ptr": [
+   43
+  ],
+  "jp": "　なにが　おきても{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM01_02.BIN:13",
+  "offset": 39669,
+  "size": 28,
+  "ptr": [
+   42
+  ],
+  "jp": "　ドーンと　まかせておけ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

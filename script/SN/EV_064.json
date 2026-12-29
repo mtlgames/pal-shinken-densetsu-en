@@ -1,0 +1,640 @@
+[
+ {
+  "id": "SN:EV_064.BIN:0",
+  "offset": 772715,
+  "size": 1,
+  "ptr": [
+   17,
+   456
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:1",
+  "offset": 772725,
+  "size": 6,
+  "ptr": [
+   24
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:2",
+  "offset": 772736,
+  "size": 6,
+  "ptr": [
+   27
+  ],
+  "jp": "E236.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:3",
+  "offset": 772747,
+  "size": 3,
+  "ptr": [
+   38,
+   50,
+   68
+  ],
+  "jp": "fce",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:4",
+  "offset": 772763,
+  "size": 3,
+  "ptr": [
+   34,
+   36,
+   40,
+   46,
+   52,
+   56,
+   60,
+   66
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:5",
+  "offset": 772799,
+  "size": 3,
+  "ptr": [
+   30,
+   44,
+   48,
+   54,
+   62,
+   64
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:6",
+  "offset": 772827,
+  "size": 3,
+  "ptr": [
+   42,
+   58
+  ],
+  "jp": "m10",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:7",
+  "offset": 772839,
+  "size": 3,
+  "ptr": [
+   32
+  ],
+  "jp": "mc1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:8",
+  "offset": 772847,
+  "size": 3,
+  "ptr": [
+   76,
+   93,
+   110,
+   127,
+   144,
+   161,
+   178,
+   206,
+   223,
+   240,
+   257,
+   285,
+   309,
+   333
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:9",
+  "offset": 772907,
+  "size": 2,
+  "ptr": [
+   87,
+   104,
+   121,
+   138,
+   155,
+   172,
+   189,
+   200,
+   217,
+   234,
+   251,
+   268,
+   279,
+   296,
+   320,
+   344,
+   355
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:10",
+  "offset": 772978,
+  "size": 2,
+  "ptr": [
+   303,
+   327,
+   362
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:11",
+  "offset": 772993,
+  "size": 13,
+  "ptr": [
+   399,
+   424,
+   441
+  ],
+  "jp": "ワットじょし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:12",
+  "offset": 773019,
+  "size": 33,
+  "ptr": [
+   398
+  ],
+  "jp": "「・・・へっ　だまされやがって！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:13",
+  "offset": 773057,
+  "size": 14,
+  "ptr": [
+   397
+  ],
+  "jp": "　バ～カぁ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:14",
+  "offset": 773076,
+  "size": 13,
+  "ptr": [
+   402
+  ],
+  "jp": "　バ～カァ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:15",
+  "offset": 773094,
+  "size": 32,
+  "ptr": [
+   401
+  ],
+  "jp": "　じょうに　ほだされるなんてね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:16",
+  "offset": 773131,
+  "size": 23,
+  "ptr": [
+   405
+  ],
+  "jp": "　な～んて　バカなの！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:17",
+  "offset": 773159,
+  "size": 32,
+  "ptr": [
+   404
+  ],
+  "jp": "　ていレベルのげんしじんなの！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:18",
+  "offset": 773196,
+  "size": 13,
+  "ptr": [
+   408,
+   467
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:19",
+  "offset": 773218,
+  "size": 14,
+  "ptr": [
+   407
+  ],
+  "jp": "「なんだと！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:20",
+  "offset": 773237,
+  "size": 29,
+  "ptr": [
+   423
+  ],
+  "jp": "「あんたの　デレっとしたとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:21",
+  "offset": 773271,
+  "size": 23,
+  "ptr": [
+   422
+  ],
+  "jp": "　みてらんなかったわよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:22",
+  "offset": 773299,
+  "size": 32,
+  "ptr": [
+   421
+  ],
+  "jp": "　はなのした　のばしちゃって！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:23",
+  "offset": 773336,
+  "size": 13,
+  "ptr": [
+   428
+  ],
+  "jp": "　サイテ～！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:24",
+  "offset": 773354,
+  "size": 25,
+  "ptr": [
+   427
+  ],
+  "jp": "　バカ　くず　へんたい！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:25",
+  "offset": 773384,
+  "size": 14,
+  "ptr": [
+   426
+  ],
+  "jp": "　じゃあね！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:26",
+  "offset": 773403,
+  "size": 31,
+  "ptr": [
+   440
+  ],
+  "jp": "「きゃあ　ちょっと　なにすんの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:27",
+  "offset": 773439,
+  "size": 22,
+  "ptr": [
+   439
+  ],
+  "jp": "　やめて　ケダモノ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:28",
+  "offset": 773466,
+  "size": 31,
+  "ptr": [
+   445
+  ],
+  "jp": "　はなしてったら・・・えっ？！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:29",
+  "offset": 773502,
+  "size": 29,
+  "ptr": [
+   444
+  ],
+  "jp": "　・・・そっ　そのくちばしに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:30",
+  "offset": 773536,
+  "size": 24,
+  "ptr": [
+   443
+  ],
+  "jp": "　くわえてんのは・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:31",
+  "offset": 773565,
+  "size": 9,
+  "ptr": [
+   448
+  ],
+  "jp": "　あわわ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:32",
+  "offset": 773579,
+  "size": 28,
+  "ptr": [
+   447
+  ],
+  "jp": "　マ　マルコポーロの・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:33",
+  "offset": 773612,
+  "size": 22,
+  "ptr": [
+   450
+  ],
+  "jp": "　たっ　たすけてぇ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:34",
+  "offset": 773639,
+  "size": 26,
+  "ptr": [
+   452
+  ],
+  "jp": "　・・・たすけてぇ・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:35",
+  "offset": 773670,
+  "size": 4,
+  "ptr": [
+   460
+  ],
+  "jp": "keep",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064.BIN:36",
+  "offset": 773679,
+  "size": 20,
+  "ptr": [
+   466
+  ],
+  "jp": "「へっ　いいきみだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:37",
+  "offset": 773704,
+  "size": 21,
+  "ptr": [
+   471
+  ],
+  "jp": "　ちょっと　きれいで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:38",
+  "offset": 773730,
+  "size": 19,
+  "ptr": [
+   470
+  ],
+  "jp": "　あしが　ながくて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:39",
+  "offset": 773754,
+  "size": 30,
+  "ptr": [
+   469
+  ],
+  "jp": "　スタイルが　いいからってよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:40",
+  "offset": 773789,
+  "size": 11,
+  "ptr": [
+   474
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064.BIN:41",
+  "offset": 773805,
+  "size": 26,
+  "ptr": [
+   473
+  ],
+  "jp": "「・・・ちょっと　アンタ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,327 @@
+[
+ {
+  "id": "SN:EV_043.BIN:0",
+  "offset": 705860,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:1",
+  "offset": 705871,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "E210.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:2",
+  "offset": 705882,
+  "size": 2,
+  "ptr": [
+   23
+  ],
+  "jp": "fe",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:3",
+  "offset": 705889,
+  "size": 3,
+  "ptr": [
+   7,
+   11,
+   21
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:4",
+  "offset": 705905,
+  "size": 2,
+  "ptr": [
+   15,
+   17,
+   19
+  ],
+  "jp": "tl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:5",
+  "offset": 705920,
+  "size": 3,
+  "ptr": [
+   13
+  ],
+  "jp": "fc2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:6",
+  "offset": 705928,
+  "size": 3,
+  "ptr": [
+   9
+  ],
+  "jp": "m13",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:7",
+  "offset": 705936,
+  "size": 3,
+  "ptr": [
+   31,
+   48,
+   65,
+   82,
+   99,
+   123,
+   140
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:8",
+  "offset": 705968,
+  "size": 2,
+  "ptr": [
+   42,
+   59,
+   76,
+   93,
+   110,
+   134,
+   151
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:9",
+  "offset": 705999,
+  "size": 2,
+  "ptr": [
+   117
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_043.BIN:10",
+  "offset": 706006,
+  "size": 13,
+  "ptr": [
+   211,
+   232
+  ],
+  "jp": "じじいのこえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:11",
+  "offset": 706028,
+  "size": 15,
+  "ptr": [
+   210
+  ],
+  "jp": "「みつけたぞ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:12",
+  "offset": 706048,
+  "size": 23,
+  "ptr": [
+   209
+  ],
+  "jp": "　わが　さいあいのつま{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:13",
+  "offset": 706076,
+  "size": 28,
+  "ptr": [
+   208
+  ],
+  "jp": "　ダビンチのかたきたちよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:14",
+  "offset": 706109,
+  "size": 28,
+  "ptr": [
+   231
+  ],
+  "jp": "「わしは　モナリザじじい！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:15",
+  "offset": 706142,
+  "size": 15,
+  "ptr": [
+   237
+  ],
+  "jp": "モナリザじじい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:16",
+  "offset": 706162,
+  "size": 29,
+  "ptr": [
+   236
+  ],
+  "jp": "「ノストラダムスいいんかいで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:17",
+  "offset": 706196,
+  "size": 29,
+  "ptr": [
+   235
+  ],
+  "jp": "　もっとも　ほほえみのにあう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:18",
+  "offset": 706230,
+  "size": 30,
+  "ptr": [
+   234
+  ],
+  "jp": "　かわいい　モナリザじじいが{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:19",
+  "offset": 706265,
+  "size": 29,
+  "ptr": [
+   241
+  ],
+  "jp": "　つまのつくった　このメカで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:20",
+  "offset": 706299,
+  "size": 29,
+  "ptr": [
+   240
+  ],
+  "jp": "　おまえらを　うみのもくずに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_043.BIN:21",
+  "offset": 706333,
+  "size": 16,
+  "ptr": [
+   239
+  ],
+  "jp": "　してくれる！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

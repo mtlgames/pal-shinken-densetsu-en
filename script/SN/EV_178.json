@@ -1,0 +1,485 @@
+[
+ {
+  "id": "SN:EV_178.BIN:0",
+  "offset": 1208343,
+  "size": 1,
+  "ptr": [
+   33
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:1",
+  "offset": 1208349,
+  "size": 6,
+  "ptr": [
+   54
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:2",
+  "offset": 1208360,
+  "size": 6,
+  "ptr": [
+   57
+  ],
+  "jp": "E350.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:3",
+  "offset": 1208371,
+  "size": 3,
+  "ptr": [
+   88
+  ],
+  "jp": "m13",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:4",
+  "offset": 1208379,
+  "size": 3,
+  "ptr": [
+   80,
+   82,
+   86
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:5",
+  "offset": 1208395,
+  "size": 3,
+  "ptr": [
+   84
+  ],
+  "jp": "fc2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:6",
+  "offset": 1208403,
+  "size": 2,
+  "ptr": [
+   78
+  ],
+  "jp": "fe",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:7",
+  "offset": 1208410,
+  "size": 3,
+  "ptr": [
+   60,
+   62,
+   64,
+   66,
+   68,
+   70,
+   72,
+   74,
+   76
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:8",
+  "offset": 1208450,
+  "size": 3,
+  "ptr": [
+   96,
+   124,
+   141,
+   158,
+   164,
+   170,
+   176,
+   182,
+   188,
+   194,
+   200,
+   206,
+   212
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:9",
+  "offset": 1208506,
+  "size": 2,
+  "ptr": [
+   107,
+   118,
+   135,
+   152,
+   223,
+   234,
+   245,
+   256,
+   267,
+   278,
+   289,
+   300,
+   311,
+   322
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_178.BIN:10",
+  "offset": 1208565,
+  "size": 15,
+  "ptr": [
+   345
+  ],
+  "jp": "ようきなおとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:11",
+  "offset": 1208585,
+  "size": 33,
+  "ptr": [
+   344
+  ],
+  "jp": "「ダハハッ　ダハッ　ダハハハハッ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:12",
+  "offset": 1208623,
+  "size": 33,
+  "ptr": [
+   343
+  ],
+  "jp": "　ダハ　ダハ　ダハハハッ　ダハッ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:13",
+  "offset": 1208661,
+  "size": 32,
+  "ptr": [
+   342
+  ],
+  "jp": "　ダハッ　ダハハッ　ダハハハッ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:14",
+  "offset": 1208698,
+  "size": 13,
+  "ptr": [
+   350
+  ],
+  "jp": "　おれさまは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:15",
+  "offset": 1208716,
+  "size": 29,
+  "ptr": [
+   349
+  ],
+  "jp": "　ノストラダムスいいんかいで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:16",
+  "offset": 1208750,
+  "size": 33,
+  "ptr": [
+   348
+  ],
+  "jp": "　もっとも　マシンにちかいおとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:17",
+  "offset": 1208788,
+  "size": 28,
+  "ptr": [
+   347
+  ],
+  "jp": "　スチーブンソンおやかた！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:18",
+  "offset": 1208821,
+  "size": 23,
+  "ptr": [
+   354
+  ],
+  "jp": "ロケットみたいなきかい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:19",
+  "offset": 1208849,
+  "size": 13,
+  "ptr": [
+   353
+  ],
+  "jp": "「オレサマハ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:20",
+  "offset": 1208867,
+  "size": 30,
+  "ptr": [
+   352
+  ],
+  "jp": "　のすとらだむすイインカイデ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:21",
+  "offset": 1208902,
+  "size": 29,
+  "ptr": [
+   357
+  ],
+  "jp": "　モットモ　ニンゲンニチカイ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:22",
+  "offset": 1208936,
+  "size": 32,
+  "ptr": [
+   356
+  ],
+  "jp": "　ましーん！　ろけっとゴウ！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:23",
+  "offset": 1208973,
+  "size": 23,
+  "ptr": [
+   361
+  ],
+  "jp": "スチーブンソンおやかた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:24",
+  "offset": 1209001,
+  "size": 33,
+  "ptr": [
+   360
+  ],
+  "jp": "「いいんかいのジャマをするヤツは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:25",
+  "offset": 1209039,
+  "size": 14,
+  "ptr": [
+   359
+  ],
+  "jp": "　ゆるせん！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:26",
+  "offset": 1209058,
+  "size": 23,
+  "ptr": [
+   365
+  ],
+  "jp": "　いたいおもいをさせず{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:27",
+  "offset": 1209086,
+  "size": 15,
+  "ptr": [
+   364
+  ],
+  "jp": "　いっしゅんで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:28",
+  "offset": 1209106,
+  "size": 30,
+  "ptr": [
+   363
+  ],
+  "jp": "　あのよに　おくってやる！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:29",
+  "offset": 1209141,
+  "size": 26,
+  "ptr": [
+   367
+  ],
+  "jp": "　いくぞ　ロケットごう！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:30",
+  "offset": 1209172,
+  "size": 13,
+  "ptr": [
+   370
+  ],
+  "jp": "ロケットごう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_178.BIN:31",
+  "offset": 1209190,
+  "size": 22,
+  "ptr": [
+   369
+  ],
+  "jp": "「ヘイ　オヤカタ！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

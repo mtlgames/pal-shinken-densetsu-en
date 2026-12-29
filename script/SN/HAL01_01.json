@@ -1,0 +1,668 @@
+[
+ {
+  "id": "SN:HAL01_01.BIN:0",
+  "offset": 1782546,
+  "size": 4,
+  "ptr": [
+   3
+  ],
+  "jp": "PJ01",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:1",
+  "offset": 1782555,
+  "size": 4,
+  "ptr": [
+   2
+  ],
+  "jp": "M006",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:2",
+  "offset": 1782564,
+  "size": 4,
+  "ptr": [
+   17
+  ],
+  "jp": "PJ02",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:3",
+  "offset": 1782573,
+  "size": 4,
+  "ptr": [
+   16,
+   100
+  ],
+  "jp": "M005",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:4",
+  "offset": 1782586,
+  "size": 4,
+  "ptr": [
+   31
+  ],
+  "jp": "PJ03",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:5",
+  "offset": 1782595,
+  "size": 4,
+  "ptr": [
+   30,
+   58,
+   86
+  ],
+  "jp": "K003",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:6",
+  "offset": 1782612,
+  "size": 4,
+  "ptr": [
+   45
+  ],
+  "jp": "PJ04",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:7",
+  "offset": 1782621,
+  "size": 4,
+  "ptr": [
+   44,
+   72
+  ],
+  "jp": "M004",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:8",
+  "offset": 1782634,
+  "size": 4,
+  "ptr": [
+   59
+  ],
+  "jp": "PJ05",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:9",
+  "offset": 1782643,
+  "size": 4,
+  "ptr": [
+   73
+  ],
+  "jp": "PJ06",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:10",
+  "offset": 1782652,
+  "size": 4,
+  "ptr": [
+   87
+  ],
+  "jp": "PJ07",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:11",
+  "offset": 1782661,
+  "size": 4,
+  "ptr": [
+   101
+  ],
+  "jp": "PJ08",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:12",
+  "offset": 1782670,
+  "size": 6,
+  "ptr": [
+   116,
+   575
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:13",
+  "offset": 1782685,
+  "size": 6,
+  "ptr": [
+   119
+  ],
+  "jp": "HL2.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:14",
+  "offset": 1782696,
+  "size": 6,
+  "ptr": [
+   125,
+   584
+  ],
+  "jp": "HAL1_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:15",
+  "offset": 1782711,
+  "size": 6,
+  "ptr": [
+   124,
+   583
+  ],
+  "jp": "HAL1_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:16",
+  "offset": 1782726,
+  "size": 6,
+  "ptr": [
+   123,
+   582
+  ],
+  "jp": "HAL1_3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:17",
+  "offset": 1782741,
+  "size": 7,
+  "ptr": [
+   122
+  ],
+  "jp": "HAL1_E2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:18",
+  "offset": 1782753,
+  "size": 4,
+  "ptr": [
+   405
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:19",
+  "offset": 1782762,
+  "size": 6,
+  "ptr": [
+   409
+  ],
+  "jp": "KAMIS3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:20",
+  "offset": 1782773,
+  "size": 1,
+  "ptr": [
+   433,
+   441,
+   449,
+   457,
+   465,
+   473,
+   481,
+   495,
+   527,
+   535,
+   543,
+   818
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:21",
+  "offset": 1782823,
+  "size": 19,
+  "ptr": [
+   487
+  ],
+  "jp": "とびらは　ぶきみな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:22",
+  "offset": 1782847,
+  "size": 30,
+  "ptr": [
+   486
+  ],
+  "jp": "しずけさを　ただよわせている{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:23",
+  "offset": 1782882,
+  "size": 7,
+  "ptr": [
+   500,
+   827
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:24",
+  "offset": 1782898,
+  "size": 28,
+  "ptr": [
+   499
+  ],
+  "jp": "「パル　そっちはちがうよ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:25",
+  "offset": 1782931,
+  "size": 13,
+  "ptr": [
+   504,
+   841
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:26",
+  "offset": 1782953,
+  "size": 15,
+  "ptr": [
+   503
+  ],
+  "jp": "「おい　はやく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:27",
+  "offset": 1782973,
+  "size": 28,
+  "ptr": [
+   502
+  ],
+  "jp": "　ザッショさばくへいこうぜ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:28",
+  "offset": 1783006,
+  "size": 11,
+  "ptr": [
+   509,
+   835
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:29",
+  "offset": 1783026,
+  "size": 11,
+  "ptr": [
+   508
+  ],
+  "jp": "「そうだね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:30",
+  "offset": 1783042,
+  "size": 17,
+  "ptr": [
+   507
+  ],
+  "jp": "　どうぶつたちも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:31",
+  "offset": 1783064,
+  "size": 20,
+  "ptr": [
+   506
+  ],
+  "jp": "　まっているからね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:32",
+  "offset": 1783089,
+  "size": 7,
+  "ptr": [
+   554
+  ],
+  "jp": "パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:33",
+  "offset": 1783101,
+  "size": 19,
+  "ptr": [
+   553
+  ],
+  "jp": "ハルマもんのカギを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:34",
+  "offset": 1783125,
+  "size": 12,
+  "ptr": [
+   552
+  ],
+  "jp": "つかった！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:35",
+  "offset": 1783142,
+  "size": 6,
+  "ptr": [
+   578
+  ],
+  "jp": "HL1.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:36",
+  "offset": 1783153,
+  "size": 6,
+  "ptr": [
+   581
+  ],
+  "jp": "HAL1_E",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_01.BIN:37",
+  "offset": 1783164,
+  "size": 9,
+  "ptr": [
+   826
+  ],
+  "jp": "「パル！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:38",
+  "offset": 1783178,
+  "size": 32,
+  "ptr": [
+   825
+  ],
+  "jp": "　もし　ノストラダムスがいたら{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:39",
+  "offset": 1783215,
+  "size": 27,
+  "ptr": [
+   830
+  ],
+  "jp": "　ボクにも　いっぱつぐらい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:40",
+  "offset": 1783247,
+  "size": 20,
+  "ptr": [
+   829
+  ],
+  "jp": "　なぐらせてくれ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:41",
+  "offset": 1783272,
+  "size": 35,
+  "ptr": [
+   834
+  ],
+  "jp": "「いよいよ　いいんかいほんぶだよ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:42",
+  "offset": 1783312,
+  "size": 28,
+  "ptr": [
+   833
+  ],
+  "jp": "　きをひきしめて　いくよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:43",
+  "offset": 1783345,
+  "size": 27,
+  "ptr": [
+   840
+  ],
+  "jp": "「ノストラダムスのやろうに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:44",
+  "offset": 1783377,
+  "size": 23,
+  "ptr": [
+   839
+  ],
+  "jp": "　おれさまの　じゅつを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_01.BIN:45",
+  "offset": 1783405,
+  "size": 30,
+  "ptr": [
+   838
+  ],
+  "jp": "　ガーンとくらわしてやるぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,1668 @@
+[
+ {
+  "id": "SN:SELECT.BIN:0",
+  "offset": 2782691,
+  "size": 8,
+  "ptr": [
+   13
+  ],
+  "jp": "ＴＥＳＴ",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:1",
+  "offset": 2782704,
+  "size": 34,
+  "ptr": [
+   17
+  ],
+  "jp": "ＡＡＡ０１　ＡＡＡ０２　ＡＡＡ０３",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:2",
+  "offset": 2782743,
+  "size": 34,
+  "ptr": [
+   21
+  ],
+  "jp": "ＡＡＡ０４　ＡＬＭ０１　ＡＬＭ０２",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:3",
+  "offset": 2782782,
+  "size": 34,
+  "ptr": [
+   25
+  ],
+  "jp": "ＡＬＭ０３　ＡＮＳ０１　ＡＮＳ０２",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:4",
+  "offset": 2782821,
+  "size": 34,
+  "ptr": [
+   29
+  ],
+  "jp": "ＡＮＳ０３　ＣＯＨ０１　ＤＢＭ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:5",
+  "offset": 2782860,
+  "size": 34,
+  "ptr": [
+   33
+  ],
+  "jp": "ＤＢＭ０２　ＤＪＹ０１　ＤＮＴ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:6",
+  "offset": 2782899,
+  "size": 34,
+  "ptr": [
+   37
+  ],
+  "jp": "ＥＮＤ０１　ＦＬＤ０２　ＦＵＪ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:7",
+  "offset": 2782938,
+  "size": 34,
+  "ptr": [
+   41
+  ],
+  "jp": "ＦＵＪ０２　ＧＨＫ０１　ＨＡＬ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:8",
+  "offset": 2782977,
+  "size": 34,
+  "ptr": [
+   45
+  ],
+  "jp": "ＨＡＬ０２　ＨＡＬ０３　ＨＫＤ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:9",
+  "offset": 2783016,
+  "size": 34,
+  "ptr": [
+   49
+  ],
+  "jp": "ＨＫＤ０２　ＩＣＥ０１　ＩＮＢ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:10",
+  "offset": 2783055,
+  "size": 34,
+  "ptr": [
+   53
+  ],
+  "jp": "ＫＫＯ０１　ＫＫＯ０２　ＫＫＯ０３",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:11",
+  "offset": 2783094,
+  "size": 34,
+  "ptr": [
+   57
+  ],
+  "jp": "ＫＫＵ０１　ＫＫＵ０２　ＫＭＳ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:12",
+  "offset": 2783133,
+  "size": 34,
+  "ptr": [
+   61
+  ],
+  "jp": "ＫＭＳ０２　ＫＭＳ０３　ＫＭＳ０４",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:13",
+  "offset": 2783172,
+  "size": 34,
+  "ptr": [
+   65
+  ],
+  "jp": "ＫＭＳ０５　ＫＭＳ０６　ＫＭＳ０７",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:14",
+  "offset": 2783211,
+  "size": 34,
+  "ptr": [
+   69
+  ],
+  "jp": "ＫＴＴ０１　ＫＴＴ０２　ＫＺＳ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:15",
+  "offset": 2783250,
+  "size": 34,
+  "ptr": [
+   73
+  ],
+  "jp": "ＭＪＴ０１　ＭＮＴ０１　ＭＮＴ０２",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:16",
+  "offset": 2783289,
+  "size": 34,
+  "ptr": [
+   77
+  ],
+  "jp": "ＭＮＴ０３　ＰＬＤ０１　ＳＣＭ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:17",
+  "offset": 2783328,
+  "size": 34,
+  "ptr": [
+   81
+  ],
+  "jp": "ＳＣＭ０２　ＳＣＭ０３　ＳＥＡ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:18",
+  "offset": 2783367,
+  "size": 34,
+  "ptr": [
+   85
+  ],
+  "jp": "ＳＨＣ０１　ＳＩＲ０１　ＳＩＲ０２",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:19",
+  "offset": 2783406,
+  "size": 34,
+  "ptr": [
+   89
+  ],
+  "jp": "ＳＫＲ０１　ＳＫＲ０２　ＳＫＲ０３",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:20",
+  "offset": 2783445,
+  "size": 34,
+  "ptr": [
+   93
+  ],
+  "jp": "ＳＭＳ０１　ＳＮＢ０１　ＵＲＡ０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:21",
+  "offset": 2783484,
+  "size": 22,
+  "ptr": [
+   97
+  ],
+  "jp": "ＺＡＳ０１　ＺＡＳ０２",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:22",
+  "offset": 2783511,
+  "size": 16,
+  "ptr": [
+   215
+  ],
+  "jp": "ＡＡＡ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:23",
+  "offset": 2783532,
+  "size": 16,
+  "ptr": [
+   219
+  ],
+  "jp": "ＡＡＡ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:24",
+  "offset": 2783553,
+  "size": 16,
+  "ptr": [
+   223
+  ],
+  "jp": "ＡＡＡ０３＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:25",
+  "offset": 2783574,
+  "size": 16,
+  "ptr": [
+   250
+  ],
+  "jp": "ＡＡＡ０４＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:26",
+  "offset": 2783595,
+  "size": 16,
+  "ptr": [
+   254
+  ],
+  "jp": "ＡＬＭ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:27",
+  "offset": 2783616,
+  "size": 16,
+  "ptr": [
+   258
+  ],
+  "jp": "ＡＬＭ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:28",
+  "offset": 2783637,
+  "size": 16,
+  "ptr": [
+   285
+  ],
+  "jp": "ＡＬＭ０３＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:29",
+  "offset": 2783658,
+  "size": 16,
+  "ptr": [
+   289
+  ],
+  "jp": "ＡＮＳ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:30",
+  "offset": 2783679,
+  "size": 16,
+  "ptr": [
+   293
+  ],
+  "jp": "ＡＮＳ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:31",
+  "offset": 2783700,
+  "size": 16,
+  "ptr": [
+   320
+  ],
+  "jp": "ＡＮＳ０３＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:32",
+  "offset": 2783721,
+  "size": 16,
+  "ptr": [
+   324
+  ],
+  "jp": "ＣＯＨ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:33",
+  "offset": 2783742,
+  "size": 16,
+  "ptr": [
+   328
+  ],
+  "jp": "ＤＢＭ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:34",
+  "offset": 2783763,
+  "size": 16,
+  "ptr": [
+   355
+  ],
+  "jp": "ＤＢＭ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:35",
+  "offset": 2783784,
+  "size": 16,
+  "ptr": [
+   359
+  ],
+  "jp": "ＤＪＹ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:36",
+  "offset": 2783805,
+  "size": 16,
+  "ptr": [
+   363
+  ],
+  "jp": "ＤＮＴ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:37",
+  "offset": 2783826,
+  "size": 16,
+  "ptr": [
+   390
+  ],
+  "jp": "ＥＮＤ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:38",
+  "offset": 2783847,
+  "size": 16,
+  "ptr": [
+   394
+  ],
+  "jp": "ＦＬＤ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:39",
+  "offset": 2783868,
+  "size": 16,
+  "ptr": [
+   398
+  ],
+  "jp": "ＦＵＪ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:40",
+  "offset": 2783889,
+  "size": 16,
+  "ptr": [
+   425
+  ],
+  "jp": "ＦＵＪ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:41",
+  "offset": 2783910,
+  "size": 16,
+  "ptr": [
+   429
+  ],
+  "jp": "ＧＨＫ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:42",
+  "offset": 2783931,
+  "size": 16,
+  "ptr": [
+   433
+  ],
+  "jp": "ＨＡＬ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:43",
+  "offset": 2783952,
+  "size": 16,
+  "ptr": [
+   460
+  ],
+  "jp": "ＨＡＬ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:44",
+  "offset": 2783973,
+  "size": 16,
+  "ptr": [
+   464
+  ],
+  "jp": "ＨＡＬ０３＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:45",
+  "offset": 2783994,
+  "size": 16,
+  "ptr": [
+   468
+  ],
+  "jp": "ＨＫＤ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:46",
+  "offset": 2784015,
+  "size": 16,
+  "ptr": [
+   495
+  ],
+  "jp": "ＨＫＤ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:47",
+  "offset": 2784036,
+  "size": 16,
+  "ptr": [
+   499
+  ],
+  "jp": "ＩＣＥ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:48",
+  "offset": 2784057,
+  "size": 16,
+  "ptr": [
+   503
+  ],
+  "jp": "ＩＮＢ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:49",
+  "offset": 2784078,
+  "size": 16,
+  "ptr": [
+   530
+  ],
+  "jp": "ＫＫＯ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:50",
+  "offset": 2784099,
+  "size": 16,
+  "ptr": [
+   534
+  ],
+  "jp": "ＫＫＯ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:51",
+  "offset": 2784120,
+  "size": 16,
+  "ptr": [
+   538
+  ],
+  "jp": "ＫＫＯ０３＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:52",
+  "offset": 2784141,
+  "size": 16,
+  "ptr": [
+   565
+  ],
+  "jp": "ＫＫＵ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:53",
+  "offset": 2784162,
+  "size": 16,
+  "ptr": [
+   569
+  ],
+  "jp": "ＫＫＵ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:54",
+  "offset": 2784183,
+  "size": 16,
+  "ptr": [
+   573
+  ],
+  "jp": "ＫＭＳ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:55",
+  "offset": 2784204,
+  "size": 16,
+  "ptr": [
+   603
+  ],
+  "jp": "ＫＭＳ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:56",
+  "offset": 2784225,
+  "size": 16,
+  "ptr": [
+   607
+  ],
+  "jp": "ＫＭＳ０３＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:57",
+  "offset": 2784246,
+  "size": 16,
+  "ptr": [
+   611
+  ],
+  "jp": "ＫＭＳ０４＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:58",
+  "offset": 2784267,
+  "size": 16,
+  "ptr": [
+   638
+  ],
+  "jp": "ＫＭＳ０５＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:59",
+  "offset": 2784288,
+  "size": 16,
+  "ptr": [
+   642
+  ],
+  "jp": "ＫＭＳ０６＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:60",
+  "offset": 2784309,
+  "size": 16,
+  "ptr": [
+   646
+  ],
+  "jp": "ＫＭＳ０７＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:61",
+  "offset": 2784330,
+  "size": 16,
+  "ptr": [
+   673
+  ],
+  "jp": "ＫＴＴ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:62",
+  "offset": 2784351,
+  "size": 16,
+  "ptr": [
+   677
+  ],
+  "jp": "ＫＴＴ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:63",
+  "offset": 2784372,
+  "size": 16,
+  "ptr": [
+   681
+  ],
+  "jp": "ＫＺＳ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:64",
+  "offset": 2784393,
+  "size": 16,
+  "ptr": [
+   708
+  ],
+  "jp": "ＭＪＴ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:65",
+  "offset": 2784414,
+  "size": 16,
+  "ptr": [
+   712
+  ],
+  "jp": "ＭＮＴ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:66",
+  "offset": 2784435,
+  "size": 16,
+  "ptr": [
+   716
+  ],
+  "jp": "ＭＮＴ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:67",
+  "offset": 2784456,
+  "size": 16,
+  "ptr": [
+   743
+  ],
+  "jp": "ＭＮＴ０３＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:68",
+  "offset": 2784477,
+  "size": 16,
+  "ptr": [
+   747
+  ],
+  "jp": "ＰＬＤ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:69",
+  "offset": 2784498,
+  "size": 16,
+  "ptr": [
+   751
+  ],
+  "jp": "ＳＣＭ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:70",
+  "offset": 2784519,
+  "size": 16,
+  "ptr": [
+   778
+  ],
+  "jp": "ＳＣＭ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:71",
+  "offset": 2784540,
+  "size": 16,
+  "ptr": [
+   782
+  ],
+  "jp": "ＳＣＭ０３＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:72",
+  "offset": 2784561,
+  "size": 16,
+  "ptr": [
+   786
+  ],
+  "jp": "ＳＥＡ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:73",
+  "offset": 2784582,
+  "size": 16,
+  "ptr": [
+   813
+  ],
+  "jp": "ＳＨＣ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:74",
+  "offset": 2784603,
+  "size": 16,
+  "ptr": [
+   817
+  ],
+  "jp": "ＳＩＲ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:75",
+  "offset": 2784624,
+  "size": 16,
+  "ptr": [
+   821
+  ],
+  "jp": "ＳＩＲ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:76",
+  "offset": 2784645,
+  "size": 16,
+  "ptr": [
+   848
+  ],
+  "jp": "ＳＫＲ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:77",
+  "offset": 2784666,
+  "size": 16,
+  "ptr": [
+   852
+  ],
+  "jp": "ＳＫＲ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:78",
+  "offset": 2784687,
+  "size": 16,
+  "ptr": [
+   856
+  ],
+  "jp": "ＳＫＲ０３＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:79",
+  "offset": 2784708,
+  "size": 16,
+  "ptr": [
+   883
+  ],
+  "jp": "ＳＭＳ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:80",
+  "offset": 2784729,
+  "size": 16,
+  "ptr": [
+   887
+  ],
+  "jp": "ＳＮＢ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:81",
+  "offset": 2784750,
+  "size": 16,
+  "ptr": [
+   891
+  ],
+  "jp": "ＵＲＡ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:82",
+  "offset": 2784771,
+  "size": 16,
+  "ptr": [
+   918
+  ],
+  "jp": "ＺＡＳ０１＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:83",
+  "offset": 2784792,
+  "size": 16,
+  "ptr": [
+   922
+  ],
+  "jp": "ＺＡＳ０２＿０１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:84",
+  "offset": 2784813,
+  "size": 8,
+  "ptr": [
+   942
+  ],
+  "jp": "ＬＯＡＤ",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:85",
+  "offset": 2784826,
+  "size": 18,
+  "ptr": [
+   946
+  ],
+  "jp": "エンディングムービ",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:86",
+  "offset": 2784849,
+  "size": 12,
+  "ptr": [
+   950
+  ],
+  "jp": "システムＳＥ",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:87",
+  "offset": 2784866,
+  "size": 14,
+  "ptr": [
+   954
+  ],
+  "jp": "フィールドＳＥ",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:88",
+  "offset": 2784885,
+  "size": 12,
+  "ptr": [
+   958
+  ],
+  "jp": "せんとうＳＥ",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:89",
+  "offset": 2784902,
+  "size": 28,
+  "ptr": [
+   997
+  ],
+  "jp": "ポン　　　　　　　　　１－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:90",
+  "offset": 2784935,
+  "size": 28,
+  "ptr": [
+   1001
+  ],
+  "jp": "とりけし　　　　　　　２－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:91",
+  "offset": 2784968,
+  "size": 28,
+  "ptr": [
+   1005
+  ],
+  "jp": "カーソルいどう　　　　３－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:92",
+  "offset": 2785001,
+  "size": 28,
+  "ptr": [
+   1009
+  ],
+  "jp": "エラー　　　　　　　　４－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:93",
+  "offset": 2785034,
+  "size": 28,
+  "ptr": [
+   1013
+  ],
+  "jp": "アイテム　　　　　　　５－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:94",
+  "offset": 2785067,
+  "size": 28,
+  "ptr": [
+   1017
+  ],
+  "jp": "じゅつ　えいしょう　　６－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:95",
+  "offset": 2785100,
+  "size": 28,
+  "ptr": [
+   1021
+  ],
+  "jp": "おかね　　　　　　　　７－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:96",
+  "offset": 2785133,
+  "size": 28,
+  "ptr": [
+   1025
+  ],
+  "jp": "かいだん　　　　　　　８－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:97",
+  "offset": 2785166,
+  "size": 28,
+  "ptr": [
+   1029
+  ],
+  "jp": "じなり　　　　　　　　９－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:98",
+  "offset": 2785199,
+  "size": 28,
+  "ptr": [
+   1130
+  ],
+  "jp": "レジ　　　　　　　　１０－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:99",
+  "offset": 2785232,
+  "size": 28,
+  "ptr": [
+   1134
+  ],
+  "jp": "じんじゃ　　　　　　１１－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:100",
+  "offset": 2785265,
+  "size": 28,
+  "ptr": [
+   1138
+  ],
+  "jp": "にわとり　　　　　　１２－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:101",
+  "offset": 2785298,
+  "size": 28,
+  "ptr": [
+   1142
+  ],
+  "jp": "のみこむ　　　　　　１３－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:102",
+  "offset": 2785331,
+  "size": 28,
+  "ptr": [
+   1146
+  ],
+  "jp": "じゅつしん　　　　　１４－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:103",
+  "offset": 2785364,
+  "size": 28,
+  "ptr": [
+   1150
+  ],
+  "jp": "ひきど　　　　　　　１５－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:104",
+  "offset": 2785397,
+  "size": 28,
+  "ptr": [
+   1154
+  ],
+  "jp": "とびら　　　　　　　１６－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:105",
+  "offset": 2785430,
+  "size": 28,
+  "ptr": [
+   1158
+  ],
+  "jp": "うしろ［しっぱい］　１７－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:106",
+  "offset": 2785463,
+  "size": 28,
+  "ptr": [
+   1162
+  ],
+  "jp": "うしろ［せいこう］　１８－０",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:107",
+  "offset": 2785496,
+  "size": 7,
+  "ptr": [
+   1259
+  ],
+  "jp": "SYS_BTL",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SELECT.BIN:108",
+  "offset": 2785508,
+  "size": 28,
+  "ptr": [
+   1262
+  ],
+  "jp": "こうげきミス　　　　１９－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:109",
+  "offset": 2785541,
+  "size": 28,
+  "ptr": [
+   1266
+  ],
+  "jp": "こうげきめいちゅう　２０－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:110",
+  "offset": 2785574,
+  "size": 28,
+  "ptr": [
+   1270
+  ],
+  "jp": "じゅつむこう　　　　２１－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:111",
+  "offset": 2785607,
+  "size": 28,
+  "ptr": [
+   1274
+  ],
+  "jp": "グロッキー　　　　　２２－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:112",
+  "offset": 2785640,
+  "size": 28,
+  "ptr": [
+   1278
+  ],
+  "jp": "じゅつ　しよう　　　２３－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:113",
+  "offset": 2785673,
+  "size": 28,
+  "ptr": [
+   1282
+  ],
+  "jp": "りょうり　　　　　　２４－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:114",
+  "offset": 2785706,
+  "size": 28,
+  "ptr": [
+   1286
+  ],
+  "jp": "アイテムしよう　　　２５－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:115",
+  "offset": 2785739,
+  "size": 28,
+  "ptr": [
+   1290
+  ],
+  "jp": "かいふく　　　　　　２６－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:116",
+  "offset": 2785772,
+  "size": 28,
+  "ptr": [
+   1294
+  ],
+  "jp": "ばくはつ１　　　　　２７－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:117",
+  "offset": 2785805,
+  "size": 28,
+  "ptr": [
+   1298
+  ],
+  "jp": "ばくはつ２　　　　　２８－１",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SELECT.BIN:118",
+  "offset": 2785838,
+  "size": 7,
+  "ptr": [
+   1354
+  ],
+  "jp": "SYS_FLD",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

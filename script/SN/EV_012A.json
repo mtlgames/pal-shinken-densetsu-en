@@ -1,0 +1,128 @@
+[
+ {
+  "id": "SN:EV_012A.BIN:0",
+  "offset": 565790,
+  "size": 9,
+  "ptr": [
+   38
+  ],
+  "jp": "キョウコ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_012A.BIN:1",
+  "offset": 565804,
+  "size": 27,
+  "ptr": [
+   37
+  ],
+  "jp": "「さ　ここで　おわかれだよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_012A.BIN:2",
+  "offset": 565836,
+  "size": 16,
+  "ptr": [
+   36
+  ],
+  "jp": "　わかるだろ？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_012A.BIN:3",
+  "offset": 565857,
+  "size": 23,
+  "ptr": [
+   42
+  ],
+  "jp": "　アタイは・・・さっき{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_012A.BIN:4",
+  "offset": 565885,
+  "size": 35,
+  "ptr": [
+   41
+  ],
+  "jp": "　ケンカしちまった　ばかりだからさ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_012A.BIN:5",
+  "offset": 565925,
+  "size": 34,
+  "ptr": [
+   40
+  ],
+  "jp": "　まだ　かおを　だしづらいんだよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_012A.BIN:6",
+  "offset": 565964,
+  "size": 35,
+  "ptr": [
+   46
+  ],
+  "jp": "　アタイのかわりに　カオルを・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_012A.BIN:7",
+  "offset": 566004,
+  "size": 29,
+  "ptr": [
+   45
+  ],
+  "jp": "　おまえの　ごしゅじんさまを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_012A.BIN:8",
+  "offset": 566038,
+  "size": 34,
+  "ptr": [
+   44
+  ],
+  "jp": "　なぐさめてやんな　たのんだぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

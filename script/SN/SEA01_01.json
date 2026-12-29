@@ -1,0 +1,268 @@
+[
+ {
+  "id": "SN:SEA01_01.BIN:0",
+  "offset": 2770237,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SEA01_01.BIN:1",
+  "offset": 2770248,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "GN1.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SEA01_01.BIN:2",
+  "offset": 2770259,
+  "size": 5,
+  "ptr": [
+   10
+  ],
+  "jp": "GN1_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SEA01_01.BIN:3",
+  "offset": 2770269,
+  "size": 5,
+  "ptr": [
+   9
+  ],
+  "jp": "GN1_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SEA01_01.BIN:4",
+  "offset": 2770279,
+  "size": 5,
+  "ptr": [
+   8
+  ],
+  "jp": "GN1_3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SEA01_01.BIN:5",
+  "offset": 2770289,
+  "size": 5,
+  "ptr": [
+   7
+  ],
+  "jp": "GN1_E",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SEA01_01.BIN:6",
+  "offset": 2770299,
+  "size": 4,
+  "ptr": [
+   171
+  ],
+  "jp": "M007",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SEA01_01.BIN:7",
+  "offset": 2770308,
+  "size": 5,
+  "ptr": [
+   176
+  ],
+  "jp": "DONUT",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SEA01_01.BIN:8",
+  "offset": 2770318,
+  "size": 1,
+  "ptr": [
+   191
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SEA01_01.BIN:9",
+  "offset": 2770324,
+  "size": 7,
+  "ptr": [
+   207
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SEA01_01.BIN:10",
+  "offset": 2770336,
+  "size": 15,
+  "ptr": [
+   206
+  ],
+  "jp": "「・・・カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SEA01_01.BIN:11",
+  "offset": 2770356,
+  "size": 30,
+  "ptr": [
+   205
+  ],
+  "jp": "　いまごろ　なにしてるのかな{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SEA01_01.BIN:12",
+  "offset": 2770391,
+  "size": 11,
+  "ptr": [
+   213
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SEA01_01.BIN:13",
+  "offset": 2770407,
+  "size": 13,
+  "ptr": [
+   212
+  ],
+  "jp": "「あら　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SEA01_01.BIN:14",
+  "offset": 2770425,
+  "size": 33,
+  "ptr": [
+   211
+  ],
+  "jp": "　しんぱい　してくれてんのかい？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SEA01_01.BIN:15",
+  "offset": 2770463,
+  "size": 34,
+  "ptr": [
+   210
+  ],
+  "jp": "　こうみえても　じょうぶなんだよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SEA01_01.BIN:16",
+  "offset": 2770502,
+  "size": 13,
+  "ptr": [
+   218
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SEA01_01.BIN:17",
+  "offset": 2770520,
+  "size": 27,
+  "ptr": [
+   217
+  ],
+  "jp": "「よかったよ　かあちゃんが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SEA01_01.BIN:18",
+  "offset": 2770552,
+  "size": 30,
+  "ptr": [
+   216
+  ],
+  "jp": "　いきてて　ほんとよかった！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

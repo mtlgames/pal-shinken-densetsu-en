@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SN:KKO03_10.BIN:0",
+  "offset": 2120311,
+  "size": 4,
+  "ptr": [
+   16
+  ],
+  "jp": "M017",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KKO03_10.BIN:1",
+  "offset": 2120320,
+  "size": 1,
+  "ptr": [
+   24
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KKO03_10.BIN:2",
+  "offset": 2120326,
+  "size": 15,
+  "ptr": [
+   30
+  ],
+  "jp": "シュミセンでの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO03_10.BIN:3",
+  "offset": 2120346,
+  "size": 19,
+  "ptr": [
+   29
+  ],
+  "jp": "さいごのたたかいに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO03_10.BIN:4",
+  "offset": 2120370,
+  "size": 14,
+  "ptr": [
+   28
+  ],
+  "jp": "むかいますか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "SN:EV_149.BIN:0",
+  "offset": 1120405,
+  "size": 15,
+  "ptr": [
+   2
+  ],
+  "jp": "ガードロボット{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_149.BIN:1",
+  "offset": 1120425,
+  "size": 27,
+  "ptr": [
+   1
+  ],
+  "jp": "「シンニュウシャ　ハッケン{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_149.BIN:2",
+  "offset": 1120457,
+  "size": 32,
+  "ptr": [
+   0
+  ],
+  "jp": "　タダチニ　ハイジョニ　ウツル{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_149.BIN:3",
+  "offset": 1120494,
+  "size": 30,
+  "ptr": [
+   14
+  ],
+  "jp": "ガードロボットがあらわれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

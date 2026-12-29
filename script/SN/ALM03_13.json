@@ -1,0 +1,300 @@
+[
+ {
+  "id": "SN:ALM03_13.BIN:0",
+  "offset": 129674,
+  "size": 4,
+  "ptr": [
+   19
+  ],
+  "jp": "M029",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_13.BIN:1",
+  "offset": 129683,
+  "size": 22,
+  "ptr": [
+   33
+  ],
+  "jp": "カギが　かかっている{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:2",
+  "offset": 129710,
+  "size": 7,
+  "ptr": [
+   44,
+   52
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:3",
+  "offset": 129726,
+  "size": 27,
+  "ptr": [
+   43
+  ],
+  "jp": "「いいんかいだとうのために{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:4",
+  "offset": 129758,
+  "size": 21,
+  "ptr": [
+   42
+  ],
+  "jp": "　みんな　カミシマに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:5",
+  "offset": 129784,
+  "size": 28,
+  "ptr": [
+   41
+  ],
+  "jp": "　しゅうけつしたみたいだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:6",
+  "offset": 129817,
+  "size": 22,
+  "ptr": [
+   46
+  ],
+  "jp": "　ボクらもいそごう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:7",
+  "offset": 129844,
+  "size": 17,
+  "ptr": [
+   51
+  ],
+  "jp": "「いやー　すごい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:8",
+  "offset": 129866,
+  "size": 19,
+  "ptr": [
+   50,
+   82
+  ],
+  "jp": "　こんなところまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:9",
+  "offset": 129894,
+  "size": 32,
+  "ptr": [
+   49
+  ],
+  "jp": "　かいていが　りゅうきしたんだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:10",
+  "offset": 129931,
+  "size": 11,
+  "ptr": [
+   63,
+   68
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:11",
+  "offset": 129951,
+  "size": 25,
+  "ptr": [
+   62
+  ],
+  "jp": "「もうみんな　カミシマに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:12",
+  "offset": 129981,
+  "size": 23,
+  "ptr": [
+   61
+  ],
+  "jp": "　あつまってるころだよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:13",
+  "offset": 130009,
+  "size": 28,
+  "ptr": [
+   60
+  ],
+  "jp": "　わたしたちも　いそごう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:14",
+  "offset": 130042,
+  "size": 25,
+  "ptr": [
+   67
+  ],
+  "jp": "「あら　こんなところまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:15",
+  "offset": 130072,
+  "size": 26,
+  "ptr": [
+   66
+  ],
+  "jp": "　つながっちゃったのねぇ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:16",
+  "offset": 130103,
+  "size": 13,
+  "ptr": [
+   78,
+   84
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:17",
+  "offset": 130125,
+  "size": 31,
+  "ptr": [
+   77
+  ],
+  "jp": "「みんな　カミシマにむかったな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:18",
+  "offset": 130161,
+  "size": 34,
+  "ptr": [
+   76
+  ],
+  "jp": "　おれたちも　カミシマにいこう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:19",
+  "offset": 130200,
+  "size": 19,
+  "ptr": [
+   83
+  ],
+  "jp": "「なんてこったい！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_13.BIN:20",
+  "offset": 130224,
+  "size": 26,
+  "ptr": [
+   81
+  ],
+  "jp": "　りくつづきになってるよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

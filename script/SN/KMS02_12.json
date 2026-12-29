@@ -1,0 +1,389 @@
+[
+ {
+  "id": "SN:KMS02_12.BIN:0",
+  "offset": 2269354,
+  "size": 1,
+  "ptr": [
+   6
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:1",
+  "offset": 2269360,
+  "size": 6,
+  "ptr": [
+   11,
+   452
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:2",
+  "offset": 2269375,
+  "size": 6,
+  "ptr": [
+   14
+  ],
+  "jp": "SK1.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:3",
+  "offset": 2269386,
+  "size": 6,
+  "ptr": [
+   20
+  ],
+  "jp": "SAK1_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:4",
+  "offset": 2269397,
+  "size": 6,
+  "ptr": [
+   19
+  ],
+  "jp": "SAK1_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:5",
+  "offset": 2269408,
+  "size": 5,
+  "ptr": [
+   18
+  ],
+  "jp": "URARA",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:6",
+  "offset": 2269418,
+  "size": 6,
+  "ptr": [
+   17
+  ],
+  "jp": "SAK1_E",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:7",
+  "offset": 2269429,
+  "size": 1,
+  "ptr": [
+   268,
+   279,
+   320,
+   329,
+   338,
+   363,
+   371,
+   379,
+   390
+  ],
+  "jp": "d",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:8",
+  "offset": 2269467,
+  "size": 18,
+  "ptr": [
+   384
+  ],
+  "jp": "なにも　なかった{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:9",
+  "offset": 2269490,
+  "size": 4,
+  "ptr": [
+   429
+  ],
+  "jp": "M025",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:10",
+  "offset": 2269499,
+  "size": 6,
+  "ptr": [
+   455
+  ],
+  "jp": "KS2.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:11",
+  "offset": 2269510,
+  "size": 5,
+  "ptr": [
+   461
+  ],
+  "jp": "KS2_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:12",
+  "offset": 2269520,
+  "size": 5,
+  "ptr": [
+   460
+  ],
+  "jp": "KS2_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:13",
+  "offset": 2269530,
+  "size": 5,
+  "ptr": [
+   459
+  ],
+  "jp": "KS2_3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:14",
+  "offset": 2269540,
+  "size": 5,
+  "ptr": [
+   458
+  ],
+  "jp": "KS2_E",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_12.BIN:15",
+  "offset": 2269550,
+  "size": 7,
+  "ptr": [
+   738
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:16",
+  "offset": 2269562,
+  "size": 21,
+  "ptr": [
+   737
+  ],
+  "jp": "「ところでさあ　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:17",
+  "offset": 2269588,
+  "size": 29,
+  "ptr": [
+   736
+  ],
+  "jp": "　カオルとは　ほんとのところ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:18",
+  "offset": 2269622,
+  "size": 30,
+  "ptr": [
+   735
+  ],
+  "jp": "　どういう　しりあいなんだい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:19",
+  "offset": 2269657,
+  "size": 11,
+  "ptr": [
+   744
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:20",
+  "offset": 2269673,
+  "size": 21,
+  "ptr": [
+   743
+  ],
+  "jp": "「パル　げんきだしな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:21",
+  "offset": 2269699,
+  "size": 25,
+  "ptr": [
+   742
+  ],
+  "jp": "　きっと　カオルってコは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:22",
+  "offset": 2269729,
+  "size": 14,
+  "ptr": [
+   741
+  ],
+  "jp": "　みつかるよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:23",
+  "offset": 2269748,
+  "size": 13,
+  "ptr": [
+   750
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:24",
+  "offset": 2269766,
+  "size": 33,
+  "ptr": [
+   749
+  ],
+  "jp": "「ここが　パルがうまれたところか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:25",
+  "offset": 2269804,
+  "size": 19,
+  "ptr": [
+   748
+  ],
+  "jp": "　ふーん　なんだか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_12.BIN:26",
+  "offset": 2269828,
+  "size": 24,
+  "ptr": [
+   747
+  ],
+  "jp": "　セカセカしたまちだな{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

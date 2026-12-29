@@ -1,0 +1,358 @@
+[
+ {
+  "id": "SN:EV_057.BIN:0",
+  "offset": 745165,
+  "size": 21,
+  "ptr": [
+   2,
+   11
+  ],
+  "jp": "アルマニアンリーダー{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:1",
+  "offset": 745195,
+  "size": 25,
+  "ptr": [
+   1
+  ],
+  "jp": "「なわ　はずして　おいた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:2",
+  "offset": 745225,
+  "size": 22,
+  "ptr": [
+   0
+  ],
+  "jp": "　ぞんぶん　たたかえ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:3",
+  "offset": 745252,
+  "size": 7,
+  "ptr": [
+   7,
+   144,
+   282,
+   300
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:4",
+  "offset": 745276,
+  "size": 7,
+  "ptr": [
+   6
+  ],
+  "jp": "「パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:5",
+  "offset": 745288,
+  "size": 23,
+  "ptr": [
+   5
+  ],
+  "jp": "　ボク　いや　ワタシは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:6",
+  "offset": 745316,
+  "size": 28,
+  "ptr": [
+   4
+  ],
+  "jp": "　いつでも　たたかえるわよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:7",
+  "offset": 745349,
+  "size": 13,
+  "ptr": [
+   10
+  ],
+  "jp": "「とり　きた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:8",
+  "offset": 745367,
+  "size": 14,
+  "ptr": [
+   9
+  ],
+  "jp": "　ルク　きた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:9",
+  "offset": 745386,
+  "size": 6,
+  "ptr": [
+   24,
+   149
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:10",
+  "offset": 745401,
+  "size": 6,
+  "ptr": [
+   27
+  ],
+  "jp": "E221.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:11",
+  "offset": 745412,
+  "size": 3,
+  "ptr": [
+   36,
+   163
+  ],
+  "jp": "fc2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:12",
+  "offset": 745424,
+  "size": 3,
+  "ptr": [
+   34,
+   159,
+   161
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:13",
+  "offset": 745440,
+  "size": 3,
+  "ptr": [
+   32,
+   157
+  ],
+  "jp": "fce",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:14",
+  "offset": 745452,
+  "size": 3,
+  "ptr": [
+   30,
+   155
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:15",
+  "offset": 745464,
+  "size": 3,
+  "ptr": [
+   44,
+   61,
+   171,
+   188,
+   223
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:16",
+  "offset": 745488,
+  "size": 2,
+  "ptr": [
+   55,
+   72,
+   182,
+   199,
+   217,
+   234
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:17",
+  "offset": 745515,
+  "size": 2,
+  "ptr": [
+   79,
+   206
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:18",
+  "offset": 745526,
+  "size": 1,
+  "ptr": [
+   88
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:19",
+  "offset": 745532,
+  "size": 14,
+  "ptr": [
+   143
+  ],
+  "jp": "「きゃあ～！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:20",
+  "offset": 745551,
+  "size": 6,
+  "ptr": [
+   152
+  ],
+  "jp": "E223.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_057.BIN:21",
+  "offset": 745562,
+  "size": 27,
+  "ptr": [
+   281
+  ],
+  "jp": "「きゃあ～　なんていったの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:22",
+  "offset": 745594,
+  "size": 30,
+  "ptr": [
+   280
+  ],
+  "jp": "　みんなにないしょだよ　パル{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_057.BIN:23",
+  "offset": 745629,
+  "size": 16,
+  "ptr": [
+   299
+  ],
+  "jp": "「いっくぞ～！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

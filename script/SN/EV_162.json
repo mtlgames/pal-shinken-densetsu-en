@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SN:EV_162.BIN:0",
+  "offset": 1155503,
+  "size": 13,
+  "ptr": [
+   39
+  ],
+  "jp": "レジスタンス{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_162.BIN:1",
+  "offset": 1155521,
+  "size": 31,
+  "ptr": [
+   38
+  ],
+  "jp": "「あぁ　あなたがパルさんですね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_162.BIN:2",
+  "offset": 1155557,
+  "size": 29,
+  "ptr": [
+   37
+  ],
+  "jp": "　おはなしは　スズキさんから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_162.BIN:3",
+  "offset": 1155591,
+  "size": 16,
+  "ptr": [
+   36
+  ],
+  "jp": "　きいています{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_162.BIN:4",
+  "offset": 1155612,
+  "size": 34,
+  "ptr": [
+   41
+  ],
+  "jp": "　さぁ　どうぞ　おとおりください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

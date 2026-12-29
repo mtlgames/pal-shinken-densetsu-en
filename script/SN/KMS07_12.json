@@ -1,0 +1,311 @@
+[
+ {
+  "id": "SN:KMS07_12.BIN:0",
+  "offset": 2575079,
+  "size": 17,
+  "ptr": [
+   18,
+   54
+  ],
+  "jp": "じゅうぎょういん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:1",
+  "offset": 2575105,
+  "size": 24,
+  "ptr": [
+   17
+  ],
+  "jp": "「いらっしゃいませ！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:2",
+  "offset": 2575134,
+  "size": 28,
+  "ptr": [
+   21
+  ],
+  "jp": "　１ぱく　￥{var:01025601}になります{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:3",
+  "offset": 2575167,
+  "size": 24,
+  "ptr": [
+   20
+  ],
+  "jp": "　おとまりになりますか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:4",
+  "offset": 2575196,
+  "size": 23,
+  "ptr": [
+   30
+  ],
+  "jp": "　ありがとうございます{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:5",
+  "offset": 2575224,
+  "size": 17,
+  "ptr": [
+   29
+  ],
+  "jp": "　では　あさまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:6",
+  "offset": 2575246,
+  "size": 20,
+  "ptr": [
+   28
+  ],
+  "jp": "　ごゆっくり・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:7",
+  "offset": 2575271,
+  "size": 4,
+  "ptr": [
+   33
+  ],
+  "jp": "S006",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS07_12.BIN:8",
+  "offset": 2575280,
+  "size": 4,
+  "ptr": [
+   49
+  ],
+  "jp": "M022",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS07_12.BIN:9",
+  "offset": 2575289,
+  "size": 21,
+  "ptr": [
+   53
+  ],
+  "jp": "「おはようございます{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:10",
+  "offset": 2575315,
+  "size": 22,
+  "ptr": [
+   52
+  ],
+  "jp": "　またの　おこしを！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:11",
+  "offset": 2575342,
+  "size": 13,
+  "ptr": [
+   59
+  ],
+  "jp": "　そうですか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:12",
+  "offset": 2575360,
+  "size": 21,
+  "ptr": [
+   58
+  ],
+  "jp": "　ですが　みたところ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:13",
+  "offset": 2575386,
+  "size": 22,
+  "ptr": [
+   57
+  ],
+  "jp": "　おつかれのごようす{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:14",
+  "offset": 2575413,
+  "size": 19,
+  "ptr": [
+   62
+  ],
+  "jp": "　あまり　ごむりを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:15",
+  "offset": 2575437,
+  "size": 24,
+  "ptr": [
+   61
+  ],
+  "jp": "　なさらぬように・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:16",
+  "offset": 2575466,
+  "size": 25,
+  "ptr": [
+   67
+  ],
+  "jp": "　もうしわけありませんが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:17",
+  "offset": 2575496,
+  "size": 31,
+  "ptr": [
+   66
+  ],
+  "jp": "　おきゃくさまの　おてもちでは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:18",
+  "offset": 2575532,
+  "size": 28,
+  "ptr": [
+   65
+  ],
+  "jp": "　ごしゅくはく　できません{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:19",
+  "offset": 2575565,
+  "size": 19,
+  "ptr": [
+   70
+  ],
+  "jp": "　またの　おこしを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:20",
+  "offset": 2575589,
+  "size": 26,
+  "ptr": [
+   69
+  ],
+  "jp": "　おまちいたしております{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_12.BIN:21",
+  "offset": 2575620,
+  "size": 4,
+  "ptr": [
+   90
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

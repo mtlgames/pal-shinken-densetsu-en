@@ -1,0 +1,311 @@
+[
+ {
+  "id": "SN:SKR02_08.BIN:0",
+  "offset": 2962220,
+  "size": 4,
+  "ptr": [
+   18,
+   42
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_08.BIN:1",
+  "offset": 2962233,
+  "size": 6,
+  "ptr": [
+   46
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_08.BIN:2",
+  "offset": 2962244,
+  "size": 6,
+  "ptr": [
+   49
+  ],
+  "jp": "E044.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_08.BIN:3",
+  "offset": 2962255,
+  "size": 3,
+  "ptr": [
+   54
+  ],
+  "jp": "m13",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_08.BIN:4",
+  "offset": 2962263,
+  "size": 3,
+  "ptr": [
+   52
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_08.BIN:5",
+  "offset": 2962271,
+  "size": 3,
+  "ptr": [
+   62
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_08.BIN:6",
+  "offset": 2962279,
+  "size": 2,
+  "ptr": [
+   73
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_08.BIN:7",
+  "offset": 2962286,
+  "size": 4,
+  "ptr": [
+   76
+  ],
+  "jp": "keep",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_08.BIN:8",
+  "offset": 2962295,
+  "size": 7,
+  "ptr": [
+   86
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:9",
+  "offset": 2962307,
+  "size": 19,
+  "ptr": [
+   85
+  ],
+  "jp": "「みんな　じぶんを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:10",
+  "offset": 2962331,
+  "size": 28,
+  "ptr": [
+   84
+  ],
+  "jp": "　とりもどせた　みたいだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:11",
+  "offset": 2962364,
+  "size": 27,
+  "ptr": [
+   89
+  ],
+  "jp": "　ボクらも　はやくカオルを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:12",
+  "offset": 2962396,
+  "size": 18,
+  "ptr": [
+   88
+  ],
+  "jp": "　さがしだそう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:13",
+  "offset": 2962419,
+  "size": 11,
+  "ptr": [
+   94
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:14",
+  "offset": 2962435,
+  "size": 17,
+  "ptr": [
+   93
+  ],
+  "jp": "「もう　じしんは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:15",
+  "offset": 2962457,
+  "size": 20,
+  "ptr": [
+   92
+  ],
+  "jp": "　おきないだろうね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:16",
+  "offset": 2962482,
+  "size": 25,
+  "ptr": [
+   97
+  ],
+  "jp": "　アタイ　じしんてえのは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:17",
+  "offset": 2962512,
+  "size": 30,
+  "ptr": [
+   96
+  ],
+  "jp": "　あんまり　すきになれないよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:18",
+  "offset": 2962547,
+  "size": 13,
+  "ptr": [
+   103
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:19",
+  "offset": 2962565,
+  "size": 31,
+  "ptr": [
+   102
+  ],
+  "jp": "「なんだか　みんな　しょうきに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:20",
+  "offset": 2962601,
+  "size": 23,
+  "ptr": [
+   101
+  ],
+  "jp": "　もどった　みたいだな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_08.BIN:21",
+  "offset": 2962629,
+  "size": 22,
+  "ptr": [
+   100
+  ],
+  "jp": "　よかった　よかった{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

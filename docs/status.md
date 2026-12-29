@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. The current build is the unedited Japanese disc.
+- **Phase:** 5. Engine spike and marker build, not started. The current build is the unedited Japanese disc.
 - **Done:**
   - Phase 0 (setup): repo wired, tools fetched, original disc boots headless to the title menu (`tools/routes/boot.txt`), emulator self-check passes, guard hook verified.
   - Phase 1 (research & recon): full RE notes recorded and verified in `docs/re/` (`disc-and-compression.md`, `text.md`, `memory-and-freespace.md`, `graphics.md`, indexed in `docs/re/README.md`).
@@ -12,6 +12,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/string_viewer.lua` + `tools/debug/view_strings.py`: hooks `0x8002D060` via `L.on_exec`, splits multi-page strings, displays arbitrary `SLPS:`, `BATTLE:`, `SN:`, or `--tsv` IDs in the game's real dialogue box, logs `TEXT <id>` for `textcover.py`, and generates 2× cropped dialogue contact sheets.
     - Unit tests in `tests/test_debug_tools.py`; all Phase 2 RAM addresses promoted from `guess` to `verified` in `docs/re/memory-and-freespace.md`.
   - Phase 3 (identity build): `python -X utf8 tools/build.py --identity` exits 0. Both tracks match byte for byte in `build/pal_en.bin` (SHA-1 `28a22bf90202b65cb4cbb5ecdd1be35bad91cdd1`), and `build/pal_en.cue` has the correct single-file indexes. PCSX-Redux cold boot reached the title menu (`work/qa/smoke/final.png`). `tools/check.py` passed all 8 tests, including a staged edit reaching the rebuilt disc.
-- **Next:** Phase 4 (Extract). Use `docs/re/text.md` to extract the executable, battle and scenario text to `script/`. Prove byte-exact decode/encode round trips and complete coverage of the text ranges. Keep the unedited disc check green.
+  - Phase 4 (extract): `python -X utf8 tools/extract.py --check` exits 0. Fresh unpack, coverage scan and exact byte round trips for 31,123 records (628,726 bytes) in 881 JSON files under `script/`. 26,810 translation candidates, 4,313 marked data. All 40,822 scenario references and 456 SLPS table pointers resolve. See `docs/re/text.md` for field layout, exclusions and limits.
+    - Fixed the viewer's enemy and fixed-width SLPS name boundaries. All IDs resolve to the original bytes. PCSX-Redux displayed three samples (`work/qa/extract/sheet.png`). `tools/check.py` passed with 13 tests.
+- **Next:** Phase 5. Read the skill's marker and PS1 notes. Address the 32-byte scenario read buffer and arena limits (`docs/re/memory-and-freespace.md`), implement the English font/renderer and insert markers for non-data IDs. Cold boot and check each text group in game. Refine the provisional box groups, exclude any remaining non-text, and run the width gate before translation. Keep the identity path intact.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) physical keyboard input in the PCSX-Redux window is unconfirmed: this run was unattended and only scripted input was tested, which works. To check: open `tools/pcsx/pcsx-redux.exe`, load the disc and press Enter (Start) at the title.

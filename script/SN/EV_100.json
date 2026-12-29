@@ -1,0 +1,128 @@
+[
+ {
+  "id": "SN:EV_100.BIN:0",
+  "offset": 940267,
+  "size": 18,
+  "ptr": [
+   2
+  ],
+  "jp": "{callback:011A}あやしいおとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100.BIN:1",
+  "offset": 940290,
+  "size": 23,
+  "ptr": [
+   1
+  ],
+  "jp": "「わしか？　わ　わしは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100.BIN:2",
+  "offset": 940318,
+  "size": 26,
+  "ptr": [
+   0
+  ],
+  "jp": "　ただのりょこうしゃじゃ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100.BIN:3",
+  "offset": 940349,
+  "size": 31,
+  "ptr": [
+   6
+  ],
+  "jp": "　ここは　うみのそこだけあって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100.BIN:4",
+  "offset": 940385,
+  "size": 23,
+  "ptr": [
+   5
+  ],
+  "jp": "　さかなが　うまくてな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100.BIN:5",
+  "offset": 940413,
+  "size": 30,
+  "ptr": [
+   4
+  ],
+  "jp": "　おもわず　たべすぎて・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100.BIN:6",
+  "offset": 940448,
+  "size": 24,
+  "ptr": [
+   8
+  ],
+  "jp": "　う　うう・・・いかん{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100.BIN:7",
+  "offset": 940477,
+  "size": 17,
+  "ptr": [
+   11
+  ],
+  "jp": "　おなかが・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_100.BIN:8",
+  "offset": 940499,
+  "size": 34,
+  "ptr": [
+   10
+  ],
+  "jp": "　すまんが　これでしつれいするぞ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

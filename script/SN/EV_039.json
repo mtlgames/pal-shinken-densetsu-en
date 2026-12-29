@@ -1,0 +1,329 @@
+[
+ {
+  "id": "SN:EV_039.BIN:0",
+  "offset": 691400,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_039.BIN:1",
+  "offset": 691411,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "E206.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_039.BIN:2",
+  "offset": 691422,
+  "size": 3,
+  "ptr": [
+   57
+  ],
+  "jp": "TC1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_039.BIN:3",
+  "offset": 691430,
+  "size": 3,
+  "ptr": [
+   55
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_039.BIN:4",
+  "offset": 691438,
+  "size": 3,
+  "ptr": [
+   53
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_039.BIN:5",
+  "offset": 691446,
+  "size": 3,
+  "ptr": [
+   65,
+   82,
+   99,
+   116,
+   133,
+   150,
+   167,
+   184,
+   201,
+   218,
+   235,
+   252,
+   269,
+   286,
+   310,
+   334,
+   358,
+   382,
+   406,
+   430,
+   454,
+   478,
+   502,
+   526,
+   550
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_039.BIN:6",
+  "offset": 691550,
+  "size": 2,
+  "ptr": [
+   76,
+   93,
+   110,
+   127,
+   144,
+   161,
+   178,
+   195,
+   212,
+   229,
+   246,
+   263,
+   280,
+   297,
+   321,
+   345,
+   369,
+   393,
+   417,
+   441,
+   465,
+   489,
+   513,
+   537,
+   561
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_039.BIN:7",
+  "offset": 691653,
+  "size": 2,
+  "ptr": [
+   304,
+   328,
+   352,
+   376,
+   400,
+   424,
+   448,
+   472,
+   496,
+   520,
+   544,
+   568
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_039.BIN:8",
+  "offset": 691704,
+  "size": 13,
+  "ptr": [
+   583
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:9",
+  "offset": 691722,
+  "size": 26,
+  "ptr": [
+   582
+  ],
+  "jp": "「ハシゴがなくなってる！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:10",
+  "offset": 691753,
+  "size": 7,
+  "ptr": [
+   586,
+   592
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:11",
+  "offset": 691769,
+  "size": 22,
+  "ptr": [
+   585
+  ],
+  "jp": "「あっ　もうダメだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:12",
+  "offset": 691796,
+  "size": 11,
+  "ptr": [
+   589,
+   596
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:13",
+  "offset": 691816,
+  "size": 16,
+  "ptr": [
+   588
+  ],
+  "jp": "「まだ　まだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:14",
+  "offset": 691837,
+  "size": 10,
+  "ptr": [
+   591
+  ],
+  "jp": "「えっ？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:15",
+  "offset": 691852,
+  "size": 17,
+  "ptr": [
+   595
+  ],
+  "jp": "「さぁ　ピシッと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:16",
+  "offset": 691874,
+  "size": 26,
+  "ptr": [
+   594
+  ],
+  "jp": "　いちれつに　ならんで！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:17",
+  "offset": 691905,
+  "size": 32,
+  "ptr": [
+   598
+  ],
+  "jp": "　はやく　いうことききなさい！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_039.BIN:18",
+  "offset": 691942,
+  "size": 28,
+  "ptr": [
+   600
+  ],
+  "jp": "　みんな　かくごはいいね！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

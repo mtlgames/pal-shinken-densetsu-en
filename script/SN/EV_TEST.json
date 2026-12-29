@@ -1,0 +1,73 @@
+[
+ {
+  "id": "SN:EV_TEST.BIN:0",
+  "offset": 1677863,
+  "size": 9,
+  "ptr": [
+   2,
+   77
+  ],
+  "jp": "キョウコ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_TEST.BIN:1",
+  "offset": 1677881,
+  "size": 17,
+  "ptr": [
+   1
+  ],
+  "jp": "たぶん　カオルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_TEST.BIN:2",
+  "offset": 1677903,
+  "size": 22,
+  "ptr": [
+   0
+  ],
+  "jp": "このへんにいるはずだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_TEST.BIN:3",
+  "offset": 1677930,
+  "size": 21,
+  "ptr": [
+   76
+  ],
+  "jp": "あんまり　うろちょろ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_TEST.BIN:4",
+  "offset": 1677956,
+  "size": 18,
+  "ptr": [
+   75
+  ],
+  "jp": "するんじゃないよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

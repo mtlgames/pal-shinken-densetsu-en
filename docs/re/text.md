@@ -4,7 +4,7 @@ All findings below are **verified** by disassembly of `SLPS_003.46`, full parsin
 
 ## Encoding overview (verified)
 - **Standard Shift-JIS (CP932)**, **kana + fullwidth ASCII/symbols ONLY (`0x8140..0x8396`)** — **no kanji font exists** anywhere in the game (nor any PS1 BIOS `Krom2RawAdd` `B0:51`/`B0:53` calls).
-- The **only** kanji bytes present in live game text are **7 runtime placeholder macros** in battle/system messages (expanded before rendering by `0x800313C0`), plus one unused 6-kanji developer note (`海賊船移動時`) in `A/SN.A`.
+- Battle/system messages use **7 runtime placeholder macros** expanded by `0x800313C0`. Extraction also found literal `不明` in `BATTLE.B` and the executable, plus one unused developer note (`海賊船移動時`) in `A/SN.A`.
 - **No text is compressed.** All ~26,800 Japanese strings live uncompressed in `A/SN.A` (scenario files), `BATTLE.B`, and `SLPS_003.46`.
 
 ## Dual text renderers & fonts (verified)
@@ -83,23 +83,23 @@ Note: `SLPS_003.46` also uses standard `sprintf` `%s` / `%d` placeholders in a h
   7. **String pool (until EOF):** repeating records of:
      - `cstr text` (NUL-terminated Shift-JIS or internal ASCII identifier)
      - One or more `u32_be reloc` words: patches `operands[base + (reloc & 0x7FFF)] = pool_offset`; terminates when `(reloc & 0x8000) != 0` or `reloc == 0xFFFFFFFF`.
-- **Volume:** 29,362 total strings (**25,114 Japanese/Shift-JIS**, 4,248 ASCII internal IDs like `P101`, `M004`), ~550 KB Japanese text.
+- **Volume:** 29,362 strings. Of the 25,114 Shift-JIS records, one is a developer note. The other 4,248 records are 4,211 ASCII IDs, 23 empty strings and 14 wait/page sequences.
 - **Pointer/size flexibility:** Because strings are self-delimited with explicit bytecode relocations and `A/SN.A` entries have sector/size tables in `SLPS_003.46`, strings can grow freely on disc **subject to two RAM limits** (see [memory-and-freespace.md](memory-and-freespace.md): the `0x20`-byte stack buffer bug at `0x80014B10` and the `0x3400`-byte shared string arena at `0x801E7E68`).
 
 ### 2. `BATTLE.B` — Battle messages & enemy names (36,452 bytes)
 - **Loader:** `0x8004C92C..0x8004CA54` strips the 4-byte length header (`0x8E60`), scans for `FF FF FF FF` delimiters, and stores pointers to the sections in `$gp`:
   - **Part 0** (`0x0004`, 3,164 B, `0x0F44($gp)`): 60 NUL-separated cooking-failure battle messages (uses `敵`, `味`)
   - **Part 1** (`0x0C64`, 3,700 B, `0x0F68($gp)`): 120 NUL-separated item-use battle messages (uses `味`)
-  - **Part 2** (`0x1ADC`, 18,668 B, `0x0F7C($gp)`): 446 NUL-separated enemy-attack / special battle messages (uses `敵`, `味`)
-  - **Part 3** (`0x63CC`, 3,216 B, `0x1454($gp)`): **189 enemy names**, fixed 17-byte stride (16 bytes `　`-padded + `0x0A`; first & last are blank padding)
+  - **Part 2** (`0x1ADC`, 18,668 B, `0x0F7C($gp)`): 446 NUL-separated enemy-attack / special battle records including 41 single-byte `01` markers (uses `敵`, `味`)
+  - **Part 3** (`0x63CC`, 3,216 B, `0x1454($gp)`): leading `0x0A`, then **189 enemy names** starting at `0x63CD`, fixed 17-byte stride (16 bytes `　`-padded + `0x0A`, first & last blank), then two NULs.
   - **Part 4** (`0x7060`, 3,168 B, `0x110C($gp)`) & **Part 5** (`0x7CC4`, 4,512 B, `0x144C($gp)`): binary battle stat tables (not text)
 
-### 3. `SLPS_003.46` — Executable text (~889 strings, ~23.6 KB)
+### 3. `SLPS_003.46` — Executable text (946 records, 24,025 payload bytes)
 | Section | RAM range | File range | Count | Contents |
 |---|---|---|---:|---|
-| `.rodata` | `0x80010448–0x80012DC8` | `0x00C48–0x035C8` | ~317 | Recipe messages, map/place names, memory card errors/prompts, config menu strings, battle/system lines, save title (`0x800106CC`) |
-| `.data` | `0x80087527–0x80091C83` | `0x77D27–0x82483` | ~501 | `"なし"`, status/effect names (`80089BF4`), battle messages & elements (`8008A4B7`, `8008B5B0`), flee/level-up/scroll descriptions (`8008BFF8`), tutorial/shop/scroll/menu help (`8008D8B8`), cooking effect messages (`80090498`) |
-| `.sdata` (`$gp`) | `0x800B71E8–0x800B7962` | `0xA79E8–0xA8162` | ~72 | Short labels, summon/character names (`めがみ`, `シイラ`, `インバ`, `ハルマ`), `"敵たち"`, `"敵"` |
+| `.rodata` | `0x80010448–0x80012DC8` | `0x00C48–0x035C8` | 324 | Recipe messages, place and item names, memory card prompts, config, battle/system lines, save title (`0x800106CC`) |
+| `.data` | `0x80087527–0x80091C83` | `0x77D27–0x82483` | 550 | `なし`, effects (`80089BEC`), battle messages (`8008A4B0`), names, scrolls, tutorial/shop help (`8008D8B8`), cooking effects (`80090498`) |
+| `.sdata` (`$gp`) | `0x800B71E8–0x800B7962` | `0xA79E8–0xA8162` | 72 | Short labels, item and character names (`めがみ`, `シイラ`, `インバ`, `ハルマ`), `敵たち`, `敵` |
 
 **32-bit RAM pointer tables verified in `SLPS_003.46`:**
 - `0x800104E8–0x800104FC` (4 ptrs): Summon gods
@@ -112,9 +112,25 @@ Note: `SLPS_003.46` also uses standard `sprintf` `%s` / `%d` placeholders in a h
 - `0x8008C394–0x8008C3A8` (6 ptrs, stride 4): 6 elemental scroll cast descriptions
 - `0x8008E054–0x8008E070` (8 ptrs, stride 4): Config menu labels
 - `0x8008E0BC–0x8008E0E0` (10 ptrs, stride 4): Config menu descriptions
-- `0x80091C84–0x80091CB4` (11 ptrs, stride 4): Battle/cooking misc messages
+- `0x80091C84–0x80091CB4` (13 ptrs to 11 distinct strings): Battle/cooking misc messages
 - Plus direct `lui`/`addiu` and `$gp`-relative code references (e.g. `0x800B7264 -> 0x800106CC` memory card title, `0x800B7A28 -> 0x80012DB8`).
 - **Fixed-stride inline tables (no pointers):**
   - `0x8008B5B0` (stride 9): Status ailment names (`どく`, `こうねつ`, `こごえ`)
-  - `0x8008B5CC` (stride 10): Element names (`ひかり`, `ひ`, `こおり`, `きん`, `いかずち`, `つち`, `ぜん`)
-- **ASCII/halfwidth-to-SJIS conversion table** (not game text — do not translate): `0x80088410..0x8008855F` (used by `0x800194AC`).
+  - `0x8008B5CC` (stride 10): Seven padded fields starting with two copies of `ひかり`, then a short final `ぜん` at `0x8008B612`.
+  - `0x8008A73C` (30 × 31 bytes): status messages. Keep the initial newline. Code at `0x8004D164` uses the second set at `0x8008A873`, skipping that newline.
+  - `0x8008AF54` holds 12 × 12 bytes for spells/summons followed by an 8-byte fallback. Party names start after an initial newline at `0x8008B08D` (10 × 19) and `0x8008B14D` (12 × 13), with LF separators.
+  - `0x8008E0E4` (8 × 17), `0x8008E2D0` (13 × 17), `0x8008E3B0` (3 × 16) hold equipment and status fields including numeric templates.
+- **ASCII/halfwidth-to-SJIS conversion data** at `0x80088410..0x800885C3` is excluded (used by `0x800194AC`).
+
+## Phase 4 extraction and checks
+
+Run `python -X utf8 tools/extract.py --check` from the repository root. It checks both dump hashes, unpacks to a temporary directory, decodes and re-encodes each field and compares the Japanese and source metadata against `script/`. It ignores translations, notes and translation progress but checks the data flags. Without `--check` it generates the script and refuses to overwrite existing files unless explicitly forced. `--lang` selects the translation field (default `en`).
+
+Each JSON file contains an ordered list with the IDs accepted by `tools/debug/view_strings.py`. An empty scene has an empty list. `offset` is absolute in the unpacked source file (including the sector offset in SN.A). `size` is the original payload byte count, excluding terminators and framing. `max` is a fixed field's byte capacity or null for variable strings. It says nothing about screen width or relocation safety. `box` is a provisional group for the marker pass. Keep spaces and control tokens intact. Scenario `{var:XXXXXXXX}` carries the four raw argument bytes, including the flags.
+
+- SN `ptr` lists zero-based operand indexes within the scene. The 40,822 relocations match every opcode `10` exactly once. All 876 members parse to their declared ends, including 63 with no strings. The archive gaps contain only sector fill (`FF`).
+- SLPS `ptr` lists RAM addresses of pointer **words** in the tables above. The check resolves 456 non-null words. An empty list can still have code references via immediates, base arithmetic or `$gp`. Check these before relocating. Two apparent unaligned pointers at `8008B6E9` and `8008B74D` straddle battle parameter bytes. Neither is a string pointer.
+- BATTLE uses part and ordinal, with no individual pointer words. Preserve the empty space between records. Some consecutive messages share an aligned group.
+- `status: data` keeps IDs, control-only entries, blank fields, numeric templates and the developer note in sequence. Skip them during translation and marker insertion.
+
+The independent scan checks for Shift-JIS runs across the three full binaries and single glyphs in the three SLPS ranges. Exclusions cover the conversion and FONTX2 tables, post-NUL status padding and isolated byte pairs in stat data. The SN scan accounts for relocations whose low bytes resemble a Shift-JIS lead before the next record. The check cannot identify text assembled by code, prove a record is displayed, or cover lettering drawn as graphics or movie frames. See [graphics.md](graphics.md) for that survey.

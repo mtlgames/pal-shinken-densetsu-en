@@ -1,0 +1,156 @@
+[
+ {
+  "id": "SN:KMS07_02.BIN:0",
+  "offset": 2556498,
+  "size": 13,
+  "ptr": [
+   10
+  ],
+  "jp": "けいさつかん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_02.BIN:1",
+  "offset": 2556516,
+  "size": 19,
+  "ptr": [
+   9
+  ],
+  "jp": "「あのいいんかいが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_02.BIN:2",
+  "offset": 2556540,
+  "size": 24,
+  "ptr": [
+   8
+  ],
+  "jp": "　なくなった　おかげか{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_02.BIN:3",
+  "offset": 2556569,
+  "size": 29,
+  "ptr": [
+   13
+  ],
+  "jp": "　やっと　カミシマのちあんが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_02.BIN:4",
+  "offset": 2556603,
+  "size": 20,
+  "ptr": [
+   12
+  ],
+  "jp": "　よくなってきたよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_02.BIN:5",
+  "offset": 2556628,
+  "size": 16,
+  "ptr": [
+   23
+  ],
+  "jp": "はりがみがある{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_02.BIN:6",
+  "offset": 2556649,
+  "size": 19,
+  "ptr": [
+   27
+  ],
+  "jp": "かんけいしゃいがい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_02.BIN:7",
+  "offset": 2556673,
+  "size": 17,
+  "ptr": [
+   26
+  ],
+  "jp": "にゅうしつきんし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_02.BIN:8",
+  "offset": 2556695,
+  "size": 30,
+  "ptr": [
+   25
+  ],
+  "jp": "　　　　　　カミシマけいさつ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_02.BIN:9",
+  "offset": 2556730,
+  "size": 4,
+  "ptr": [
+   47
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS07_02.BIN:10",
+  "offset": 2556739,
+  "size": 4,
+  "ptr": [
+   71
+  ],
+  "jp": "M028",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

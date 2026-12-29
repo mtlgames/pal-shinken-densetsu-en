@@ -1,0 +1,466 @@
+[
+ {
+  "id": "SN:ZAS01_05.BIN:0",
+  "offset": 3130715,
+  "size": 9,
+  "ptr": [
+   20,
+   69,
+   73
+  ],
+  "jp": "てんいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:1",
+  "offset": 3130737,
+  "size": 24,
+  "ptr": [
+   19
+  ],
+  "jp": "「いらっしゃいませ！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:2",
+  "offset": 3130766,
+  "size": 18,
+  "ptr": [
+   68
+  ],
+  "jp": "「また　どうぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:3",
+  "offset": 3130789,
+  "size": 17,
+  "ptr": [
+   72
+  ],
+  "jp": "「{var:01085601}ですね？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:4",
+  "offset": 3130811,
+  "size": 12,
+  "ptr": [
+   77
+  ],
+  "jp": "　{var:01095601}こで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:5",
+  "offset": 3130828,
+  "size": 12,
+  "ptr": [
+   76
+  ],
+  "jp": "　￥{var:010A5601}に{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:6",
+  "offset": 3130845,
+  "size": 30,
+  "ptr": [
+   75
+  ],
+  "jp": "　なりますが　よろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:7",
+  "offset": 3130880,
+  "size": 20,
+  "ptr": [
+   92
+  ],
+  "jp": "　まいど　どうも！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:8",
+  "offset": 3130905,
+  "size": 15,
+  "ptr": [
+   97
+  ],
+  "jp": "　おきゃくさん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:9",
+  "offset": 3130925,
+  "size": 15,
+  "ptr": [
+   96
+  ],
+  "jp": "　ちょっと￥が{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:10",
+  "offset": 3130945,
+  "size": 22,
+  "ptr": [
+   95
+  ],
+  "jp": "　たりないようですね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:11",
+  "offset": 3130972,
+  "size": 25,
+  "ptr": [
+   101
+  ],
+  "jp": "　おきゃくさん　ちょっと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:12",
+  "offset": 3131002,
+  "size": 26,
+  "ptr": [
+   100
+  ],
+  "jp": "　もちきれないようですね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:13",
+  "offset": 3131033,
+  "size": 4,
+  "ptr": [
+   121
+  ],
+  "jp": "M014",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:14",
+  "offset": 3131042,
+  "size": 7,
+  "ptr": [
+   152
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:15",
+  "offset": 3131054,
+  "size": 25,
+  "ptr": [
+   151
+  ],
+  "jp": "「ウララごうに　つづいて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:16",
+  "offset": 3131084,
+  "size": 30,
+  "ptr": [
+   150
+  ],
+  "jp": "　ひこうきまで　おちるなんて{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:17",
+  "offset": 3131119,
+  "size": 19,
+  "ptr": [
+   156
+  ],
+  "jp": "　これで　カオルを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:18",
+  "offset": 3131143,
+  "size": 23,
+  "ptr": [
+   155
+  ],
+  "jp": "　たすけられなかったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:19",
+  "offset": 3131171,
+  "size": 34,
+  "ptr": [
+   154
+  ],
+  "jp": "　ボクはカミさまをうらむからね！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:20",
+  "offset": 3131210,
+  "size": 21,
+  "ptr": [
+   160
+  ],
+  "jp": "　あっ　いまのはなし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:21",
+  "offset": 3131236,
+  "size": 31,
+  "ptr": [
+   159
+  ],
+  "jp": "　ふたりには　ないしょにしてね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:22",
+  "offset": 3131272,
+  "size": 24,
+  "ptr": [
+   158
+  ],
+  "jp": "　ふたりは　べつだから{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:23",
+  "offset": 3131301,
+  "size": 11,
+  "ptr": [
+   165
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:24",
+  "offset": 3131317,
+  "size": 19,
+  "ptr": [
+   164
+  ],
+  "jp": "「なにを　ユキトと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:25",
+  "offset": 3131341,
+  "size": 30,
+  "ptr": [
+   163
+  ],
+  "jp": "　ひそひそはなしてるんだい？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:26",
+  "offset": 3131376,
+  "size": 13,
+  "ptr": [
+   171
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:27",
+  "offset": 3131394,
+  "size": 17,
+  "ptr": [
+   170
+  ],
+  "jp": "「なに　ユキトと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:28",
+  "offset": 3131416,
+  "size": 19,
+  "ptr": [
+   169
+  ],
+  "jp": "　はなしてたんだ？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:29",
+  "offset": 3131440,
+  "size": 24,
+  "ptr": [
+   168
+  ],
+  "jp": "　カオルのことなのか？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:30",
+  "offset": 3131469,
+  "size": 23,
+  "ptr": [
+   175
+  ],
+  "jp": "　なあ　そんなことより{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:31",
+  "offset": 3131497,
+  "size": 21,
+  "ptr": [
+   174
+  ],
+  "jp": "　ひこうきってやつは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS01_05.BIN:32",
+  "offset": 3131523,
+  "size": 34,
+  "ptr": [
+   173
+  ],
+  "jp": "　なんだか　みみがツーンとするぞ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

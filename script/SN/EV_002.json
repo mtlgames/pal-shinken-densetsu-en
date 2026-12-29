@@ -1,0 +1,284 @@
+[
+ {
+  "id": "SN:EV_002.BIN:0",
+  "offset": 537312,
+  "size": 4,
+  "ptr": [
+   0
+  ],
+  "jp": "M032",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_002.BIN:1",
+  "offset": 537321,
+  "size": 12,
+  "ptr": [
+   17
+  ],
+  "jp": "　パルッ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:2",
+  "offset": 537338,
+  "size": 7,
+  "ptr": [
+   22
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:3",
+  "offset": 537350,
+  "size": 17,
+  "ptr": [
+   21
+  ],
+  "jp": "「パル　パルッ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:4",
+  "offset": 537372,
+  "size": 29,
+  "ptr": [
+   20
+  ],
+  "jp": "　もう　パルったら　ぐっすり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:5",
+  "offset": 537406,
+  "size": 26,
+  "ptr": [
+   19
+  ],
+  "jp": "　ねているんだから・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:6",
+  "offset": 537437,
+  "size": 11,
+  "ptr": [
+   29
+  ],
+  "jp": "　おきた？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:7",
+  "offset": 537453,
+  "size": 17,
+  "ptr": [
+   28
+  ],
+  "jp": "　ただいま　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:8",
+  "offset": 537475,
+  "size": 22,
+  "ptr": [
+   27
+  ],
+  "jp": "　さみしくなかった？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:9",
+  "offset": 537502,
+  "size": 13,
+  "ptr": [
+   32
+  ],
+  "jp": "　はい　これ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:10",
+  "offset": 537520,
+  "size": 22,
+  "ptr": [
+   31
+  ],
+  "jp": "　いつものおみやげよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:11",
+  "offset": 537547,
+  "size": 21,
+  "ptr": [
+   36
+  ],
+  "jp": "　・・・どうしたの？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:12",
+  "offset": 537573,
+  "size": 15,
+  "ptr": [
+   35
+  ],
+  "jp": "　たべないの？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:13",
+  "offset": 537593,
+  "size": 20,
+  "ptr": [
+   34
+  ],
+  "jp": "　ほら　たべなさい{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:14",
+  "offset": 537618,
+  "size": 29,
+  "ptr": [
+   39
+  ],
+  "jp": "　おまえは　なにも　しんぱい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:15",
+  "offset": 537652,
+  "size": 20,
+  "ptr": [
+   38
+  ],
+  "jp": "　しなくていいのよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:16",
+  "offset": 537677,
+  "size": 31,
+  "ptr": [
+   43
+  ],
+  "jp": "　だいじょうぶ　おまえのことは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:17",
+  "offset": 537713,
+  "size": 23,
+  "ptr": [
+   42
+  ],
+  "jp": "　いまから　おばさんに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:18",
+  "offset": 537741,
+  "size": 26,
+  "ptr": [
+   41
+  ],
+  "jp": "　ちゃんと　はなすからね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_002.BIN:19",
+  "offset": 537772,
+  "size": 1,
+  "ptr": [
+   57,
+   78,
+   83
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

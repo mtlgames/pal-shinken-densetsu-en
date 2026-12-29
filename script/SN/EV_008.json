@@ -1,0 +1,339 @@
+[
+ {
+  "id": "SN:EV_008.BIN:0",
+  "offset": 551874,
+  "size": 7,
+  "ptr": [
+   31,
+   64,
+   97,
+   114,
+   131,
+   147
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:1",
+  "offset": 551906,
+  "size": 13,
+  "ptr": [
+   30
+  ],
+  "jp": "「ねぇ　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:2",
+  "offset": 551924,
+  "size": 23,
+  "ptr": [
+   29
+  ],
+  "jp": "　ちょっと　まっててね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:3",
+  "offset": 551952,
+  "size": 20,
+  "ptr": [
+   28
+  ],
+  "jp": "　すぐ　もどるから{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:4",
+  "offset": 551977,
+  "size": 1,
+  "ptr": [
+   38,
+   50,
+   55,
+   71,
+   76,
+   84,
+   104,
+   121,
+   138
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_008.BIN:5",
+  "offset": 552015,
+  "size": 29,
+  "ptr": [
+   63
+  ],
+  "jp": "「・・・やっぱり　ユキトくん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:6",
+  "offset": 552049,
+  "size": 26,
+  "ptr": [
+   62
+  ],
+  "jp": "　べんきょうちゅうだよね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:7",
+  "offset": 552080,
+  "size": 19,
+  "ptr": [
+   96,
+   130,
+   146
+  ],
+  "jp": "「・・・ユキトくん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:8",
+  "offset": 552112,
+  "size": 31,
+  "ptr": [
+   95
+  ],
+  "jp": "　きっと　ひっしに　べんきょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:9",
+  "offset": 552148,
+  "size": 24,
+  "ptr": [
+   94
+  ],
+  "jp": "　してるだろうな・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:10",
+  "offset": 552177,
+  "size": 29,
+  "ptr": [
+   113
+  ],
+  "jp": "「いま　いったら　ユキトくん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:11",
+  "offset": 552211,
+  "size": 23,
+  "ptr": [
+   112
+  ],
+  "jp": "　めいわくじゃないかな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:12",
+  "offset": 552239,
+  "size": 28,
+  "ptr": [
+   111
+  ],
+  "jp": "　・・・ジャマじゃないかな{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:13",
+  "offset": 552272,
+  "size": 31,
+  "ptr": [
+   129
+  ],
+  "jp": "　・・・ぜったい　べんきょうの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:14",
+  "offset": 552308,
+  "size": 26,
+  "ptr": [
+   128
+  ],
+  "jp": "　ジャマに　なるだろうな{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:15",
+  "offset": 552339,
+  "size": 24,
+  "ptr": [
+   145
+  ],
+  "jp": "　・・・おこらないかな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:16",
+  "offset": 552368,
+  "size": 20,
+  "ptr": [
+   149
+  ],
+  "jp": "　・・・ユキトくん{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:17",
+  "offset": 552393,
+  "size": 29,
+  "ptr": [
+   152
+  ],
+  "jp": "　・・・あっ　ごめんね　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:18",
+  "offset": 552427,
+  "size": 28,
+  "ptr": [
+   151
+  ],
+  "jp": "　・・・ウジウジしちゃって{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:19",
+  "offset": 552460,
+  "size": 29,
+  "ptr": [
+   156
+  ],
+  "jp": "　ユキトくん　おこらないよね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:20",
+  "offset": 552494,
+  "size": 19,
+  "ptr": [
+   155
+  ],
+  "jp": "　だいじょうぶよね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:21",
+  "offset": 552518,
+  "size": 24,
+  "ptr": [
+   154
+  ],
+  "jp": "　じゃあ　いってくるね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_008.BIN:22",
+  "offset": 552547,
+  "size": 18,
+  "ptr": [
+   161
+  ],
+  "jp": "　ごめんください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

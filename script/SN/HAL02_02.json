@@ -1,0 +1,541 @@
+[
+ {
+  "id": "SN:HAL02_02.BIN:0",
+  "offset": 1795484,
+  "size": 11,
+  "ptr": [
+   9,
+   21,
+   28
+  ],
+  "jp": "セーブいぬ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:1",
+  "offset": 1795508,
+  "size": 20,
+  "ptr": [
+   8
+  ],
+  "jp": "「セーブするワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:2",
+  "offset": 1795533,
+  "size": 4,
+  "ptr": [
+   17
+  ],
+  "jp": "S012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL02_02.BIN:3",
+  "offset": 1795542,
+  "size": 28,
+  "ptr": [
+   20
+  ],
+  "jp": "「セーブが　おわったワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:4",
+  "offset": 1795575,
+  "size": 4,
+  "ptr": [
+   23,
+   150,
+   179
+  ],
+  "jp": "M030",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL02_02.BIN:5",
+  "offset": 1795592,
+  "size": 30,
+  "ptr": [
+   27
+  ],
+  "jp": "「セーブを　しなかったワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:6",
+  "offset": 1795627,
+  "size": 7,
+  "ptr": [
+   40,
+   60
+  ],
+  "jp": "スズキ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:7",
+  "offset": 1795643,
+  "size": 33,
+  "ptr": [
+   39
+  ],
+  "jp": "「はらがへっては　いくさはできぬ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:8",
+  "offset": 1795681,
+  "size": 30,
+  "ptr": [
+   38
+  ],
+  "jp": "　さぁ　ソバでも　くってくれ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:9",
+  "offset": 1795716,
+  "size": 11,
+  "ptr": [
+   44,
+   64
+  ],
+  "jp": "パルたちは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:10",
+  "offset": 1795736,
+  "size": 27,
+  "ptr": [
+   43
+  ],
+  "jp": "スズキのとくせいかけソバを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:11",
+  "offset": 1795768,
+  "size": 8,
+  "ptr": [
+   42
+  ],
+  "jp": "たべた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:12",
+  "offset": 1795781,
+  "size": 7,
+  "ptr": [
+   47
+  ],
+  "jp": "SYS_BTL",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL02_02.BIN:13",
+  "offset": 1795793,
+  "size": 33,
+  "ptr": [
+   59
+  ],
+  "jp": "「オレには　こんなことぐらいしか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:14",
+  "offset": 1795831,
+  "size": 32,
+  "ptr": [
+   58
+  ],
+  "jp": "　できねぇが　がんばってくれ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:15",
+  "offset": 1795868,
+  "size": 23,
+  "ptr": [
+   63
+  ],
+  "jp": "からだじゅうにちからが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:16",
+  "offset": 1795896,
+  "size": 18,
+  "ptr": [
+   62
+  ],
+  "jp": "みなぎってきた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:17",
+  "offset": 1795919,
+  "size": 7,
+  "ptr": [
+   67
+  ],
+  "jp": "SYS_FLD",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL02_02.BIN:18",
+  "offset": 1795931,
+  "size": 7,
+  "ptr": [
+   79,
+   103
+  ],
+  "jp": "おとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:19",
+  "offset": 1795947,
+  "size": 36,
+  "ptr": [
+   78
+  ],
+  "jp": "「ガードロボは　こなごなにしたぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:20",
+  "offset": 1795988,
+  "size": 13,
+  "ptr": [
+   90
+  ],
+  "jp": "アルマニアン{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:21",
+  "offset": 1796006,
+  "size": 26,
+  "ptr": [
+   89
+  ],
+  "jp": "「かつ！　かつ！　かつ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:22",
+  "offset": 1796037,
+  "size": 11,
+  "ptr": [
+   102
+  ],
+  "jp": "「くそぉ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:23",
+  "offset": 1796053,
+  "size": 27,
+  "ptr": [
+   101
+  ],
+  "jp": "　やられたなかまのぶんまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:24",
+  "offset": 1796085,
+  "size": 12,
+  "ptr": [
+   100
+  ],
+  "jp": "　やるぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:25",
+  "offset": 1796102,
+  "size": 1,
+  "ptr": [
+   158
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL02_02.BIN:26",
+  "offset": 1796108,
+  "size": 4,
+  "ptr": [
+   176
+  ],
+  "jp": "SIRA",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL02_02.BIN:27",
+  "offset": 1796117,
+  "size": 7,
+  "ptr": [
+   187
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:28",
+  "offset": 1796129,
+  "size": 13,
+  "ptr": [
+   186
+  ],
+  "jp": "「・・・パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:29",
+  "offset": 1796147,
+  "size": 27,
+  "ptr": [
+   185
+  ],
+  "jp": "　いや　なんでもない・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:30",
+  "offset": 1796179,
+  "size": 18,
+  "ptr": [
+   184
+  ],
+  "jp": "　いいんだ・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:31",
+  "offset": 1796202,
+  "size": 11,
+  "ptr": [
+   192
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:32",
+  "offset": 1796218,
+  "size": 25,
+  "ptr": [
+   191
+  ],
+  "jp": "「さあ！　けっせんだよ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:33",
+  "offset": 1796248,
+  "size": 10,
+  "ptr": [
+   190
+  ],
+  "jp": "　パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:34",
+  "offset": 1796263,
+  "size": 13,
+  "ptr": [
+   198
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:35",
+  "offset": 1796281,
+  "size": 21,
+  "ptr": [
+   197
+  ],
+  "jp": "「ああ　こういうのを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:36",
+  "offset": 1796307,
+  "size": 31,
+  "ptr": [
+   196
+  ],
+  "jp": "　にんげんは　むしゃぶるいって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL02_02.BIN:37",
+  "offset": 1796343,
+  "size": 20,
+  "ptr": [
+   195
+  ],
+  "jp": "　いうんだろうな！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

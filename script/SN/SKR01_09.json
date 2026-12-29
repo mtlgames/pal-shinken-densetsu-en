@@ -1,0 +1,525 @@
+[
+ {
+  "id": "SN:SKR01_09.BIN:0",
+  "offset": 2925673,
+  "size": 4,
+  "ptr": [
+   47
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_09.BIN:1",
+  "offset": 2925682,
+  "size": 7,
+  "ptr": [
+   71,
+   85,
+   97
+  ],
+  "jp": "おとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:2",
+  "offset": 2925702,
+  "size": 25,
+  "ptr": [
+   70
+  ],
+  "jp": "「いやぁ　おどろいたよ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:3",
+  "offset": 2925732,
+  "size": 22,
+  "ptr": [
+   69
+  ],
+  "jp": "　モグモグモグ・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:4",
+  "offset": 2925759,
+  "size": 25,
+  "ptr": [
+   75
+  ],
+  "jp": "　すっごく　おなかへって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:5",
+  "offset": 2925789,
+  "size": 21,
+  "ptr": [
+   74,
+   78
+  ],
+  "jp": "　モグモグモグ・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:6",
+  "offset": 2925819,
+  "size": 26,
+  "ptr": [
+   73
+  ],
+  "jp": "　ふっと　めをさましたら{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:7",
+  "offset": 2925850,
+  "size": 32,
+  "ptr": [
+   77
+  ],
+  "jp": "　じこってんだもんな！　ムグ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:8",
+  "offset": 2925887,
+  "size": 27,
+  "ptr": [
+   84
+  ],
+  "jp": "「まだ　くいたりない・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:9",
+  "offset": 2925919,
+  "size": 20,
+  "ptr": [
+   83
+  ],
+  "jp": "　モグモグモグモグ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:10",
+  "offset": 2925944,
+  "size": 29,
+  "ptr": [
+   89
+  ],
+  "jp": "　そういえば　ここからきたに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:11",
+  "offset": 2925978,
+  "size": 25,
+  "ptr": [
+   88
+  ],
+  "jp": "　いったところに　まちが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:12",
+  "offset": 2926008,
+  "size": 20,
+  "ptr": [
+   87
+  ],
+  "jp": "　あったとおもうぞ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:13",
+  "offset": 2926033,
+  "size": 36,
+  "ptr": [
+   91
+  ],
+  "jp": "　なんか　ねむくなってきたな・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:14",
+  "offset": 2926074,
+  "size": 32,
+  "ptr": [
+   96
+  ],
+  "jp": "「ＺＺＺＺ・・・モ・・グ・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:15",
+  "offset": 2926111,
+  "size": 21,
+  "ptr": [
+   100
+  ],
+  "jp": "また　ねむったらしい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:16",
+  "offset": 2926137,
+  "size": 30,
+  "ptr": [
+   99
+  ],
+  "jp": "でも　くちはうごかしている！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:17",
+  "offset": 2926172,
+  "size": 1,
+  "ptr": [
+   106,
+   114
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_09.BIN:18",
+  "offset": 2926182,
+  "size": 9,
+  "ptr": [
+   133,
+   140
+  ],
+  "jp": "てんいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:19",
+  "offset": 2926200,
+  "size": 27,
+  "ptr": [
+   132
+  ],
+  "jp": "「このひと　こわいかおして{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:20",
+  "offset": 2926232,
+  "size": 27,
+  "ptr": [
+   131
+  ],
+  "jp": "　いきなりここに　くるなり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:21",
+  "offset": 2926264,
+  "size": 36,
+  "ptr": [
+   130
+  ],
+  "jp": "　てあたりしだいにたべてるの・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:22",
+  "offset": 2926305,
+  "size": 27,
+  "ptr": [
+   139
+  ],
+  "jp": "「もう　１０にんぶん　いえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:23",
+  "offset": 2926337,
+  "size": 32,
+  "ptr": [
+   138
+  ],
+  "jp": "　２０にんぶんは　たべてるわ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:24",
+  "offset": 2926374,
+  "size": 7,
+  "ptr": [
+   146
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:25",
+  "offset": 2926386,
+  "size": 21,
+  "ptr": [
+   145
+  ],
+  "jp": "「スゴイじこだったね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:26",
+  "offset": 2926412,
+  "size": 23,
+  "ptr": [
+   144
+  ],
+  "jp": "　みんな　ケガがなくて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:27",
+  "offset": 2926440,
+  "size": 16,
+  "ptr": [
+   143
+  ],
+  "jp": "　なによりだよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:28",
+  "offset": 2926461,
+  "size": 11,
+  "ptr": [
+   151
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:29",
+  "offset": 2926477,
+  "size": 29,
+  "ptr": [
+   150
+  ],
+  "jp": "「ケガはなかったかい　パル？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:30",
+  "offset": 2926511,
+  "size": 28,
+  "ptr": [
+   149
+  ],
+  "jp": "　しかし　いきなりだったね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:31",
+  "offset": 2926544,
+  "size": 25,
+  "ptr": [
+   154
+  ],
+  "jp": "　にんげんの　のりものは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:32",
+  "offset": 2926574,
+  "size": 34,
+  "ptr": [
+   153
+  ],
+  "jp": "　なんだか　しんようできないねぇ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:33",
+  "offset": 2926613,
+  "size": 13,
+  "ptr": [
+   160
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:34",
+  "offset": 2926631,
+  "size": 19,
+  "ptr": [
+   159
+  ],
+  "jp": "「なんだ　なんだ？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:35",
+  "offset": 2926655,
+  "size": 29,
+  "ptr": [
+   158
+  ],
+  "jp": "　これが　じこって　やつか？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_09.BIN:36",
+  "offset": 2926689,
+  "size": 32,
+  "ptr": [
+   157
+  ],
+  "jp": "　しかし　ビックリさせられたぜ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

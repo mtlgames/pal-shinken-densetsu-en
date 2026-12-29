@@ -1,0 +1,171 @@
+[
+ {
+  "id": "SN:EV_096F.BIN:0",
+  "offset": 913571,
+  "size": 7,
+  "ptr": [
+   7,
+   17
+  ],
+  "jp": "おとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:1",
+  "offset": 913587,
+  "size": 33,
+  "ptr": [
+   6
+  ],
+  "jp": "「そういえば　さいきんこのへんで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:2",
+  "offset": 913625,
+  "size": 34,
+  "ptr": [
+   5
+  ],
+  "jp": "　ゆうかいはんが　でたって・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:3",
+  "offset": 913664,
+  "size": 33,
+  "ptr": [
+   11
+  ],
+  "jp": "　わわわ！　おれをゆうかいしても{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:4",
+  "offset": 913702,
+  "size": 23,
+  "ptr": [
+   10
+  ],
+  "jp": "　うちはびんぼうだから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:5",
+  "offset": 913730,
+  "size": 24,
+  "ptr": [
+   9
+  ],
+  "jp": "　なんのとくもないぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:6",
+  "offset": 913759,
+  "size": 23,
+  "ptr": [
+   16
+  ],
+  "jp": "「きいたかい　あんた？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:7",
+  "offset": 913787,
+  "size": 25,
+  "ptr": [
+   15
+  ],
+  "jp": "　なんでも　ゆうかいじゃ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:8",
+  "offset": 913817,
+  "size": 28,
+  "ptr": [
+   14
+  ],
+  "jp": "　なかったらしいじゃないか{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:9",
+  "offset": 913850,
+  "size": 29,
+  "ptr": [
+   21
+  ],
+  "jp": "　たんなる　ちゅうがくせいの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:10",
+  "offset": 913884,
+  "size": 25,
+  "ptr": [
+   20
+  ],
+  "jp": "　いえでだったんだってよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096F.BIN:11",
+  "offset": 913914,
+  "size": 24,
+  "ptr": [
+   19
+  ],
+  "jp": "　ひとさわがせだよな！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

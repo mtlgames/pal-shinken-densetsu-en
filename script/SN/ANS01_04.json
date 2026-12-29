@@ -1,0 +1,578 @@
+[
+ {
+  "id": "SN:ANS01_04.BIN:0",
+  "offset": 161709,
+  "size": 11,
+  "ptr": [
+   9,
+   21,
+   28
+  ],
+  "jp": "セーブいぬ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:1",
+  "offset": 161733,
+  "size": 20,
+  "ptr": [
+   8
+  ],
+  "jp": "「セーブするワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:2",
+  "offset": 161758,
+  "size": 4,
+  "ptr": [
+   17
+  ],
+  "jp": "S012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:3",
+  "offset": 161767,
+  "size": 28,
+  "ptr": [
+   20
+  ],
+  "jp": "「セーブが　おわったワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:4",
+  "offset": 161800,
+  "size": 4,
+  "ptr": [
+   23
+  ],
+  "jp": "M029",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:5",
+  "offset": 161809,
+  "size": 30,
+  "ptr": [
+   27
+  ],
+  "jp": "「セーブを　しなかったワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:6",
+  "offset": 161844,
+  "size": 1,
+  "ptr": [
+   36,
+   205,
+   218
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:7",
+  "offset": 161858,
+  "size": 7,
+  "ptr": [
+   62
+  ],
+  "jp": "ピーコ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:8",
+  "offset": 161870,
+  "size": 24,
+  "ptr": [
+   61
+  ],
+  "jp": "「みなさん　こちらです{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:9",
+  "offset": 161899,
+  "size": 6,
+  "ptr": [
+   74
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:10",
+  "offset": 161910,
+  "size": 6,
+  "ptr": [
+   77
+  ],
+  "jp": "E142.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:11",
+  "offset": 161921,
+  "size": 3,
+  "ptr": [
+   88
+  ],
+  "jp": "fce",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:12",
+  "offset": 161929,
+  "size": 3,
+  "ptr": [
+   80,
+   86
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:13",
+  "offset": 161941,
+  "size": 3,
+  "ptr": [
+   82,
+   84
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:14",
+  "offset": 161953,
+  "size": 3,
+  "ptr": [
+   96,
+   120,
+   137,
+   154,
+   171
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:15",
+  "offset": 161977,
+  "size": 2,
+  "ptr": [
+   107,
+   131,
+   148,
+   165,
+   182
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:16",
+  "offset": 162000,
+  "size": 2,
+  "ptr": [
+   114
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:17",
+  "offset": 162007,
+  "size": 7,
+  "ptr": [
+   210,
+   268,
+   276
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:18",
+  "offset": 162027,
+  "size": 26,
+  "ptr": [
+   209
+  ],
+  "jp": "「パル　そっちじゃないよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:19",
+  "offset": 162058,
+  "size": 4,
+  "ptr": [
+   235
+  ],
+  "jp": "M026",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ANS01_04.BIN:20",
+  "offset": 162067,
+  "size": 30,
+  "ptr": [
+   267
+  ],
+  "jp": "「ボクのせいでカオルが・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:21",
+  "offset": 162102,
+  "size": 9,
+  "ptr": [
+   272
+  ],
+  "jp": "　ゴメン{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:22",
+  "offset": 162116,
+  "size": 21,
+  "ptr": [
+   271
+  ],
+  "jp": "　せっかく　あえたと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:23",
+  "offset": 162142,
+  "size": 22,
+  "ptr": [
+   270
+  ],
+  "jp": "　おもったのに・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:24",
+  "offset": 162169,
+  "size": 34,
+  "ptr": [
+   275
+  ],
+  "jp": "「アネスカは　おおきなまちだから{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:25",
+  "offset": 162208,
+  "size": 29,
+  "ptr": [
+   280
+  ],
+  "jp": "　きっと　カオルのてがかりを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:26",
+  "offset": 162242,
+  "size": 17,
+  "ptr": [
+   279
+  ],
+  "jp": "　みつけられると{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:27",
+  "offset": 162264,
+  "size": 22,
+  "ptr": [
+   278
+  ],
+  "jp": "　おもうんだけどなぁ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:28",
+  "offset": 162291,
+  "size": 11,
+  "ptr": [
+   286
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:29",
+  "offset": 162307,
+  "size": 21,
+  "ptr": [
+   285
+  ],
+  "jp": "「パル　どうしたの？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:30",
+  "offset": 162333,
+  "size": 27,
+  "ptr": [
+   284
+  ],
+  "jp": "　すこし　つかれたのかい？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:31",
+  "offset": 162365,
+  "size": 26,
+  "ptr": [
+   283
+  ],
+  "jp": "　だったら　やどやにでも{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:32",
+  "offset": 162396,
+  "size": 21,
+  "ptr": [
+   289
+  ],
+  "jp": "　いったらどうだい？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:33",
+  "offset": 162422,
+  "size": 34,
+  "ptr": [
+   288
+  ],
+  "jp": "　あんまり　むりするんじゃないよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:34",
+  "offset": 162461,
+  "size": 13,
+  "ptr": [
+   295
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:35",
+  "offset": 162479,
+  "size": 29,
+  "ptr": [
+   294
+  ],
+  "jp": "「ノストラダムスいいんかいの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:36",
+  "offset": 162513,
+  "size": 23,
+  "ptr": [
+   293
+  ],
+  "jp": "　やつらの　ぼうがいが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:37",
+  "offset": 162541,
+  "size": 32,
+  "ptr": [
+   292
+  ],
+  "jp": "　ひにひに　つよくなってきたな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:38",
+  "offset": 162578,
+  "size": 31,
+  "ptr": [
+   298
+  ],
+  "jp": "　きを　ひきしめてかかろうぜ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ANS01_04.BIN:39",
+  "offset": 162614,
+  "size": 16,
+  "ptr": [
+   297
+  ],
+  "jp": "　なぁ　パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

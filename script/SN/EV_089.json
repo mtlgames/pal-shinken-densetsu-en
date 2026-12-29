@@ -1,0 +1,142 @@
+[
+ {
+  "id": "SN:EV_089.BIN:0",
+  "offset": 877116,
+  "size": 13,
+  "ptr": [
+   42
+  ],
+  "jp": "けいさつかん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_089.BIN:1",
+  "offset": 877134,
+  "size": 29,
+  "ptr": [
+   41
+  ],
+  "jp": "「まってたぞ　ゆうかいはん！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_089.BIN:2",
+  "offset": 877168,
+  "size": 16,
+  "ptr": [
+   40
+  ],
+  "jp": "　たいほする！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_089.BIN:3",
+  "offset": 877189,
+  "size": 13,
+  "ptr": [
+   49
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_089.BIN:4",
+  "offset": 877207,
+  "size": 28,
+  "ptr": [
+   48
+  ],
+  "jp": "「な　なんだ　なんだぁ！？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_089.BIN:5",
+  "offset": 877240,
+  "size": 11,
+  "ptr": [
+   71
+  ],
+  "jp": "しょちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_089.BIN:6",
+  "offset": 877256,
+  "size": 29,
+  "ptr": [
+   70
+  ],
+  "jp": "「はんにんは　げんばにもどる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_089.BIN:7",
+  "offset": 877290,
+  "size": 18,
+  "ptr": [
+   69
+  ],
+  "jp": "　というが・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_089.BIN:8",
+  "offset": 877313,
+  "size": 29,
+  "ptr": [
+   74
+  ],
+  "jp": "　ずぼしだったようだな・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_089.BIN:9",
+  "offset": 877347,
+  "size": 34,
+  "ptr": [
+   73
+  ],
+  "jp": "　さて　けいさつに　れんこうだ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

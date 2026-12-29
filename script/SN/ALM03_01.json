@@ -1,0 +1,859 @@
+[
+ {
+  "id": "SN:ALM03_01.BIN:0",
+  "offset": 101340,
+  "size": 4,
+  "ptr": [
+   3
+  ],
+  "jp": "PC01",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:1",
+  "offset": 101349,
+  "size": 4,
+  "ptr": [
+   2,
+   16
+  ],
+  "jp": "M003",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:2",
+  "offset": 101362,
+  "size": 4,
+  "ptr": [
+   17
+  ],
+  "jp": "PC02",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:3",
+  "offset": 101371,
+  "size": 4,
+  "ptr": [
+   31
+  ],
+  "jp": "PC03",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:4",
+  "offset": 101380,
+  "size": 4,
+  "ptr": [
+   30
+  ],
+  "jp": "M004",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:5",
+  "offset": 101389,
+  "size": 4,
+  "ptr": [
+   45
+  ],
+  "jp": "PC04",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:6",
+  "offset": 101398,
+  "size": 4,
+  "ptr": [
+   44,
+   58,
+   72,
+   100
+  ],
+  "jp": "K003",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:7",
+  "offset": 101419,
+  "size": 4,
+  "ptr": [
+   59
+  ],
+  "jp": "PC05",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:8",
+  "offset": 101428,
+  "size": 4,
+  "ptr": [
+   73
+  ],
+  "jp": "PC06",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:9",
+  "offset": 101437,
+  "size": 4,
+  "ptr": [
+   87
+  ],
+  "jp": "P404",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:10",
+  "offset": 101446,
+  "size": 4,
+  "ptr": [
+   86
+  ],
+  "jp": "M005",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:11",
+  "offset": 101455,
+  "size": 4,
+  "ptr": [
+   101
+  ],
+  "jp": "PC07",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:12",
+  "offset": 101464,
+  "size": 6,
+  "ptr": [
+   116
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:13",
+  "offset": 101475,
+  "size": 6,
+  "ptr": [
+   119
+  ],
+  "jp": "GN1.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:14",
+  "offset": 101486,
+  "size": 5,
+  "ptr": [
+   125
+  ],
+  "jp": "GN1_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:15",
+  "offset": 101496,
+  "size": 5,
+  "ptr": [
+   124
+  ],
+  "jp": "GN1_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:16",
+  "offset": 101506,
+  "size": 5,
+  "ptr": [
+   123
+  ],
+  "jp": "GN1_3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:17",
+  "offset": 101516,
+  "size": 5,
+  "ptr": [
+   122
+  ],
+  "jp": "GN1_E",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:18",
+  "offset": 101526,
+  "size": 4,
+  "ptr": [
+   328,
+   732
+  ],
+  "jp": "M019",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:19",
+  "offset": 101539,
+  "size": 5,
+  "ptr": [
+   332
+  ],
+  "jp": "ALMAN",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:20",
+  "offset": 101549,
+  "size": 1,
+  "ptr": [
+   393,
+   571
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:21",
+  "offset": 101559,
+  "size": 1,
+  "ptr": [
+   465,
+   522
+  ],
+  "jp": "O",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:22",
+  "offset": 101569,
+  "size": 4,
+  "ptr": [
+   587,
+   610,
+   633
+  ],
+  "jp": "M022",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:23",
+  "offset": 101586,
+  "size": 13,
+  "ptr": [
+   667,
+   679
+  ],
+  "jp": "アルマニアン{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:24",
+  "offset": 101608,
+  "size": 27,
+  "ptr": [
+   666
+  ],
+  "jp": "「ここ　アルマニアンのむら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:25",
+  "offset": 101640,
+  "size": 26,
+  "ptr": [
+   665
+  ],
+  "jp": "　シャネリアンもいるむら{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:26",
+  "offset": 101671,
+  "size": 29,
+  "ptr": [
+   678
+  ],
+  "jp": "「このしまのにんげん　みんな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:27",
+  "offset": 101705,
+  "size": 14,
+  "ptr": [
+   677
+  ],
+  "jp": "　おしゃれ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:28",
+  "offset": 101724,
+  "size": 29,
+  "ptr": [
+   683
+  ],
+  "jp": "　おとこ　アルマニアン　いう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:29",
+  "offset": 101758,
+  "size": 29,
+  "ptr": [
+   682
+  ],
+  "jp": "　おんな　シャネリアン　いう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:30",
+  "offset": 101792,
+  "size": 34,
+  "ptr": [
+   681
+  ],
+  "jp": "　みろ　おれ　おしゃれおしゃれ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:31",
+  "offset": 101831,
+  "size": 13,
+  "ptr": [
+   695,
+   707
+  ],
+  "jp": "シャネリアン{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:32",
+  "offset": 101853,
+  "size": 29,
+  "ptr": [
+   694
+  ],
+  "jp": "「わたし　いま　いそがしい！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:33",
+  "offset": 101887,
+  "size": 32,
+  "ptr": [
+   693
+  ],
+  "jp": "　こうきゅうひん　かいにいく！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:34",
+  "offset": 101924,
+  "size": 21,
+  "ptr": [
+   706
+  ],
+  "jp": "「どこかに　すてきな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:35",
+  "offset": 101950,
+  "size": 22,
+  "ptr": [
+   705
+  ],
+  "jp": "　おとこ　いないか？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:36",
+  "offset": 101977,
+  "size": 11,
+  "ptr": [
+   718,
+   730,
+   737
+  ],
+  "jp": "セーブいぬ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:37",
+  "offset": 102001,
+  "size": 20,
+  "ptr": [
+   717
+  ],
+  "jp": "「セーブするワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:38",
+  "offset": 102026,
+  "size": 4,
+  "ptr": [
+   726
+  ],
+  "jp": "S012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ALM03_01.BIN:39",
+  "offset": 102035,
+  "size": 28,
+  "ptr": [
+   729
+  ],
+  "jp": "「セーブが　おわったワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:40",
+  "offset": 102068,
+  "size": 30,
+  "ptr": [
+   736
+  ],
+  "jp": "「セーブを　しなかったワン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:41",
+  "offset": 102103,
+  "size": 7,
+  "ptr": [
+   748,
+   756
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:42",
+  "offset": 102119,
+  "size": 27,
+  "ptr": [
+   747
+  ],
+  "jp": "「いいんかいだとうのために{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:43",
+  "offset": 102151,
+  "size": 21,
+  "ptr": [
+   746
+  ],
+  "jp": "　みんな　カミシマに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:44",
+  "offset": 102177,
+  "size": 28,
+  "ptr": [
+   745
+  ],
+  "jp": "　しゅうけつしたみたいだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:45",
+  "offset": 102210,
+  "size": 22,
+  "ptr": [
+   750
+  ],
+  "jp": "　ボクらもいそごう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:46",
+  "offset": 102237,
+  "size": 17,
+  "ptr": [
+   755
+  ],
+  "jp": "「いやー　すごい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:47",
+  "offset": 102259,
+  "size": 19,
+  "ptr": [
+   754,
+   786
+  ],
+  "jp": "　こんなところまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:48",
+  "offset": 102287,
+  "size": 32,
+  "ptr": [
+   753
+  ],
+  "jp": "　かいていが　りゅうきしたんだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:49",
+  "offset": 102324,
+  "size": 11,
+  "ptr": [
+   767,
+   772
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:50",
+  "offset": 102344,
+  "size": 25,
+  "ptr": [
+   766
+  ],
+  "jp": "「もうみんな　カミシマに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:51",
+  "offset": 102374,
+  "size": 23,
+  "ptr": [
+   765
+  ],
+  "jp": "　あつまってるころだよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:52",
+  "offset": 102402,
+  "size": 28,
+  "ptr": [
+   764
+  ],
+  "jp": "　わたしたちも　いそごう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:53",
+  "offset": 102435,
+  "size": 25,
+  "ptr": [
+   771
+  ],
+  "jp": "「あら　こんなところまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:54",
+  "offset": 102465,
+  "size": 26,
+  "ptr": [
+   770
+  ],
+  "jp": "　つながっちゃったのねぇ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:55",
+  "offset": 102496,
+  "size": 13,
+  "ptr": [
+   782,
+   788
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:56",
+  "offset": 102518,
+  "size": 31,
+  "ptr": [
+   781
+  ],
+  "jp": "「みんな　カミシマにむかったな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:57",
+  "offset": 102554,
+  "size": 34,
+  "ptr": [
+   780
+  ],
+  "jp": "　おれたちも　カミシマにいこう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:58",
+  "offset": 102593,
+  "size": 19,
+  "ptr": [
+   787
+  ],
+  "jp": "「なんてこったい！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ALM03_01.BIN:59",
+  "offset": 102617,
+  "size": 26,
+  "ptr": [
+   785
+  ],
+  "jp": "　りくつづきになってるよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

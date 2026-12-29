@@ -1,0 +1,358 @@
+[
+ {
+  "id": "SN:EV_183.BIN:0",
+  "offset": 1233722,
+  "size": 7,
+  "ptr": [
+   1,
+   58,
+   68,
+   78
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:1",
+  "offset": 1233746,
+  "size": 16,
+  "ptr": [
+   0
+  ],
+  "jp": "「・・・パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:2",
+  "offset": 1233767,
+  "size": 1,
+  "ptr": [
+   12
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_183.BIN:3",
+  "offset": 1233773,
+  "size": 13,
+  "ptr": [
+   51,
+   63,
+   73
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:4",
+  "offset": 1233799,
+  "size": 27,
+  "ptr": [
+   50
+  ],
+  "jp": "「なんだ　ピーコじゃねえか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:5",
+  "offset": 1233831,
+  "size": 14,
+  "ptr": [
+   49
+  ],
+  "jp": "　どうした？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:6",
+  "offset": 1233850,
+  "size": 7,
+  "ptr": [
+   55,
+   82
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:7",
+  "offset": 1233866,
+  "size": 23,
+  "ptr": [
+   54
+  ],
+  "jp": "「・・・いや　ちがう！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:8",
+  "offset": 1233894,
+  "size": 28,
+  "ptr": [
+   53
+  ],
+  "jp": "　キミは・・・カオルだね？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:9",
+  "offset": 1233927,
+  "size": 8,
+  "ptr": [
+   57
+  ],
+  "jp": "「ええ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:10",
+  "offset": 1233940,
+  "size": 31,
+  "ptr": [
+   62
+  ],
+  "jp": "「なぬ！？　するってえと・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:11",
+  "offset": 1233976,
+  "size": 29,
+  "ptr": [
+   61
+  ],
+  "jp": "　ここにいるのが　ほんものの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:12",
+  "offset": 1234010,
+  "size": 24,
+  "ptr": [
+   60
+  ],
+  "jp": "　カオルで・・・？？？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:13",
+  "offset": 1234039,
+  "size": 19,
+  "ptr": [
+   67
+  ],
+  "jp": "「ノストラダムスが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:14",
+  "offset": 1234063,
+  "size": 17,
+  "ptr": [
+   66
+  ],
+  "jp": "　つれさったのは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:15",
+  "offset": 1234085,
+  "size": 18,
+  "ptr": [
+   65
+  ],
+  "jp": "　ピーコさんなの{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:16",
+  "offset": 1234108,
+  "size": 31,
+  "ptr": [
+   72
+  ],
+  "jp": "「こんがらがってきやがったぜ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:17",
+  "offset": 1234144,
+  "size": 23,
+  "ptr": [
+   71
+  ],
+  "jp": "　いったい　いつのまに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:18",
+  "offset": 1234172,
+  "size": 22,
+  "ptr": [
+   70
+  ],
+  "jp": "　すりかわったんだ？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:19",
+  "offset": 1234199,
+  "size": 25,
+  "ptr": [
+   77
+  ],
+  "jp": "「ピーコさんが　わたしに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:20",
+  "offset": 1234229,
+  "size": 25,
+  "ptr": [
+   76
+  ],
+  "jp": "　このふくをきせて・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:21",
+  "offset": 1234259,
+  "size": 34,
+  "ptr": [
+   75
+  ],
+  "jp": "　・・・わたしのみがわりに・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:22",
+  "offset": 1234298,
+  "size": 27,
+  "ptr": [
+   81
+  ],
+  "jp": "「・・・・・・・・・・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:23",
+  "offset": 1234330,
+  "size": 28,
+  "ptr": [
+   80
+  ],
+  "jp": "　・・・ピーコ・・・・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_183.BIN:24",
+  "offset": 1234363,
+  "size": 18,
+  "ptr": [
+   84
+  ],
+  "jp": "　・・・ピーコ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

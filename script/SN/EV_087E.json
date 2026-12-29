@@ -1,0 +1,100 @@
+[
+ {
+  "id": "SN:EV_087E.BIN:0",
+  "offset": 870783,
+  "size": 11,
+  "ptr": [
+   45
+  ],
+  "jp": "しょちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_087E.BIN:1",
+  "offset": 870799,
+  "size": 33,
+  "ptr": [
+   44
+  ],
+  "jp": "「おお！　こんなところにいたか！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_087E.BIN:2",
+  "offset": 870837,
+  "size": 20,
+  "ptr": [
+   43
+  ],
+  "jp": "　ゆうかいはんよ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_087E.BIN:3",
+  "offset": 870862,
+  "size": 33,
+  "ptr": [
+   48
+  ],
+  "jp": "　ユキトくんは　ぶじなんだろな？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_087E.BIN:4",
+  "offset": 870900,
+  "size": 28,
+  "ptr": [
+   47
+  ],
+  "jp": "　それ！　れんこうしろ！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_087E.BIN:5",
+  "offset": 870933,
+  "size": 13,
+  "ptr": [
+   51
+  ],
+  "jp": "けいさつかん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_087E.BIN:6",
+  "offset": 870951,
+  "size": 26,
+  "ptr": [
+   50
+  ],
+  "jp": "「きさまら　たいほする！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

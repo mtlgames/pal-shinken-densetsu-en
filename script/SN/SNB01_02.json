@@ -1,0 +1,2777 @@
+[
+ {
+  "id": "SN:SNB01_02.BIN:0",
+  "offset": 3053470,
+  "size": 13,
+  "ptr": [
+   16,
+   22,
+   40,
+   48,
+   70,
+   76,
+   96,
+   103,
+   121,
+   127,
+   145,
+   151
+  ],
+  "jp": "レジスタンス{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:1",
+  "offset": 3053532,
+  "size": 13,
+  "ptr": [
+   15,
+   69
+  ],
+  "jp": "「やったわ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:2",
+  "offset": 3053554,
+  "size": 25,
+  "ptr": [
+   14
+  ],
+  "jp": "　これで　そうおんのない{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:3",
+  "offset": 3053584,
+  "size": 26,
+  "ptr": [
+   13,
+   67
+  ],
+  "jp": "　せいかつができるのね！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:4",
+  "offset": 3053619,
+  "size": 27,
+  "ptr": [
+   21
+  ],
+  "jp": "「ノストラダムスのやつから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:5",
+  "offset": 3053651,
+  "size": 33,
+  "ptr": [
+   20
+  ],
+  "jp": "　せかいをまもるため　われわれは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:6",
+  "offset": 3053689,
+  "size": 24,
+  "ptr": [
+   19
+  ],
+  "jp": "　たたかっているのよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:7",
+  "offset": 3053718,
+  "size": 23,
+  "ptr": [
+   39
+  ],
+  "jp": "「なにを　うかれてる！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:8",
+  "offset": 3053746,
+  "size": 33,
+  "ptr": [
+   38
+  ],
+  "jp": "　こういうときこそ　にゅうねんな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:9",
+  "offset": 3053784,
+  "size": 30,
+  "ptr": [
+   37
+  ],
+  "jp": "　くんれんが　ひつようなんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:10",
+  "offset": 3053819,
+  "size": 9,
+  "ptr": [
+   43
+  ],
+  "jp": "　そこ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:11",
+  "offset": 3053833,
+  "size": 30,
+  "ptr": [
+   42
+  ],
+  "jp": "　うでたてふせ　１００かいだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:12",
+  "offset": 3053868,
+  "size": 19,
+  "ptr": [
+   47
+  ],
+  "jp": "「なんだ　おまえ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:13",
+  "offset": 3053892,
+  "size": 16,
+  "ptr": [
+   46
+  ],
+  "jp": "　しんいりか？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:14",
+  "offset": 3053913,
+  "size": 19,
+  "ptr": [
+   52
+  ],
+  "jp": "　ぼ～っとしている{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:15",
+  "offset": 3053937,
+  "size": 17,
+  "ptr": [
+   51
+  ],
+  "jp": "　ヒマがあったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:16",
+  "offset": 3053959,
+  "size": 28,
+  "ptr": [
+   50
+  ],
+  "jp": "　くんれんを　やっておけ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:17",
+  "offset": 3053992,
+  "size": 25,
+  "ptr": [
+   68
+  ],
+  "jp": "　これで　こうがいのない{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:18",
+  "offset": 3054022,
+  "size": 13,
+  "ptr": [
+   75
+  ],
+  "jp": "「きいたよ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:19",
+  "offset": 3054040,
+  "size": 31,
+  "ptr": [
+   74
+  ],
+  "jp": "　あんたらも　ノストラダムスと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:20",
+  "offset": 3054076,
+  "size": 26,
+  "ptr": [
+   73
+  ],
+  "jp": "　たたかってるんだって？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:21",
+  "offset": 3054107,
+  "size": 29,
+  "ptr": [
+   79
+  ],
+  "jp": "　おたがい　しょうりのひまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:22",
+  "offset": 3054141,
+  "size": 16,
+  "ptr": [
+   78
+  ],
+  "jp": "　がんばろう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:23",
+  "offset": 3054162,
+  "size": 33,
+  "ptr": [
+   95
+  ],
+  "jp": "「ノストラダムスを　たおしたぞ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:24",
+  "offset": 3054200,
+  "size": 22,
+  "ptr": [
+   94,
+   101
+  ],
+  "jp": "　はい　いっしょに！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:25",
+  "offset": 3054231,
+  "size": 34,
+  "ptr": [
+   98
+  ],
+  "jp": "　ノストラダムスを　たおしたぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:26",
+  "offset": 3054270,
+  "size": 33,
+  "ptr": [
+   102
+  ],
+  "jp": "「しょうりのひまで　がんばるぞ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:27",
+  "offset": 3054308,
+  "size": 34,
+  "ptr": [
+   105
+  ],
+  "jp": "　しょうりのひまで　がんばるぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:28",
+  "offset": 3054347,
+  "size": 30,
+  "ptr": [
+   120
+  ],
+  "jp": "「ふっ　とうぜんのけっかだわ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:29",
+  "offset": 3054382,
+  "size": 25,
+  "ptr": [
+   126
+  ],
+  "jp": "「いいんかいは　てごわい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:30",
+  "offset": 3054412,
+  "size": 21,
+  "ptr": [
+   125
+  ],
+  "jp": "　しかし　われわれは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:31",
+  "offset": 3054438,
+  "size": 32,
+  "ptr": [
+   124
+  ],
+  "jp": "　まけるわけにはいかないのよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:32",
+  "offset": 3054475,
+  "size": 29,
+  "ptr": [
+   144
+  ],
+  "jp": "「やっぱり　バリケードなんて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:33",
+  "offset": 3054509,
+  "size": 21,
+  "ptr": [
+   143
+  ],
+  "jp": "　ないほうがいいよな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:34",
+  "offset": 3054535,
+  "size": 22,
+  "ptr": [
+   142
+  ],
+  "jp": "　オレも　そうおもう{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:35",
+  "offset": 3054562,
+  "size": 31,
+  "ptr": [
+   150
+  ],
+  "jp": "「そとからの　しんにゅうしゃに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:36",
+  "offset": 3054598,
+  "size": 33,
+  "ptr": [
+   149
+  ],
+  "jp": "　そなえて　はしに　バリケードを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:37",
+  "offset": 3054636,
+  "size": 16,
+  "ptr": [
+   148
+  ],
+  "jp": "　つくったんだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:38",
+  "offset": 3054657,
+  "size": 9,
+  "ptr": [
+   169,
+   184,
+   189,
+   242,
+   252,
+   264,
+   277,
+   385,
+   412
+  ],
+  "jp": "リーダー{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:39",
+  "offset": 3054703,
+  "size": 21,
+  "ptr": [
+   168
+  ],
+  "jp": "「バンザーイ！　え？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:40",
+  "offset": 3054729,
+  "size": 33,
+  "ptr": [
+   167
+  ],
+  "jp": "　こんどは　カミさまが　カオルを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:41",
+  "offset": 3054767,
+  "size": 20,
+  "ptr": [
+   166
+  ],
+  "jp": "　さらっていった？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:42",
+  "offset": 3054792,
+  "size": 28,
+  "ptr": [
+   173
+  ],
+  "jp": "{callback:0813}　う～ん　ど　どうしよう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:43",
+  "offset": 3054825,
+  "size": 29,
+  "ptr": [
+   172
+  ],
+  "jp": "　オ　オレは　オ　オバケとか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:44",
+  "offset": 3054859,
+  "size": 32,
+  "ptr": [
+   171
+  ],
+  "jp": "　・・・そのう　ニガテで・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:45",
+  "offset": 3054896,
+  "size": 28,
+  "ptr": [
+   175
+  ],
+  "jp": "カオに　ひやあせがでている{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:46",
+  "offset": 3054929,
+  "size": 14,
+  "ptr": [
+   183
+  ],
+  "jp": "「がんばれよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:47",
+  "offset": 3054948,
+  "size": 23,
+  "ptr": [
+   188
+  ],
+  "jp": "「あんたたちのはなしは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:48",
+  "offset": 3054976,
+  "size": 26,
+  "ptr": [
+   187
+  ],
+  "jp": "　なかまから　きいている{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:49",
+  "offset": 3055007,
+  "size": 29,
+  "ptr": [
+   193
+  ],
+  "jp": "　ふしぎなちからを　つかって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:50",
+  "offset": 3055041,
+  "size": 23,
+  "ptr": [
+   192
+  ],
+  "jp": "　いいんかいのやつらと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:51",
+  "offset": 3055069,
+  "size": 28,
+  "ptr": [
+   191
+  ],
+  "jp": "　たたかったそうだな・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:52",
+  "offset": 3055102,
+  "size": 23,
+  "ptr": [
+   197
+  ],
+  "jp": "　・・・・・・・・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:53",
+  "offset": 3055130,
+  "size": 29,
+  "ptr": [
+   196
+  ],
+  "jp": "　あんたたちなら　おしえても{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:54",
+  "offset": 3055164,
+  "size": 20,
+  "ptr": [
+   195
+  ],
+  "jp": "　かまわないだろう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:55",
+  "offset": 3055189,
+  "size": 21,
+  "ptr": [
+   201
+  ],
+  "jp": "　おれは　このまちの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:56",
+  "offset": 3055215,
+  "size": 27,
+  "ptr": [
+   200
+  ],
+  "jp": "　レジスタンスのリーダーを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:57",
+  "offset": 3055247,
+  "size": 22,
+  "ptr": [
+   199
+  ],
+  "jp": "　やらせてもらってる{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:58",
+  "offset": 3055274,
+  "size": 23,
+  "ptr": [
+   204
+  ],
+  "jp": "　われわれのもくてきは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:59",
+  "offset": 3055302,
+  "size": 16,
+  "ptr": [
+   203
+  ],
+  "jp": "　ただひとつ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:60",
+  "offset": 3055323,
+  "size": 33,
+  "ptr": [
+   208
+  ],
+  "jp": "　なんとしても！　なんとしても！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:61",
+  "offset": 3055361,
+  "size": 29,
+  "ptr": [
+   207
+  ],
+  "jp": "　ノストラダムスいいんかいを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:62",
+  "offset": 3055395,
+  "size": 34,
+  "ptr": [
+   206
+  ],
+  "jp": "　たおし　せかいをすくうことだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:63",
+  "offset": 3055434,
+  "size": 25,
+  "ptr": [
+   211
+  ],
+  "jp": "　われわれが　てにいれた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:64",
+  "offset": 3055464,
+  "size": 26,
+  "ptr": [
+   210
+  ],
+  "jp": "　じょうほうによるとだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:65",
+  "offset": 3055495,
+  "size": 19,
+  "ptr": [
+   215
+  ],
+  "jp": "　ノストラダムスは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:66",
+  "offset": 3055519,
+  "size": 33,
+  "ptr": [
+   214
+  ],
+  "jp": "　カオルって　おんなのこをつかい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:67",
+  "offset": 3055557,
+  "size": 34,
+  "ptr": [
+   213
+  ],
+  "jp": "　せかいを　ほろぼすつもりらしい{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:68",
+  "offset": 3055596,
+  "size": 33,
+  "ptr": [
+   219
+  ],
+  "jp": "　おれたちは　そのこをだっかいし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:69",
+  "offset": 3055634,
+  "size": 31,
+  "ptr": [
+   218
+  ],
+  "jp": "　ノストラダムスに　こうふくを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:70",
+  "offset": 3055670,
+  "size": 20,
+  "ptr": [
+   217
+  ],
+  "jp": "　せまるつもりだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:71",
+  "offset": 3055695,
+  "size": 7,
+  "ptr": [
+   224,
+   257,
+   513,
+   533,
+   543,
+   555
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:72",
+  "offset": 3055727,
+  "size": 17,
+  "ptr": [
+   223
+  ],
+  "jp": "「ボ　ボクたちは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:73",
+  "offset": 3055749,
+  "size": 25,
+  "ptr": [
+   222
+  ],
+  "jp": "　そのカオルを　さがして{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:74",
+  "offset": 3055779,
+  "size": 26,
+  "ptr": [
+   221
+  ],
+  "jp": "　ここまで　きたんです！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:75",
+  "offset": 3055810,
+  "size": 11,
+  "ptr": [
+   229,
+   272,
+   407,
+   567,
+   580,
+   595,
+   604
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:76",
+  "offset": 3055850,
+  "size": 25,
+  "ptr": [
+   228
+  ],
+  "jp": "「そのカオルってこがさぁ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:77",
+  "offset": 3055880,
+  "size": 33,
+  "ptr": [
+   227
+  ],
+  "jp": "　このこたち・・・パルとユキトの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:78",
+  "offset": 3055918,
+  "size": 20,
+  "ptr": [
+   226
+  ],
+  "jp": "　ともだちなんだよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:79",
+  "offset": 3055943,
+  "size": 13,
+  "ptr": [
+   234,
+   247,
+   615,
+   626,
+   637,
+   646
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:80",
+  "offset": 3055981,
+  "size": 25,
+  "ptr": [
+   233
+  ],
+  "jp": "「あらそいも　いいけどよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:81",
+  "offset": 3056011,
+  "size": 29,
+  "ptr": [
+   232
+  ],
+  "jp": "　もし　あんたがたが　さきに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:82",
+  "offset": 3056045,
+  "size": 22,
+  "ptr": [
+   231
+  ],
+  "jp": "　そのこをみつけたら{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:83",
+  "offset": 3056072,
+  "size": 21,
+  "ptr": [
+   238
+  ],
+  "jp": "　なんにも　いわずに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:84",
+  "offset": 3056098,
+  "size": 19,
+  "ptr": [
+   237
+  ],
+  "jp": "　かえしてやっちゃ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:85",
+  "offset": 3056122,
+  "size": 16,
+  "ptr": [
+   236
+  ],
+  "jp": "　くれねえか？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:86",
+  "offset": 3056143,
+  "size": 19,
+  "ptr": [
+   241
+  ],
+  "jp": "「それは　できん！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:87",
+  "offset": 3056167,
+  "size": 22,
+  "ptr": [
+   240
+  ],
+  "jp": "　できんそうだんだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:88",
+  "offset": 3056194,
+  "size": 33,
+  "ptr": [
+   246
+  ],
+  "jp": "「なにも　タダでとは　いわねぇ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:89",
+  "offset": 3056232,
+  "size": 33,
+  "ptr": [
+   245
+  ],
+  "jp": "　ノストラダムスを　たおすんなら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:90",
+  "offset": 3056270,
+  "size": 28,
+  "ptr": [
+   244
+  ],
+  "jp": "　おれたちも　てをかすぜ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:91",
+  "offset": 3056303,
+  "size": 29,
+  "ptr": [
+   251
+  ],
+  "jp": "「たとえそうでも　きけないな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:92",
+  "offset": 3056337,
+  "size": 31,
+  "ptr": [
+   250
+  ],
+  "jp": "　カオルは　われわれにとっても{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:93",
+  "offset": 3056373,
+  "size": 20,
+  "ptr": [
+   249
+  ],
+  "jp": "　ひつようなのだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:94",
+  "offset": 3056398,
+  "size": 33,
+  "ptr": [
+   256
+  ],
+  "jp": "「そんなぁ！　もくてきのためには{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:95",
+  "offset": 3056436,
+  "size": 31,
+  "ptr": [
+   255
+  ],
+  "jp": "　しゅだんをえらばない　なんて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:96",
+  "offset": 3056472,
+  "size": 22,
+  "ptr": [
+   254
+  ],
+  "jp": "　そんなことをしたら{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:97",
+  "offset": 3056499,
+  "size": 33,
+  "ptr": [
+   260
+  ],
+  "jp": "　あなたたちも　ノストラダムスと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:98",
+  "offset": 3056537,
+  "size": 22,
+  "ptr": [
+   259
+  ],
+  "jp": "　おなじじゃないか！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:99",
+  "offset": 3056564,
+  "size": 23,
+  "ptr": [
+   263
+  ],
+  "jp": "「われわれは　せかいを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:100",
+  "offset": 3056592,
+  "size": 28,
+  "ptr": [
+   262
+  ],
+  "jp": "　すくおうとしているんだ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:101",
+  "offset": 3056625,
+  "size": 27,
+  "ptr": [
+   267
+  ],
+  "jp": "　ノストラダムスなんかとは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:102",
+  "offset": 3056657,
+  "size": 30,
+  "ptr": [
+   266
+  ],
+  "jp": "　いっしょにしてほしくないな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:103",
+  "offset": 3056692,
+  "size": 21,
+  "ptr": [
+   271
+  ],
+  "jp": "「なにいってんだい！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:104",
+  "offset": 3056718,
+  "size": 27,
+  "ptr": [
+   270
+  ],
+  "jp": "　カオルが　なにをしたって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:105",
+  "offset": 3056750,
+  "size": 22,
+  "ptr": [
+   269
+  ],
+  "jp": "　わけじゃないだろ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:106",
+  "offset": 3056777,
+  "size": 27,
+  "ptr": [
+   276
+  ],
+  "jp": "「これいじょう　はなしても{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:107",
+  "offset": 3056809,
+  "size": 17,
+  "ptr": [
+   275
+  ],
+  "jp": "　ムダなようだな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:108",
+  "offset": 3056831,
+  "size": 32,
+  "ptr": [
+   274
+  ],
+  "jp": "　そろそろ　おかえりいただこう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:109",
+  "offset": 3056868,
+  "size": 29,
+  "ptr": [
+   280
+  ],
+  "jp": "　ただし　こんご　われわれの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:110",
+  "offset": 3056902,
+  "size": 28,
+  "ptr": [
+   279
+  ],
+  "jp": "　ジャマをしようとするなら{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:111",
+  "offset": 3056935,
+  "size": 29,
+  "ptr": [
+   283
+  ],
+  "jp": "　こちらにも　それそうおうの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:112",
+  "offset": 3056969,
+  "size": 24,
+  "ptr": [
+   282
+  ],
+  "jp": "　かんがえが・・・！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:113",
+  "offset": 3056998,
+  "size": 6,
+  "ptr": [
+   288
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SNB01_02.BIN:114",
+  "offset": 3057009,
+  "size": 6,
+  "ptr": [
+   291
+  ],
+  "jp": "E158.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SNB01_02.BIN:115",
+  "offset": 3057020,
+  "size": 3,
+  "ptr": [
+   300
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SNB01_02.BIN:116",
+  "offset": 3057028,
+  "size": 3,
+  "ptr": [
+   294,
+   296,
+   298
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SNB01_02.BIN:117",
+  "offset": 3057044,
+  "size": 3,
+  "ptr": [
+   308,
+   325
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SNB01_02.BIN:118",
+  "offset": 3057056,
+  "size": 2,
+  "ptr": [
+   319,
+   336
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SNB01_02.BIN:119",
+  "offset": 3057067,
+  "size": 4,
+  "ptr": [
+   339
+  ],
+  "jp": "keep",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SNB01_02.BIN:120",
+  "offset": 3057076,
+  "size": 33,
+  "ptr": [
+   384
+  ],
+  "jp": "「むぅ　あんたら　なかなかやるな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:121",
+  "offset": 3057114,
+  "size": 19,
+  "ptr": [
+   383
+  ],
+  "jp": "　さっきのことばは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:122",
+  "offset": 3057138,
+  "size": 18,
+  "ptr": [
+   382
+  ],
+  "jp": "　てっかいしよう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:123",
+  "offset": 3057161,
+  "size": 31,
+  "ptr": [
+   388
+  ],
+  "jp": "　しょうじきいって　ここまでの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:124",
+  "offset": 3057197,
+  "size": 32,
+  "ptr": [
+   387
+  ],
+  "jp": "　ちからをもっているとは・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:125",
+  "offset": 3057234,
+  "size": 27,
+  "ptr": [
+   392
+  ],
+  "jp": "　あんたらの　ほしがってる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:126",
+  "offset": 3057266,
+  "size": 23,
+  "ptr": [
+   391
+  ],
+  "jp": "　じょうほうを　やろう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:127",
+  "offset": 3057294,
+  "size": 26,
+  "ptr": [
+   390
+  ],
+  "jp": "　いいか　よくきけ・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:128",
+  "offset": 3057325,
+  "size": 29,
+  "ptr": [
+   396
+  ],
+  "jp": "　カオルという　おんなのこは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:129",
+  "offset": 3057359,
+  "size": 29,
+  "ptr": [
+   395
+  ],
+  "jp": "　ヒャクダチって　まちにある{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:130",
+  "offset": 3057393,
+  "size": 34,
+  "ptr": [
+   394
+  ],
+  "jp": "　げいひんかんに　とらわれている{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:131",
+  "offset": 3057432,
+  "size": 33,
+  "ptr": [
+   399
+  ],
+  "jp": "　だが　けいかいが　げんじゅうで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:132",
+  "offset": 3057470,
+  "size": 32,
+  "ptr": [
+   398
+  ],
+  "jp": "　はいろうにも　はいれないのさ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:133",
+  "offset": 3057507,
+  "size": 25,
+  "ptr": [
+   403
+  ],
+  "jp": "　はしを　わたれるように{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:134",
+  "offset": 3057537,
+  "size": 15,
+  "ptr": [
+   402
+  ],
+  "jp": "　してやるから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:135",
+  "offset": 3057557,
+  "size": 26,
+  "ptr": [
+   401
+  ],
+  "jp": "　いきたきゃ　いってみな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:136",
+  "offset": 3057588,
+  "size": 31,
+  "ptr": [
+   406
+  ],
+  "jp": "「なんで　きゅうに　はなすきに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:137",
+  "offset": 3057624,
+  "size": 18,
+  "ptr": [
+   405
+  ],
+  "jp": "　なったんだい？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:138",
+  "offset": 3057647,
+  "size": 23,
+  "ptr": [
+   411
+  ],
+  "jp": "「なに・・・あんたらに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:139",
+  "offset": 3057675,
+  "size": 25,
+  "ptr": [
+   410
+  ],
+  "jp": "　かけてみたくなったんだ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:140",
+  "offset": 3057705,
+  "size": 30,
+  "ptr": [
+   409
+  ],
+  "jp": "　かりを　つくっちまったしな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:141",
+  "offset": 3057740,
+  "size": 25,
+  "ptr": [
+   415
+  ],
+  "jp": "　だから　なにかあったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:142",
+  "offset": 3057770,
+  "size": 34,
+  "ptr": [
+   414
+  ],
+  "jp": "　おれたちは　ちからを　かすぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:143",
+  "offset": 3057809,
+  "size": 4,
+  "ptr": [
+   475,
+   501
+  ],
+  "jp": "M021",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SNB01_02.BIN:144",
+  "offset": 3057822,
+  "size": 29,
+  "ptr": [
+   512
+  ],
+  "jp": "「さっきの　どうぶつのまちは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:145",
+  "offset": 3057856,
+  "size": 16,
+  "ptr": [
+   511
+  ],
+  "jp": "　おどろいたよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:146",
+  "offset": 3057877,
+  "size": 27,
+  "ptr": [
+   517
+  ],
+  "jp": "　おどろき　ついでにいえば{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:147",
+  "offset": 3057909,
+  "size": 21,
+  "ptr": [
+   516
+  ],
+  "jp": "　タツさんって　あの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:148",
+  "offset": 3057935,
+  "size": 30,
+  "ptr": [
+   515
+  ],
+  "jp": "　リュウのこどもなんだってね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:149",
+  "offset": 3057970,
+  "size": 17,
+  "ptr": [
+   522
+  ],
+  "jp": "　リュウ　なんて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:150",
+  "offset": 3057992,
+  "size": 33,
+  "ptr": [
+   521
+  ],
+  "jp": "　くうそうじょうの　いきものかと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:151",
+  "offset": 3058030,
+  "size": 19,
+  "ptr": [
+   520
+  ],
+  "jp": "　おもっていたけど{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:152",
+  "offset": 3058054,
+  "size": 24,
+  "ptr": [
+   519
+  ],
+  "jp": "　ほんとに　いたんだね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:153",
+  "offset": 3058083,
+  "size": 29,
+  "ptr": [
+   532
+  ],
+  "jp": "「パル　カミシマにむかうなら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:154",
+  "offset": 3058117,
+  "size": 21,
+  "ptr": [
+   531
+  ],
+  "jp": "　ほうこうがちがうよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:155",
+  "offset": 3058143,
+  "size": 28,
+  "ptr": [
+   530
+  ],
+  "jp": "　はやく　カミシマにいこう{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:156",
+  "offset": 3058176,
+  "size": 27,
+  "ptr": [
+   542
+  ],
+  "jp": "「パル　ここになんかようが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:157",
+  "offset": 3058208,
+  "size": 16,
+  "ptr": [
+   541
+  ],
+  "jp": "　あるのかい？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:158",
+  "offset": 3058229,
+  "size": 17,
+  "ptr": [
+   547
+  ],
+  "jp": "　ないんだったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:159",
+  "offset": 3058251,
+  "size": 27,
+  "ptr": [
+   546
+  ],
+  "jp": "　はやく　ノストラダムスを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:160",
+  "offset": 3058283,
+  "size": 22,
+  "ptr": [
+   545
+  ],
+  "jp": "　たおしちゃってさあ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:161",
+  "offset": 3058310,
+  "size": 32,
+  "ptr": [
+   549
+  ],
+  "jp": "　カオルを　たすけにいこうよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:162",
+  "offset": 3058347,
+  "size": 27,
+  "ptr": [
+   554
+  ],
+  "jp": "「いいんかいだとうのために{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:163",
+  "offset": 3058379,
+  "size": 21,
+  "ptr": [
+   553
+  ],
+  "jp": "　みんな　カミシマに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:164",
+  "offset": 3058405,
+  "size": 28,
+  "ptr": [
+   552
+  ],
+  "jp": "　しゅうけつしたみたいだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:165",
+  "offset": 3058438,
+  "size": 22,
+  "ptr": [
+   557
+  ],
+  "jp": "　ボクらもいそごう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:166",
+  "offset": 3058465,
+  "size": 29,
+  "ptr": [
+   566
+  ],
+  "jp": "「ヒャクダチにいけば　きっと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:167",
+  "offset": 3058499,
+  "size": 22,
+  "ptr": [
+   565
+  ],
+  "jp": "　カオルにあえるよ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:168",
+  "offset": 3058526,
+  "size": 17,
+  "ptr": [
+   570
+  ],
+  "jp": "　だって　パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:169",
+  "offset": 3058548,
+  "size": 28,
+  "ptr": [
+   569
+  ],
+  "jp": "　こんなにがんばってるもの{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:170",
+  "offset": 3058581,
+  "size": 29,
+  "ptr": [
+   579
+  ],
+  "jp": "「パル　カミシマにいくんじゃ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:171",
+  "offset": 3058615,
+  "size": 18,
+  "ptr": [
+   578
+  ],
+  "jp": "　なかったのかい{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:172",
+  "offset": 3058638,
+  "size": 23,
+  "ptr": [
+   584
+  ],
+  "jp": "　カオルちゃんのことが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:173",
+  "offset": 3058666,
+  "size": 23,
+  "ptr": [
+   583
+  ],
+  "jp": "　すごく　しんぱいだよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:174",
+  "offset": 3058694,
+  "size": 28,
+  "ptr": [
+   582
+  ],
+  "jp": "　はやくカミシマにいこうよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:175",
+  "offset": 3058727,
+  "size": 23,
+  "ptr": [
+   594
+  ],
+  "jp": "「どうしたんだい　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:176",
+  "offset": 3058755,
+  "size": 17,
+  "ptr": [
+   593
+  ],
+  "jp": "　ここには　もう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:177",
+  "offset": 3058777,
+  "size": 22,
+  "ptr": [
+   592
+  ],
+  "jp": "　ようがないはずだろ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:178",
+  "offset": 3058804,
+  "size": 11,
+  "ptr": [
+   598
+  ],
+  "jp": "　カオルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:179",
+  "offset": 3058820,
+  "size": 28,
+  "ptr": [
+   597
+  ],
+  "jp": "　きっと　パルをまってるよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:180",
+  "offset": 3058853,
+  "size": 25,
+  "ptr": [
+   603
+  ],
+  "jp": "「もうみんな　カミシマに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:181",
+  "offset": 3058883,
+  "size": 23,
+  "ptr": [
+   602
+  ],
+  "jp": "　あつまってるころだよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:182",
+  "offset": 3058911,
+  "size": 28,
+  "ptr": [
+   601
+  ],
+  "jp": "　わたしたちも　いそごう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:183",
+  "offset": 3058944,
+  "size": 25,
+  "ptr": [
+   614
+  ],
+  "jp": "「ヒャクダチってところに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:184",
+  "offset": 3058974,
+  "size": 27,
+  "ptr": [
+   613,
+   624
+  ],
+  "jp": "　きっと　カオルがいるぜ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:185",
+  "offset": 3059010,
+  "size": 24,
+  "ptr": [
+   612,
+   623
+  ],
+  "jp": "　がんばろうぜ　パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:186",
+  "offset": 3059043,
+  "size": 19,
+  "ptr": [
+   625
+  ],
+  "jp": "「カミシマか・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:187",
+  "offset": 3059067,
+  "size": 29,
+  "ptr": [
+   636
+  ],
+  "jp": "「どうしたっていうんだ　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:188",
+  "offset": 3059101,
+  "size": 29,
+  "ptr": [
+   635
+  ],
+  "jp": "　もう　カオルをたすけるのを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:189",
+  "offset": 3059135,
+  "size": 20,
+  "ptr": [
+   634
+  ],
+  "jp": "　あきらめたのか？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:190",
+  "offset": 3059160,
+  "size": 17,
+  "ptr": [
+   641
+  ],
+  "jp": "　おれのしってる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:191",
+  "offset": 3059182,
+  "size": 17,
+  "ptr": [
+   640
+  ],
+  "jp": "　パルってやつは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:192",
+  "offset": 3059204,
+  "size": 28,
+  "ptr": [
+   639
+  ],
+  "jp": "　そんな　ヤツじゃないぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:193",
+  "offset": 3059237,
+  "size": 31,
+  "ptr": [
+   645
+  ],
+  "jp": "「みんな　カミシマにむかったな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SNB01_02.BIN:194",
+  "offset": 3059273,
+  "size": 34,
+  "ptr": [
+   644
+  ],
+  "jp": "　おれたちも　カミシマにいこう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

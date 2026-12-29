@@ -1,0 +1,58 @@
+[
+ {
+  "id": "SN:EV_153.BIN:0",
+  "offset": 1130645,
+  "size": 15,
+  "ptr": [
+   2
+  ],
+  "jp": "ガードロボット{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_153.BIN:1",
+  "offset": 1130665,
+  "size": 29,
+  "ptr": [
+   1
+  ],
+  "jp": "「シンニュウシャ　ハッケン！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_153.BIN:2",
+  "offset": 1130699,
+  "size": 30,
+  "ptr": [
+   0
+  ],
+  "jp": "　シンニュウシャ　ハッケン！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_153.BIN:3",
+  "offset": 1130734,
+  "size": 30,
+  "ptr": [
+   14
+  ],
+  "jp": "ガードロボットがあらわれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

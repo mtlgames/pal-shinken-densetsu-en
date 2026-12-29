@@ -1,0 +1,221 @@
+[
+ {
+  "id": "SN:EV_025.BIN:0",
+  "offset": 646127,
+  "size": 4,
+  "ptr": [
+   0
+  ],
+  "jp": "S009",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_025.BIN:1",
+  "offset": 646136,
+  "size": 11,
+  "ptr": [
+   5
+  ],
+  "jp": "てんちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:2",
+  "offset": 646152,
+  "size": 23,
+  "ptr": [
+   4
+  ],
+  "jp": "「はい　ごくろうさん！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:3",
+  "offset": 646180,
+  "size": 24,
+  "ptr": [
+   3
+  ],
+  "jp": "　アルバイトだい　だよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:4",
+  "offset": 646209,
+  "size": 4,
+  "ptr": [
+   7
+  ],
+  "jp": "M028",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_025.BIN:5",
+  "offset": 646218,
+  "size": 1,
+  "ptr": [
+   12,
+   17,
+   33,
+   42,
+   109,
+   134,
+   143,
+   152,
+   161
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_025.BIN:6",
+  "offset": 646256,
+  "size": 7,
+  "ptr": [
+   57,
+   125
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:7",
+  "offset": 646272,
+  "size": 27,
+  "ptr": [
+   56
+  ],
+  "jp": "「よし！　これで　なんとか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:8",
+  "offset": 646304,
+  "size": 28,
+  "ptr": [
+   55
+  ],
+  "jp": "　ウララごうに　のれそうだ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:9",
+  "offset": 646337,
+  "size": 25,
+  "ptr": [
+   124
+  ],
+  "jp": "「・・・　そ　それじゃあ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:10",
+  "offset": 646367,
+  "size": 29,
+  "ptr": [
+   123
+  ],
+  "jp": "　ウララごうの　きっぷだいは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:11",
+  "offset": 646401,
+  "size": 32,
+  "ptr": [
+   122
+  ],
+  "jp": "　ボクが　あずかっておくからね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:12",
+  "offset": 646438,
+  "size": 23,
+  "ptr": [
+   129
+  ],
+  "jp": "ユキトは　きっぷだいを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:13",
+  "offset": 646466,
+  "size": 19,
+  "ptr": [
+   128
+  ],
+  "jp": "じぶんのポケットに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_025.BIN:14",
+  "offset": 646490,
+  "size": 10,
+  "ptr": [
+   127
+  ],
+  "jp": "しまった{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,324 @@
+[
+ {
+  "id": "SN:EV_165.BIN:0",
+  "offset": 1164923,
+  "size": 7,
+  "ptr": [
+   43
+  ],
+  "jp": "おとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:1",
+  "offset": 1164935,
+  "size": 32,
+  "ptr": [
+   42
+  ],
+  "jp": "「みこさま　みこさま　みこさま{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:2",
+  "offset": 1164972,
+  "size": 24,
+  "ptr": [
+   45
+  ],
+  "jp": "　みこさま　ありがたや{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:3",
+  "offset": 1165001,
+  "size": 31,
+  "ptr": [
+   48,
+   49
+  ],
+  "jp": "　みこさま　みこさま　みこさま{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:4",
+  "offset": 1165041,
+  "size": 32,
+  "ptr": [
+   47
+  ],
+  "jp": "　みこさま　みこさま　みこさま{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:5",
+  "offset": 1165078,
+  "size": 15,
+  "ptr": [
+   54,
+   196
+  ],
+  "jp": "クローンカオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:6",
+  "offset": 1165102,
+  "size": 31,
+  "ptr": [
+   53
+  ],
+  "jp": "「わ　わたしは　みこじゃ・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:7",
+  "offset": 1165138,
+  "size": 25,
+  "ptr": [
+   52
+  ],
+  "jp": "　・・・みこじゃないわ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:8",
+  "offset": 1165168,
+  "size": 32,
+  "ptr": [
+   51
+  ],
+  "jp": "　ちょ　ちょっと・・・きゃっ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:9",
+  "offset": 1165205,
+  "size": 1,
+  "ptr": [
+   81,
+   88,
+   94,
+   100,
+   110,
+   119,
+   125,
+   134,
+   141,
+   150,
+   156,
+   162,
+   169,
+   175,
+   181,
+   190,
+   205,
+   211,
+   217,
+   226,
+   234,
+   240,
+   246,
+   254,
+   260,
+   268
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_165.BIN:10",
+  "offset": 1165311,
+  "size": 21,
+  "ptr": [
+   195
+  ],
+  "jp": "「ユキトさん・・・！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:11",
+  "offset": 1165337,
+  "size": 24,
+  "ptr": [
+   194
+  ],
+  "jp": "　ユキトさんたすけて！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:12",
+  "offset": 1165366,
+  "size": 31,
+  "ptr": [
+   200
+  ],
+  "jp": "　このひとたち　へんなんです！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:13",
+  "offset": 1165402,
+  "size": 21,
+  "ptr": [
+   199
+  ],
+  "jp": "　わたしを　だれかと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:14",
+  "offset": 1165428,
+  "size": 26,
+  "ptr": [
+   198
+  ],
+  "jp": "　まちがえているんです！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:15",
+  "offset": 1165459,
+  "size": 7,
+  "ptr": [
+   274,
+   281
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:16",
+  "offset": 1165475,
+  "size": 26,
+  "ptr": [
+   273
+  ],
+  "jp": "「いまのは・・・カオル？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:17",
+  "offset": 1165506,
+  "size": 13,
+  "ptr": [
+   277
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:18",
+  "offset": 1165524,
+  "size": 20,
+  "ptr": [
+   276
+  ],
+  "jp": "「どうなってんだ？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:19",
+  "offset": 1165549,
+  "size": 23,
+  "ptr": [
+   280
+  ],
+  "jp": "「と　とにかく　あとを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_165.BIN:20",
+  "offset": 1165577,
+  "size": 18,
+  "ptr": [
+   279
+  ],
+  "jp": "　おいかけよう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

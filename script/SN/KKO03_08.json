@@ -1,0 +1,133 @@
+[
+ {
+  "id": "SN:KKO03_08.BIN:0",
+  "offset": 2116272,
+  "size": 28,
+  "ptr": [
+   10
+  ],
+  "jp": "いまは　でることができない{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO03_08.BIN:1",
+  "offset": 2116305,
+  "size": 4,
+  "ptr": [
+   29
+  ],
+  "jp": "S002",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KKO03_08.BIN:2",
+  "offset": 2116314,
+  "size": 7,
+  "ptr": [
+   34,
+   42
+  ],
+  "jp": "パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO03_08.BIN:3",
+  "offset": 2116330,
+  "size": 13,
+  "ptr": [
+   33,
+   41
+  ],
+  "jp": "ダンボールを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO03_08.BIN:4",
+  "offset": 2116352,
+  "size": 14,
+  "ptr": [
+   32
+  ],
+  "jp": "てにいれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO03_08.BIN:5",
+  "offset": 2116371,
+  "size": 4,
+  "ptr": [
+   36,
+   63,
+   88
+  ],
+  "jp": "M017",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KKO03_08.BIN:6",
+  "offset": 2116388,
+  "size": 10,
+  "ptr": [
+   40
+  ],
+  "jp": "みつけた{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO03_08.BIN:7",
+  "offset": 2116403,
+  "size": 32,
+  "ptr": [
+   44
+  ],
+  "jp": "しかし　もてないのであきらめた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO03_08.BIN:8",
+  "offset": 2116440,
+  "size": 1,
+  "ptr": [
+   50,
+   71
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

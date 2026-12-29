@@ -1,0 +1,61 @@
+[
+ {
+  "id": "SN:EV_018B.BIN:0",
+  "offset": 594481,
+  "size": 7,
+  "ptr": [
+   9
+  ],
+  "jp": "かんり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018B.BIN:1",
+  "offset": 594493,
+  "size": 17,
+  "ptr": [
+   8
+  ],
+  "jp": "「まっておったぞ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018B.BIN:2",
+  "offset": 594515,
+  "size": 22,
+  "ptr": [
+   7
+  ],
+  "jp": "　さぁ　ついてまいれ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_018B.BIN:3",
+  "offset": 594542,
+  "size": 1,
+  "ptr": [
+   14,
+   23,
+   39,
+   48
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

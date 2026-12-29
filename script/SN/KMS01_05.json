@@ -1,0 +1,218 @@
+[
+ {
+  "id": "SN:KMS01_05.BIN:0",
+  "offset": 2209612,
+  "size": 1,
+  "ptr": [
+   6,
+   110,
+   129,
+   186,
+   194,
+   202
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS01_05.BIN:1",
+  "offset": 2209638,
+  "size": 22,
+  "ptr": [
+   10
+  ],
+  "jp": "カオルのにおいがする{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS01_05.BIN:2",
+  "offset": 2209665,
+  "size": 3,
+  "ptr": [
+   46,
+   121
+  ],
+  "jp": "032",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS01_05.BIN:3",
+  "offset": 2209677,
+  "size": 4,
+  "ptr": [
+   102
+  ],
+  "jp": "M017",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS01_05.BIN:4",
+  "offset": 2209686,
+  "size": 4,
+  "ptr": [
+   145
+  ],
+  "jp": "M032",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS01_05.BIN:5",
+  "offset": 2209695,
+  "size": 4,
+  "ptr": [
+   149
+  ],
+  "jp": "M029",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS01_05.BIN:6",
+  "offset": 2209704,
+  "size": 4,
+  "ptr": [
+   154
+  ],
+  "jp": "M028",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS01_05.BIN:7",
+  "offset": 2209713,
+  "size": 9,
+  "ptr": [
+   224
+  ],
+  "jp": "パルには{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS01_05.BIN:8",
+  "offset": 2209727,
+  "size": 25,
+  "ptr": [
+   223
+  ],
+  "jp": "このトビラは　おもすぎて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS01_05.BIN:9",
+  "offset": 2209757,
+  "size": 16,
+  "ptr": [
+   222
+  ],
+  "jp": "あけられない！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS01_05.BIN:10",
+  "offset": 2209778,
+  "size": 5,
+  "ptr": [
+   242
+  ],
+  "jp": "パレ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS01_05.BIN:11",
+  "offset": 2209788,
+  "size": 26,
+  "ptr": [
+   241
+  ],
+  "jp": "「ところで　しってるか？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS01_05.BIN:12",
+  "offset": 2209819,
+  "size": 31,
+  "ptr": [
+   246
+  ],
+  "jp": "　ときどき　スーパーカミシマに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS01_05.BIN:13",
+  "offset": 2209855,
+  "size": 25,
+  "ptr": [
+   245
+  ],
+  "jp": "　スンゲェうまい　アジが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS01_05.BIN:14",
+  "offset": 2209885,
+  "size": 18,
+  "ptr": [
+   244
+  ],
+  "jp": "　おちてるんだぜ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

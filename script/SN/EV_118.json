@@ -1,0 +1,155 @@
+[
+ {
+  "id": "SN:EV_118.BIN:0",
+  "offset": 1016605,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_118.BIN:1",
+  "offset": 1016616,
+  "size": 6,
+  "ptr": [
+   7
+  ],
+  "jp": "E145.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_118.BIN:2",
+  "offset": 1016627,
+  "size": 3,
+  "ptr": [
+   24
+  ],
+  "jp": "m10",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_118.BIN:3",
+  "offset": 1016635,
+  "size": 3,
+  "ptr": [
+   10,
+   16,
+   18,
+   20,
+   22
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_118.BIN:4",
+  "offset": 1016659,
+  "size": 3,
+  "ptr": [
+   12,
+   14
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_118.BIN:5",
+  "offset": 1016671,
+  "size": 3,
+  "ptr": [
+   32,
+   49,
+   66,
+   83,
+   100
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_118.BIN:6",
+  "offset": 1016695,
+  "size": 2,
+  "ptr": [
+   43,
+   60,
+   77,
+   94,
+   111
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_118.BIN:7",
+  "offset": 1016718,
+  "size": 21,
+  "ptr": [
+   122
+  ],
+  "jp": "りょうほうのへやから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_118.BIN:8",
+  "offset": 1016744,
+  "size": 29,
+  "ptr": [
+   121
+  ],
+  "jp": "たのしく　かたりあう　こえが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_118.BIN:9",
+  "offset": 1016778,
+  "size": 14,
+  "ptr": [
+   120
+  ],
+  "jp": "きこえてくる{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

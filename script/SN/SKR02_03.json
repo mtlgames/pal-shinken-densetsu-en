@@ -1,0 +1,240 @@
+[
+ {
+  "id": "SN:SKR02_03.BIN:0",
+  "offset": 2947750,
+  "size": 4,
+  "ptr": [
+   18
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_03.BIN:1",
+  "offset": 2947759,
+  "size": 4,
+  "ptr": [
+   50
+  ],
+  "jp": "M022",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_03.BIN:2",
+  "offset": 2947768,
+  "size": 1,
+  "ptr": [
+   57
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR02_03.BIN:3",
+  "offset": 2947774,
+  "size": 7,
+  "ptr": [
+   64
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:4",
+  "offset": 2947786,
+  "size": 19,
+  "ptr": [
+   63
+  ],
+  "jp": "「みんな　じぶんを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:5",
+  "offset": 2947810,
+  "size": 28,
+  "ptr": [
+   62
+  ],
+  "jp": "　とりもどせた　みたいだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:6",
+  "offset": 2947843,
+  "size": 27,
+  "ptr": [
+   67
+  ],
+  "jp": "　ボクらも　はやくカオルを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:7",
+  "offset": 2947875,
+  "size": 18,
+  "ptr": [
+   66
+  ],
+  "jp": "　さがしだそう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:8",
+  "offset": 2947898,
+  "size": 11,
+  "ptr": [
+   72
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:9",
+  "offset": 2947914,
+  "size": 17,
+  "ptr": [
+   71
+  ],
+  "jp": "「もう　じしんは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:10",
+  "offset": 2947936,
+  "size": 20,
+  "ptr": [
+   70
+  ],
+  "jp": "　おきないだろうね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:11",
+  "offset": 2947961,
+  "size": 25,
+  "ptr": [
+   75
+  ],
+  "jp": "　アタイ　じしんてえのは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:12",
+  "offset": 2947991,
+  "size": 30,
+  "ptr": [
+   74
+  ],
+  "jp": "　あんまり　すきになれないよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:13",
+  "offset": 2948026,
+  "size": 13,
+  "ptr": [
+   81
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:14",
+  "offset": 2948044,
+  "size": 31,
+  "ptr": [
+   80
+  ],
+  "jp": "「なんだか　みんな　しょうきに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:15",
+  "offset": 2948080,
+  "size": 23,
+  "ptr": [
+   79
+  ],
+  "jp": "　もどった　みたいだな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR02_03.BIN:16",
+  "offset": 2948108,
+  "size": 22,
+  "ptr": [
+   78
+  ],
+  "jp": "　よかった　よかった{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

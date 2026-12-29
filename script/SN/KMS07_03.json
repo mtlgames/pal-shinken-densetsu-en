@@ -1,0 +1,157 @@
+[
+ {
+  "id": "SN:KMS07_03.BIN:0",
+  "offset": 2558376,
+  "size": 1,
+  "ptr": [
+   4
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS07_03.BIN:1",
+  "offset": 2558382,
+  "size": 17,
+  "ptr": [
+   19
+  ],
+  "jp": "コロンブスたいし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_03.BIN:2",
+  "offset": 2558404,
+  "size": 13,
+  "ptr": [
+   18
+  ],
+  "jp": "「なにぃ！？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_03.BIN:3",
+  "offset": 2558422,
+  "size": 23,
+  "ptr": [
+   17
+  ],
+  "jp": "　ノストラダムスさまが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_03.BIN:4",
+  "offset": 2558450,
+  "size": 20,
+  "ptr": [
+   16
+  ],
+  "jp": "　なくなられた！？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_03.BIN:5",
+  "offset": 2558475,
+  "size": 33,
+  "ptr": [
+   22,
+   23
+  ],
+  "jp": "　・・・・・・・・・・・・・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_03.BIN:6",
+  "offset": 2558517,
+  "size": 34,
+  "ptr": [
+   21
+  ],
+  "jp": "　・・・・・・・・・・・・・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_03.BIN:7",
+  "offset": 2558556,
+  "size": 33,
+  "ptr": [
+   26
+  ],
+  "jp": "　どこへ　しゅうしょくしようかと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_03.BIN:8",
+  "offset": 2558594,
+  "size": 24,
+  "ptr": [
+   25
+  ],
+  "jp": "　かんがえちゅうなんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_03.BIN:9",
+  "offset": 2558623,
+  "size": 22,
+  "ptr": [
+   28
+  ],
+  "jp": "　ほうっておいてくれ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_03.BIN:10",
+  "offset": 2558650,
+  "size": 4,
+  "ptr": [
+   50
+  ],
+  "jp": "M028",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

@@ -1,0 +1,414 @@
+[
+ {
+  "id": "SN:EV_119.BIN:0",
+  "offset": 1019030,
+  "size": 6,
+  "ptr": [
+   16
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_119.BIN:1",
+  "offset": 1019041,
+  "size": 6,
+  "ptr": [
+   19
+  ],
+  "jp": "E146.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_119.BIN:2",
+  "offset": 1019052,
+  "size": 3,
+  "ptr": [
+   28
+  ],
+  "jp": "fc2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_119.BIN:3",
+  "offset": 1019060,
+  "size": 3,
+  "ptr": [
+   26
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_119.BIN:4",
+  "offset": 1019068,
+  "size": 3,
+  "ptr": [
+   24
+  ],
+  "jp": "m13",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_119.BIN:5",
+  "offset": 1019076,
+  "size": 3,
+  "ptr": [
+   22
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_119.BIN:6",
+  "offset": 1019084,
+  "size": 3,
+  "ptr": [
+   36,
+   53
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_119.BIN:7",
+  "offset": 1019096,
+  "size": 2,
+  "ptr": [
+   47,
+   64
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_119.BIN:8",
+  "offset": 1019107,
+  "size": 4,
+  "ptr": [
+   82
+  ],
+  "jp": "M032",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_119.BIN:9",
+  "offset": 1019116,
+  "size": 7,
+  "ptr": [
+   94,
+   110,
+   136,
+   154,
+   180
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:10",
+  "offset": 1019144,
+  "size": 15,
+  "ptr": [
+   93
+  ],
+  "jp": "「ごめんなさい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:11",
+  "offset": 1019164,
+  "size": 30,
+  "ptr": [
+   92
+  ],
+  "jp": "　とつぜん　おしかけちゃって{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:12",
+  "offset": 1019199,
+  "size": 21,
+  "ptr": [
+   109
+  ],
+  "jp": "「どうしても　あって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:13",
+  "offset": 1019225,
+  "size": 28,
+  "ptr": [
+   108
+  ],
+  "jp": "　おれいを　いいたかったの{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:14",
+  "offset": 1019258,
+  "size": 31,
+  "ptr": [
+   114
+  ],
+  "jp": "　それから　さっきは　あなたに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:15",
+  "offset": 1019294,
+  "size": 29,
+  "ptr": [
+   113
+  ],
+  "jp": "　しつれいなこと　しちゃって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:16",
+  "offset": 1019328,
+  "size": 26,
+  "ptr": [
+   112
+  ],
+  "jp": "　きを　わるくしないでね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:17",
+  "offset": 1019359,
+  "size": 21,
+  "ptr": [
+   117
+  ],
+  "jp": "　けっして　わるぎが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:18",
+  "offset": 1019385,
+  "size": 26,
+  "ptr": [
+   116
+  ],
+  "jp": "　あったわけじゃ　ないの{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:19",
+  "offset": 1019416,
+  "size": 29,
+  "ptr": [
+   135
+  ],
+  "jp": "「ユキトくんに　ひさしぶりに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:20",
+  "offset": 1019450,
+  "size": 21,
+  "ptr": [
+   134
+  ],
+  "jp": "　あえた　うれしさで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:21",
+  "offset": 1019476,
+  "size": 32,
+  "ptr": [
+   133
+  ],
+  "jp": "　われを　わすれちゃって・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:22",
+  "offset": 1019513,
+  "size": 13,
+  "ptr": [
+   153
+  ],
+  "jp": "「もし・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:23",
+  "offset": 1019531,
+  "size": 30,
+  "ptr": [
+   152
+  ],
+  "jp": "　よかったら　でいいんだけど{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:24",
+  "offset": 1019566,
+  "size": 21,
+  "ptr": [
+   158
+  ],
+  "jp": "　わたしのともだちの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:25",
+  "offset": 1019592,
+  "size": 25,
+  "ptr": [
+   157
+  ],
+  "jp": "　イヌと　ネコのはなしを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:26",
+  "offset": 1019622,
+  "size": 20,
+  "ptr": [
+   156
+  ],
+  "jp": "　きいてくれない？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:27",
+  "offset": 1019647,
+  "size": 29,
+  "ptr": [
+   179
+  ],
+  "jp": "「あのね　とっても　おかしな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_119.BIN:28",
+  "offset": 1019681,
+  "size": 26,
+  "ptr": [
+   178
+  ],
+  "jp": "　イヌと　ネコなの・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

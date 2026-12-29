@@ -1,0 +1,259 @@
+[
+ {
+  "id": "SN:EV_064B.BIN:0",
+  "offset": 775342,
+  "size": 1,
+  "ptr": [
+   41,
+   68,
+   77,
+   93,
+   114
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064B.BIN:1",
+  "offset": 775364,
+  "size": 21,
+  "ptr": [
+   63,
+   109
+  ],
+  "jp": "アルマニアンリーダー{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:2",
+  "offset": 775394,
+  "size": 21,
+  "ptr": [
+   62
+  ],
+  "jp": "「おまえ　よくやった{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:3",
+  "offset": 775420,
+  "size": 29,
+  "ptr": [
+   61
+  ],
+  "jp": "　シャネリアン　もどってきた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:4",
+  "offset": 775454,
+  "size": 16,
+  "ptr": [
+   60
+  ],
+  "jp": "　ほうび　やる{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:5",
+  "offset": 775475,
+  "size": 15,
+  "ptr": [
+   108
+  ],
+  "jp": "「この　やじり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:6",
+  "offset": 775495,
+  "size": 23,
+  "ptr": [
+   107
+  ],
+  "jp": "　てんから　ふってきた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:7",
+  "offset": 775523,
+  "size": 28,
+  "ptr": [
+   106
+  ],
+  "jp": "　おれのたから　これ　やる{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:8",
+  "offset": 775556,
+  "size": 6,
+  "ptr": [
+   140
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064B.BIN:9",
+  "offset": 775567,
+  "size": 6,
+  "ptr": [
+   143
+  ],
+  "jp": "E229.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064B.BIN:10",
+  "offset": 775578,
+  "size": 3,
+  "ptr": [
+   148
+  ],
+  "jp": "fc1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064B.BIN:11",
+  "offset": 775586,
+  "size": 3,
+  "ptr": [
+   146
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064B.BIN:12",
+  "offset": 775594,
+  "size": 3,
+  "ptr": [
+   156
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064B.BIN:13",
+  "offset": 775602,
+  "size": 2,
+  "ptr": [
+   167
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_064B.BIN:14",
+  "offset": 775609,
+  "size": 9,
+  "ptr": [
+   180
+  ],
+  "jp": "　パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:15",
+  "offset": 775623,
+  "size": 24,
+  "ptr": [
+   179
+  ],
+  "jp": "　キバを　てにいれた！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:16",
+  "offset": 775652,
+  "size": 29,
+  "ptr": [
+   183
+  ],
+  "jp": "　からだじゅうに　ここちよい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_064B.BIN:17",
+  "offset": 775686,
+  "size": 28,
+  "ptr": [
+   182
+  ],
+  "jp": "　やせいのちが　かけめぐる{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

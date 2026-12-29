@@ -1,0 +1,240 @@
+[
+ {
+  "id": "SN:AAA03_01.BIN:0",
+  "offset": 24433,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:1",
+  "offset": 24444,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "AN2.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:2",
+  "offset": 24455,
+  "size": 6,
+  "ptr": [
+   10
+  ],
+  "jp": "ANE1_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:3",
+  "offset": 24466,
+  "size": 6,
+  "ptr": [
+   9
+  ],
+  "jp": "ANE1_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:4",
+  "offset": 24477,
+  "size": 6,
+  "ptr": [
+   8
+  ],
+  "jp": "ANE1_3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:5",
+  "offset": 24488,
+  "size": 7,
+  "ptr": [
+   7
+  ],
+  "jp": "ANE1_E2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:6",
+  "offset": 24500,
+  "size": 4,
+  "ptr": [
+   237
+  ],
+  "jp": "M013",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:7",
+  "offset": 24509,
+  "size": 4,
+  "ptr": [
+   248
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:8",
+  "offset": 24518,
+  "size": 1,
+  "ptr": [
+   256
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:9",
+  "offset": 24524,
+  "size": 17,
+  "ptr": [
+   263
+  ],
+  "jp": "じゅうぎょういん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:AAA03_01.BIN:10",
+  "offset": 24546,
+  "size": 29,
+  "ptr": [
+   262
+  ],
+  "jp": "「なんですか　あなたたちは？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:AAA03_01.BIN:11",
+  "offset": 24580,
+  "size": 30,
+  "ptr": [
+   261
+  ],
+  "jp": "　ここは　たちいりきんしです{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:AAA03_01.BIN:12",
+  "offset": 24615,
+  "size": 4,
+  "ptr": [
+   265
+  ],
+  "jp": "S003",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA03_01.BIN:13",
+  "offset": 24624,
+  "size": 7,
+  "ptr": [
+   275
+  ],
+  "jp": "パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:AAA03_01.BIN:14",
+  "offset": 24636,
+  "size": 22,
+  "ptr": [
+   274
+  ],
+  "jp": "キバを　てにいれた！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:AAA03_01.BIN:15",
+  "offset": 24663,
+  "size": 25,
+  "ptr": [
+   278
+  ],
+  "jp": "からだじゅうに　やせいの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:AAA03_01.BIN:16",
+  "offset": 24693,
+  "size": 26,
+  "ptr": [
+   277
+  ],
+  "jp": "ちからが　みなぎってくる{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

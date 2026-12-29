@@ -1,0 +1,30 @@
+[
+ {
+  "id": "SN:EV_B25.BIN:0",
+  "offset": 1446012,
+  "size": 4,
+  "ptr": [
+   3
+  ],
+  "jp": "EM25",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_B25.BIN:1",
+  "offset": 1446021,
+  "size": 4,
+  "ptr": [
+   2
+  ],
+  "jp": "M008",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

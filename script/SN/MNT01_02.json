@@ -1,0 +1,226 @@
+[
+ {
+  "id": "SN:MNT01_02.BIN:0",
+  "offset": 2650540,
+  "size": 7,
+  "ptr": [
+   11
+  ],
+  "jp": "おとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:1",
+  "offset": 2650552,
+  "size": 33,
+  "ptr": [
+   10
+  ],
+  "jp": "「なんだろ？　こばいやって・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:2",
+  "offset": 2650590,
+  "size": 33,
+  "ptr": [
+   9
+  ],
+  "jp": "　かなり　あぶないってことかな？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:3",
+  "offset": 2650628,
+  "size": 32,
+  "ptr": [
+   8
+  ],
+  "jp": "　それは　ヤバイや　だろって？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:4",
+  "offset": 2650665,
+  "size": 4,
+  "ptr": [
+   28
+  ],
+  "jp": "U015",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:MNT01_02.BIN:5",
+  "offset": 2650674,
+  "size": 7,
+  "ptr": [
+   38
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:6",
+  "offset": 2650686,
+  "size": 29,
+  "ptr": [
+   37
+  ],
+  "jp": "「ここは　しおのかおりがする{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:7",
+  "offset": 2650720,
+  "size": 16,
+  "ptr": [
+   36
+  ],
+  "jp": "　いいまちだね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:8",
+  "offset": 2650741,
+  "size": 11,
+  "ptr": [
+   44
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:9",
+  "offset": 2650757,
+  "size": 29,
+  "ptr": [
+   43
+  ],
+  "jp": "「へぇ！　にんげんのまちにも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:10",
+  "offset": 2650791,
+  "size": 31,
+  "ptr": [
+   42
+  ],
+  "jp": "　こんな　のんびりしたところが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:11",
+  "offset": 2650827,
+  "size": 14,
+  "ptr": [
+   41
+  ],
+  "jp": "　あるんだね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:12",
+  "offset": 2650846,
+  "size": 13,
+  "ptr": [
+   49
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:13",
+  "offset": 2650864,
+  "size": 27,
+  "ptr": [
+   48
+  ],
+  "jp": "「これが　しおのかおりって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:14",
+  "offset": 2650896,
+  "size": 16,
+  "ptr": [
+   47
+  ],
+  "jp": "　やつか・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:MNT01_02.BIN:15",
+  "offset": 2650917,
+  "size": 30,
+  "ptr": [
+   51
+  ],
+  "jp": "　ちっと　なまぐさくねぇか？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,370 @@
+[
+ {
+  "id": "SN:ZAS02_14.BIN:0",
+  "offset": 3192403,
+  "size": 4,
+  "ptr": [
+   121
+  ],
+  "jp": "M014",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:1",
+  "offset": 3192412,
+  "size": 4,
+  "ptr": [
+   142,
+   176,
+   210
+  ],
+  "jp": "S002",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:2",
+  "offset": 3192429,
+  "size": 7,
+  "ptr": [
+   147,
+   155,
+   181,
+   189,
+   215,
+   223
+  ],
+  "jp": "パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:3",
+  "offset": 3192461,
+  "size": 13,
+  "ptr": [
+   146,
+   154
+  ],
+  "jp": "あまいこなを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:4",
+  "offset": 3192483,
+  "size": 14,
+  "ptr": [
+   145,
+   179,
+   213
+  ],
+  "jp": "てにいれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:5",
+  "offset": 3192510,
+  "size": 4,
+  "ptr": [
+   149,
+   183,
+   217
+  ],
+  "jp": "M029",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:6",
+  "offset": 3192527,
+  "size": 10,
+  "ptr": [
+   153,
+   187,
+   221
+  ],
+  "jp": "みつけた{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:7",
+  "offset": 3192550,
+  "size": 32,
+  "ptr": [
+   157,
+   191,
+   225
+  ],
+  "jp": "しかし　もてないのであきらめた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:8",
+  "offset": 3192595,
+  "size": 13,
+  "ptr": [
+   180,
+   188
+  ],
+  "jp": "ダンボールを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:9",
+  "offset": 3192617,
+  "size": 17,
+  "ptr": [
+   214,
+   222
+  ],
+  "jp": "ちょうぜつのみを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:10",
+  "offset": 3192643,
+  "size": 7,
+  "ptr": [
+   231
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:11",
+  "offset": 3192655,
+  "size": 19,
+  "ptr": [
+   230
+  ],
+  "jp": "「さばくはあついし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:12",
+  "offset": 3192679,
+  "size": 31,
+  "ptr": [
+   229
+  ],
+  "jp": "　あのロボットも　いいんかいも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:13",
+  "offset": 3192715,
+  "size": 18,
+  "ptr": [
+   228
+  ],
+  "jp": "　いまいましいし{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:14",
+  "offset": 3192738,
+  "size": 30,
+  "ptr": [
+   233
+  ],
+  "jp": "　はらがたつことばっかりだ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:15",
+  "offset": 3192773,
+  "size": 11,
+  "ptr": [
+   238
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:16",
+  "offset": 3192789,
+  "size": 27,
+  "ptr": [
+   237
+  ],
+  "jp": "「いまは　はなしかけないで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:17",
+  "offset": 3192821,
+  "size": 16,
+  "ptr": [
+   236
+  ],
+  "jp": "　ちょうだい！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:18",
+  "offset": 3192842,
+  "size": 21,
+  "ptr": [
+   242
+  ],
+  "jp": "　はらがたってるから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:19",
+  "offset": 3192868,
+  "size": 17,
+  "ptr": [
+   241
+  ],
+  "jp": "　なんか　とても{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:20",
+  "offset": 3192890,
+  "size": 26,
+  "ptr": [
+   240
+  ],
+  "jp": "　ひどいこといいそうだよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:21",
+  "offset": 3192921,
+  "size": 13,
+  "ptr": [
+   248
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:22",
+  "offset": 3192939,
+  "size": 9,
+  "ptr": [
+   247
+  ],
+  "jp": "「パル！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:23",
+  "offset": 3192953,
+  "size": 31,
+  "ptr": [
+   246
+  ],
+  "jp": "　ぜったい　ノストラのやろうを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:ZAS02_14.BIN:24",
+  "offset": 3192989,
+  "size": 20,
+  "ptr": [
+   245
+  ],
+  "jp": "　やっつけようぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

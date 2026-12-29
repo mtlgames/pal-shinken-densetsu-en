@@ -1,0 +1,159 @@
+[
+ {
+  "id": "SN:EV_102.BIN:0",
+  "offset": 948582,
+  "size": 9,
+  "ptr": [
+   3,
+   13
+  ],
+  "jp": "ホッター{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:1",
+  "offset": 948600,
+  "size": 21,
+  "ptr": [
+   2
+  ],
+  "jp": "「おまちしてましたよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:2",
+  "offset": 948626,
+  "size": 33,
+  "ptr": [
+   1
+  ],
+  "jp": "　にゅうじょうりょうは　はらって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:3",
+  "offset": 948664,
+  "size": 14,
+  "ptr": [
+   0
+  ],
+  "jp": "　おきました{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:4",
+  "offset": 948683,
+  "size": 11,
+  "ptr": [
+   7
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:5",
+  "offset": 948699,
+  "size": 21,
+  "ptr": [
+   6
+  ],
+  "jp": "「パル　アタイたちは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:6",
+  "offset": 948725,
+  "size": 22,
+  "ptr": [
+   5
+  ],
+  "jp": "　ここで　まっとくよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:7",
+  "offset": 948752,
+  "size": 13,
+  "ptr": [
+   10
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:8",
+  "offset": 948770,
+  "size": 32,
+  "ptr": [
+   9
+  ],
+  "jp": "「さっさと　かたづけて　くれや{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:9",
+  "offset": 948807,
+  "size": 24,
+  "ptr": [
+   12
+  ],
+  "jp": "「さぁ　まいりましょう{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_102.BIN:10",
+  "offset": 948836,
+  "size": 1,
+  "ptr": [
+   18,
+   33,
+   38
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

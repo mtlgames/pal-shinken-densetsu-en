@@ -1,0 +1,101 @@
+[
+ {
+  "id": "SN:EV_120.BIN:0",
+  "offset": 1020284,
+  "size": 13,
+  "ptr": [
+   16
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_120.BIN:1",
+  "offset": 1020302,
+  "size": 27,
+  "ptr": [
+   15
+  ],
+  "jp": "「おい　パル　たいへんだ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_120.BIN:2",
+  "offset": 1020334,
+  "size": 21,
+  "ptr": [
+   14
+  ],
+  "jp": "　ユキトと　カオルが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_120.BIN:3",
+  "offset": 1020360,
+  "size": 18,
+  "ptr": [
+   13
+  ],
+  "jp": "　いねえんだよ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_120.BIN:4",
+  "offset": 1020383,
+  "size": 29,
+  "ptr": [
+   19
+  ],
+  "jp": "　ねぼけてる　ばあいじゃねぇ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_120.BIN:5",
+  "offset": 1020417,
+  "size": 22,
+  "ptr": [
+   18
+  ],
+  "jp": "　さきに　いってるぞ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_120.BIN:6",
+  "offset": 1020444,
+  "size": 1,
+  "ptr": [
+   35,
+   44
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

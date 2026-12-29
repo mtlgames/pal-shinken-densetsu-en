@@ -1,0 +1,336 @@
+[
+ {
+  "id": "SN:EV_068.BIN:0",
+  "offset": 797365,
+  "size": 1,
+  "ptr": [
+   3,
+   12,
+   165,
+   184
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:1",
+  "offset": 797383,
+  "size": 6,
+  "ptr": [
+   26,
+   221
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:2",
+  "offset": 797398,
+  "size": 6,
+  "ptr": [
+   29
+  ],
+  "jp": "E022.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:3",
+  "offset": 797409,
+  "size": 3,
+  "ptr": [
+   46
+  ],
+  "jp": "fc0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:4",
+  "offset": 797417,
+  "size": 3,
+  "ptr": [
+   44,
+   237
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:5",
+  "offset": 797429,
+  "size": 3,
+  "ptr": [
+   38,
+   42,
+   247
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:6",
+  "offset": 797445,
+  "size": 3,
+  "ptr": [
+   40,
+   249
+  ],
+  "jp": "m10",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:7",
+  "offset": 797457,
+  "size": 2,
+  "ptr": [
+   32,
+   34,
+   36,
+   241,
+   243,
+   245
+  ],
+  "jp": "al",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:8",
+  "offset": 797484,
+  "size": 3,
+  "ptr": [
+   54,
+   71,
+   95,
+   112,
+   129,
+   146,
+   257,
+   281,
+   305,
+   329,
+   353,
+   381,
+   398,
+   415,
+   443,
+   460
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:9",
+  "offset": 797552,
+  "size": 2,
+  "ptr": [
+   65,
+   82,
+   106,
+   123,
+   140,
+   157,
+   268,
+   292,
+   316,
+   340,
+   364,
+   375,
+   392,
+   409,
+   426,
+   437,
+   454,
+   471,
+   482
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:10",
+  "offset": 797631,
+  "size": 2,
+  "ptr": [
+   89,
+   275,
+   299,
+   323,
+   347
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:11",
+  "offset": 797654,
+  "size": 11,
+  "ptr": [
+   210
+  ],
+  "jp": "せんちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_068.BIN:12",
+  "offset": 797670,
+  "size": 15,
+  "ptr": [
+   209
+  ],
+  "jp": "「おれのふねに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_068.BIN:13",
+  "offset": 797690,
+  "size": 23,
+  "ptr": [
+   208
+  ],
+  "jp": "　きずをつけた　バツだ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_068.BIN:14",
+  "offset": 797718,
+  "size": 22,
+  "ptr": [
+   207
+  ],
+  "jp": "　おう　やっちまえ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_068.BIN:15",
+  "offset": 797745,
+  "size": 11,
+  "ptr": [
+   213
+  ],
+  "jp": "ふくちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_068.BIN:16",
+  "offset": 797761,
+  "size": 28,
+  "ptr": [
+   212
+  ],
+  "jp": "「がってん　しょうちっ！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_068.BIN:17",
+  "offset": 797794,
+  "size": 6,
+  "ptr": [
+   224
+  ],
+  "jp": "E233.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:18",
+  "offset": 797805,
+  "size": 2,
+  "ptr": [
+   239
+  ],
+  "jp": "fe",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_068.BIN:19",
+  "offset": 797812,
+  "size": 2,
+  "ptr": [
+   227,
+   229,
+   231,
+   233,
+   235
+  ],
+  "jp": "tn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

@@ -1,0 +1,507 @@
+[
+ {
+  "id": "SN:FUJ02_03.BIN:0",
+  "offset": 1727527,
+  "size": 17,
+  "ptr": [
+   22,
+   58
+  ],
+  "jp": "じゅうぎょういん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:1",
+  "offset": 1727553,
+  "size": 18,
+  "ptr": [
+   21
+  ],
+  "jp": "「おいでませ！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:2",
+  "offset": 1727576,
+  "size": 28,
+  "ptr": [
+   25
+  ],
+  "jp": "　１ぱく　￥{var:01035601}になります{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:3",
+  "offset": 1727609,
+  "size": 24,
+  "ptr": [
+   24
+  ],
+  "jp": "　おとまりになりますか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:4",
+  "offset": 1727638,
+  "size": 23,
+  "ptr": [
+   34
+  ],
+  "jp": "　ありがとうございます{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:5",
+  "offset": 1727666,
+  "size": 17,
+  "ptr": [
+   33
+  ],
+  "jp": "　では　あさまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:6",
+  "offset": 1727688,
+  "size": 20,
+  "ptr": [
+   32
+  ],
+  "jp": "　ごゆっくり・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:7",
+  "offset": 1727713,
+  "size": 4,
+  "ptr": [
+   37
+  ],
+  "jp": "S006",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:8",
+  "offset": 1727722,
+  "size": 4,
+  "ptr": [
+   53
+  ],
+  "jp": "M022",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:9",
+  "offset": 1727731,
+  "size": 21,
+  "ptr": [
+   57
+  ],
+  "jp": "「おはようございます{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:10",
+  "offset": 1727757,
+  "size": 22,
+  "ptr": [
+   56
+  ],
+  "jp": "　またの　おこしを！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:11",
+  "offset": 1727784,
+  "size": 13,
+  "ptr": [
+   63
+  ],
+  "jp": "　そうですか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:12",
+  "offset": 1727802,
+  "size": 21,
+  "ptr": [
+   62
+  ],
+  "jp": "　ですが　みたところ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:13",
+  "offset": 1727828,
+  "size": 22,
+  "ptr": [
+   61
+  ],
+  "jp": "　おつかれのごようす{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:14",
+  "offset": 1727855,
+  "size": 19,
+  "ptr": [
+   66
+  ],
+  "jp": "　あまり　ごむりを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:15",
+  "offset": 1727879,
+  "size": 24,
+  "ptr": [
+   65
+  ],
+  "jp": "　なさらぬように・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:16",
+  "offset": 1727908,
+  "size": 25,
+  "ptr": [
+   71
+  ],
+  "jp": "　もうしわけありませんが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:17",
+  "offset": 1727938,
+  "size": 31,
+  "ptr": [
+   70
+  ],
+  "jp": "　おきゃくさまの　おてもちでは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:18",
+  "offset": 1727974,
+  "size": 28,
+  "ptr": [
+   69
+  ],
+  "jp": "　ごしゅくはく　できません{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:19",
+  "offset": 1728007,
+  "size": 19,
+  "ptr": [
+   74
+  ],
+  "jp": "　またの　おこしを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:20",
+  "offset": 1728031,
+  "size": 26,
+  "ptr": [
+   73
+  ],
+  "jp": "　おまちいたしております{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:21",
+  "offset": 1728062,
+  "size": 4,
+  "ptr": [
+   97
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:22",
+  "offset": 1728071,
+  "size": 1,
+  "ptr": [
+   107
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:23",
+  "offset": 1728077,
+  "size": 7,
+  "ptr": [
+   122
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:24",
+  "offset": 1728089,
+  "size": 31,
+  "ptr": [
+   121
+  ],
+  "jp": "「あんな　じけんがあったなんて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:25",
+  "offset": 1728125,
+  "size": 30,
+  "ptr": [
+   120
+  ],
+  "jp": "　いまみると　うそみたいだね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:26",
+  "offset": 1728160,
+  "size": 11,
+  "ptr": [
+   127
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:27",
+  "offset": 1728176,
+  "size": 24,
+  "ptr": [
+   126
+  ],
+  "jp": "「あんなことが　あっても",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:28",
+  "offset": 1728205,
+  "size": 34,
+  "ptr": [
+   125
+  ],
+  "jp": "　このやまは　きれいなもんだねぇ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:29",
+  "offset": 1728244,
+  "size": 13,
+  "ptr": [
+   133
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:30",
+  "offset": 1728262,
+  "size": 27,
+  "ptr": [
+   132
+  ],
+  "jp": "「また　フジのやまをのぼる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:31",
+  "offset": 1728294,
+  "size": 25,
+  "ptr": [
+   131
+  ],
+  "jp": "　なんていうつもりじゃあ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:32",
+  "offset": 1728324,
+  "size": 16,
+  "ptr": [
+   130
+  ],
+  "jp": "　ないだろうな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:33",
+  "offset": 1728345,
+  "size": 15,
+  "ptr": [
+   137
+  ],
+  "jp": "　こんどはよぉ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:34",
+  "offset": 1728365,
+  "size": 23,
+  "ptr": [
+   136
+  ],
+  "jp": "　なにかのりものにでも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ02_03.BIN:35",
+  "offset": 1728393,
+  "size": 28,
+  "ptr": [
+   135
+  ],
+  "jp": "　のっていかねぇか　パル？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

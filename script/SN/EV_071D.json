@@ -1,0 +1,115 @@
+[
+ {
+  "id": "SN:EV_071D.BIN:0",
+  "offset": 817234,
+  "size": 9,
+  "ptr": [
+   2,
+   10
+  ],
+  "jp": "キョウコ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_071D.BIN:1",
+  "offset": 817252,
+  "size": 23,
+  "ptr": [
+   1
+  ],
+  "jp": "「・・・そうか　ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_071D.BIN:2",
+  "offset": 817280,
+  "size": 22,
+  "ptr": [
+   0
+  ],
+  "jp": "　まにあわなかったか{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_071D.BIN:3",
+  "offset": 817307,
+  "size": 7,
+  "ptr": [
+   5
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_071D.BIN:4",
+  "offset": 817319,
+  "size": 18,
+  "ptr": [
+   4
+  ],
+  "jp": "「・・・キョウコ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_071D.BIN:5",
+  "offset": 817342,
+  "size": 33,
+  "ptr": [
+   9
+  ],
+  "jp": "「なにが　あったか　しらないけど{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_071D.BIN:6",
+  "offset": 817380,
+  "size": 23,
+  "ptr": [
+   8
+  ],
+  "jp": "　カオルを　なかしたら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_071D.BIN:7",
+  "offset": 817408,
+  "size": 32,
+  "ptr": [
+   7
+  ],
+  "jp": "　アタイが　しょうちしないよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

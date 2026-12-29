@@ -1,0 +1,255 @@
+[
+ {
+  "id": "SN:EV_140.BIN:0",
+  "offset": 1067178,
+  "size": 9,
+  "ptr": [
+   3,
+   23
+  ],
+  "jp": "きちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:1",
+  "offset": 1067196,
+  "size": 33,
+  "ptr": [
+   2
+  ],
+  "jp": "「あのまま　こうげきされていたら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:2",
+  "offset": 1067234,
+  "size": 19,
+  "ptr": [
+   1
+  ],
+  "jp": "　たいへんなことに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:3",
+  "offset": 1067258,
+  "size": 18,
+  "ptr": [
+   0
+  ],
+  "jp": "　なっていました{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:4",
+  "offset": 1067281,
+  "size": 27,
+  "ptr": [
+   7
+  ],
+  "jp": "　きちょうとして　おれいを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:5",
+  "offset": 1067313,
+  "size": 17,
+  "ptr": [
+   6
+  ],
+  "jp": "　もうしあげます{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:6",
+  "offset": 1067335,
+  "size": 26,
+  "ptr": [
+   5
+  ],
+  "jp": "　ほんとうに　ありがとう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:7",
+  "offset": 1067366,
+  "size": 11,
+  "ptr": [
+   11
+  ],
+  "jp": "ふくちょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:8",
+  "offset": 1067382,
+  "size": 17,
+  "ptr": [
+   10
+  ],
+  "jp": "「き　きちょう！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:9",
+  "offset": 1067404,
+  "size": 16,
+  "ptr": [
+   9
+  ],
+  "jp": "　たいへんです{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:10",
+  "offset": 1067425,
+  "size": 21,
+  "ptr": [
+   14
+  ],
+  "jp": "　こうどが　どんどん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:11",
+  "offset": 1067451,
+  "size": 18,
+  "ptr": [
+   13
+  ],
+  "jp": "　さがっています{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:12",
+  "offset": 1067474,
+  "size": 4,
+  "ptr": [
+   16
+  ],
+  "jp": "M036",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_140.BIN:13",
+  "offset": 1067483,
+  "size": 19,
+  "ptr": [
+   20
+  ],
+  "jp": "　けいきは　すべて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:14",
+  "offset": 1067507,
+  "size": 24,
+  "ptr": [
+   19
+  ],
+  "jp": "　いじょうありません！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:15",
+  "offset": 1067536,
+  "size": 14,
+  "ptr": [
+   22
+  ],
+  "jp": "「な　なに！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:16",
+  "offset": 1067555,
+  "size": 25,
+  "ptr": [
+   26
+  ],
+  "jp": "　すいませんが　おせきに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140.BIN:17",
+  "offset": 1067585,
+  "size": 24,
+  "ptr": [
+   25
+  ],
+  "jp": "　もどっていてください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

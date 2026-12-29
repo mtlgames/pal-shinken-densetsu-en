@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SN:EV_150.BIN:0",
+  "offset": 1122388,
+  "size": 15,
+  "ptr": [
+   3
+  ],
+  "jp": "ガードロボット{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_150.BIN:1",
+  "offset": 1122408,
+  "size": 33,
+  "ptr": [
+   2
+  ],
+  "jp": "「チンニュウシャ　シンニュウシャ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_150.BIN:2",
+  "offset": 1122446,
+  "size": 31,
+  "ptr": [
+   1
+  ],
+  "jp": "　ハイジョ　ハイジョ　ハイジョ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_150.BIN:3",
+  "offset": 1122482,
+  "size": 34,
+  "ptr": [
+   0
+  ],
+  "jp": "　ハイジョ　ハイジョ　ハイジョ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_150.BIN:4",
+  "offset": 1122521,
+  "size": 30,
+  "ptr": [
+   9
+  ],
+  "jp": "ガードロボットがあらわれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

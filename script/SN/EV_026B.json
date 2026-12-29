@@ -1,0 +1,267 @@
+[
+ {
+  "id": "SN:EV_026B.BIN:0",
+  "offset": 650532,
+  "size": 11,
+  "ptr": [
+   3,
+   193
+  ],
+  "jp": "しゃしょう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:1",
+  "offset": 650552,
+  "size": 17,
+  "ptr": [
+   2
+  ],
+  "jp": "「おせきですか？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:2",
+  "offset": 650574,
+  "size": 27,
+  "ptr": [
+   1
+  ],
+  "jp": "　このせきなら　ここですね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:3",
+  "offset": 650606,
+  "size": 28,
+  "ptr": [
+   0
+  ],
+  "jp": "　どうぞ　おすわりください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:4",
+  "offset": 650639,
+  "size": 1,
+  "ptr": [
+   7,
+   12,
+   21,
+   26,
+   43,
+   55,
+   67,
+   88,
+   105,
+   121,
+   146,
+   164,
+   207
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_026B.BIN:5",
+  "offset": 650693,
+  "size": 29,
+  "ptr": [
+   192
+  ],
+  "jp": "「ゆめの　とっきゅうれっしゃ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:6",
+  "offset": 650727,
+  "size": 29,
+  "ptr": [
+   191
+  ],
+  "jp": "　ウララごうに　ごじょうしゃ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:7",
+  "offset": 650761,
+  "size": 12,
+  "ptr": [
+   190
+  ],
+  "jp": "　いただき{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:8",
+  "offset": 650778,
+  "size": 32,
+  "ptr": [
+   195
+  ],
+  "jp": "　まことにありがとうございます{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:9",
+  "offset": 650815,
+  "size": 33,
+  "ptr": [
+   199
+  ],
+  "jp": "　ウララごうには　ばいてんなどの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:10",
+  "offset": 650853,
+  "size": 33,
+  "ptr": [
+   198
+  ],
+  "jp": "　しょくどうしゃが　ありますので{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:11",
+  "offset": 650891,
+  "size": 30,
+  "ptr": [
+   197
+  ],
+  "jp": "　どうぞ　ごりよう　ください{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:12",
+  "offset": 650926,
+  "size": 11,
+  "ptr": [
+   203
+  ],
+  "jp": "　それでは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:13",
+  "offset": 650942,
+  "size": 15,
+  "ptr": [
+   202
+  ],
+  "jp": "　はっしゃまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:14",
+  "offset": 650962,
+  "size": 32,
+  "ptr": [
+   201
+  ],
+  "jp": "　しょうしょう　おまちください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:15",
+  "offset": 650999,
+  "size": 11,
+  "ptr": [
+   223
+  ],
+  "jp": "アナウンス{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:16",
+  "offset": 651015,
+  "size": 25,
+  "ptr": [
+   222
+  ],
+  "jp": "「ウララごう　フジゆきが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_026B.BIN:17",
+  "offset": 651045,
+  "size": 32,
+  "ptr": [
+   221
+  ],
+  "jp": "　まもなく　はっしゃいたします{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

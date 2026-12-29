@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SN:EV_077B.BIN:0",
+  "offset": 831687,
+  "size": 11,
+  "ptr": [
+   3
+  ],
+  "jp": "かんりにん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_077B.BIN:1",
+  "offset": 831703,
+  "size": 17,
+  "ptr": [
+   2
+  ],
+  "jp": "「なんてことだ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_077B.BIN:2",
+  "offset": 831725,
+  "size": 25,
+  "ptr": [
+   1
+  ],
+  "jp": "　せっかくの　けいかくが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_077B.BIN:3",
+  "offset": 831755,
+  "size": 16,
+  "ptr": [
+   0
+  ],
+  "jp": "　だいなしだ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_077B.BIN:4",
+  "offset": 831776,
+  "size": 1,
+  "ptr": [
+   11
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

@@ -1,0 +1,73 @@
+[
+ {
+  "id": "SN:EV_MG08.BIN:0",
+  "offset": 1632465,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG08.BIN:1",
+  "offset": 1632476,
+  "size": 6,
+  "ptr": [
+   7
+  ],
+  "jp": "MG08.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG08.BIN:2",
+  "offset": 1632487,
+  "size": 3,
+  "ptr": [
+   16
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG08.BIN:3",
+  "offset": 1632495,
+  "size": 3,
+  "ptr": [
+   14
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_MG08.BIN:4",
+  "offset": 1632503,
+  "size": 2,
+  "ptr": [
+   10,
+   12
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

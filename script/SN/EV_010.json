@@ -1,0 +1,170 @@
+[
+ {
+  "id": "SN:EV_010.BIN:0",
+  "offset": 557656,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_010.BIN:1",
+  "offset": 557667,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "E003.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_010.BIN:2",
+  "offset": 557678,
+  "size": 3,
+  "ptr": [
+   9
+  ],
+  "jp": "fc0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_010.BIN:3",
+  "offset": 557686,
+  "size": 3,
+  "ptr": [
+   7
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_010.BIN:4",
+  "offset": 557694,
+  "size": 3,
+  "ptr": [
+   17
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_010.BIN:5",
+  "offset": 557702,
+  "size": 2,
+  "ptr": [
+   28
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_010.BIN:6",
+  "offset": 557709,
+  "size": 21,
+  "ptr": [
+   42
+  ],
+  "jp": "カオルの　ひとみから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_010.BIN:7",
+  "offset": 557735,
+  "size": 29,
+  "ptr": [
+   41
+  ],
+  "jp": "いくつかの　あたたかいものが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_010.BIN:8",
+  "offset": 557769,
+  "size": 14,
+  "ptr": [
+   40
+  ],
+  "jp": "ながれおちた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_010.BIN:9",
+  "offset": 557788,
+  "size": 1,
+  "ptr": [
+   64
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_010.BIN:10",
+  "offset": 557794,
+  "size": 7,
+  "ptr": [
+   79
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_010.BIN:11",
+  "offset": 557806,
+  "size": 22,
+  "ptr": [
+   78
+  ],
+  "jp": "「・・・いこう　パル{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

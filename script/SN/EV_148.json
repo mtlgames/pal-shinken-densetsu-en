@@ -1,0 +1,58 @@
+[
+ {
+  "id": "SN:EV_148.BIN:0",
+  "offset": 1118357,
+  "size": 15,
+  "ptr": [
+   2
+  ],
+  "jp": "ガードロボット{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_148.BIN:1",
+  "offset": 1118377,
+  "size": 25,
+  "ptr": [
+   1
+  ],
+  "jp": "「トウロクシャ　イガイノ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_148.BIN:2",
+  "offset": 1118407,
+  "size": 26,
+  "ptr": [
+   0
+  ],
+  "jp": "　タチイリヲ　キンジマス{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_148.BIN:3",
+  "offset": 1118438,
+  "size": 30,
+  "ptr": [
+   14
+  ],
+  "jp": "ガードロボットがあらわれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

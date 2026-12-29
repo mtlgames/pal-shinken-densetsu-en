@@ -1,0 +1,453 @@
+[
+ {
+  "id": "SN:FUJ01_02.BIN:0",
+  "offset": 1699164,
+  "size": 9,
+  "ptr": [
+   9,
+   53,
+   57
+  ],
+  "jp": "てんいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:1",
+  "offset": 1699186,
+  "size": 24,
+  "ptr": [
+   8
+  ],
+  "jp": "「いらっしゃいませ！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:2",
+  "offset": 1699215,
+  "size": 18,
+  "ptr": [
+   52
+  ],
+  "jp": "「また　どうぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:3",
+  "offset": 1699238,
+  "size": 17,
+  "ptr": [
+   56
+  ],
+  "jp": "「{var:01065601}ですね？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:4",
+  "offset": 1699260,
+  "size": 12,
+  "ptr": [
+   61
+  ],
+  "jp": "　{var:01075601}こで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:5",
+  "offset": 1699277,
+  "size": 12,
+  "ptr": [
+   60
+  ],
+  "jp": "　￥{var:01085601}に{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:6",
+  "offset": 1699294,
+  "size": 30,
+  "ptr": [
+   59
+  ],
+  "jp": "　なりますが　よろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:7",
+  "offset": 1699329,
+  "size": 20,
+  "ptr": [
+   76
+  ],
+  "jp": "　まいど　どうも！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:8",
+  "offset": 1699354,
+  "size": 15,
+  "ptr": [
+   81
+  ],
+  "jp": "　おきゃくさん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:9",
+  "offset": 1699374,
+  "size": 15,
+  "ptr": [
+   80
+  ],
+  "jp": "　ちょっと￥が{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:10",
+  "offset": 1699394,
+  "size": 22,
+  "ptr": [
+   79
+  ],
+  "jp": "　たりないようですね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:11",
+  "offset": 1699421,
+  "size": 25,
+  "ptr": [
+   85
+  ],
+  "jp": "　おきゃくさん　ちょっと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:12",
+  "offset": 1699451,
+  "size": 26,
+  "ptr": [
+   84
+  ],
+  "jp": "　もちきれないようですね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:13",
+  "offset": 1699482,
+  "size": 4,
+  "ptr": [
+   104,
+   134
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:14",
+  "offset": 1699495,
+  "size": 1,
+  "ptr": [
+   141
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:15",
+  "offset": 1699501,
+  "size": 7,
+  "ptr": [
+   151
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:16",
+  "offset": 1699513,
+  "size": 19,
+  "ptr": [
+   150
+  ],
+  "jp": "「あのおばあさんは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:17",
+  "offset": 1699537,
+  "size": 26,
+  "ptr": [
+   149
+  ],
+  "jp": "　フジのやまで　カオルの{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:18",
+  "offset": 1699568,
+  "size": 19,
+  "ptr": [
+   154
+  ],
+  "jp": "　うたをきいたって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:19",
+  "offset": 1699592,
+  "size": 22,
+  "ptr": [
+   153
+  ],
+  "jp": "　いってたけど・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:20",
+  "offset": 1699619,
+  "size": 11,
+  "ptr": [
+   160
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:21",
+  "offset": 1699635,
+  "size": 17,
+  "ptr": [
+   159
+  ],
+  "jp": "「フジのやまって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:22",
+  "offset": 1699657,
+  "size": 33,
+  "ptr": [
+   158
+  ],
+  "jp": "　とおくからみると　やさしそうで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:23",
+  "offset": 1699695,
+  "size": 34,
+  "ptr": [
+   157
+  ],
+  "jp": "　キレイなやまって　かんじだけど{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:24",
+  "offset": 1699734,
+  "size": 29,
+  "ptr": [
+   164
+  ],
+  "jp": "　ちかくでみると　これがまた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:25",
+  "offset": 1699768,
+  "size": 23,
+  "ptr": [
+   163
+  ],
+  "jp": "　すごく　きびしそうで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:26",
+  "offset": 1699796,
+  "size": 26,
+  "ptr": [
+   162
+  ],
+  "jp": "　べつの　やまみたいだよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:27",
+  "offset": 1699827,
+  "size": 24,
+  "ptr": [
+   166
+  ],
+  "jp": "　なんか　ふしぎだねぇ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:28",
+  "offset": 1699856,
+  "size": 13,
+  "ptr": [
+   172
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:29",
+  "offset": 1699874,
+  "size": 27,
+  "ptr": [
+   171
+  ],
+  "jp": "「おお　これがウワサにきく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:30",
+  "offset": 1699906,
+  "size": 17,
+  "ptr": [
+   170
+  ],
+  "jp": "　フジのやまか！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FUJ01_02.BIN:31",
+  "offset": 1699928,
+  "size": 24,
+  "ptr": [
+   169
+  ],
+  "jp": "　キレイなもんだなぁ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

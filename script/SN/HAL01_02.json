@@ -1,0 +1,394 @@
+[
+ {
+  "id": "SN:HAL01_02.BIN:0",
+  "offset": 1785550,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_02.BIN:1",
+  "offset": 1785561,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "KS4.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_02.BIN:2",
+  "offset": 1785572,
+  "size": 6,
+  "ptr": [
+   10
+  ],
+  "jp": "ZOO1_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_02.BIN:3",
+  "offset": 1785583,
+  "size": 5,
+  "ptr": [
+   9
+  ],
+  "jp": "KS4_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_02.BIN:4",
+  "offset": 1785593,
+  "size": 5,
+  "ptr": [
+   8
+  ],
+  "jp": "KS4_3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_02.BIN:5",
+  "offset": 1785603,
+  "size": 5,
+  "ptr": [
+   7
+  ],
+  "jp": "KS4_E",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_02.BIN:6",
+  "offset": 1785613,
+  "size": 4,
+  "ptr": [
+   225
+  ],
+  "jp": "M022",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HAL01_02.BIN:7",
+  "offset": 1785622,
+  "size": 9,
+  "ptr": [
+   261
+  ],
+  "jp": "てんいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:8",
+  "offset": 1785636,
+  "size": 25,
+  "ptr": [
+   260
+  ],
+  "jp": "「じゃくはいもの　ですが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:9",
+  "offset": 1785666,
+  "size": 26,
+  "ptr": [
+   259
+  ],
+  "jp": "　よろしくおねがいします{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:10",
+  "offset": 1785697,
+  "size": 7,
+  "ptr": [
+   274
+  ],
+  "jp": "スズキ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:11",
+  "offset": 1785709,
+  "size": 13,
+  "ptr": [
+   273
+  ],
+  "jp": "「オレたちの{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:12",
+  "offset": 1785727,
+  "size": 21,
+  "ptr": [
+   272
+  ],
+  "jp": "　みんしゅうパワーを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:13",
+  "offset": 1785753,
+  "size": 18,
+  "ptr": [
+   271
+  ],
+  "jp": "　みせてやるぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:14",
+  "offset": 1785776,
+  "size": 7,
+  "ptr": [
+   280
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:15",
+  "offset": 1785788,
+  "size": 17,
+  "ptr": [
+   279
+  ],
+  "jp": "「ちっくしょう！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:16",
+  "offset": 1785810,
+  "size": 19,
+  "ptr": [
+   278
+  ],
+  "jp": "　あの　ロボットに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:17",
+  "offset": 1785834,
+  "size": 20,
+  "ptr": [
+   277
+  ],
+  "jp": "　してやられたよ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:18",
+  "offset": 1785859,
+  "size": 34,
+  "ptr": [
+   282
+  ],
+  "jp": "　こんどは　ただじゃおかないぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:19",
+  "offset": 1785898,
+  "size": 11,
+  "ptr": [
+   287
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:20",
+  "offset": 1785914,
+  "size": 27,
+  "ptr": [
+   286
+  ],
+  "jp": "「あのロボット　ぜったいに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:21",
+  "offset": 1785946,
+  "size": 34,
+  "ptr": [
+   285
+  ],
+  "jp": "　スクラップにしてやるんだから！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:22",
+  "offset": 1785985,
+  "size": 15,
+  "ptr": [
+   290
+  ],
+  "jp": "　このアタイを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:23",
+  "offset": 1786005,
+  "size": 32,
+  "ptr": [
+   289
+  ],
+  "jp": "　うみに　おとしたんだからね！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:24",
+  "offset": 1786042,
+  "size": 13,
+  "ptr": [
+   296
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:25",
+  "offset": 1786060,
+  "size": 23,
+  "ptr": [
+   295
+  ],
+  "jp": "「あのロボットに　まず{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:26",
+  "offset": 1786088,
+  "size": 31,
+  "ptr": [
+   294
+  ],
+  "jp": "　おれの　じゅつを　くらわせて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HAL01_02.BIN:27",
+  "offset": 1786124,
+  "size": 16,
+  "ptr": [
+   293
+  ],
+  "jp": "　やりたいぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

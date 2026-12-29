@@ -1,0 +1,73 @@
+[
+ {
+  "id": "SN:AAA02_01.BIN:0",
+  "offset": 21128,
+  "size": 6,
+  "ptr": [
+   3
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA02_01.BIN:1",
+  "offset": 21139,
+  "size": 6,
+  "ptr": [
+   6
+  ],
+  "jp": "OP1.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA02_01.BIN:2",
+  "offset": 21150,
+  "size": 7,
+  "ptr": [
+   12
+  ],
+  "jp": "DEMO1_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA02_01.BIN:3",
+  "offset": 21162,
+  "size": 7,
+  "ptr": [
+   11
+  ],
+  "jp": "DEMO2_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:AAA02_01.BIN:4",
+  "offset": 21174,
+  "size": 0,
+  "ptr": [
+   9,
+   10
+  ],
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "empty"
+ }
+]

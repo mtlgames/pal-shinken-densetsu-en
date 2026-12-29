@@ -1,0 +1,418 @@
+[
+ {
+  "id": "SN:EV_140B.BIN:0",
+  "offset": 1071007,
+  "size": 1,
+  "ptr": [
+   23,
+   45,
+   67,
+   72,
+   84,
+   89,
+   105,
+   189
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_140B.BIN:1",
+  "offset": 1071041,
+  "size": 15,
+  "ptr": [
+   29,
+   169,
+   345
+  ],
+  "jp": "スチュワーデス{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:2",
+  "offset": 1071069,
+  "size": 23,
+  "ptr": [
+   28
+  ],
+  "jp": "「きんきゅうじたいです{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:3",
+  "offset": 1071097,
+  "size": 28,
+  "ptr": [
+   27
+  ],
+  "jp": "　せきに　おもどりください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:4",
+  "offset": 1071130,
+  "size": 6,
+  "ptr": [
+   117,
+   196
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_140B.BIN:5",
+  "offset": 1071145,
+  "size": 6,
+  "ptr": [
+   120,
+   199
+  ],
+  "jp": "E157.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_140B.BIN:6",
+  "offset": 1071160,
+  "size": 3,
+  "ptr": [
+   125,
+   204
+  ],
+  "jp": "m10",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_140B.BIN:7",
+  "offset": 1071172,
+  "size": 3,
+  "ptr": [
+   123,
+   202
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_140B.BIN:8",
+  "offset": 1071184,
+  "size": 3,
+  "ptr": [
+   133,
+   212
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_140B.BIN:9",
+  "offset": 1071196,
+  "size": 2,
+  "ptr": [
+   144,
+   155,
+   223,
+   234,
+   245,
+   256,
+   267,
+   278,
+   289,
+   300,
+   311
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_140B.BIN:10",
+  "offset": 1071243,
+  "size": 23,
+  "ptr": [
+   168
+  ],
+  "jp": "「みなさん　あわてずに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:11",
+  "offset": 1071271,
+  "size": 28,
+  "ptr": [
+   167
+  ],
+  "jp": "　はなしを　きいてください{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:12",
+  "offset": 1071304,
+  "size": 21,
+  "ptr": [
+   173
+  ],
+  "jp": "　とうきは　ただいま{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:13",
+  "offset": 1071330,
+  "size": 29,
+  "ptr": [
+   172
+  ],
+  "jp": "　げんいんふめいのこしょうで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:14",
+  "offset": 1071364,
+  "size": 30,
+  "ptr": [
+   171
+  ],
+  "jp": "　こうどが　さがっております{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:15",
+  "offset": 1071399,
+  "size": 25,
+  "ptr": [
+   177
+  ],
+  "jp": "　そのため　ただいまより{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:16",
+  "offset": 1071429,
+  "size": 25,
+  "ptr": [
+   176
+  ],
+  "jp": "　ふじちゃくのたいせいに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:17",
+  "offset": 1071459,
+  "size": 14,
+  "ptr": [
+   175
+  ],
+  "jp": "　はいります{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:18",
+  "offset": 1071478,
+  "size": 21,
+  "ptr": [
+   180
+  ],
+  "jp": "　すこし　ゆれますが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:19",
+  "offset": 1071504,
+  "size": 26,
+  "ptr": [
+   179
+  ],
+  "jp": "　ごしんぱい　ありません{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:20",
+  "offset": 1071535,
+  "size": 19,
+  "ptr": [
+   184
+  ],
+  "jp": "　ベルトを　しめて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:21",
+  "offset": 1071559,
+  "size": 23,
+  "ptr": [
+   183
+  ],
+  "jp": "　そのままのたいせいで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:22",
+  "offset": 1071587,
+  "size": 22,
+  "ptr": [
+   182
+  ],
+  "jp": "　たいきしてください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:23",
+  "offset": 1071614,
+  "size": 21,
+  "ptr": [
+   344
+  ],
+  "jp": "「ただいま　とうきは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:24",
+  "offset": 1071640,
+  "size": 31,
+  "ptr": [
+   343
+  ],
+  "jp": "　ザッショさばくこうえんないに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:25",
+  "offset": 1071676,
+  "size": 28,
+  "ptr": [
+   342
+  ],
+  "jp": "　ふじちゃく　いたしました{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:26",
+  "offset": 1071709,
+  "size": 31,
+  "ptr": [
+   348
+  ],
+  "jp": "　しばらく　そのまま　おせきに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_140B.BIN:27",
+  "offset": 1071745,
+  "size": 22,
+  "ptr": [
+   347
+  ],
+  "jp": "　ついていてください{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

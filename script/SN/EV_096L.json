@@ -1,0 +1,160 @@
+[
+ {
+  "id": "SN:EV_096L.BIN:0",
+  "offset": 925930,
+  "size": 7,
+  "ptr": [
+   8,
+   19,
+   31
+  ],
+  "jp": "おとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:1",
+  "offset": 925950,
+  "size": 23,
+  "ptr": [
+   7
+  ],
+  "jp": "「オレさ　ふなつきばで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:2",
+  "offset": 925978,
+  "size": 27,
+  "ptr": [
+   6
+  ],
+  "jp": "　へんなヤツを　みかけたぜ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:3",
+  "offset": 926010,
+  "size": 36,
+  "ptr": [
+   5
+  ],
+  "jp": "　ゆうしゃを　さがしてるんだってさ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:4",
+  "offset": 926051,
+  "size": 25,
+  "ptr": [
+   18
+  ],
+  "jp": "「あれ！？　ユキト・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:5",
+  "offset": 926081,
+  "size": 25,
+  "ptr": [
+   17
+  ],
+  "jp": "　い　いっしょにいるのは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:6",
+  "offset": 926111,
+  "size": 36,
+  "ptr": [
+   16
+  ],
+  "jp": "　もしかして　ゆうかいはん・・・？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:7",
+  "offset": 926152,
+  "size": 13,
+  "ptr": [
+   23
+  ],
+  "jp": "　け　け　け{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:8",
+  "offset": 926170,
+  "size": 13,
+  "ptr": [
+   22,
+   29
+  ],
+  "jp": "　けいさつに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:9",
+  "offset": 926192,
+  "size": 24,
+  "ptr": [
+   21,
+   28
+  ],
+  "jp": "　ででで　でんわ・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_096L.BIN:10",
+  "offset": 926225,
+  "size": 13,
+  "ptr": [
+   30
+  ],
+  "jp": "「け　け　け{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

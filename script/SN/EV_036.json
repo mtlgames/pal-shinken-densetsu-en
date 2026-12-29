@@ -1,0 +1,412 @@
+[
+ {
+  "id": "SN:EV_036.BIN:0",
+  "offset": 678129,
+  "size": 10,
+  "ptr": [
+   3
+  ],
+  "jp": "{callback:0166}ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:1",
+  "offset": 678144,
+  "size": 31,
+  "ptr": [
+   2
+  ],
+  "jp": "「あっ　うたが　きこえてきた！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:2",
+  "offset": 678180,
+  "size": 29,
+  "ptr": [
+   1
+  ],
+  "jp": "　カオルから　きいた　うたと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:3",
+  "offset": 678214,
+  "size": 24,
+  "ptr": [
+   0
+  ],
+  "jp": "　まったく　おんなじだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:4",
+  "offset": 678243,
+  "size": 13,
+  "ptr": [
+   8,
+   16,
+   28,
+   42
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:5",
+  "offset": 678273,
+  "size": 15,
+  "ptr": [
+   7
+  ],
+  "jp": "「おっ　そうか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:6",
+  "offset": 678293,
+  "size": 31,
+  "ptr": [
+   6
+  ],
+  "jp": "　じゃ　このちかくに　カオルが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:7",
+  "offset": 678329,
+  "size": 14,
+  "ptr": [
+   5
+  ],
+  "jp": "　いるんだな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:8",
+  "offset": 678348,
+  "size": 7,
+  "ptr": [
+   12
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:9",
+  "offset": 678360,
+  "size": 27,
+  "ptr": [
+   11
+  ],
+  "jp": "「どうやら　あなのしたから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:10",
+  "offset": 678392,
+  "size": 16,
+  "ptr": [
+   10
+  ],
+  "jp": "　きこえてるよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:11",
+  "offset": 678413,
+  "size": 19,
+  "ptr": [
+   15
+  ],
+  "jp": "「あのあなのしたに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:12",
+  "offset": 678437,
+  "size": 24,
+  "ptr": [
+   14
+  ],
+  "jp": "　カオルが　いるんだな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:13",
+  "offset": 678466,
+  "size": 21,
+  "ptr": [
+   20
+  ],
+  "jp": "　つごうのいいことに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:14",
+  "offset": 678492,
+  "size": 21,
+  "ptr": [
+   19
+  ],
+  "jp": "　ハシゴまで　あるぜ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:15",
+  "offset": 678518,
+  "size": 26,
+  "ptr": [
+   18
+  ],
+  "jp": "　はやく　おりてみようぜ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:16",
+  "offset": 678549,
+  "size": 11,
+  "ptr": [
+   23,
+   39
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:17",
+  "offset": 678569,
+  "size": 32,
+  "ptr": [
+   22
+  ],
+  "jp": "「もう　アンタは　せっかちだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:18",
+  "offset": 678606,
+  "size": 27,
+  "ptr": [
+   27
+  ],
+  "jp": "「おれは　せっかちじゃねぇ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:19",
+  "offset": 678638,
+  "size": 25,
+  "ptr": [
+   26
+  ],
+  "jp": "　おれは　パルのおもいを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:20",
+  "offset": 678668,
+  "size": 34,
+  "ptr": [
+   25
+  ],
+  "jp": "　かわりに　いってやってるだけだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:21",
+  "offset": 678707,
+  "size": 16,
+  "ptr": [
+   30
+  ],
+  "jp": "　なぁ　パル？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:22",
+  "offset": 678728,
+  "size": 27,
+  "ptr": [
+   34
+  ],
+  "jp": "　パル　なんで　そんなかお{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:23",
+  "offset": 678760,
+  "size": 13,
+  "ptr": [
+   33
+  ],
+  "jp": "　するんだよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:24",
+  "offset": 678778,
+  "size": 34,
+  "ptr": [
+   32
+  ],
+  "jp": "　はい　はい　オレがわるかったよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:25",
+  "offset": 678817,
+  "size": 15,
+  "ptr": [
+   38
+  ],
+  "jp": "「とうちゃん！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:26",
+  "offset": 678837,
+  "size": 23,
+  "ptr": [
+   37
+  ],
+  "jp": "　なに　いじけてんだよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:27",
+  "offset": 678865,
+  "size": 22,
+  "ptr": [
+   36
+  ],
+  "jp": "　さっさと　いくよ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_036.BIN:28",
+  "offset": 678892,
+  "size": 24,
+  "ptr": [
+   41
+  ],
+  "jp": "「かあちゃん　まって！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

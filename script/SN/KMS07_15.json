@@ -1,0 +1,142 @@
+[
+ {
+  "id": "SN:KMS07_15.BIN:0",
+  "offset": 2580794,
+  "size": 1,
+  "ptr": [
+   4
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS07_15.BIN:1",
+  "offset": 2580800,
+  "size": 7,
+  "ptr": [
+   12
+  ],
+  "jp": "しゅふ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_15.BIN:2",
+  "offset": 2580812,
+  "size": 31,
+  "ptr": [
+   11
+  ],
+  "jp": "「れんぽうせいふは　せきにんを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_15.BIN:3",
+  "offset": 2580848,
+  "size": 29,
+  "ptr": [
+   10
+  ],
+  "jp": "　ノストラダムスって　ひとに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_15.BIN:4",
+  "offset": 2580882,
+  "size": 22,
+  "ptr": [
+   9
+  ],
+  "jp": "　おしつけていたから{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_15.BIN:5",
+  "offset": 2580909,
+  "size": 33,
+  "ptr": [
+   15
+  ],
+  "jp": "　あんな　だいじけんになるんだわ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_15.BIN:6",
+  "offset": 2580947,
+  "size": 32,
+  "ptr": [
+   14
+  ],
+  "jp": "　・・・でも　よくかんがえると{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_15.BIN:7",
+  "offset": 2580984,
+  "size": 27,
+  "ptr": [
+   19
+  ],
+  "jp": "　わたしたちも　せきにんを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_15.BIN:8",
+  "offset": 2581016,
+  "size": 19,
+  "ptr": [
+   18
+  ],
+  "jp": "　れんぽうせいふに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_15.BIN:9",
+  "offset": 2581040,
+  "size": 32,
+  "ptr": [
+   17
+  ],
+  "jp": "　おしつけてるのかしら・・・？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "id": "SN:EV_007.BIN:0",
+  "offset": 549308,
+  "size": 1,
+  "ptr": [
+   2,
+   7,
+   20
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_007.BIN:1",
+  "offset": 549322,
+  "size": 7,
+  "ptr": [
+   35
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_007.BIN:2",
+  "offset": 549334,
+  "size": 17,
+  "ptr": [
+   34
+  ],
+  "jp": "「そうだ　パル！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_007.BIN:3",
+  "offset": 549356,
+  "size": 34,
+  "ptr": [
+   33
+  ],
+  "jp": "　ユキトくんに　たのんでみましょ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_007.BIN:4",
+  "offset": 549395,
+  "size": 25,
+  "ptr": [
+   38
+  ],
+  "jp": "　きっと　だいじょうぶよ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_007.BIN:5",
+  "offset": 549425,
+  "size": 32,
+  "ptr": [
+   37
+  ],
+  "jp": "　どうぶつが　すごくすきだから{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_007.BIN:6",
+  "offset": 549462,
+  "size": 31,
+  "ptr": [
+   42
+  ],
+  "jp": "　いまは　じゅけんべんきょうで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_007.BIN:7",
+  "offset": 549498,
+  "size": 31,
+  "ptr": [
+   41
+  ],
+  "jp": "　あたまが　いっぱいだろうけど{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_007.BIN:8",
+  "offset": 549534,
+  "size": 28,
+  "ptr": [
+   40
+  ],
+  "jp": "　わたしが　たのめば・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_007.BIN:9",
+  "offset": 549567,
+  "size": 24,
+  "ptr": [
+   44
+  ],
+  "jp": "　うん　だいじょうぶ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_007.BIN:10",
+  "offset": 549596,
+  "size": 34,
+  "ptr": [
+   46
+  ],
+  "jp": "　きっと　おまえをかってくれるわ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

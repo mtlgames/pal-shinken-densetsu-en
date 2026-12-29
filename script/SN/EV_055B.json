@@ -1,0 +1,496 @@
+[
+ {
+  "id": "SN:EV_055B.BIN:0",
+  "offset": 740294,
+  "size": 1,
+  "ptr": [
+   18,
+   27,
+   68,
+   77
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_055B.BIN:1",
+  "offset": 740312,
+  "size": 21,
+  "ptr": [
+   104
+  ],
+  "jp": "アルマニアンリーダー{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:2",
+  "offset": 740338,
+  "size": 23,
+  "ptr": [
+   103
+  ],
+  "jp": "「こいつ　せもひくいし{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:3",
+  "offset": 740366,
+  "size": 21,
+  "ptr": [
+   102
+  ],
+  "jp": "　はなもくろい　ダメ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:4",
+  "offset": 740392,
+  "size": 28,
+  "ptr": [
+   101
+  ],
+  "jp": "　あとのふたり　ろんがい！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:5",
+  "offset": 740425,
+  "size": 25,
+  "ptr": [
+   108
+  ],
+  "jp": "　１ねんと　はんとしまえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:6",
+  "offset": 740455,
+  "size": 25,
+  "ptr": [
+   107
+  ],
+  "jp": "　とつぜん　おおきなとり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:7",
+  "offset": 740485,
+  "size": 20,
+  "ptr": [
+   106
+  ],
+  "jp": "　ルク　やってきた{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:8",
+  "offset": 740510,
+  "size": 17,
+  "ptr": [
+   112
+  ],
+  "jp": "　みな　こわくて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:9",
+  "offset": 740532,
+  "size": 19,
+  "ptr": [
+   111
+  ],
+  "jp": "　もり　はいれない{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:10",
+  "offset": 740556,
+  "size": 22,
+  "ptr": [
+   110
+  ],
+  "jp": "　たべもの　とれない{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:11",
+  "offset": 740583,
+  "size": 15,
+  "ptr": [
+   117
+  ],
+  "jp": "　しかも　ルク{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:12",
+  "offset": 740603,
+  "size": 25,
+  "ptr": [
+   116
+  ],
+  "jp": "　シャネリアン　だいすき{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:13",
+  "offset": 740633,
+  "size": 25,
+  "ptr": [
+   115
+  ],
+  "jp": "　シャネリアン　さらうと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:14",
+  "offset": 740663,
+  "size": 24,
+  "ptr": [
+   114
+  ],
+  "jp": "　しばらく　おとなしい{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:15",
+  "offset": 740692,
+  "size": 19,
+  "ptr": [
+   120
+  ],
+  "jp": "　みなで　そうだん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:16",
+  "offset": 740716,
+  "size": 26,
+  "ptr": [
+   119,
+   139
+  ],
+  "jp": "　いいかんがえ　うかんだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:17",
+  "offset": 740751,
+  "size": 29,
+  "ptr": [
+   123
+  ],
+  "jp": "　さらうまえに　シャネリアン{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:18",
+  "offset": 740785,
+  "size": 24,
+  "ptr": [
+   122
+  ],
+  "jp": "　いけにえに　さしだす{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:19",
+  "offset": 740814,
+  "size": 19,
+  "ptr": [
+   127
+  ],
+  "jp": "　ルク　おとなしい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:20",
+  "offset": 740838,
+  "size": 27,
+  "ptr": [
+   126
+  ],
+  "jp": "　そのあいだ　もり　へいき{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:21",
+  "offset": 740870,
+  "size": 32,
+  "ptr": [
+   125
+  ],
+  "jp": "　たべものさがす　だいじょうぶ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:22",
+  "offset": 740907,
+  "size": 27,
+  "ptr": [
+   130
+  ],
+  "jp": "　でも　たいへん　たいへん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:23",
+  "offset": 740939,
+  "size": 26,
+  "ptr": [
+   129
+  ],
+  "jp": "　たいへん　いまたいへん{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:24",
+  "offset": 740970,
+  "size": 31,
+  "ptr": [
+   133
+  ],
+  "jp": "　まいつき　おなじひに　ルクに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:25",
+  "offset": 741006,
+  "size": 32,
+  "ptr": [
+   132
+  ],
+  "jp": "　シャネリアン　いけにえにだす{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:26",
+  "offset": 741043,
+  "size": 17,
+  "ptr": [
+   137
+  ],
+  "jp": "　それ　たいへん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:27",
+  "offset": 741065,
+  "size": 17,
+  "ptr": [
+   136
+  ],
+  "jp": "　もう　どこにも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:28",
+  "offset": 741087,
+  "size": 24,
+  "ptr": [
+   135
+  ],
+  "jp": "　シャネリアン　いない{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:29",
+  "offset": 741116,
+  "size": 21,
+  "ptr": [
+   140
+  ],
+  "jp": "　みなで　かんがえた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:30",
+  "offset": 741142,
+  "size": 31,
+  "ptr": [
+   143
+  ],
+  "jp": "　さっき　つかまえた　おとこに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:31",
+  "offset": 741178,
+  "size": 28,
+  "ptr": [
+   142
+  ],
+  "jp": "　おんなのかっこう　させる{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:32",
+  "offset": 741211,
+  "size": 23,
+  "ptr": [
+   147
+  ],
+  "jp": "　いま　いけにえ　いる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:33",
+  "offset": 741239,
+  "size": 23,
+  "ptr": [
+   146
+  ],
+  "jp": "　だから　だいじょうぶ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_055B.BIN:34",
+  "offset": 741267,
+  "size": 16,
+  "ptr": [
+   145
+  ],
+  "jp": "　だから　よい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

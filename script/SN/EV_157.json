@@ -1,0 +1,582 @@
+[
+ {
+  "id": "SN:EV_157.BIN:0",
+  "offset": 1140352,
+  "size": 1,
+  "ptr": [
+   12,
+   17
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:1",
+  "offset": 1140362,
+  "size": 6,
+  "ptr": [
+   34,
+   97,
+   168
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:2",
+  "offset": 1140381,
+  "size": 6,
+  "ptr": [
+   37
+  ],
+  "jp": "E187.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:3",
+  "offset": 1140392,
+  "size": 3,
+  "ptr": [
+   42,
+   113,
+   184
+  ],
+  "jp": "fce",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:4",
+  "offset": 1140408,
+  "size": 3,
+  "ptr": [
+   40,
+   109,
+   180
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:5",
+  "offset": 1140424,
+  "size": 3,
+  "ptr": [
+   50,
+   121,
+   192,
+   209
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:6",
+  "offset": 1140444,
+  "size": 2,
+  "ptr": [
+   61,
+   132,
+   203,
+   220
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:7",
+  "offset": 1140463,
+  "size": 15,
+  "ptr": [
+   74,
+   82,
+   253
+  ],
+  "jp": "あやしいおとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:8",
+  "offset": 1140491,
+  "size": 28,
+  "ptr": [
+   73
+  ],
+  "jp": "「まて　まて　まてぇ～い！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:9",
+  "offset": 1140524,
+  "size": 13,
+  "ptr": [
+   77
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:10",
+  "offset": 1140542,
+  "size": 10,
+  "ptr": [
+   76
+  ],
+  "jp": "「パル！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:11",
+  "offset": 1140557,
+  "size": 33,
+  "ptr": [
+   81
+  ],
+  "jp": "「やしきのなかを　ちょろちょろと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:12",
+  "offset": 1140595,
+  "size": 23,
+  "ptr": [
+   80
+  ],
+  "jp": "　かぎまわっていたのは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:13",
+  "offset": 1140623,
+  "size": 34,
+  "ptr": [
+   79
+  ],
+  "jp": "　おまえたちだな　ゲルニカ～！？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:14",
+  "offset": 1140662,
+  "size": 23,
+  "ptr": [
+   87
+  ],
+  "jp": "　われわれの　ひみつを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:15",
+  "offset": 1140690,
+  "size": 25,
+  "ptr": [
+   86
+  ],
+  "jp": "　どこまで　しったのかは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:16",
+  "offset": 1140720,
+  "size": 33,
+  "ptr": [
+   85
+  ],
+  "jp": "　しらぬが　ここから　いかしては{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:17",
+  "offset": 1140758,
+  "size": 30,
+  "ptr": [
+   84
+  ],
+  "jp": "　かえさん！　ゲルニカ～！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:18",
+  "offset": 1140793,
+  "size": 6,
+  "ptr": [
+   100
+  ],
+  "jp": "E188.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:19",
+  "offset": 1140804,
+  "size": 3,
+  "ptr": [
+   103,
+   107,
+   111,
+   174,
+   178,
+   182
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:20",
+  "offset": 1140832,
+  "size": 3,
+  "ptr": [
+   105
+  ],
+  "jp": "mc1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:21",
+  "offset": 1140840,
+  "size": 6,
+  "ptr": [
+   171
+  ],
+  "jp": "E190.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:22",
+  "offset": 1140851,
+  "size": 3,
+  "ptr": [
+   176
+  ],
+  "jp": "TC0",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:23",
+  "offset": 1140859,
+  "size": 2,
+  "ptr": [
+   227
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:24",
+  "offset": 1140866,
+  "size": 2,
+  "ptr": [
+   237
+  ],
+  "jp": "BG",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_157.BIN:25",
+  "offset": 1140873,
+  "size": 29,
+  "ptr": [
+   252
+  ],
+  "jp": "「おいし～いアイスクリームで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:26",
+  "offset": 1140907,
+  "size": 32,
+  "ptr": [
+   251
+  ],
+  "jp": "　せいじかどもを　ほねぬきにし{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:27",
+  "offset": 1140944,
+  "size": 29,
+  "ptr": [
+   257
+  ],
+  "jp": "　この　かんじょうマシーンで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:28",
+  "offset": 1140978,
+  "size": 27,
+  "ptr": [
+   256
+  ],
+  "jp": "　おもいのままに　あやつる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:29",
+  "offset": 1141010,
+  "size": 26,
+  "ptr": [
+   255
+  ],
+  "jp": "　わた～しの　けいかく！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:30",
+  "offset": 1141041,
+  "size": 31,
+  "ptr": [
+   260
+  ],
+  "jp": "　じゃまものは　みんなまとめて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:31",
+  "offset": 1141077,
+  "size": 34,
+  "ptr": [
+   259
+  ],
+  "jp": "　じごくいき～！　ゲルニカ～！！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:32",
+  "offset": 1141116,
+  "size": 29,
+  "ptr": [
+   264
+  ],
+  "jp": "　ノストラダムスいいんかいで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:33",
+  "offset": 1141150,
+  "size": 25,
+  "ptr": [
+   263
+  ],
+  "jp": "　もっとも　バクハツした{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:34",
+  "offset": 1141180,
+  "size": 18,
+  "ptr": [
+   262
+  ],
+  "jp": "　げいじゅつか！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:35",
+  "offset": 1141203,
+  "size": 25,
+  "ptr": [
+   268
+  ],
+  "jp": "　この　ゲルニカおとこが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:36",
+  "offset": 1141233,
+  "size": 33,
+  "ptr": [
+   267
+  ],
+  "jp": "　おまえたちを　げーじゅつてきに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:37",
+  "offset": 1141271,
+  "size": 32,
+  "ptr": [
+   266
+  ],
+  "jp": "　まっさつするで　ゲルニカ～！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:38",
+  "offset": 1141308,
+  "size": 15,
+  "ptr": [
+   271
+  ],
+  "jp": "ゲルニカおとこ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_157.BIN:39",
+  "offset": 1141328,
+  "size": 26,
+  "ptr": [
+   270
+  ],
+  "jp": "「いくで　ゲルニカ～！！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

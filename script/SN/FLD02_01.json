@@ -1,0 +1,862 @@
+[
+ {
+  "id": "SN:FLD02_01.BIN:0",
+  "offset": 1683658,
+  "size": 4,
+  "ptr": [
+   3
+  ],
+  "jp": "P601",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:1",
+  "offset": 1683667,
+  "size": 4,
+  "ptr": [
+   2,
+   72,
+   86
+  ],
+  "jp": "M006",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:2",
+  "offset": 1683684,
+  "size": 4,
+  "ptr": [
+   17
+  ],
+  "jp": "P602",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:3",
+  "offset": 1683693,
+  "size": 4,
+  "ptr": [
+   16
+  ],
+  "jp": "M003",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:4",
+  "offset": 1683702,
+  "size": 4,
+  "ptr": [
+   31
+  ],
+  "jp": "P603",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:5",
+  "offset": 1683711,
+  "size": 4,
+  "ptr": [
+   30
+  ],
+  "jp": "M004",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:6",
+  "offset": 1683720,
+  "size": 4,
+  "ptr": [
+   45
+  ],
+  "jp": "P604",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:7",
+  "offset": 1683729,
+  "size": 4,
+  "ptr": [
+   44
+  ],
+  "jp": "K003",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:8",
+  "offset": 1683738,
+  "size": 4,
+  "ptr": [
+   59
+  ],
+  "jp": "P605",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:9",
+  "offset": 1683747,
+  "size": 4,
+  "ptr": [
+   58
+  ],
+  "jp": "M005",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:10",
+  "offset": 1683756,
+  "size": 4,
+  "ptr": [
+   73
+  ],
+  "jp": "P606",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:11",
+  "offset": 1683765,
+  "size": 4,
+  "ptr": [
+   87
+  ],
+  "jp": "P607",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:12",
+  "offset": 1683774,
+  "size": 6,
+  "ptr": [
+   102
+  ],
+  "jp": "A/CH.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:13",
+  "offset": 1683785,
+  "size": 6,
+  "ptr": [
+   105
+  ],
+  "jp": "MN2.CB",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:14",
+  "offset": 1683796,
+  "size": 5,
+  "ptr": [
+   111
+  ],
+  "jp": "IN1_1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:15",
+  "offset": 1683806,
+  "size": 5,
+  "ptr": [
+   110
+  ],
+  "jp": "PL1_2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:16",
+  "offset": 1683816,
+  "size": 0,
+  "ptr": [
+   108,
+   109
+  ],
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "empty"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:17",
+  "offset": 1683825,
+  "size": 4,
+  "ptr": [
+   256
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:18",
+  "offset": 1683834,
+  "size": 4,
+  "ptr": [
+   264
+  ],
+  "jp": "SIRA",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:19",
+  "offset": 1683843,
+  "size": 11,
+  "ptr": [
+   310
+  ],
+  "jp": "せきばんに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:20",
+  "offset": 1683859,
+  "size": 25,
+  "ptr": [
+   309
+  ],
+  "jp": "まえには　なかったもじが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:21",
+  "offset": 1683889,
+  "size": 14,
+  "ptr": [
+   308
+  ],
+  "jp": "かかれている{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:22",
+  "offset": 1683908,
+  "size": 13,
+  "ptr": [
+   313,
+   323,
+   751
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:23",
+  "offset": 1683934,
+  "size": 24,
+  "ptr": [
+   312
+  ],
+  "jp": "「えっと・・・なになに{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:24",
+  "offset": 1683963,
+  "size": 11,
+  "ptr": [
+   317,
+   745
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:25",
+  "offset": 1683983,
+  "size": 29,
+  "ptr": [
+   316
+  ],
+  "jp": "「インバに　にんげんのはいる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:26",
+  "offset": 1684017,
+  "size": 14,
+  "ptr": [
+   315
+  ],
+  "jp": "　おそれあり{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:27",
+  "offset": 1684036,
+  "size": 27,
+  "ptr": [
+   320
+  ],
+  "jp": "　よって　しばらくのあいだ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:28",
+  "offset": 1684068,
+  "size": 20,
+  "ptr": [
+   319
+  ],
+  "jp": "　ここを　ふうさす{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:29",
+  "offset": 1684093,
+  "size": 13,
+  "ptr": [
+   322
+  ],
+  "jp": "{callback:0768}「・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:30",
+  "offset": 1684111,
+  "size": 21,
+  "ptr": [
+   326
+  ],
+  "jp": "　つまり　インバには{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:31",
+  "offset": 1684137,
+  "size": 24,
+  "ptr": [
+   325
+  ],
+  "jp": "　いけないってこったな{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:32",
+  "offset": 1684166,
+  "size": 6,
+  "ptr": [
+   335,
+   501
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:33",
+  "offset": 1684181,
+  "size": 7,
+  "ptr": [
+   338,
+   504
+  ],
+  "jp": "E1991.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:34",
+  "offset": 1684197,
+  "size": 2,
+  "ptr": [
+   349,
+   515
+  ],
+  "jp": "fe",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:35",
+  "offset": 1684208,
+  "size": 3,
+  "ptr": [
+   347,
+   513
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:36",
+  "offset": 1684220,
+  "size": 3,
+  "ptr": [
+   357,
+   374,
+   391,
+   408,
+   523,
+   540,
+   557,
+   574
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:37",
+  "offset": 1684256,
+  "size": 2,
+  "ptr": [
+   368,
+   385,
+   402,
+   419,
+   534,
+   551,
+   568,
+   585
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:38",
+  "offset": 1684291,
+  "size": 1,
+  "ptr": [
+   365,
+   531
+  ],
+  "jp": "X",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:39",
+  "offset": 1684301,
+  "size": 1,
+  "ptr": [
+   364,
+   530
+  ],
+  "jp": "Y",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:40",
+  "offset": 1684311,
+  "size": 2,
+  "ptr": [
+   382,
+   548
+  ],
+  "jp": "X1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:41",
+  "offset": 1684322,
+  "size": 2,
+  "ptr": [
+   381,
+   547
+  ],
+  "jp": "Y1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:42",
+  "offset": 1684333,
+  "size": 2,
+  "ptr": [
+   399,
+   565
+  ],
+  "jp": "X2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:43",
+  "offset": 1684344,
+  "size": 2,
+  "ptr": [
+   398,
+   564
+  ],
+  "jp": "Y2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:44",
+  "offset": 1684355,
+  "size": 2,
+  "ptr": [
+   416,
+   582
+  ],
+  "jp": "X3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:45",
+  "offset": 1684366,
+  "size": 2,
+  "ptr": [
+   415,
+   581
+  ],
+  "jp": "Y3",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:46",
+  "offset": 1684377,
+  "size": 4,
+  "ptr": [
+   495,
+   616
+  ],
+  "jp": "M020",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:47",
+  "offset": 1684390,
+  "size": 1,
+  "ptr": [
+   652
+  ],
+  "jp": "O",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:48",
+  "offset": 1684396,
+  "size": 1,
+  "ptr": [
+   690,
+   715
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:FLD02_01.BIN:49",
+  "offset": 1684406,
+  "size": 7,
+  "ptr": [
+   739
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:50",
+  "offset": 1684418,
+  "size": 23,
+  "ptr": [
+   738
+  ],
+  "jp": "「カオル・・・いまごろ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:51",
+  "offset": 1684446,
+  "size": 27,
+  "ptr": [
+   737
+  ],
+  "jp": "　なにしてるだろうな・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:52",
+  "offset": 1684478,
+  "size": 32,
+  "ptr": [
+   736
+  ],
+  "jp": "　ないてなんかいないよな・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:53",
+  "offset": 1684515,
+  "size": 21,
+  "ptr": [
+   744
+  ],
+  "jp": "「アタイは　やっぱり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:54",
+  "offset": 1684541,
+  "size": 25,
+  "ptr": [
+   743
+  ],
+  "jp": "　あるいたほうが　いいね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:55",
+  "offset": 1684571,
+  "size": 32,
+  "ptr": [
+   742
+  ],
+  "jp": "　なにわらってるんだい　パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:56",
+  "offset": 1684608,
+  "size": 25,
+  "ptr": [
+   750
+  ],
+  "jp": "「かーっ！　あるくのって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:57",
+  "offset": 1684638,
+  "size": 17,
+  "ptr": [
+   749
+  ],
+  "jp": "　かったりーよな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:FLD02_01.BIN:58",
+  "offset": 1684660,
+  "size": 18,
+  "ptr": [
+   748
+  ],
+  "jp": "　あーやだやだ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

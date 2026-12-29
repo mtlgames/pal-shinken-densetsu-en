@@ -1,0 +1,385 @@
+[
+ {
+  "id": "SN:EV_146.BIN:0",
+  "offset": 1115020,
+  "size": 13,
+  "ptr": [
+   25
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:1",
+  "offset": 1115038,
+  "size": 26,
+  "ptr": [
+   24
+  ],
+  "jp": "「ここが　げいひんかんか{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:2",
+  "offset": 1115069,
+  "size": 9,
+  "ptr": [
+   28
+  ],
+  "jp": "　おい！{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:3",
+  "offset": 1115083,
+  "size": 32,
+  "ptr": [
+   27
+  ],
+  "jp": "　バルコニーに　だれかいるぞ！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:4",
+  "offset": 1115120,
+  "size": 7,
+  "ptr": [
+   31
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:5",
+  "offset": 1115132,
+  "size": 18,
+  "ptr": [
+   30
+  ],
+  "jp": "「あれは・・・！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:6",
+  "offset": 1115155,
+  "size": 4,
+  "ptr": [
+   33
+  ],
+  "jp": "M033",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_146.BIN:7",
+  "offset": 1115164,
+  "size": 6,
+  "ptr": [
+   37
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_146.BIN:8",
+  "offset": 1115175,
+  "size": 7,
+  "ptr": [
+   40
+  ],
+  "jp": "E1151.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_146.BIN:9",
+  "offset": 1115187,
+  "size": 3,
+  "ptr": [
+   47
+  ],
+  "jp": "fc1",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_146.BIN:10",
+  "offset": 1115195,
+  "size": 3,
+  "ptr": [
+   45
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_146.BIN:11",
+  "offset": 1115203,
+  "size": 3,
+  "ptr": [
+   43
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_146.BIN:12",
+  "offset": 1115211,
+  "size": 3,
+  "ptr": [
+   55,
+   72
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_146.BIN:13",
+  "offset": 1115223,
+  "size": 2,
+  "ptr": [
+   66,
+   83
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_146.BIN:14",
+  "offset": 1115234,
+  "size": 1,
+  "ptr": [
+   93,
+   99,
+   126,
+   132
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_146.BIN:15",
+  "offset": 1115252,
+  "size": 7,
+  "ptr": [
+   105
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:16",
+  "offset": 1115264,
+  "size": 31,
+  "ptr": [
+   104
+  ],
+  "jp": "「アマネク　テンニ　アフレデタ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:17",
+  "offset": 1115300,
+  "size": 28,
+  "ptr": [
+   103
+  ],
+  "jp": "　アマタノイキモノタチヨリ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:18",
+  "offset": 1115333,
+  "size": 27,
+  "ptr": [
+   109
+  ],
+  "jp": "　コノヨノコトワリ　ミダス{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:19",
+  "offset": 1115365,
+  "size": 31,
+  "ptr": [
+   108
+  ],
+  "jp": "　２ツアシノモノタチ　アラワレ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:20",
+  "offset": 1115401,
+  "size": 28,
+  "ptr": [
+   107
+  ],
+  "jp": "　カミノシンピ　オカストキ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:21",
+  "offset": 1115434,
+  "size": 31,
+  "ptr": [
+   112
+  ],
+  "jp": "　キョウフノダイオウ　ソラヨリ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:22",
+  "offset": 1115470,
+  "size": 28,
+  "ptr": [
+   111
+  ],
+  "jp": "　イカリトトモニ　アラワレ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:23",
+  "offset": 1115503,
+  "size": 33,
+  "ptr": [
+   116
+  ],
+  "jp": "　ソノホシニスマウ　イキモノタチ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:24",
+  "offset": 1115541,
+  "size": 29,
+  "ptr": [
+   115
+  ],
+  "jp": "　ホシトトモニ　ウチクダカレ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:25",
+  "offset": 1115575,
+  "size": 28,
+  "ptr": [
+   114
+  ],
+  "jp": "　ヤガテ　ムニキサン・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_146.BIN:26",
+  "offset": 1115608,
+  "size": 4,
+  "ptr": [
+   145
+  ],
+  "jp": "K013",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

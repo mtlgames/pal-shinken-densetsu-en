@@ -1,0 +1,141 @@
+[
+ {
+  "id": "SN:EV_207B.BIN:0",
+  "offset": 1324346,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_207B.BIN:1",
+  "offset": 1324357,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "E377.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_207B.BIN:2",
+  "offset": 1324368,
+  "size": 3,
+  "ptr": [
+   31
+  ],
+  "jp": "m13",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_207B.BIN:3",
+  "offset": 1324376,
+  "size": 3,
+  "ptr": [
+   11,
+   29
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_207B.BIN:4",
+  "offset": 1324388,
+  "size": 2,
+  "ptr": [
+   9,
+   21,
+   23,
+   25,
+   27
+  ],
+  "jp": "al",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_207B.BIN:5",
+  "offset": 1324411,
+  "size": 3,
+  "ptr": [
+   19
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_207B.BIN:6",
+  "offset": 1324419,
+  "size": 3,
+  "ptr": [
+   39,
+   56,
+   73,
+   90,
+   107,
+   124,
+   141,
+   158,
+   175,
+   192,
+   209,
+   226
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_207B.BIN:7",
+  "offset": 1324471,
+  "size": 2,
+  "ptr": [
+   50,
+   67,
+   84,
+   101,
+   118,
+   135,
+   152,
+   169,
+   186,
+   203,
+   220,
+   237
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

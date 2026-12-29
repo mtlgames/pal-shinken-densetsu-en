@@ -1,0 +1,184 @@
+[
+ {
+  "id": "SN:KMS07_04.BIN:0",
+  "offset": 2560443,
+  "size": 11,
+  "ptr": [
+   11
+  ],
+  "jp": "ユキトパパ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:1",
+  "offset": 2560459,
+  "size": 27,
+  "ptr": [
+   10
+  ],
+  "jp": "「ユキトが　かえってきたら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:2",
+  "offset": 2560491,
+  "size": 27,
+  "ptr": [
+   9
+  ],
+  "jp": "　かぞくで　べっそうにでも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:3",
+  "offset": 2560523,
+  "size": 16,
+  "ptr": [
+   8
+  ],
+  "jp": "　いくとしよう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:4",
+  "offset": 2560544,
+  "size": 27,
+  "ptr": [
+   15
+  ],
+  "jp": "　カオルちゃんも　さそって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:5",
+  "offset": 2560576,
+  "size": 25,
+  "ptr": [
+   14
+  ],
+  "jp": "　あげれば　ユキトのヤツ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:6",
+  "offset": 2560606,
+  "size": 22,
+  "ptr": [
+   13
+  ],
+  "jp": "　きっと　よろこぶぞ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:7",
+  "offset": 2560633,
+  "size": 22,
+  "ptr": [
+   17
+  ],
+  "jp": "　うん　そうしよう！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:8",
+  "offset": 2560660,
+  "size": 11,
+  "ptr": [
+   30
+  ],
+  "jp": "ユキトママ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:9",
+  "offset": 2560676,
+  "size": 15,
+  "ptr": [
+   29
+  ],
+  "jp": "「ユキトったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:10",
+  "offset": 2560696,
+  "size": 17,
+  "ptr": [
+   28
+  ],
+  "jp": "　いつになったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:11",
+  "offset": 2560718,
+  "size": 26,
+  "ptr": [
+   27
+  ],
+  "jp": "　かえってくるのかしら？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS07_04.BIN:12",
+  "offset": 2560749,
+  "size": 4,
+  "ptr": [
+   54
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

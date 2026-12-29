@@ -1,0 +1,148 @@
+[
+ {
+  "id": "SN:EV_117B.BIN:0",
+  "offset": 1014238,
+  "size": 11,
+  "ptr": [
+   1,
+   9,
+   15
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117B.BIN:1",
+  "offset": 1014262,
+  "size": 26,
+  "ptr": [
+   0
+  ],
+  "jp": "「ここが　パルのへやだよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117B.BIN:2",
+  "offset": 1014293,
+  "size": 13,
+  "ptr": [
+   5,
+   12
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117B.BIN:3",
+  "offset": 1014315,
+  "size": 17,
+  "ptr": [
+   4
+  ],
+  "jp": "「ほぉ　けっこう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117B.BIN:4",
+  "offset": 1014337,
+  "size": 22,
+  "ptr": [
+   3
+  ],
+  "jp": "　いいへやじゃねぇか{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117B.BIN:5",
+  "offset": 1014364,
+  "size": 25,
+  "ptr": [
+   8
+  ],
+  "jp": "「あしたは　ねぼうしても{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117B.BIN:6",
+  "offset": 1014394,
+  "size": 32,
+  "ptr": [
+   7
+  ],
+  "jp": "　いいから　ゆっくり　やすみな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117B.BIN:7",
+  "offset": 1014431,
+  "size": 26,
+  "ptr": [
+   11
+  ],
+  "jp": "「おう　ねぼうだ　ねぼう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117B.BIN:8",
+  "offset": 1014462,
+  "size": 22,
+  "ptr": [
+   14
+  ],
+  "jp": "「じゃあね　おやすみ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_117B.BIN:9",
+  "offset": 1014489,
+  "size": 1,
+  "ptr": [
+   23,
+   37,
+   53,
+   62
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]

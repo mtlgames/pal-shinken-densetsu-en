@@ -1,0 +1,463 @@
+[
+ {
+  "id": "SN:EV_113.BIN:0",
+  "offset": 1001884,
+  "size": 1,
+  "ptr": [
+   8,
+   17,
+   40,
+   118,
+   132,
+   146,
+   186,
+   200,
+   214,
+   234,
+   396,
+   417
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_113.BIN:1",
+  "offset": 1001934,
+  "size": 15,
+  "ptr": [
+   48
+  ],
+  "jp": "ガリレオたいさ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:2",
+  "offset": 1001954,
+  "size": 24,
+  "ptr": [
+   47
+  ],
+  "jp": "「・・・さすがだ　パル{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:3",
+  "offset": 1001983,
+  "size": 27,
+  "ptr": [
+   51
+  ],
+  "jp": "　さいごに　おまえと・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:4",
+  "offset": 1002015,
+  "size": 30,
+  "ptr": [
+   50
+  ],
+  "jp": "　・・・たたかえて　よかった{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:5",
+  "offset": 1002050,
+  "size": 33,
+  "ptr": [
+   54
+  ],
+  "jp": "　・・・あんしんしろ　やくそくは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:6",
+  "offset": 1002088,
+  "size": 20,
+  "ptr": [
+   53
+  ],
+  "jp": "　ま　も　る・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:7",
+  "offset": 1002113,
+  "size": 6,
+  "ptr": [
+   59
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_113.BIN:8",
+  "offset": 1002124,
+  "size": 6,
+  "ptr": [
+   62
+  ],
+  "jp": "E144.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_113.BIN:9",
+  "offset": 1002135,
+  "size": 3,
+  "ptr": [
+   67
+  ],
+  "jp": "fce",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_113.BIN:10",
+  "offset": 1002143,
+  "size": 3,
+  "ptr": [
+   65
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_113.BIN:11",
+  "offset": 1002151,
+  "size": 3,
+  "ptr": [
+   75
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_113.BIN:12",
+  "offset": 1002159,
+  "size": 2,
+  "ptr": [
+   86
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_113.BIN:13",
+  "offset": 1002166,
+  "size": 4,
+  "ptr": [
+   95
+  ],
+  "jp": "S007",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_113.BIN:14",
+  "offset": 1002175,
+  "size": 7,
+  "ptr": [
+   161,
+   174
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:15",
+  "offset": 1002191,
+  "size": 26,
+  "ptr": [
+   160
+  ],
+  "jp": "「これは　ホテルのキーだ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:16",
+  "offset": 1002222,
+  "size": 11,
+  "ptr": [
+   165
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:17",
+  "offset": 1002238,
+  "size": 27,
+  "ptr": [
+   164
+  ],
+  "jp": "「やくそくは　まもる・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:18",
+  "offset": 1002270,
+  "size": 30,
+  "ptr": [
+   163
+  ],
+  "jp": "　だれかとは　おおちがいだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:19",
+  "offset": 1002305,
+  "size": 13,
+  "ptr": [
+   170,
+   228
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:20",
+  "offset": 1002327,
+  "size": 21,
+  "ptr": [
+   169
+  ],
+  "jp": "「だれかって　どうせ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:21",
+  "offset": 1002353,
+  "size": 19,
+  "ptr": [
+   168
+  ],
+  "jp": "　オレのことだろ？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:22",
+  "offset": 1002377,
+  "size": 28,
+  "ptr": [
+   167
+  ],
+  "jp": "　まったく　うるせぇんだよ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:23",
+  "offset": 1002410,
+  "size": 33,
+  "ptr": [
+   173
+  ],
+  "jp": "「アネスカには　ホテルがあったな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:24",
+  "offset": 1002448,
+  "size": 26,
+  "ptr": [
+   172
+  ],
+  "jp": "　カオルは　そこか・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:25",
+  "offset": 1002479,
+  "size": 4,
+  "ptr": [
+   224
+  ],
+  "jp": "M026",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_113.BIN:26",
+  "offset": 1002488,
+  "size": 32,
+  "ptr": [
+   227
+  ],
+  "jp": "「おい　ユキト　どこいくんだ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:27",
+  "offset": 1002525,
+  "size": 7,
+  "ptr": [
+   307
+  ],
+  "jp": "ピーコ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:28",
+  "offset": 1002537,
+  "size": 21,
+  "ptr": [
+   306
+  ],
+  "jp": "「あのひと　あんなに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:29",
+  "offset": 1002563,
+  "size": 18,
+  "ptr": [
+   305
+  ],
+  "jp": "　ひっしに・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:30",
+  "offset": 1002586,
+  "size": 23,
+  "ptr": [
+   310
+  ],
+  "jp": "　カオルって　いったい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_113.BIN:31",
+  "offset": 1002614,
+  "size": 16,
+  "ptr": [
+   309
+  ],
+  "jp": "　どんなひと？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,451 @@
+[
+ {
+  "id": "SN:EV_056.BIN:0",
+  "offset": 742057,
+  "size": 21,
+  "ptr": [
+   2
+  ],
+  "jp": "アルマニアンリーダー{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:1",
+  "offset": 742083,
+  "size": 21,
+  "ptr": [
+   1
+  ],
+  "jp": "「いけにえ　はなせ？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:2",
+  "offset": 742109,
+  "size": 18,
+  "ptr": [
+   0
+  ],
+  "jp": "　それ　できない{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:3",
+  "offset": 742132,
+  "size": 29,
+  "ptr": [
+   5
+  ],
+  "jp": "　ルク　たおして　くれるか？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:4",
+  "offset": 742166,
+  "size": 18,
+  "ptr": [
+   4
+  ],
+  "jp": "　それなら　よい{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:5",
+  "offset": 742189,
+  "size": 22,
+  "ptr": [
+   7
+  ],
+  "jp": "　たおせるか　おまえ？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:6",
+  "offset": 742216,
+  "size": 11,
+  "ptr": [
+   12
+  ],
+  "jp": "　わかった{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:7",
+  "offset": 742232,
+  "size": 23,
+  "ptr": [
+   11
+  ],
+  "jp": "　いけにえ　かえさない{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:8",
+  "offset": 742260,
+  "size": 28,
+  "ptr": [
+   10
+  ],
+  "jp": "　いけにえ　ルク　つれてく{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:9",
+  "offset": 742293,
+  "size": 20,
+  "ptr": [
+   14
+  ],
+  "jp": "　それで　いいのか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:10",
+  "offset": 742318,
+  "size": 25,
+  "ptr": [
+   19
+  ],
+  "jp": "　じゃ　いけにえ　つかう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:11",
+  "offset": 742348,
+  "size": 25,
+  "ptr": [
+   18
+  ],
+  "jp": "　でも　おまえ　いけにえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:12",
+  "offset": 742378,
+  "size": 12,
+  "ptr": [
+   17
+  ],
+  "jp": "　たすける{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:13",
+  "offset": 742395,
+  "size": 15,
+  "ptr": [
+   23
+  ],
+  "jp": "　おれ　わかる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:14",
+  "offset": 742415,
+  "size": 19,
+  "ptr": [
+   22
+  ],
+  "jp": "　おまえ　いけにえ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:15",
+  "offset": 742439,
+  "size": 18,
+  "ptr": [
+   21
+  ],
+  "jp": "　とても　だいじ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:16",
+  "offset": 742462,
+  "size": 27,
+  "ptr": [
+   26,
+   48
+  ],
+  "jp": "　そろそろ　ぎしき　じかん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:17",
+  "offset": 742498,
+  "size": 22,
+  "ptr": [
+   25
+  ],
+  "jp": "　まだ　ルク　こない{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:18",
+  "offset": 742525,
+  "size": 11,
+  "ptr": [
+   30
+  ],
+  "jp": "　それまで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:19",
+  "offset": 742541,
+  "size": 25,
+  "ptr": [
+   29
+  ],
+  "jp": "　おまえ　いけにえのこと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:20",
+  "offset": 742571,
+  "size": 14,
+  "ptr": [
+   28
+  ],
+  "jp": "　かんがえる{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:21",
+  "offset": 742590,
+  "size": 17,
+  "ptr": [
+   35
+  ],
+  "jp": "　じゃ　わかった{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:22",
+  "offset": 742612,
+  "size": 19,
+  "ptr": [
+   34
+  ],
+  "jp": "　いけにえ　はなす{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:23",
+  "offset": 742636,
+  "size": 26,
+  "ptr": [
+   33
+  ],
+  "jp": "　ただ　いけにえ　つかう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:24",
+  "offset": 742667,
+  "size": 19,
+  "ptr": [
+   38
+  ],
+  "jp": "　いけにえ　おとり{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:25",
+  "offset": 742691,
+  "size": 22,
+  "ptr": [
+   37
+  ],
+  "jp": "　おまえら　たたかう{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:26",
+  "offset": 742718,
+  "size": 25,
+  "ptr": [
+   41
+  ],
+  "jp": "　おまえら　ルク　たおす{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:27",
+  "offset": 742748,
+  "size": 22,
+  "ptr": [
+   40
+  ],
+  "jp": "　いけにえ　たすかる{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:28",
+  "offset": 742775,
+  "size": 25,
+  "ptr": [
+   45
+  ],
+  "jp": "　おまえら　ルク　まける{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:29",
+  "offset": 742805,
+  "size": 23,
+  "ptr": [
+   44
+  ],
+  "jp": "　いけにえ　さらわれる{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:30",
+  "offset": 742833,
+  "size": 12,
+  "ptr": [
+   43
+  ],
+  "jp": "　いっしょ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_056.BIN:31",
+  "offset": 742850,
+  "size": 14,
+  "ptr": [
+   47
+  ],
+  "jp": "　ついてこい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

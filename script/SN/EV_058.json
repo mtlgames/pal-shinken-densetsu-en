@@ -1,0 +1,142 @@
+[
+ {
+  "id": "SN:EV_058.BIN:0",
+  "offset": 748269,
+  "size": 6,
+  "ptr": [
+   1
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_058.BIN:1",
+  "offset": 748280,
+  "size": 6,
+  "ptr": [
+   4
+  ],
+  "jp": "E219.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_058.BIN:2",
+  "offset": 748291,
+  "size": 3,
+  "ptr": [
+   9
+  ],
+  "jp": "fce",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_058.BIN:3",
+  "offset": 748299,
+  "size": 3,
+  "ptr": [
+   7
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_058.BIN:4",
+  "offset": 748307,
+  "size": 3,
+  "ptr": [
+   17
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_058.BIN:5",
+  "offset": 748315,
+  "size": 2,
+  "ptr": [
+   28
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_058.BIN:6",
+  "offset": 748322,
+  "size": 2,
+  "ptr": [
+   35
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_058.BIN:7",
+  "offset": 748329,
+  "size": 21,
+  "ptr": [
+   85
+  ],
+  "jp": "アルマニアンリーダー{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_058.BIN:8",
+  "offset": 748355,
+  "size": 23,
+  "ptr": [
+   84
+  ],
+  "jp": "「おまえたち　ちょっと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_058.BIN:9",
+  "offset": 748383,
+  "size": 16,
+  "ptr": [
+   83
+  ],
+  "jp": "　こっち　こい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

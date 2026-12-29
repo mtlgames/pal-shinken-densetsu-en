@@ -1,0 +1,170 @@
+[
+ {
+  "id": "SN:SKR03_05.BIN:0",
+  "offset": 2988404,
+  "size": 4,
+  "ptr": [
+   20
+  ],
+  "jp": "M022",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR03_05.BIN:1",
+  "offset": 2988413,
+  "size": 7,
+  "ptr": [
+   27
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:2",
+  "offset": 2988425,
+  "size": 19,
+  "ptr": [
+   26
+  ],
+  "jp": "「まちのひとたちは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:3",
+  "offset": 2988449,
+  "size": 18,
+  "ptr": [
+   25
+  ],
+  "jp": "　あのじしんから{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:4",
+  "offset": 2988472,
+  "size": 23,
+  "ptr": [
+   30
+  ],
+  "jp": "　すこし　たちなおった{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:5",
+  "offset": 2988500,
+  "size": 14,
+  "ptr": [
+   29
+  ],
+  "jp": "　みたいだね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:6",
+  "offset": 2988519,
+  "size": 11,
+  "ptr": [
+   35
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:7",
+  "offset": 2988535,
+  "size": 21,
+  "ptr": [
+   34
+  ],
+  "jp": "「パル　ここになんか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:8",
+  "offset": 2988561,
+  "size": 24,
+  "ptr": [
+   33
+  ],
+  "jp": "　ようでもあるのかい？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:9",
+  "offset": 2988590,
+  "size": 13,
+  "ptr": [
+   40
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:10",
+  "offset": 2988608,
+  "size": 29,
+  "ptr": [
+   39
+  ],
+  "jp": "「カオルは　ここにはいないぜ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR03_05.BIN:11",
+  "offset": 2988642,
+  "size": 32,
+  "ptr": [
+   38
+  ],
+  "jp": "　まえにきたとき　わかったろ？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

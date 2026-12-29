@@ -1,0 +1,368 @@
+[
+ {
+  "id": "SN:KMS02_22.BIN:0",
+  "offset": 2296872,
+  "size": 9,
+  "ptr": [
+   16,
+   42,
+   46
+  ],
+  "jp": "てんいん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:1",
+  "offset": 2296894,
+  "size": 18,
+  "ptr": [
+   15
+  ],
+  "jp": "「いらっしゃい！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:2",
+  "offset": 2296917,
+  "size": 18,
+  "ptr": [
+   18
+  ],
+  "jp": "　なんにしやすか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:3",
+  "offset": 2296940,
+  "size": 18,
+  "ptr": [
+   41
+  ],
+  "jp": "「また　どうぞ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:4",
+  "offset": 2296963,
+  "size": 17,
+  "ptr": [
+   45
+  ],
+  "jp": "「{var:01075601}っすね？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:5",
+  "offset": 2296985,
+  "size": 18,
+  "ptr": [
+   50
+  ],
+  "jp": "　{var:01085601}にんまえで{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:6",
+  "offset": 2297008,
+  "size": 12,
+  "ptr": [
+   49
+  ],
+  "jp": "　￥{var:01095601}に{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:7",
+  "offset": 2297025,
+  "size": 30,
+  "ptr": [
+   48
+  ],
+  "jp": "　なりやすが　かまいやせんか？",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:8",
+  "offset": 2297060,
+  "size": 18,
+  "ptr": [
+   61
+  ],
+  "jp": "　へい　まいど！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:9",
+  "offset": 2297083,
+  "size": 26,
+  "ptr": [
+   63
+  ],
+  "jp": "おなかがいっぱいになった{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:10",
+  "offset": 2297114,
+  "size": 15,
+  "ptr": [
+   72
+  ],
+  "jp": "　おきゃくさん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:11",
+  "offset": 2297134,
+  "size": 15,
+  "ptr": [
+   71
+  ],
+  "jp": "　ちょっと￥が{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:12",
+  "offset": 2297154,
+  "size": 22,
+  "ptr": [
+   70
+  ],
+  "jp": "　たりないようっすね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:13",
+  "offset": 2297181,
+  "size": 4,
+  "ptr": [
+   105
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KMS02_22.BIN:14",
+  "offset": 2297190,
+  "size": 7,
+  "ptr": [
+   113
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:15",
+  "offset": 2297202,
+  "size": 21,
+  "ptr": [
+   112
+  ],
+  "jp": "「ところでさあ　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:16",
+  "offset": 2297228,
+  "size": 29,
+  "ptr": [
+   111
+  ],
+  "jp": "　カオルとは　ほんとのところ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:17",
+  "offset": 2297262,
+  "size": 30,
+  "ptr": [
+   110
+  ],
+  "jp": "　どういう　しりあいなんだい{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:18",
+  "offset": 2297297,
+  "size": 11,
+  "ptr": [
+   119
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:19",
+  "offset": 2297313,
+  "size": 21,
+  "ptr": [
+   118
+  ],
+  "jp": "「パル　げんきだしな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:20",
+  "offset": 2297339,
+  "size": 25,
+  "ptr": [
+   117
+  ],
+  "jp": "　きっと　カオルってコは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:21",
+  "offset": 2297369,
+  "size": 14,
+  "ptr": [
+   116
+  ],
+  "jp": "　みつかるよ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:22",
+  "offset": 2297388,
+  "size": 13,
+  "ptr": [
+   125
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:23",
+  "offset": 2297406,
+  "size": 33,
+  "ptr": [
+   124
+  ],
+  "jp": "「ここが　パルがうまれたところか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:24",
+  "offset": 2297444,
+  "size": 19,
+  "ptr": [
+   123
+  ],
+  "jp": "　ふーん　なんだか{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KMS02_22.BIN:25",
+  "offset": 2297468,
+  "size": 24,
+  "ptr": [
+   122
+  ],
+  "jp": "　セカセカしたまちだな{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

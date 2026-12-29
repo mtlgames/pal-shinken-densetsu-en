@@ -1,0 +1,12261 @@
+[
+ {
+  "id": "SLPS:0x80010448",
+  "offset": 3144,
+  "size": 27,
+  "ptr": [],
+  "jp": "ユキトは{nl}%sを　おぼえた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "recipe",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010464",
+  "offset": 3172,
+  "size": 73,
+  "ptr": [],
+  "jp": "ユキトは　てんちょうに　つくりかたを{nl}きいたが　おしえて　もらえなかった{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "recipe",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800104C4",
+  "offset": 3268,
+  "size": 8,
+  "ptr": [
+   "0x800104E8"
+  ],
+  "jp": "おにがみ",
+  "en": "",
+  "max": null,
+  "box": "summon",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800104D0",
+  "offset": 3280,
+  "size": 10,
+  "ptr": [
+   "0x800104F0"
+  ],
+  "jp": "はやてがみ",
+  "en": "",
+  "max": null,
+  "box": "summon",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800104DC",
+  "offset": 3292,
+  "size": 8,
+  "ptr": [
+   "0x800104FC"
+  ],
+  "jp": "くもがみ",
+  "en": "",
+  "max": null,
+  "box": "summon",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010500",
+  "offset": 3328,
+  "size": 26,
+  "ptr": [],
+  "jp": "%sの　こうかが　きれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001051C",
+  "offset": 3356,
+  "size": 30,
+  "ptr": [],
+  "jp": "まわりのくうきが　はりつめた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001053C",
+  "offset": 3388,
+  "size": 22,
+  "ptr": [],
+  "jp": "てきが　あらわれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010554",
+  "offset": 3412,
+  "size": 14,
+  "ptr": [
+   "0x80088E40"
+  ],
+  "jp": "ザッショさばく",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010564",
+  "offset": 3428,
+  "size": 10,
+  "ptr": [
+   "0x80088E34"
+  ],
+  "jp": "ウララごう",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010570",
+  "offset": 3440,
+  "size": 8,
+  "ptr": [
+   "0x80088E28"
+  ],
+  "jp": "サンバレ",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001057C",
+  "offset": 3452,
+  "size": 10,
+  "ptr": [
+   "0x80088E1C"
+  ],
+  "jp": "シュミセン",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010588",
+  "offset": 3464,
+  "size": 8,
+  "ptr": [
+   "0x80088E10"
+  ],
+  "jp": "サクラン",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010594",
+  "offset": 3476,
+  "size": 8,
+  "ptr": [
+   "0x80088DF8"
+  ],
+  "jp": "シラクサ",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800105A0",
+  "offset": 3488,
+  "size": 14,
+  "ptr": [
+   "0x80088DE0"
+  ],
+  "jp": "せんちょうまる",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800105B0",
+  "offset": 3504,
+  "size": 10,
+  "ptr": [
+   "0x80088DD4"
+  ],
+  "jp": "ピロランド",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800105BC",
+  "offset": 3516,
+  "size": 10,
+  "ptr": [
+   "0x80088DC8"
+  ],
+  "jp": "ミナトまち",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800105C8",
+  "offset": 3528,
+  "size": 10,
+  "ptr": [
+   "0x80088DBC"
+  ],
+  "jp": "むじんとう",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800105D4",
+  "offset": 3540,
+  "size": 12,
+  "ptr": [
+   "0x80088DB0"
+  ],
+  "jp": "かいぞくせん",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800105E4",
+  "offset": 3556,
+  "size": 16,
+  "ptr": [
+   "0x80088DA4"
+  ],
+  "jp": "かいていトンネル",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800105F8",
+  "offset": 3576,
+  "size": 8,
+  "ptr": [
+   "0x80088D98"
+  ],
+  "jp": "カミシマ",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010604",
+  "offset": 3588,
+  "size": 10,
+  "ptr": [
+   "0x80088D80",
+   "0x80088D8C"
+  ],
+  "jp": "カミのクニ",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010610",
+  "offset": 3600,
+  "size": 16,
+  "ptr": [
+   "0x80088D68"
+  ],
+  "jp": "アイスこうじょう",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010624",
+  "offset": 3620,
+  "size": 10,
+  "ptr": [
+   "0x80088D5C"
+  ],
+  "jp": "ヒャクダチ",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010630",
+  "offset": 3632,
+  "size": 12,
+  "ptr": [
+   "0x80088D44"
+  ],
+  "jp": "げいひんかん",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010640",
+  "offset": 3648,
+  "size": 10,
+  "ptr": [
+   "0x80088D38",
+   "0x80088DEC"
+  ],
+  "jp": "フジのむら",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001064C",
+  "offset": 3660,
+  "size": 10,
+  "ptr": [
+   "0x80088D2C"
+  ],
+  "jp": "フィールド",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010658",
+  "offset": 3672,
+  "size": 12,
+  "ptr": [
+   "0x80088D20"
+  ],
+  "jp": "ドーナツじま",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010668",
+  "offset": 3688,
+  "size": 12,
+  "ptr": [
+   "0x80088D14"
+  ],
+  "jp": "ダンジョンや",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010678",
+  "offset": 3704,
+  "size": 14,
+  "ptr": [
+   "0x80088D08"
+  ],
+  "jp": "どうぶつのまち",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010688",
+  "offset": 3720,
+  "size": 14,
+  "ptr": [
+   "0x80088CFC"
+  ],
+  "jp": "アネスカホーク",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010698",
+  "offset": 3736,
+  "size": 8,
+  "ptr": [
+   "0x80088CF0"
+  ],
+  "jp": "アネスカ",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800106A4",
+  "offset": 3748,
+  "size": 12,
+  "ptr": [
+   "0x80088CE4"
+  ],
+  "jp": "アルマンとう",
+  "en": "",
+  "max": null,
+  "box": "location",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800106CC",
+  "offset": 3788,
+  "size": 38,
+  "ptr": [
+   "0x800B7264"
+  ],
+  "jp": "パル：その１　かいていトンネル／Ｌ１０",
+  "en": "",
+  "max": null,
+  "box": "card-title",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010730",
+  "offset": 3888,
+  "size": 50,
+  "ptr": [],
+  "jp": "　セーブデータの　よみこみに{nl}　しっぱい　しました{wait}",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010764",
+  "offset": 3940,
+  "size": 31,
+  "ptr": [],
+  "jp": "　　セーブデータが　ありません{wait}",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010784",
+  "offset": 3972,
+  "size": 8,
+  "ptr": [],
+  "jp": "%s／Ｌ%s",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010790",
+  "offset": 3984,
+  "size": 46,
+  "ptr": [],
+  "jp": "　メモリーカードの{nl}　ようりょうが　たりません{wait}",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800107C0",
+  "offset": 4032,
+  "size": 50,
+  "ptr": [],
+  "jp": "　セーブデータの　さくせいに{nl}　しっぱい　しました{wait}",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800107F4",
+  "offset": 4084,
+  "size": 50,
+  "ptr": [],
+  "jp": "　セーブデータの　かきこみに{nl}　しっぱい　しました{wait}",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010828",
+  "offset": 4136,
+  "size": 60,
+  "ptr": [],
+  "jp": "　メモリーカードのフォーマットが{nl}　　しゅうりょう　しました{wait}",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010868",
+  "offset": 4200,
+  "size": 57,
+  "ptr": [],
+  "jp": "　メモリーカードの{nl}　フォーマットに{nl}　しっぱい　しました{wait}",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800108A4",
+  "offset": 4260,
+  "size": 51,
+  "ptr": [],
+  "jp": "　メモリーカードが{nl}　　フォーマットされていません！",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800108D8",
+  "offset": 4312,
+  "size": 40,
+  "ptr": [],
+  "jp": "　メモリーカードがセットされていません！",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010904",
+  "offset": 4356,
+  "size": 73,
+  "ptr": [],
+  "jp": "　メモリーカードがこわれています！{nl}　べつのメモリーカードにかえてください",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010950",
+  "offset": 4432,
+  "size": 59,
+  "ptr": [],
+  "jp": "　すでにデータが　あります{nl}　　データのうわがきをしますか？",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001098C",
+  "offset": 4492,
+  "size": 51,
+  "ptr": [],
+  "jp": "　メモリーカードに{nl}　データをセーブしています．．．",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800109C0",
+  "offset": 4544,
+  "size": 53,
+  "ptr": [],
+  "jp": "　メモリーカードから{nl}　データをロードしています．．．",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800109F8",
+  "offset": 4600,
+  "size": 45,
+  "ptr": [],
+  "jp": "　メモリーカードを{nl}　　フォーマットしますか？",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010A28",
+  "offset": 4648,
+  "size": 88,
+  "ptr": [],
+  "jp": "　メモリーカードを{nl}　　フォーマットしています．．．{nl}　　　　カードをぬかないでください。",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010A84",
+  "offset": 4740,
+  "size": 28,
+  "ptr": [],
+  "jp": "　セーブをちゅうししますか？",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010AA4",
+  "offset": 4772,
+  "size": 74,
+  "ptr": [],
+  "jp": "　セーブがおこなえません、ほかの{nl}　　メモリーカードにこうかんしてください{wait}",
+  "en": "",
+  "max": null,
+  "box": "save",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010E20",
+  "offset": 5664,
+  "size": 21,
+  "ptr": [],
+  "jp": "「パル！{nl}　パルッ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010E38",
+  "offset": 5688,
+  "size": 37,
+  "ptr": [],
+  "jp": "パルのいしきが{nl}とおのいていく・・・{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010EC8",
+  "offset": 5832,
+  "size": 10,
+  "ptr": [
+   "0x80089A60"
+  ],
+  "jp": "きつねソバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010ED4",
+  "offset": 5844,
+  "size": 8,
+  "ptr": [
+   "0x80089A58"
+  ],
+  "jp": "あかいみ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010EE0",
+  "offset": 5856,
+  "size": 8,
+  "ptr": [
+   "0x80089A50"
+  ],
+  "jp": "あおいみ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010EEC",
+  "offset": 5868,
+  "size": 8,
+  "ptr": [
+   "0x80089A48"
+  ],
+  "jp": "しろいみ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010EF8",
+  "offset": 5880,
+  "size": 8,
+  "ptr": [
+   "0x80089A40"
+  ],
+  "jp": "シェーキ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F04",
+  "offset": 5892,
+  "size": 14,
+  "ptr": [
+   "0x80089A38"
+  ],
+  "jp": "クリームソーダ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F14",
+  "offset": 5908,
+  "size": 12,
+  "ptr": [
+   "0x80089A30"
+  ],
+  "jp": "チョコパフェ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F24",
+  "offset": 5924,
+  "size": 14,
+  "ptr": [
+   "0x80089A28"
+  ],
+  "jp": "フルーツパフェ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F34",
+  "offset": 5940,
+  "size": 16,
+  "ptr": [
+   "0x80089A20"
+  ],
+  "jp": "シーフードカレー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F48",
+  "offset": 5960,
+  "size": 12,
+  "ptr": [
+   "0x80089A18"
+  ],
+  "jp": "マトンカレー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F58",
+  "offset": 5976,
+  "size": 16,
+  "ptr": [
+   "0x80089A10"
+  ],
+  "jp": "ベジタブルカレー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F6C",
+  "offset": 5996,
+  "size": 12,
+  "ptr": [
+   "0x80089A08"
+  ],
+  "jp": "チキンカレー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F7C",
+  "offset": 6012,
+  "size": 8,
+  "ptr": [
+   "0x80089A00"
+  ],
+  "jp": "からあげ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F88",
+  "offset": 6024,
+  "size": 16,
+  "ptr": [
+   "0x800899F8"
+  ],
+  "jp": "スモークサーモン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010F9C",
+  "offset": 6044,
+  "size": 10,
+  "ptr": [
+   "0x800899F0"
+  ],
+  "jp": "ミートピザ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010FA8",
+  "offset": 6056,
+  "size": 14,
+  "ptr": [
+   "0x800899E8"
+  ],
+  "jp": "ベジタブルピザ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010FB8",
+  "offset": 6072,
+  "size": 10,
+  "ptr": [
+   "0x800899E0"
+  ],
+  "jp": "ポテトピザ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010FC4",
+  "offset": 6084,
+  "size": 10,
+  "ptr": [
+   "0x800899D8"
+  ],
+  "jp": "なめこソバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010FD0",
+  "offset": 6096,
+  "size": 10,
+  "ptr": [
+   "0x800899D0"
+  ],
+  "jp": "とろろソバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010FDC",
+  "offset": 6108,
+  "size": 12,
+  "ptr": [
+   "0x800899C8"
+  ],
+  "jp": "てんぷらソバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010FEC",
+  "offset": 6124,
+  "size": 8,
+  "ptr": [
+   "0x800899C0"
+  ],
+  "jp": "ざるソバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80010FF8",
+  "offset": 6136,
+  "size": 10,
+  "ptr": [
+   "0x800899B8"
+  ],
+  "jp": "ちょうぜつ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011004",
+  "offset": 6148,
+  "size": 12,
+  "ptr": [
+   "0x800899B0"
+  ],
+  "jp": "きゅうきょく",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011014",
+  "offset": 6164,
+  "size": 8,
+  "ptr": [
+   "0x800899A0"
+  ],
+  "jp": "げきにが",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011020",
+  "offset": 6176,
+  "size": 8,
+  "ptr": [
+   "0x80089998"
+  ],
+  "jp": "げきから",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001102C",
+  "offset": 6188,
+  "size": 8,
+  "ptr": [
+   "0x80089990"
+  ],
+  "jp": "げきあま",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011038",
+  "offset": 6200,
+  "size": 14,
+  "ptr": [
+   "0x80089988"
+  ],
+  "jp": "タイのおかしら",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011048",
+  "offset": 6216,
+  "size": 14,
+  "ptr": [
+   "0x80089980"
+  ],
+  "jp": "ビーフステーキ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011058",
+  "offset": 6232,
+  "size": 8,
+  "ptr": [
+   "0x80089978"
+  ],
+  "jp": "すきやき",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011064",
+  "offset": 6244,
+  "size": 8,
+  "ptr": [
+   "0x80089970"
+  ],
+  "jp": "やみなべ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011070",
+  "offset": 6256,
+  "size": 8,
+  "ptr": [
+   "0x80089968"
+  ],
+  "jp": "ちゃんこ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001107C",
+  "offset": 6268,
+  "size": 12,
+  "ptr": [
+   "0x80089960"
+  ],
+  "jp": "しゃぶしゃぶ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001108C",
+  "offset": 6284,
+  "size": 8,
+  "ptr": [
+   "0x80089958"
+  ],
+  "jp": "とんじる",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011098",
+  "offset": 6296,
+  "size": 16,
+  "ptr": [
+   "0x80089950"
+  ],
+  "jp": "ダイコンみそしる",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800110AC",
+  "offset": 6316,
+  "size": 14,
+  "ptr": [
+   "0x80089948"
+  ],
+  "jp": "とうふみそしる",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800110BC",
+  "offset": 6332,
+  "size": 12,
+  "ptr": [
+   "0x80089940"
+  ],
+  "jp": "ポテトサラダ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800110CC",
+  "offset": 6348,
+  "size": 12,
+  "ptr": [
+   "0x80089938"
+  ],
+  "jp": "ゴボウサラダ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800110DC",
+  "offset": 6364,
+  "size": 12,
+  "ptr": [
+   "0x80089930"
+  ],
+  "jp": "ヤサイサラダ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800110EC",
+  "offset": 6380,
+  "size": 12,
+  "ptr": [
+   "0x80089928"
+  ],
+  "jp": "ホットケーキ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800110FC",
+  "offset": 6396,
+  "size": 14,
+  "ptr": [
+   "0x80089920"
+  ],
+  "jp": "アイスクリーム",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001110C",
+  "offset": 6412,
+  "size": 10,
+  "ptr": [
+   "0x80089910"
+  ],
+  "jp": "ミナトピザ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011118",
+  "offset": 6424,
+  "size": 14,
+  "ptr": [
+   "0x80089908"
+  ],
+  "jp": "シーフードピザ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011128",
+  "offset": 6440,
+  "size": 16,
+  "ptr": [
+   "0x800898F8"
+  ],
+  "jp": "サイコロステーキ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001113C",
+  "offset": 6460,
+  "size": 16,
+  "ptr": [
+   "0x800898F0"
+  ],
+  "jp": "しょうがやきてい",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011150",
+  "offset": 6480,
+  "size": 12,
+  "ptr": [
+   "0x800898E8"
+  ],
+  "jp": "レバニラてい",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011160",
+  "offset": 6496,
+  "size": 14,
+  "ptr": [
+   "0x800898E0"
+  ],
+  "jp": "なっとうごはん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011170",
+  "offset": 6512,
+  "size": 16,
+  "ptr": [
+   "0x800898D8"
+  ],
+  "jp": "タマゴかけごはん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011184",
+  "offset": 6532,
+  "size": 10,
+  "ptr": [
+   "0x800898D0"
+  ],
+  "jp": "のりごはん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011190",
+  "offset": 6544,
+  "size": 10,
+  "ptr": [
+   "0x800898C8"
+  ],
+  "jp": "エビフライ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001119C",
+  "offset": 6556,
+  "size": 10,
+  "ptr": [
+   "0x800898C0"
+  ],
+  "jp": "カキフライ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800111A8",
+  "offset": 6568,
+  "size": 10,
+  "ptr": [
+   "0x800898B8"
+  ],
+  "jp": "アジフライ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800111B4",
+  "offset": 6580,
+  "size": 14,
+  "ptr": [
+   "0x800898B0"
+  ],
+  "jp": "ザッショカレー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800111C4",
+  "offset": 6596,
+  "size": 12,
+  "ptr": [
+   "0x800898A8"
+  ],
+  "jp": "ビーフカレー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800111D4",
+  "offset": 6612,
+  "size": 12,
+  "ptr": [
+   "0x800898A0"
+  ],
+  "jp": "ポークカレー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800111E4",
+  "offset": 6628,
+  "size": 10,
+  "ptr": [
+   "0x80089898"
+  ],
+  "jp": "スズキソバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800111F0",
+  "offset": 6640,
+  "size": 10,
+  "ptr": [
+   "0x80089890"
+  ],
+  "jp": "つきみソバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800111FC",
+  "offset": 6652,
+  "size": 8,
+  "ptr": [
+   "0x80089888"
+  ],
+  "jp": "かけソバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011208",
+  "offset": 6664,
+  "size": 14,
+  "ptr": [
+   "0x80089880"
+  ],
+  "jp": "てんぷらうどん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011218",
+  "offset": 6680,
+  "size": 12,
+  "ptr": [
+   "0x80089878"
+  ],
+  "jp": "つきみうどん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011228",
+  "offset": 6696,
+  "size": 8,
+  "ptr": [
+   "0x80089870"
+  ],
+  "jp": "すうどん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011234",
+  "offset": 6708,
+  "size": 16,
+  "ptr": [
+   "0x80089868"
+  ],
+  "jp": "チャーシューメン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011248",
+  "offset": 6728,
+  "size": 14,
+  "ptr": [
+   "0x80089860"
+  ],
+  "jp": "ごもくラーメン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011258",
+  "offset": 6744,
+  "size": 8,
+  "ptr": [
+   "0x80089850"
+  ],
+  "jp": "てんどん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011264",
+  "offset": 6756,
+  "size": 10,
+  "ptr": [
+   "0x80089848"
+  ],
+  "jp": "おやこどん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011270",
+  "offset": 6768,
+  "size": 10,
+  "ptr": [
+   "0x80089840"
+  ],
+  "jp": "ぎゅうどん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001127C",
+  "offset": 6780,
+  "size": 16,
+  "ptr": [
+   "0x80089838"
+  ],
+  "jp": "とくじょうにぎり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011290",
+  "offset": 6800,
+  "size": 12,
+  "ptr": [
+   "0x80089830"
+  ],
+  "jp": "じょうにぎり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800112A0",
+  "offset": 6816,
+  "size": 10,
+  "ptr": [
+   "0x80089828"
+  ],
+  "jp": "なみにぎり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800112AC",
+  "offset": 6828,
+  "size": 10,
+  "ptr": [
+   "0x80089820"
+  ],
+  "jp": "オムライス",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800112B8",
+  "offset": 6840,
+  "size": 8,
+  "ptr": [
+   "0x80089818"
+  ],
+  "jp": "オムレツ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800112C4",
+  "offset": 6852,
+  "size": 10,
+  "ptr": [
+   "0x80089810"
+  ],
+  "jp": "めだまやき",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800112D0",
+  "offset": 6864,
+  "size": 12,
+  "ptr": [
+   "0x80089808"
+  ],
+  "jp": "チーズサンド",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800112E0",
+  "offset": 6880,
+  "size": 10,
+  "ptr": [
+   "0x80089800"
+  ],
+  "jp": "ハムサンド",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800112EC",
+  "offset": 6892,
+  "size": 12,
+  "ptr": [
+   "0x800897F8"
+  ],
+  "jp": "タマゴサンド",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800112FC",
+  "offset": 6908,
+  "size": 16,
+  "ptr": [
+   "0x800897F0"
+  ],
+  "jp": "めんたいおにぎり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011310",
+  "offset": 6928,
+  "size": 14,
+  "ptr": [
+   "0x800897E8"
+  ],
+  "jp": "シャケおにぎり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011320",
+  "offset": 6944,
+  "size": 12,
+  "ptr": [
+   "0x800897E0"
+  ],
+  "jp": "うめおにぎり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011330",
+  "offset": 6960,
+  "size": 10,
+  "ptr": [
+   "0x800897D8"
+  ],
+  "jp": "ＴＥＳＴ？",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001133C",
+  "offset": 6972,
+  "size": 16,
+  "ptr": [
+   "0x800897D0"
+  ],
+  "jp": "ゆうしゃのよろい",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011350",
+  "offset": 6992,
+  "size": 14,
+  "ptr": [
+   "0x800897C8"
+  ],
+  "jp": "ゆうしゃのけん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011360",
+  "offset": 7008,
+  "size": 12,
+  "ptr": [
+   "0x800897B0"
+  ],
+  "jp": "ばんそうこう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011370",
+  "offset": 7024,
+  "size": 8,
+  "ptr": [
+   "0x800897A8"
+  ],
+  "jp": "みみかき",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001137C",
+  "offset": 7036,
+  "size": 8,
+  "ptr": [
+   "0x800897A0"
+  ],
+  "jp": "エアコン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011388",
+  "offset": 7048,
+  "size": 8,
+  "ptr": [
+   "0x80089798"
+  ],
+  "jp": "カーテン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011394",
+  "offset": 7060,
+  "size": 10,
+  "ptr": [
+   "0x80089790"
+  ],
+  "jp": "じゅうたん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800113A0",
+  "offset": 7072,
+  "size": 10,
+  "ptr": [
+   "0x80089788"
+  ],
+  "jp": "マットレス",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800113AC",
+  "offset": 7084,
+  "size": 12,
+  "ptr": [
+   "0x80089780"
+  ],
+  "jp": "ラジコンカー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800113BC",
+  "offset": 7100,
+  "size": 8,
+  "ptr": [
+   "0x80089778"
+  ],
+  "jp": "ジーパン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800113C8",
+  "offset": 7112,
+  "size": 8,
+  "ptr": [
+   "0x80089770"
+  ],
+  "jp": "ショーツ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800113D4",
+  "offset": 7124,
+  "size": 8,
+  "ptr": [
+   "0x80089768"
+  ],
+  "jp": "ルージュ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800113E0",
+  "offset": 7136,
+  "size": 10,
+  "ptr": [
+   "0x80089760"
+  ],
+  "jp": "コンパクト",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800113EC",
+  "offset": 7148,
+  "size": 10,
+  "ptr": [
+   "0x80089758"
+  ],
+  "jp": "ペンダント",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800113F8",
+  "offset": 7160,
+  "size": 10,
+  "ptr": [
+   "0x80089750"
+  ],
+  "jp": "イヤリング",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011404",
+  "offset": 7172,
+  "size": 10,
+  "ptr": [
+   "0x80089740"
+  ],
+  "jp": "ぶんこぼん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011410",
+  "offset": 7184,
+  "size": 12,
+  "ptr": [
+   "0x80089738"
+  ],
+  "jp": "さんこうしょ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011420",
+  "offset": 7200,
+  "size": 10,
+  "ptr": [
+   "0x80089730"
+  ],
+  "jp": "いじんでん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001142C",
+  "offset": 7212,
+  "size": 16,
+  "ptr": [
+   "0x80089728"
+  ],
+  "jp": "こてんぜんしゅう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011440",
+  "offset": 7232,
+  "size": 14,
+  "ptr": [
+   "0x80089720"
+  ],
+  "jp": "サバクペナント",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011450",
+  "offset": 7248,
+  "size": 10,
+  "ptr": [
+   "0x80089710"
+  ],
+  "jp": "せんぷうき",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001145C",
+  "offset": 7260,
+  "size": 12,
+  "ptr": [
+   "0x80089708"
+  ],
+  "jp": "サバクのすな",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001146C",
+  "offset": 7276,
+  "size": 10,
+  "ptr": [
+   "0x80089700"
+  ],
+  "jp": "きねんたて",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011478",
+  "offset": 7288,
+  "size": 16,
+  "ptr": [
+   "0x800896F8"
+  ],
+  "jp": "くうこうペナント",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001148C",
+  "offset": 7308,
+  "size": 8,
+  "ptr": [
+   "0x800896E8"
+  ],
+  "jp": "かけじく",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011498",
+  "offset": 7320,
+  "size": 10,
+  "ptr": [
+   "0x800896E0"
+  ],
+  "jp": "ふるいさら",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800114A4",
+  "offset": 7332,
+  "size": 8,
+  "ptr": [
+   "0x800896D8"
+  ],
+  "jp": "たけみつ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800114B0",
+  "offset": 7344,
+  "size": 12,
+  "ptr": [
+   "0x800896D0"
+  ],
+  "jp": "パンフレット",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800114C0",
+  "offset": 7360,
+  "size": 14,
+  "ptr": [
+   "0x800896C8"
+  ],
+  "jp": "えんとつのはい",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800114D0",
+  "offset": 7376,
+  "size": 14,
+  "ptr": [
+   "0x800896B8"
+  ],
+  "jp": "フジのペナント",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800114E0",
+  "offset": 7392,
+  "size": 10,
+  "ptr": [
+   "0x800896B0"
+  ],
+  "jp": "フジのいし",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800114EC",
+  "offset": 7404,
+  "size": 16,
+  "ptr": [
+   "0x800896A8"
+  ],
+  "jp": "サンバレべんとう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011500",
+  "offset": 7424,
+  "size": 10,
+  "ptr": [
+   "0x800896A0"
+  ],
+  "jp": "まくのうち",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001150C",
+  "offset": 7436,
+  "size": 16,
+  "ptr": [
+   "0x80089698"
+  ],
+  "jp": "ちゅうかべんとう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011520",
+  "offset": 7456,
+  "size": 16,
+  "ptr": [
+   "0x80089690"
+  ],
+  "jp": "からあげべんとう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011534",
+  "offset": 7476,
+  "size": 14,
+  "ptr": [
+   "0x80089688"
+  ],
+  "jp": "シャケべんとう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011544",
+  "offset": 7492,
+  "size": 12,
+  "ptr": [
+   "0x80089680"
+  ],
+  "jp": "のりべんとう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011554",
+  "offset": 7508,
+  "size": 14,
+  "ptr": [
+   "0x80089678"
+  ],
+  "jp": "タワーペナント",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011564",
+  "offset": 7524,
+  "size": 10,
+  "ptr": [
+   "0x80089670"
+  ],
+  "jp": "プランター",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011570",
+  "offset": 7536,
+  "size": 10,
+  "ptr": [
+   "0x80089660"
+  ],
+  "jp": "ダンボール",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001157C",
+  "offset": 7548,
+  "size": 8,
+  "ptr": [
+   "0x80089658"
+  ],
+  "jp": "じんこつ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011588",
+  "offset": 7560,
+  "size": 8,
+  "ptr": [
+   "0x80089650"
+  ],
+  "jp": "ガラクタ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011594",
+  "offset": 7572,
+  "size": 14,
+  "ptr": [
+   "0x80089648"
+  ],
+  "jp": "カオルのにっき",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800115A4",
+  "offset": 7588,
+  "size": 8,
+  "ptr": [
+   "0x80089640"
+  ],
+  "jp": "おうかん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800115B0",
+  "offset": 7600,
+  "size": 16,
+  "ptr": [
+   "0x80089638"
+  ],
+  "jp": "あみかけセーター",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800115C4",
+  "offset": 7620,
+  "size": 16,
+  "ptr": [
+   "0x80089630"
+  ],
+  "jp": "ハルマもんのかぎ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800115D8",
+  "offset": 7640,
+  "size": 14,
+  "ptr": [
+   "0x80089628"
+  ],
+  "jp": "つうこうしょう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800115E8",
+  "offset": 7656,
+  "size": 12,
+  "ptr": [
+   "0x80089620"
+  ],
+  "jp": "ほんぶのかぎ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800115F8",
+  "offset": 7672,
+  "size": 16,
+  "ptr": [
+   "0x80089618"
+  ],
+  "jp": "プレミアチケット",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001160C",
+  "offset": 7692,
+  "size": 16,
+  "ptr": [
+   "0x80089610"
+  ],
+  "jp": "サーカスチケット",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011620",
+  "offset": 7712,
+  "size": 12,
+  "ptr": [
+   "0x80089608"
+  ],
+  "jp": "ホテルのキー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011630",
+  "offset": 7728,
+  "size": 16,
+  "ptr": [
+   "0x800895F8"
+  ],
+  "jp": "ユキトへのてがみ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011644",
+  "offset": 7748,
+  "size": 14,
+  "ptr": [
+   "0x800895E8"
+  ],
+  "jp": "れいとうミカン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011654",
+  "offset": 7764,
+  "size": 8,
+  "ptr": [
+   "0x800895D0",
+   "0x80089858"
+  ],
+  "jp": "ラーメン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011660",
+  "offset": 7776,
+  "size": 12,
+  "ptr": [
+   "0x800895C8"
+  ],
+  "jp": "ものほしざお",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011670",
+  "offset": 7792,
+  "size": 10,
+  "ptr": [
+   "0x800895C0"
+  ],
+  "jp": "めんたいこ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001167C",
+  "offset": 7804,
+  "size": 14,
+  "ptr": [
+   "0x800895B8"
+  ],
+  "jp": "ミニピラミッド",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001168C",
+  "offset": 7820,
+  "size": 10,
+  "ptr": [
+   "0x800895A8"
+  ],
+  "jp": "マヨネーズ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011698",
+  "offset": 7832,
+  "size": 10,
+  "ptr": [
+   "0x800895A0"
+  ],
+  "jp": "マニキュア",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800116A4",
+  "offset": 7844,
+  "size": 8,
+  "ptr": [
+   "0x80089590"
+  ],
+  "jp": "ポスター",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800116B0",
+  "offset": 7856,
+  "size": 10,
+  "ptr": [
+   "0x80089578"
+  ],
+  "jp": "ベビーカー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800116BC",
+  "offset": 7868,
+  "size": 16,
+  "ptr": [
+   "0x80089570"
+  ],
+  "jp": "フレアースカート",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800116D0",
+  "offset": 7888,
+  "size": 12,
+  "ptr": [
+   "0x80089568"
+  ],
+  "jp": "フルフェイス",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800116E0",
+  "offset": 7904,
+  "size": 8,
+  "ptr": [
+   "0x80089558"
+  ],
+  "jp": "ぶたにく",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800116EC",
+  "offset": 7916,
+  "size": 10,
+  "ptr": [
+   "0x80089548"
+  ],
+  "jp": "ピザのもと",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800116F8",
+  "offset": 7928,
+  "size": 16,
+  "ptr": [
+   "0x80089540"
+  ],
+  "jp": "ひこうきふうせん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001170C",
+  "offset": 7948,
+  "size": 8,
+  "ptr": [
+   "0x80089538"
+  ],
+  "jp": "ピーマン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011718",
+  "offset": 7960,
+  "size": 8,
+  "ptr": [
+   "0x80089508"
+  ],
+  "jp": "はちみつ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011724",
+  "offset": 7972,
+  "size": 8,
+  "ptr": [
+   "0x800894F8"
+  ],
+  "jp": "ばくちく",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011730",
+  "offset": 7984,
+  "size": 14,
+  "ptr": [
+   "0x800894F0"
+  ],
+  "jp": "ハイレグみずぎ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011740",
+  "offset": 8000,
+  "size": 8,
+  "ptr": [
+   "0x800894E0"
+  ],
+  "jp": "のどあめ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001174C",
+  "offset": 8012,
+  "size": 10,
+  "ptr": [
+   "0x800894D8"
+  ],
+  "jp": "ネックレス",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011758",
+  "offset": 8024,
+  "size": 8,
+  "ptr": [
+   "0x800894D0"
+  ],
+  "jp": "ネクタイ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011764",
+  "offset": 8036,
+  "size": 8,
+  "ptr": [
+   "0x800894C0"
+  ],
+  "jp": "ニンニク",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011770",
+  "offset": 8048,
+  "size": 8,
+  "ptr": [
+   "0x800894B8"
+  ],
+  "jp": "ニンジン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001177C",
+  "offset": 8060,
+  "size": 10,
+  "ptr": [
+   "0x800894A8"
+  ],
+  "jp": "にがいこな",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011788",
+  "offset": 8072,
+  "size": 8,
+  "ptr": [
+   "0x800894A0"
+  ],
+  "jp": "なっとう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011794",
+  "offset": 8084,
+  "size": 10,
+  "ptr": [
+   "0x80089498"
+  ],
+  "jp": "ドライヤー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800117A0",
+  "offset": 8096,
+  "size": 8,
+  "ptr": [
+   "0x80089490"
+  ],
+  "jp": "とりにく",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800117AC",
+  "offset": 8108,
+  "size": 12,
+  "ptr": [
+   "0x80089480"
+  ],
+  "jp": "トウモロコシ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800117BC",
+  "offset": 8124,
+  "size": 8,
+  "ptr": [
+   "0x80089470"
+  ],
+  "jp": "てぬぐい",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800117C8",
+  "offset": 8136,
+  "size": 10,
+  "ptr": [
+   "0x80089468"
+  ],
+  "jp": "てつアレイ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800117D4",
+  "offset": 8148,
+  "size": 8,
+  "ptr": [
+   "0x80089460"
+  ],
+  "jp": "つりざお",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800117E0",
+  "offset": 8160,
+  "size": 8,
+  "ptr": [
+   "0x80089458"
+  ],
+  "jp": "つめきり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800117EC",
+  "offset": 8172,
+  "size": 12,
+  "ptr": [
+   "0x80089448"
+  ],
+  "jp": "チョコレート",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800117FC",
+  "offset": 8188,
+  "size": 14,
+  "ptr": [
+   "0x80089440"
+  ],
+  "jp": "ちょうぜつのみ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001180C",
+  "offset": 8204,
+  "size": 12,
+  "ptr": [
+   "0x80089438"
+  ],
+  "jp": "チューリップ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001181C",
+  "offset": 8220,
+  "size": 8,
+  "ptr": [
+   "0x80089430"
+  ],
+  "jp": "チェーン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011828",
+  "offset": 8232,
+  "size": 16,
+  "ptr": [
+   "0x80089420"
+  ],
+  "jp": "タワーのおきもの",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001183C",
+  "offset": 8252,
+  "size": 8,
+  "ptr": [
+   "0x80089418"
+  ],
+  "jp": "タマネギ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011848",
+  "offset": 8264,
+  "size": 10,
+  "ptr": [
+   "0x800893F8"
+  ],
+  "jp": "たいそうぎ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011854",
+  "offset": 8276,
+  "size": 8,
+  "ptr": [
+   "0x800893F0"
+  ],
+  "jp": "ダイコン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011860",
+  "offset": 8288,
+  "size": 12,
+  "ptr": [
+   "0x800893E8"
+  ],
+  "jp": "だいくどうぐ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011870",
+  "offset": 8304,
+  "size": 8,
+  "ptr": [
+   "0x800893D8"
+  ],
+  "jp": "そろばん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001187C",
+  "offset": 8316,
+  "size": 8,
+  "ptr": [
+   "0x800893D0"
+  ],
+  "jp": "ソバめん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011888",
+  "offset": 8328,
+  "size": 14,
+  "ptr": [
+   "0x800893C8"
+  ],
+  "jp": "せんたくばさみ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011898",
+  "offset": 8344,
+  "size": 12,
+  "ptr": [
+   "0x800893C0"
+  ],
+  "jp": "セーラーふく",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800118A8",
+  "offset": 8360,
+  "size": 8,
+  "ptr": [
+   "0x800893A8"
+  ],
+  "jp": "すりばち",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800118B4",
+  "offset": 8372,
+  "size": 10,
+  "ptr": [
+   "0x800893A0"
+  ],
+  "jp": "スニーカー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800118C0",
+  "offset": 8384,
+  "size": 14,
+  "ptr": [
+   "0x80089398"
+  ],
+  "jp": "ストローハット",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800118D0",
+  "offset": 8400,
+  "size": 16,
+  "ptr": [
+   "0x80089390"
+  ],
+  "jp": "すいちゅうめがね",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800118E4",
+  "offset": 8420,
+  "size": 8,
+  "ptr": [
+   "0x80089388"
+  ],
+  "jp": "スイセン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800118F0",
+  "offset": 8432,
+  "size": 10,
+  "ptr": [
+   "0x80089380"
+  ],
+  "jp": "すいしょう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800118FC",
+  "offset": 8444,
+  "size": 12,
+  "ptr": [
+   "0x80089368"
+  ],
+  "jp": "じんみんぼう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001190C",
+  "offset": 8460,
+  "size": 8,
+  "ptr": [
+   "0x80089360"
+  ],
+  "jp": "しんぶん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011918",
+  "offset": 8472,
+  "size": 8,
+  "ptr": [
+   "0x80089358"
+  ],
+  "jp": "ショウガ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011924",
+  "offset": 8484,
+  "size": 10,
+  "ptr": [
+   "0x80089350"
+  ],
+  "jp": "シュンギク",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011930",
+  "offset": 8496,
+  "size": 12,
+  "ptr": [
+   "0x80089348"
+  ],
+  "jp": "シュノーケル",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011940",
+  "offset": 8512,
+  "size": 8,
+  "ptr": [
+   "0x80089340"
+  ],
+  "jp": "ジュース",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001194C",
+  "offset": 8524,
+  "size": 10,
+  "ptr": [
+   "0x80089338"
+  ],
+  "jp": "シャンプー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011958",
+  "offset": 8536,
+  "size": 10,
+  "ptr": [
+   "0x80089328"
+  ],
+  "jp": "ジャガイモ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011964",
+  "offset": 8548,
+  "size": 10,
+  "ptr": [
+   "0x80089318"
+  ],
+  "jp": "しこうのみ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011970",
+  "offset": 8560,
+  "size": 8,
+  "ptr": [
+   "0x80089310"
+  ],
+  "jp": "サンダル",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001197C",
+  "offset": 8572,
+  "size": 12,
+  "ptr": [
+   "0x80089308"
+  ],
+  "jp": "さんかくきん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001198C",
+  "offset": 8588,
+  "size": 14,
+  "ptr": [
+   "0x800892F0"
+  ],
+  "jp": "サッカーボール",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001199C",
+  "offset": 8604,
+  "size": 12,
+  "ptr": [
+   "0x800892E8"
+  ],
+  "jp": "サスペンダー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800119AC",
+  "offset": 8620,
+  "size": 10,
+  "ptr": [
+   "0x800892E0"
+  ],
+  "jp": "コンニャク",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800119B8",
+  "offset": 8632,
+  "size": 8,
+  "ptr": [
+   "0x800892D0"
+  ],
+  "jp": "こむぎこ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800119C4",
+  "offset": 8644,
+  "size": 10,
+  "ptr": [
+   "0x800892C8"
+  ],
+  "jp": "ごまのはい",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800119D0",
+  "offset": 8656,
+  "size": 8,
+  "ptr": [
+   "0x800892B8"
+  ],
+  "jp": "こうすい",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800119DC",
+  "offset": 8668,
+  "size": 10,
+  "ptr": [
+   "0x800892A8"
+  ],
+  "jp": "ケチャップ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800119E8",
+  "offset": 8680,
+  "size": 14,
+  "ptr": [
+   "0x800892A0"
+  ],
+  "jp": "けいたいテレビ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800119F8",
+  "offset": 8696,
+  "size": 8,
+  "ptr": [
+   "0x80089298"
+  ],
+  "jp": "くつした",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A04",
+  "offset": 8708,
+  "size": 8,
+  "ptr": [
+   "0x80089290"
+  ],
+  "jp": "くしかつ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A10",
+  "offset": 8720,
+  "size": 8,
+  "ptr": [
+   "0x80089288"
+  ],
+  "jp": "キュウリ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A1C",
+  "offset": 8732,
+  "size": 12,
+  "ptr": [
+   "0x80089280"
+  ],
+  "jp": "ぎゅうにゅう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A2C",
+  "offset": 8748,
+  "size": 10,
+  "ptr": [
+   "0x80089278"
+  ],
+  "jp": "ぎゅうにく",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A38",
+  "offset": 8760,
+  "size": 16,
+  "ptr": [
+   "0x80089270"
+  ],
+  "jp": "きゅうきょくのみ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A4C",
+  "offset": 8780,
+  "size": 10,
+  "ptr": [
+   "0x80089268"
+  ],
+  "jp": "きずぐすり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A58",
+  "offset": 8792,
+  "size": 8,
+  "ptr": [
+   "0x80089260"
+  ],
+  "jp": "カンポー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A64",
+  "offset": 8804,
+  "size": 10,
+  "ptr": [
+   "0x80089258"
+  ],
+  "jp": "カレンダー",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A70",
+  "offset": 8816,
+  "size": 8,
+  "ptr": [
+   "0x80089250"
+  ],
+  "jp": "カレーこ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A7C",
+  "offset": 8828,
+  "size": 10,
+  "ptr": [
+   "0x80089248"
+  ],
+  "jp": "からいこな",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A88",
+  "offset": 8840,
+  "size": 12,
+  "ptr": [
+   "0x80089238"
+  ],
+  "jp": "かきごおりき",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011A98",
+  "offset": 8856,
+  "size": 14,
+  "ptr": [
+   "0x80089228"
+  ],
+  "jp": "カーネーション",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011AA8",
+  "offset": 8872,
+  "size": 10,
+  "ptr": [
+   "0x80089220"
+  ],
+  "jp": "オルゴール",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011AB4",
+  "offset": 8884,
+  "size": 14,
+  "ptr": [
+   "0x80089210"
+  ],
+  "jp": "オーバーオール",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011AC4",
+  "offset": 8900,
+  "size": 8,
+  "ptr": [
+   "0x800891F8"
+  ],
+  "jp": "えはがき",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011AD0",
+  "offset": 8912,
+  "size": 8,
+  "ptr": [
+   "0x800891F0"
+  ],
+  "jp": "うめぼし",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011ADC",
+  "offset": 8924,
+  "size": 10,
+  "ptr": [
+   "0x800891E0"
+  ],
+  "jp": "うどんめん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011AE8",
+  "offset": 8936,
+  "size": 14,
+  "ptr": [
+   "0x800891D8"
+  ],
+  "jp": "ウォ－タ－ガン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011AF8",
+  "offset": 8952,
+  "size": 10,
+  "ptr": [
+   "0x800891D0"
+  ],
+  "jp": "うえきばち",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011B04",
+  "offset": 8964,
+  "size": 12,
+  "ptr": [
+   "0x800891C0"
+  ],
+  "jp": "あんぜんピン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011B14",
+  "offset": 8980,
+  "size": 12,
+  "ptr": [
+   "0x800891B8"
+  ],
+  "jp": "アロハシャツ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011B24",
+  "offset": 8996,
+  "size": 14,
+  "ptr": [
+   "0x800891B0"
+  ],
+  "jp": "あやしいざっし",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011B34",
+  "offset": 9012,
+  "size": 10,
+  "ptr": [
+   "0x800891A0"
+  ],
+  "jp": "あまいこな",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011B40",
+  "offset": 9024,
+  "size": 16,
+  "ptr": [],
+  "jp": "なにも　なかった",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011B54",
+  "offset": 9044,
+  "size": 13,
+  "ptr": [],
+  "jp": "だれもいない{nl}",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011B88",
+  "offset": 9096,
+  "size": 9,
+  "ptr": [],
+  "jp": "{color3}ぜんたい",
+  "en": "",
+  "max": null,
+  "box": "target",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011BD8",
+  "offset": 9176,
+  "size": 37,
+  "ptr": [],
+  "jp": "パルは　モンスターに{nl}おそいかかった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011C00",
+  "offset": 9216,
+  "size": 33,
+  "ptr": [],
+  "jp": "モンスターが{nl}おそいかかってきた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011C24",
+  "offset": 9252,
+  "size": 16,
+  "ptr": [],
+  "jp": "てきをやっつけた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011C38",
+  "offset": 9272,
+  "size": 21,
+  "ptr": [],
+  "jp": "{target}は{nl}レベルアップした",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011C50",
+  "offset": 9296,
+  "size": 25,
+  "ptr": [],
+  "jp": "ユキトは{nl}{item}を　おぼえた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011C6C",
+  "offset": 9324,
+  "size": 30,
+  "ptr": [],
+  "jp": "{target}は{nl}{spell}のじゅつを{nl}マスターした",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011C8C",
+  "offset": 9356,
+  "size": 31,
+  "ptr": [],
+  "jp": "{spell}のじゅつが{nl}レベルアップした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011CAC",
+  "offset": 9388,
+  "size": 15,
+  "ptr": [],
+  "jp": "￥{number}{nl}をもうけた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011CBC",
+  "offset": 9404,
+  "size": 15,
+  "ptr": [],
+  "jp": "{item}を{nl}てにいれた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011CCC",
+  "offset": 9420,
+  "size": 46,
+  "ptr": [],
+  "jp": "{item}を{nl}てにいれたが{nl}もうもてないので　あきらめた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011D18",
+  "offset": 9496,
+  "size": 22,
+  "ptr": [],
+  "jp": "りょうりしてたべようよ",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011DA8",
+  "offset": 9640,
+  "size": 28,
+  "ptr": [],
+  "jp": "ここではつかうことができない",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80011DC8",
+  "offset": 9672,
+  "size": 14,
+  "ptr": [],
+  "jp": "つかえなかった",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012880",
+  "offset": 12416,
+  "size": 10,
+  "ptr": [
+   "0x8008E070"
+  ],
+  "jp": "コンフィグ",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8001288C",
+  "offset": 12428,
+  "size": 8,
+  "ptr": [
+   "0x8008E05C"
+  ],
+  "jp": "とりけし",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012898",
+  "offset": 12440,
+  "size": 8,
+  "ptr": [
+   "0x8008E058"
+  ],
+  "jp": "けってい",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800128A4",
+  "offset": 12452,
+  "size": 10,
+  "ptr": [
+   "0x8008E054"
+  ],
+  "jp": "－－－－－",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800128B0",
+  "offset": 12464,
+  "size": 22,
+  "ptr": [
+   "0x8008E0DC"
+  ],
+  "jp": "おんがくをならしません",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800128C8",
+  "offset": 12488,
+  "size": 18,
+  "ptr": [
+   "0x8008E0D8"
+  ],
+  "jp": "サウンド：モノラル",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800128DC",
+  "offset": 12508,
+  "size": 18,
+  "ptr": [
+   "0x8008E0D4"
+  ],
+  "jp": "サウンド：ステレオ",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800128F0",
+  "offset": 12528,
+  "size": 28,
+  "ptr": [
+   "0x8008E0D0"
+  ],
+  "jp": "メッセージ　スピード：おそい",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012910",
+  "offset": 12560,
+  "size": 28,
+  "ptr": [
+   "0x8008E0CC"
+  ],
+  "jp": "メッセージ　スピード：ふつう",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012930",
+  "offset": 12592,
+  "size": 28,
+  "ptr": [
+   "0x8008E0C8"
+  ],
+  "jp": "メッセージ　スピード：はやい",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012950",
+  "offset": 12624,
+  "size": 22,
+  "ptr": [
+   "0x8008E0C4"
+  ],
+  "jp": "ひだりてでそうさします",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012968",
+  "offset": 12648,
+  "size": 20,
+  "ptr": [
+   "0x8008E0C0"
+  ],
+  "jp": "みぎてでそうさします",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012980",
+  "offset": 12672,
+  "size": 22,
+  "ptr": [
+   "0x8008E0BC"
+  ],
+  "jp": "りょうてでそうさします",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800129C8",
+  "offset": 12744,
+  "size": 18,
+  "ptr": [],
+  "jp": "ガリレオン　　　　",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800129DC",
+  "offset": 12764,
+  "size": 32,
+  "ptr": [],
+  "jp": "{target}は{nl}ぞくせいが　{element}に{nl}かわった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012A00",
+  "offset": 12800,
+  "size": 40,
+  "ptr": [],
+  "jp": "{target}は{nl}すでに　{element}のぞくせいを{nl}そなえている",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012A2C",
+  "offset": 12844,
+  "size": 22,
+  "ptr": [],
+  "jp": "いみが　なかった・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012A44",
+  "offset": 12868,
+  "size": 49,
+  "ptr": [],
+  "jp": "おにがみの　おかげで{nl}せんとうから　だっしゅつした",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012A78",
+  "offset": 12920,
+  "size": 25,
+  "ptr": [],
+  "jp": "はやてがみが{nl}のりうつった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012A94",
+  "offset": 12948,
+  "size": 33,
+  "ptr": [],
+  "jp": "うしろがみは{nl}じかんを　もどした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012AB8",
+  "offset": 12984,
+  "size": 36,
+  "ptr": [],
+  "jp": "くもがみは{nl}{target}を{nl}よみに　つれさった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012AE0",
+  "offset": 13024,
+  "size": 22,
+  "ptr": [],
+  "jp": "なにかもってるみたいだ",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012AF8",
+  "offset": 13048,
+  "size": 29,
+  "ptr": [],
+  "jp": "{target}は{nl}{item}を　もっているみたいだ",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012B18",
+  "offset": 13080,
+  "size": 26,
+  "ptr": [],
+  "jp": "なにももっていないみたいだ",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012BCC",
+  "offset": 13260,
+  "size": 38,
+  "ptr": [],
+  "jp": "{target}は{nl}{status}のこうかで{nl}{number}ポイントのダメージ",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012BF4",
+  "offset": 13300,
+  "size": 48,
+  "ptr": [],
+  "jp": "{target}にかかっていた{nl}{spell}のじゅつの{nl}こうかが　とけた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012C80",
+  "offset": 13440,
+  "size": 30,
+  "ptr": [],
+  "jp": "のまえに{nl}{spell}のかべが{nl}あらわれた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012CA0",
+  "offset": 13472,
+  "size": 29,
+  "ptr": [],
+  "jp": "{target}は{nl}へいぜんとかまえている！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012CC0",
+  "offset": 13504,
+  "size": 37,
+  "ptr": [],
+  "jp": "じゅつのかべが{nl}{actor}のこうげきをはばんだ",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80012DB8",
+  "offset": 13752,
+  "size": 16,
+  "ptr": [
+   "0x800B7A28"
+  ],
+  "jp": "カオル{nl}「・・・{wait}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80087527",
+  "offset": 490791,
+  "size": 4,
+  "ptr": [],
+  "jp": "なし",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089BEC",
+  "offset": 500716,
+  "size": 6,
+  "ptr": [
+   "0x8008A01C"
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089BF4",
+  "offset": 500724,
+  "size": 12,
+  "ptr": [
+   "0x8008A020"
+  ],
+  "jp": "ＨＰかいふく",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089C04",
+  "offset": 500740,
+  "size": 12,
+  "ptr": [
+   "0x8008A024"
+  ],
+  "jp": "ＭＰかいふく",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089C14",
+  "offset": 500756,
+  "size": 10,
+  "ptr": [
+   "0x8008A028"
+  ],
+  "jp": "ＨＰダウン",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089C20",
+  "offset": 500768,
+  "size": 10,
+  "ptr": [
+   "0x8008A02C"
+  ],
+  "jp": "ＭＰダウン",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089C2C",
+  "offset": 500780,
+  "size": 16,
+  "ptr": [
+   "0x8008A030"
+  ],
+  "jp": "ＨＰＭＰかいふく",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089C40",
+  "offset": 500800,
+  "size": 20,
+  "ptr": [
+   "0x8008A034"
+  ],
+  "jp": "ＨＰＭＰぜんかいふく",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089C58",
+  "offset": 500824,
+  "size": 8,
+  "ptr": [
+   "0x8008A038"
+  ],
+  "jp": "ダメージ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089C64",
+  "offset": 500836,
+  "size": 22,
+  "ptr": [
+   "0x8008A03C"
+  ],
+  "jp": "ダメージこうどうふのう",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089C7C",
+  "offset": 500860,
+  "size": 20,
+  "ptr": [
+   "0x8008A040"
+  ],
+  "jp": "こうげきりょくアップ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089C94",
+  "offset": 500884,
+  "size": 20,
+  "ptr": [
+   "0x8008A044"
+  ],
+  "jp": "こうげきりょくアップ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089CAC",
+  "offset": 500908,
+  "size": 20,
+  "ptr": [
+   "0x8008A048"
+  ],
+  "jp": "こうげきりょくダウン",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089CC4",
+  "offset": 500932,
+  "size": 20,
+  "ptr": [
+   "0x8008A04C"
+  ],
+  "jp": "ぼうぎょりょくアップ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089CDC",
+  "offset": 500956,
+  "size": 20,
+  "ptr": [
+   "0x8008A050"
+  ],
+  "jp": "ぼうぎょりょくアップ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089CF4",
+  "offset": 500980,
+  "size": 20,
+  "ptr": [
+   "0x8008A054"
+  ],
+  "jp": "ぼうぎょりょくダウン",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D0C",
+  "offset": 501004,
+  "size": 14,
+  "ptr": [
+   "0x8008A058"
+  ],
+  "jp": "きようさアップ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D1C",
+  "offset": 501020,
+  "size": 14,
+  "ptr": [
+   "0x8008A05C"
+  ],
+  "jp": "きようさアップ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D2C",
+  "offset": 501036,
+  "size": 14,
+  "ptr": [
+   "0x8008A060"
+  ],
+  "jp": "きようさダウン",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D3C",
+  "offset": 501052,
+  "size": 14,
+  "ptr": [
+   "0x8008A064"
+  ],
+  "jp": "きようさダウン",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D4C",
+  "offset": 501068,
+  "size": 14,
+  "ptr": [
+   "0x8008A068"
+  ],
+  "jp": "すばやさアップ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D5C",
+  "offset": 501084,
+  "size": 14,
+  "ptr": [
+   "0x8008A06C"
+  ],
+  "jp": "すばやさアップ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D6C",
+  "offset": 501100,
+  "size": 14,
+  "ptr": [
+   "0x8008A070"
+  ],
+  "jp": "すばやさダウン",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D7C",
+  "offset": 501116,
+  "size": 14,
+  "ptr": [
+   "0x8008A074"
+  ],
+  "jp": "すばやさダウン",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D8C",
+  "offset": 501132,
+  "size": 12,
+  "ptr": [
+   "0x8008A078"
+  ],
+  "jp": "てきがにげる",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089D9C",
+  "offset": 501148,
+  "size": 12,
+  "ptr": [
+   "0x8008A07C"
+  ],
+  "jp": "てきがにげる",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089DAC",
+  "offset": 501164,
+  "size": 18,
+  "ptr": [
+   "0x8008A080"
+  ],
+  "jp": "てきが１たいになる",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089DC0",
+  "offset": 501184,
+  "size": 24,
+  "ptr": [
+   "0x8008A084"
+  ],
+  "jp": "とうぼう１００パーセント",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089DDC",
+  "offset": 501212,
+  "size": 22,
+  "ptr": [
+   "0x8008A088"
+  ],
+  "jp": "くもがみＬＶ１のこうか",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089DF4",
+  "offset": 501236,
+  "size": 22,
+  "ptr": [
+   "0x8008A08C"
+  ],
+  "jp": "くもがみＬＶ２のこうか",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E0C",
+  "offset": 501260,
+  "size": 4,
+  "ptr": [
+   "0x8008A090"
+  ],
+  "jp": "どく",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E14",
+  "offset": 501268,
+  "size": 12,
+  "ptr": [
+   "0x8008A094"
+  ],
+  "jp": "どくかいじょ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E24",
+  "offset": 501284,
+  "size": 6,
+  "ptr": [
+   "0x8008A098"
+  ],
+  "jp": "ねむり",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E2C",
+  "offset": 501292,
+  "size": 14,
+  "ptr": [
+   "0x8008A09C"
+  ],
+  "jp": "ねむりかいじょ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E3C",
+  "offset": 501308,
+  "size": 8,
+  "ptr": [
+   "0x8008A0A0"
+  ],
+  "jp": "こんらん",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E48",
+  "offset": 501320,
+  "size": 16,
+  "ptr": [
+   "0x8008A0A4"
+  ],
+  "jp": "こんらんかいじょ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E5C",
+  "offset": 501340,
+  "size": 6,
+  "ptr": [
+   "0x8008A0A8"
+  ],
+  "jp": "しびれ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E64",
+  "offset": 501348,
+  "size": 14,
+  "ptr": [
+   "0x8008A0AC"
+  ],
+  "jp": "しびれかいじょ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E74",
+  "offset": 501364,
+  "size": 8,
+  "ptr": [
+   "0x8008A0B0"
+  ],
+  "jp": "めつぶし",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E80",
+  "offset": 501376,
+  "size": 16,
+  "ptr": [
+   "0x8008A0B4"
+  ],
+  "jp": "めつぶしかいじょ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E94",
+  "offset": 501396,
+  "size": 6,
+  "ptr": [
+   "0x8008A0B8"
+  ],
+  "jp": "こごえ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089E9C",
+  "offset": 501404,
+  "size": 14,
+  "ptr": [
+   "0x8008A0BC"
+  ],
+  "jp": "こごえかいじょ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089EAC",
+  "offset": 501420,
+  "size": 8,
+  "ptr": [
+   "0x8008A0C0"
+  ],
+  "jp": "こうねつ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089EB8",
+  "offset": 501432,
+  "size": 16,
+  "ptr": [
+   "0x8008A0C4"
+  ],
+  "jp": "こうねつかいじょ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089ECC",
+  "offset": 501452,
+  "size": 8,
+  "ptr": [
+   "0x8008A0C8"
+  ],
+  "jp": "どわすれ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089ED8",
+  "offset": 501464,
+  "size": 16,
+  "ptr": [
+   "0x8008A0CC"
+  ],
+  "jp": "どわすれかいじょ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089EEC",
+  "offset": 501484,
+  "size": 8,
+  "ptr": [
+   "0x8008A0D0"
+  ],
+  "jp": "ふっかつ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089EF8",
+  "offset": 501496,
+  "size": 14,
+  "ptr": [
+   "0x8008A0D4"
+  ],
+  "jp": "こうどうふのう",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089F08",
+  "offset": 501512,
+  "size": 22,
+  "ptr": [
+   "0x8008A0D8"
+  ],
+  "jp": "ぜんじょうたいかいじょ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089F20",
+  "offset": 501536,
+  "size": 16,
+  "ptr": [
+   "0x8008A0DC"
+  ],
+  "jp": "ひぞくせいそうび",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089F34",
+  "offset": 501556,
+  "size": 20,
+  "ptr": [
+   "0x8008A0E0"
+  ],
+  "jp": "こおりぞくせいそうび",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089F4C",
+  "offset": 501580,
+  "size": 18,
+  "ptr": [
+   "0x8008A0E4"
+  ],
+  "jp": "つちぞくせいそうび",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089F60",
+  "offset": 501600,
+  "size": 22,
+  "ptr": [
+   "0x8008A0E8"
+  ],
+  "jp": "いかずちぞくせいそうび",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089F78",
+  "offset": 501624,
+  "size": 20,
+  "ptr": [
+   "0x8008A0EC"
+  ],
+  "jp": "ひかりぞくせいそうび",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089F90",
+  "offset": 501648,
+  "size": 18,
+  "ptr": [
+   "0x8008A0F0"
+  ],
+  "jp": "きんぞくせいそうび",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089FA4",
+  "offset": 501668,
+  "size": 18,
+  "ptr": [
+   "0x8008A0F4"
+  ],
+  "jp": "ぜんぞくせいそうび",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089FB8",
+  "offset": 501688,
+  "size": 18,
+  "ptr": [
+   "0x8008A0F8"
+  ],
+  "jp": "ぜんぞくせいそうび",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089FCC",
+  "offset": 501708,
+  "size": 16,
+  "ptr": [
+   "0x8008A0FC"
+  ],
+  "jp": "ひぞくせいそうび",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089FE0",
+  "offset": 501728,
+  "size": 16,
+  "ptr": [
+   "0x8008A100"
+  ],
+  "jp": "ＨＰぜんかいふく",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80089FF4",
+  "offset": 501748,
+  "size": 16,
+  "ptr": [
+   "0x8008A104"
+  ],
+  "jp": "ＭＰぜんかいふく",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A008",
+  "offset": 501768,
+  "size": 16,
+  "ptr": [
+   "0x8008A108"
+  ],
+  "jp": "かんぜんふっかつ",
+  "en": "",
+  "max": null,
+  "box": "effect",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A4B0",
+  "offset": 502960,
+  "size": 27,
+  "ptr": [],
+  "jp": "{target}は{nl}{number}ポイントのダメ－ジ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A4CC",
+  "offset": 502988,
+  "size": 18,
+  "ptr": [
+   "0x8008A724"
+  ],
+  "jp": "しこうのいちげき！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A4E0",
+  "offset": 503008,
+  "size": 13,
+  "ptr": [],
+  "jp": "{target}を{nl}たおした",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A4F0",
+  "offset": 503024,
+  "size": 15,
+  "ptr": [],
+  "jp": "{target}は{nl}きぜつした",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A500",
+  "offset": 503040,
+  "size": 17,
+  "ptr": [],
+  "jp": "{target}は{nl}みをかわした",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A514",
+  "offset": 503060,
+  "size": 47,
+  "ptr": [],
+  "jp": "すでになかったので{nl}まもりを　かためることにした",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A544",
+  "offset": 503108,
+  "size": 26,
+  "ptr": [],
+  "jp": "しかし　ＭＰがたりなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A560",
+  "offset": 503136,
+  "size": 41,
+  "ptr": [],
+  "jp": "ざいりょうがなかったので{nl}まもりをかためた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A58C",
+  "offset": 503180,
+  "size": 32,
+  "ptr": [],
+  "jp": "しかし{nl}{target}には{nl}こうかが　なかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A5B0",
+  "offset": 503216,
+  "size": 82,
+  "ptr": [],
+  "jp": "「え？　わたしのちからが・・・」{nl}じゅつしんは　あいてをみると{nl}きえてしまった・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A604",
+  "offset": 503300,
+  "size": 37,
+  "ptr": [],
+  "jp": "はやてがみは　{actor}に{nl}のりうつっている！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A62C",
+  "offset": 503340,
+  "size": 50,
+  "ptr": [],
+  "jp": "？？？・・・{nl}じゅつのとなえかたが{nl}おもいだせない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A660",
+  "offset": 503392,
+  "size": 35,
+  "ptr": [],
+  "jp": "これいじょうは{nl}じかんを　もどせない",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A684",
+  "offset": 503428,
+  "size": 52,
+  "ptr": [],
+  "jp": "？？？・・・{nl}りょうりのつくりかたが{nl}おもいだせない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A6BC",
+  "offset": 503484,
+  "size": 26,
+  "ptr": [
+   "0x8008A728"
+  ],
+  "jp": "しんけんいちもんじぎり！！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A6D8",
+  "offset": 503512,
+  "size": 18,
+  "ptr": [
+   "0x8008A72C"
+  ],
+  "jp": "しんけんらんぶ！！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A6EC",
+  "offset": 503532,
+  "size": 12,
+  "ptr": [
+   "0x8008A730"
+  ],
+  "jp": "パルのツメ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A6FC",
+  "offset": 503548,
+  "size": 14,
+  "ptr": [
+   "0x8008A734"
+  ],
+  "jp": "パルのキバ！！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A70C",
+  "offset": 503564,
+  "size": 22,
+  "ptr": [
+   "0x8008A738"
+  ],
+  "jp": "パルの２かいこうげき！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A73C",
+  "offset": 503612,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}どくにおかされた！　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A75B",
+  "offset": 503643,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}こうねつにおかされた！　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A77A",
+  "offset": 503674,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}さむけをかんじた！　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A799",
+  "offset": 503705,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}めをあけることができない！",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A7B8",
+  "offset": 503736,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}だいじなことをわすれた！　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A7D7",
+  "offset": 503767,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}こんらんした！　　　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A7F6",
+  "offset": 503798,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}ねむってしまった！　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A815",
+  "offset": 503829,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}からだがしびれた！　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A834",
+  "offset": 503860,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}みうごきがとれなくなった！",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A853",
+  "offset": 503891,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}きぜつしてしまった！　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A872",
+  "offset": 503922,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}どくのこうかがきえた　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A891",
+  "offset": 503953,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}ねつがひいた　　　　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A8B0",
+  "offset": 503984,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}さむけがきえた　　　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A8CF",
+  "offset": 504015,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}しかくをとりもどした　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A8EE",
+  "offset": 504046,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}だいじなことをおもいだした",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A90D",
+  "offset": 504077,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}きもちがおちついた　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A92C",
+  "offset": 504108,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}ねむりからさめた　　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A94B",
+  "offset": 504139,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}しびれがとまった　　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A96A",
+  "offset": 504170,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}からだのじゆうがもどった　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A989",
+  "offset": 504201,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}いしきがもどった　　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A9A8",
+  "offset": 504232,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}どくのまわりがはやくなった",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A9C7",
+  "offset": 504263,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}さらにたかいねつがでた　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008A9E6",
+  "offset": 504294,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}さらにさむさにこごえた　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AA05",
+  "offset": 504325,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}めをあけることができない　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AA24",
+  "offset": 504356,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}だいじなことをわすれた　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AA43",
+  "offset": 504387,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}まわりがわからなくなった　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AA62",
+  "offset": 504418,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}ふかいねむりにおちた　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AA81",
+  "offset": 504449,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}ひどいしびれにおそわれた　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AAA0",
+  "offset": 504480,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}みうごきがとれなくなった　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AABF",
+  "offset": 504511,
+  "size": 30,
+  "ptr": [],
+  "jp": "{nl}は{nl}きぜつしている　　　　　　",
+  "en": "",
+  "max": 30,
+  "box": "ailment-message",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AAE0",
+  "offset": 504544,
+  "size": 6,
+  "ptr": [],
+  "jp": "ダミー",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AAE8",
+  "offset": 504552,
+  "size": 23,
+  "ptr": [
+   "0x8008AE24"
+  ],
+  "jp": "は{nl}ＨＰがかいふくした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AB00",
+  "offset": 504576,
+  "size": 23,
+  "ptr": [
+   "0x8008AE28"
+  ],
+  "jp": "は{nl}ＭＰがかいふくした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AB18",
+  "offset": 504600,
+  "size": 23,
+  "ptr": [
+   "0x8008AE2C"
+  ],
+  "jp": "は{nl}ちからがわいてきた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AB30",
+  "offset": 504624,
+  "size": 27,
+  "ptr": [
+   "0x8008AE30"
+  ],
+  "jp": "は{nl}うけかたがうまくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AB4C",
+  "offset": 504652,
+  "size": 27,
+  "ptr": [
+   "0x8008AE34"
+  ],
+  "jp": "は{nl}うごきにキレがでてきた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AB68",
+  "offset": 504680,
+  "size": 29,
+  "ptr": [
+   "0x8008AE38"
+  ],
+  "jp": "は{nl}うでのふりがはやくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AB88",
+  "offset": 504712,
+  "size": 19,
+  "ptr": [
+   "0x8008AE3C"
+  ],
+  "jp": "は{nl}ＨＰがさがった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AB9C",
+  "offset": 504732,
+  "size": 19,
+  "ptr": [
+   "0x8008AE40"
+  ],
+  "jp": "は{nl}ＭＰがさがった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ABB0",
+  "offset": 504752,
+  "size": 29,
+  "ptr": [
+   "0x8008AE44"
+  ],
+  "jp": "は{nl}からだからちからがぬけた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ABD0",
+  "offset": 504784,
+  "size": 27,
+  "ptr": [
+   "0x8008AE48"
+  ],
+  "jp": "は{nl}あちこちにスキができた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ABEC",
+  "offset": 504812,
+  "size": 25,
+  "ptr": [
+   "0x8008AE4C"
+  ],
+  "jp": "は{nl}うごきがにぶくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AC08",
+  "offset": 504840,
+  "size": 23,
+  "ptr": [
+   "0x8008AE50"
+  ],
+  "jp": "は{nl}うでがおもくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AC20",
+  "offset": 504864,
+  "size": 31,
+  "ptr": [
+   "0x8008AE54"
+  ],
+  "jp": "は{nl}すでにＨＰがかいふくしている",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AC40",
+  "offset": 504896,
+  "size": 31,
+  "ptr": [
+   "0x8008AE58"
+  ],
+  "jp": "は{nl}すでにＭＰがかいふくしている",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AC60",
+  "offset": 504928,
+  "size": 38,
+  "ptr": [
+   "0x8008AE5C"
+  ],
+  "jp": "は{nl}これいじょうちからが{nl}あがらなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AC88",
+  "offset": 504968,
+  "size": 44,
+  "ptr": [
+   "0x8008AE60"
+  ],
+  "jp": "は{nl}これいじょううけかたが{nl}うまくならなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ACB8",
+  "offset": 505016,
+  "size": 40,
+  "ptr": [
+   "0x8008AE64"
+  ],
+  "jp": "は{nl}これいじょううごきが{nl}よくならなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ACE4",
+  "offset": 505060,
+  "size": 46,
+  "ptr": [
+   "0x8008AE68"
+  ],
+  "jp": "は{nl}これいじょううでのふりが{nl}はやくならなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AD14",
+  "offset": 505108,
+  "size": 40,
+  "ptr": [
+   "0x8008AE6C"
+  ],
+  "jp": "は{nl}いまよりもＨＰが{nl}さがることはなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AD40",
+  "offset": 505152,
+  "size": 40,
+  "ptr": [
+   "0x8008AE70"
+  ],
+  "jp": "は{nl}いまよりもＭＰが{nl}さがることはなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AD6C",
+  "offset": 505196,
+  "size": 42,
+  "ptr": [
+   "0x8008AE74"
+  ],
+  "jp": "は{nl}いまよりもちからが{nl}さがることはなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AD98",
+  "offset": 505240,
+  "size": 38,
+  "ptr": [
+   "0x8008AE78"
+  ],
+  "jp": "は{nl}いまよりスキが{nl}できることはなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ADC0",
+  "offset": 505280,
+  "size": 46,
+  "ptr": [
+   "0x8008AE7C"
+  ],
+  "jp": "は{nl}いまよりもうごきが{nl}わるくなることはなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ADF0",
+  "offset": 505328,
+  "size": 50,
+  "ptr": [
+   "0x8008AE80"
+  ],
+  "jp": "は{nl}いまよりもうでのふりが{nl}おそくなることはなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AE84",
+  "offset": 505476,
+  "size": 10,
+  "ptr": [
+   "0x8008AF2C"
+  ],
+  "jp": "のこうげき",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AE90",
+  "offset": 505488,
+  "size": 15,
+  "ptr": [
+   "0x8008AF30"
+  ],
+  "jp": "は{nl}{item}をつかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AEA0",
+  "offset": 505504,
+  "size": 23,
+  "ptr": [
+   "0x8008AF34"
+  ],
+  "jp": "は{nl}{spell}のじゅつをとなえた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AEB8",
+  "offset": 505528,
+  "size": 14,
+  "ptr": [
+   "0x8008AF38"
+  ],
+  "jp": "はにげだした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AEC8",
+  "offset": 505544,
+  "size": 14,
+  "ptr": [
+   "0x8008AF3C"
+  ],
+  "jp": "はみがまえた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AED8",
+  "offset": 505560,
+  "size": 20,
+  "ptr": [
+   "0x8008AF40"
+  ],
+  "jp": "は{nl}{item}を{nl}つくってみた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AEF0",
+  "offset": 505584,
+  "size": 13,
+  "ptr": [
+   "0x8008AF48"
+  ],
+  "jp": "は{nl}ほえてみた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AF00",
+  "offset": 505600,
+  "size": 17,
+  "ptr": [
+   "0x8008AF4C"
+  ],
+  "jp": "は{nl}においをかいだ",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AF14",
+  "offset": 505620,
+  "size": 17,
+  "ptr": [
+   "0x8008AF50"
+  ],
+  "jp": "は{nl}しっぽをふった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AF54",
+  "offset": 505684,
+  "size": 12,
+  "ptr": [],
+  "jp": "ひかり　　　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AF60",
+  "offset": 505696,
+  "size": 12,
+  "ptr": [],
+  "jp": "ひ　　　　　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AF6C",
+  "offset": 505708,
+  "size": 12,
+  "ptr": [],
+  "jp": "こおり　　　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AF78",
+  "offset": 505720,
+  "size": 12,
+  "ptr": [],
+  "jp": "きん　　　　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AF84",
+  "offset": 505732,
+  "size": 12,
+  "ptr": [],
+  "jp": "いかずち　　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AF90",
+  "offset": 505744,
+  "size": 12,
+  "ptr": [],
+  "jp": "つち　　　　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AF9C",
+  "offset": 505756,
+  "size": 12,
+  "ptr": [],
+  "jp": "おにがみ　　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AFA8",
+  "offset": 505768,
+  "size": 12,
+  "ptr": [],
+  "jp": "たすけがみ　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AFB4",
+  "offset": 505780,
+  "size": 12,
+  "ptr": [],
+  "jp": "はやてがみ　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AFC0",
+  "offset": 505792,
+  "size": 12,
+  "ptr": [],
+  "jp": "めがみ　　　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AFCC",
+  "offset": 505804,
+  "size": 12,
+  "ptr": [],
+  "jp": "うしろがみ　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AFD8",
+  "offset": 505816,
+  "size": 12,
+  "ptr": [],
+  "jp": "くもがみ　　",
+  "en": "",
+  "max": 12,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008AFE4",
+  "offset": 505828,
+  "size": 8,
+  "ptr": [],
+  "jp": "しらん　",
+  "en": "",
+  "max": 8,
+  "box": "spell",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B08D",
+  "offset": 505997,
+  "size": 18,
+  "ptr": [],
+  "jp": "パル　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B0A0",
+  "offset": 506016,
+  "size": 18,
+  "ptr": [],
+  "jp": "びんぼうがみ　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B0B3",
+  "offset": 506035,
+  "size": 18,
+  "ptr": [],
+  "jp": "やまのかみ　　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B0C6",
+  "offset": 506054,
+  "size": 18,
+  "ptr": [],
+  "jp": "ユキト　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B0D9",
+  "offset": 506073,
+  "size": 18,
+  "ptr": [],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "data",
+  "notes": "padding"
+ },
+ {
+  "id": "SLPS:0x8008B0EC",
+  "offset": 506092,
+  "size": 18,
+  "ptr": [],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "data",
+  "notes": "padding"
+ },
+ {
+  "id": "SLPS:0x8008B0FF",
+  "offset": 506111,
+  "size": 18,
+  "ptr": [],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "data",
+  "notes": "padding"
+ },
+ {
+  "id": "SLPS:0x8008B112",
+  "offset": 506130,
+  "size": 18,
+  "ptr": [],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "data",
+  "notes": "padding"
+ },
+ {
+  "id": "SLPS:0x8008B125",
+  "offset": 506149,
+  "size": 18,
+  "ptr": [],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "data",
+  "notes": "padding"
+ },
+ {
+  "id": "SLPS:0x8008B138",
+  "offset": 506168,
+  "size": 18,
+  "ptr": [],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "party-long",
+  "status": "data",
+  "notes": "padding"
+ },
+ {
+  "id": "SLPS:0x8008B14D",
+  "offset": 506189,
+  "size": 12,
+  "ptr": [],
+  "jp": "パル　　　　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B15A",
+  "offset": 506202,
+  "size": 12,
+  "ptr": [],
+  "jp": "びんぼうがみ",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B167",
+  "offset": 506215,
+  "size": 12,
+  "ptr": [],
+  "jp": "やまのかみ　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B174",
+  "offset": 506228,
+  "size": 12,
+  "ptr": [],
+  "jp": "ユキト　　　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B181",
+  "offset": 506241,
+  "size": 12,
+  "ptr": [],
+  "jp": "パル　　　　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B18E",
+  "offset": 506254,
+  "size": 12,
+  "ptr": [],
+  "jp": "パレ　　　　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B19B",
+  "offset": 506267,
+  "size": 12,
+  "ptr": [],
+  "jp": "ふくちょう　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B1A8",
+  "offset": 506280,
+  "size": 12,
+  "ptr": [],
+  "jp": "せんいん　　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B1B5",
+  "offset": 506293,
+  "size": 12,
+  "ptr": [],
+  "jp": "ホッタ－　　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B1C2",
+  "offset": 506306,
+  "size": 12,
+  "ptr": [],
+  "jp": "パル　　　　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B1CF",
+  "offset": 506319,
+  "size": 12,
+  "ptr": [],
+  "jp": "パル　　　　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B1DC",
+  "offset": 506332,
+  "size": 12,
+  "ptr": [],
+  "jp": "せんちょう　",
+  "en": "",
+  "max": 12,
+  "box": "party-short",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B558",
+  "offset": 507224,
+  "size": 10,
+  "ptr": [],
+  "jp": "ＡＢＣＤＥ",
+  "en": "",
+  "max": null,
+  "box": "enemy-suffix",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B5B0",
+  "offset": 507312,
+  "size": 4,
+  "ptr": [],
+  "jp": "どく",
+  "en": "",
+  "max": 8,
+  "box": "ailment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B5B9",
+  "offset": 507321,
+  "size": 8,
+  "ptr": [],
+  "jp": "こうねつ",
+  "en": "",
+  "max": 8,
+  "box": "ailment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B5C2",
+  "offset": 507330,
+  "size": 6,
+  "ptr": [],
+  "jp": "こごえ",
+  "en": "",
+  "max": 8,
+  "box": "ailment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B5CC",
+  "offset": 507340,
+  "size": 10,
+  "ptr": [],
+  "jp": "ひかり　　",
+  "en": "",
+  "max": 10,
+  "box": "element",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B5D6",
+  "offset": 507350,
+  "size": 10,
+  "ptr": [],
+  "jp": "ひかり　　",
+  "en": "",
+  "max": 10,
+  "box": "element",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B5E0",
+  "offset": 507360,
+  "size": 10,
+  "ptr": [],
+  "jp": "ひ　　　　",
+  "en": "",
+  "max": 10,
+  "box": "element",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B5EA",
+  "offset": 507370,
+  "size": 10,
+  "ptr": [],
+  "jp": "こおり　　",
+  "en": "",
+  "max": 10,
+  "box": "element",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B5F4",
+  "offset": 507380,
+  "size": 10,
+  "ptr": [],
+  "jp": "きん　　　",
+  "en": "",
+  "max": 10,
+  "box": "element",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B5FE",
+  "offset": 507390,
+  "size": 10,
+  "ptr": [],
+  "jp": "いかずち　",
+  "en": "",
+  "max": 10,
+  "box": "element",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B608",
+  "offset": 507400,
+  "size": 10,
+  "ptr": [],
+  "jp": "つち　　　",
+  "en": "",
+  "max": 10,
+  "box": "element",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008B612",
+  "offset": 507410,
+  "size": 4,
+  "ptr": [],
+  "jp": "ぜん",
+  "en": "",
+  "max": 4,
+  "box": "element",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008BFF8",
+  "offset": 509944,
+  "size": 41,
+  "ptr": [],
+  "jp": "にげようとしたが・・・{nl}にげられなかった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008C054",
+  "offset": 510036,
+  "size": 36,
+  "ptr": [],
+  "jp": "{target}は{nl}{spell}のじゅつが{nl}レベルアップした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008C07C",
+  "offset": 510076,
+  "size": 20,
+  "ptr": [],
+  "jp": "　　　　　　　　　　",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "data",
+  "notes": "padding"
+ },
+ {
+  "id": "SLPS:0x8008C238",
+  "offset": 510520,
+  "size": 47,
+  "ptr": [
+   "0x8008C398"
+  ],
+  "jp": "もえさかるほのおが{nl}そこらじゅうに　ひろがった！",
+  "en": "",
+  "max": null,
+  "box": "scroll",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008C268",
+  "offset": 510568,
+  "size": 49,
+  "ptr": [
+   "0x8008C39C"
+  ],
+  "jp": "まわりの　みずが{nl}いっしゅんにして　こおりついた！",
+  "en": "",
+  "max": null,
+  "box": "scroll",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008C29C",
+  "offset": 510620,
+  "size": 70,
+  "ptr": [
+   "0x8008C3A4"
+  ],
+  "jp": "そらいちめんに{nl}くろいくもがひろがると{nl}おおきな　いかずちが　おちてきた",
+  "en": "",
+  "max": null,
+  "box": "scroll",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008C2E4",
+  "offset": 510692,
+  "size": 50,
+  "ptr": [
+   "0x8008C3A8"
+  ],
+  "jp": "じめんから{nl}むすうの　いしのやりが{nl}とびだしてきた！",
+  "en": "",
+  "max": null,
+  "box": "scroll",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008C318",
+  "offset": 510744,
+  "size": 47,
+  "ptr": [
+   "0x8008C394"
+  ],
+  "jp": "おだやかな　ひかりが{nl}いったいを　つつみこんだ！",
+  "en": "",
+  "max": null,
+  "box": "scroll",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008C348",
+  "offset": 510792,
+  "size": 74,
+  "ptr": [
+   "0x8008C3A0"
+  ],
+  "jp": "きらきらと　したものが{nl}まわりに　ふりそそぐと{nl}すべて　きんぞくに　なった！",
+  "en": "",
+  "max": null,
+  "box": "scroll",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008D8B8",
+  "offset": 516280,
+  "size": 407,
+  "ptr": [],
+  "jp": "こまいぬ{nl}「よくきたな　パルよ{nl}　しちふくじんさまから{nl}　はなしはきいておる{wait}{reset}　まきものを　もちかえるときは{nl}　いちど　ぜんいんのまきものを{nl}　はずしてからになるぞ{wait}{reset}　まず　もたせたいまきものを{nl}　うえのウィンドウで　えらんでから{nl}　したのウィンドウに　おろせば{nl}　まきものを　そうびできるのだ{wait}{reset}　あとは　けっていすれば{nl}　もちかえかんりょうとなる{wait}{reset}　さて・・・　よいかな？{nl}　だれが　まきものを{nl}　もちかえるのかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DA50",
+  "offset": 516688,
+  "size": 52,
+  "ptr": [],
+  "jp": "こまいぬ{nl}「つぎに　まきものを{nl}　もつのは　だれかな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DA88",
+  "offset": 516744,
+  "size": 58,
+  "ptr": [],
+  "jp": "こまいぬ{nl}「ぜんいん　もちかえたようだな{nl}　これで　いいか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DAC4",
+  "offset": 516804,
+  "size": 89,
+  "ptr": [],
+  "jp": "こまいぬ{nl}「また　まきものを　かえるときは{nl}　わたしのところへ　くるといい{nl}　まって　おるぞ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DB20",
+  "offset": 516896,
+  "size": 127,
+  "ptr": [],
+  "jp": "こまいぬ{nl}「オホン！　ざんねんだがな{nl}　しゅぎょうの　たらないものは{wait}{reset}　まきものを　ひとり２こまでしか{nl}　もつことがゆるされんのだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DBA0",
+  "offset": 517024,
+  "size": 77,
+  "ptr": [],
+  "jp": "こまいぬ{nl}「なるほど　おまえたちは{nl}　まきものを　もちかえなくて{nl}　よいのだな？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DBF0",
+  "offset": 517104,
+  "size": 175,
+  "ptr": [],
+  "jp": "こまいぬ{nl}「きみは　しちふくじんさまの{nl}　しゅぎょうを　うけていないな{wait}{reset}　ざんねんだが　まきものは{nl}　しゅぎょうをうけて{nl}　かみのちからを　さずかった{nl}　ものだけしか　もてないのだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DCA0",
+  "offset": 517280,
+  "size": 226,
+  "ptr": [],
+  "jp": "こまいぬ{nl}「まだ　まきものを　ぜんぶ{nl}　もっては　いないみたいだな{wait}{reset}　せっかく　しちふくじんさまから{nl}　いただいた　ものなのに{nl}　この　ばちあたりめが！{wait}{reset}　まきものは　つかってこそ{nl}　いみがでるものなのだ{nl}　さあ！　だれがもつのだ？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DD84",
+  "offset": 517508,
+  "size": 218,
+  "ptr": [],
+  "jp": "さいせんばこ{nl}「わたしが　ぞくせいを　かえられる{nl}　さいせんばこ{wait}{reset}　ぞくせいを　かえることで{nl}　さむさや　ねつにたえることが{nl}　できるようになります{wait}{reset}　ねがいを　きいてあげましょう{nl}　だれが　ぞくせいを{nl}　へんこうしますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DE60",
+  "offset": 517728,
+  "size": 50,
+  "ptr": [],
+  "jp": "さいせんばこ{nl}「へんこうするのを{nl}　やめるのですね？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DE94",
+  "offset": 517780,
+  "size": 113,
+  "ptr": [],
+  "jp": "さいせんばこ{nl}「ぞくせいを　かえるときは{nl}　いつでも　いらしてください{wait}{reset}　いつでも　ねがいを　きいて{nl}　さしあげます",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DF08",
+  "offset": 517896,
+  "size": 163,
+  "ptr": [],
+  "jp": "さいせんばこ{nl}「パルさまは　とくべつで{nl}　うまれつき　すべてのぞくせいを{nl}　おもちです{wait}{reset}　ですから　パルさまは{nl}　このなかの　１つのぞくせいに{nl}　することが　できません",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DFAC",
+  "offset": 518060,
+  "size": 62,
+  "ptr": [],
+  "jp": "さいせんばこ{nl}「つぎに　だれの　ぞくせいを{nl}　へんこうしますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008DFEC",
+  "offset": 518124,
+  "size": 103,
+  "ptr": [],
+  "jp": "さいせんばこ{nl}「たしかに　ぞくせいを{nl}　へんこうしました{wait}{reset}　ほかに　だれのぞくせいを{nl}　へんこうしますか？",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E0A0",
+  "offset": 518304,
+  "size": 26,
+  "ptr": [
+   "0x8008E0E0"
+  ],
+  "jp": "プレゼントじょうほうをみる",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E0E4",
+  "offset": 518372,
+  "size": 16,
+  "ptr": [],
+  "jp": "　　　　　くびわ",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E0F5",
+  "offset": 518389,
+  "size": 16,
+  "ptr": [],
+  "jp": "　いかしたよろい",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E106",
+  "offset": 518406,
+  "size": 16,
+  "ptr": [],
+  "jp": "しんくのはごろも",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E117",
+  "offset": 518423,
+  "size": 16,
+  "ptr": [],
+  "jp": "　　がくせいふく",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E128",
+  "offset": 518440,
+  "size": 16,
+  "ptr": [],
+  "jp": "　　　フライパン",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E139",
+  "offset": 518457,
+  "size": 16,
+  "ptr": [],
+  "jp": "　しましまシャツ",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E14A",
+  "offset": 518474,
+  "size": 16,
+  "ptr": [],
+  "jp": "　いしわたのふく",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E15B",
+  "offset": 518491,
+  "size": 16,
+  "ptr": [],
+  "jp": "　ねじりハチマキ",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E2D0",
+  "offset": 518864,
+  "size": 16,
+  "ptr": [],
+  "jp": "００００　　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E2E1",
+  "offset": 518881,
+  "size": 16,
+  "ptr": [],
+  "jp": "００００　　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E2F2",
+  "offset": 518898,
+  "size": 16,
+  "ptr": [],
+  "jp": "００００　　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E303",
+  "offset": 518915,
+  "size": 16,
+  "ptr": [],
+  "jp": "００００　　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E314",
+  "offset": 518932,
+  "size": 16,
+  "ptr": [],
+  "jp": "００００　　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E325",
+  "offset": 518949,
+  "size": 16,
+  "ptr": [],
+  "jp": "００００　　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E336",
+  "offset": 518966,
+  "size": 16,
+  "ptr": [],
+  "jp": "００００／　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E347",
+  "offset": 518983,
+  "size": 16,
+  "ptr": [],
+  "jp": "００００／　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E358",
+  "offset": 519000,
+  "size": 16,
+  "ptr": [],
+  "jp": "やまのかみ　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E369",
+  "offset": 519017,
+  "size": 16,
+  "ptr": [],
+  "jp": "　　　　　　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "padding"
+ },
+ {
+  "id": "SLPS:0x8008E37A",
+  "offset": 519034,
+  "size": 16,
+  "ptr": [],
+  "jp": "０００　　　　　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E38B",
+  "offset": 519051,
+  "size": 16,
+  "ptr": [],
+  "jp": "０００００００　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E39C",
+  "offset": 519068,
+  "size": 16,
+  "ptr": [],
+  "jp": "０００００００　",
+  "en": "",
+  "max": 16,
+  "box": "stats",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x8008E3B0",
+  "offset": 519088,
+  "size": 16,
+  "ptr": [],
+  "jp": "　　かみのよろい",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E3C0",
+  "offset": 519104,
+  "size": 16,
+  "ptr": [],
+  "jp": "　みんなのおもい",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E3D0",
+  "offset": 519120,
+  "size": 16,
+  "ptr": [],
+  "jp": "　やせいのとうき",
+  "en": "",
+  "max": 16,
+  "box": "equipment",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E5C4",
+  "offset": 519620,
+  "size": 25,
+  "ptr": [],
+  "jp": "{target}は{nl}カルシウムたっぷり！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E5E0",
+  "offset": 519648,
+  "size": 51,
+  "ptr": [],
+  "jp": "からだがベタベタして{nl}れいせいに　かんがえられない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E614",
+  "offset": 519700,
+  "size": 48,
+  "ptr": [],
+  "jp": "{target}は{nl}あまりの　あまさに{nl}からだが　ムズムズした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E648",
+  "offset": 519752,
+  "size": 35,
+  "ptr": [],
+  "jp": "あまさで　からだの{nl}ひろうかいふく！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E66C",
+  "offset": 519788,
+  "size": 41,
+  "ptr": [],
+  "jp": "あみに　からまって{nl}みうごきが　とれない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E698",
+  "offset": 519832,
+  "size": 31,
+  "ptr": [],
+  "jp": "{target}は{nl}なんだかドキドキしてきた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E6B8",
+  "offset": 519864,
+  "size": 44,
+  "ptr": [],
+  "jp": "{target}は{nl}じぶんのかっこうがきになり{nl}にげだした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E6E8",
+  "offset": 519912,
+  "size": 26,
+  "ptr": [],
+  "jp": "ちょっと　パンクなきぶん！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E704",
+  "offset": 519940,
+  "size": 43,
+  "ptr": [],
+  "jp": "いしゃが　あらわれた！{nl}すばやい　しんさつ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E730",
+  "offset": 519984,
+  "size": 47,
+  "ptr": [],
+  "jp": "おとしよりが　あらわれた！{nl}かたらいのひととき！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E760",
+  "offset": 520032,
+  "size": 23,
+  "ptr": [],
+  "jp": "ものすごい　すいあつ！{nl}",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E778",
+  "offset": 520056,
+  "size": 41,
+  "ptr": [],
+  "jp": "みんな　びしょぬれになって{nl}めをさました！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E7A4",
+  "offset": 520100,
+  "size": 20,
+  "ptr": [],
+  "jp": "ちからづよい　コシ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E7BC",
+  "offset": 520124,
+  "size": 23,
+  "ptr": [],
+  "jp": "{target}は{nl}スタミナモリモリ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E7D4",
+  "offset": 520148,
+  "size": 43,
+  "ptr": [],
+  "jp": "からだの　そこから{nl}スタミナが　わいてきた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E800",
+  "offset": 520192,
+  "size": 45,
+  "ptr": [],
+  "jp": "すっぱ～いっ！{nl}くちをすぼめて　すきができた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E830",
+  "offset": 520240,
+  "size": 53,
+  "ptr": [],
+  "jp": "からだにほどよい　すっぱさで{nl}からだが　リフレッシュ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E868",
+  "offset": 520296,
+  "size": 32,
+  "ptr": [],
+  "jp": "あのひの　おもいでがよみがえる！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E88C",
+  "offset": 520332,
+  "size": 48,
+  "ptr": [],
+  "jp": "{target}は{nl}たべたさいっしんで{nl}てが　おろそかになった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E8C0",
+  "offset": 520384,
+  "size": 35,
+  "ptr": [],
+  "jp": "しっぽのバネで{nl}すばやい　こうたい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E8E4",
+  "offset": 520420,
+  "size": 29,
+  "ptr": [],
+  "jp": "{target}は{nl}おもわず　よみふけった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E904",
+  "offset": 520452,
+  "size": 59,
+  "ptr": [],
+  "jp": "ジャンプおとこが　あらわれた！{nl}ジャンプおとこの　こうげき！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E940",
+  "offset": 520512,
+  "size": 22,
+  "ptr": [],
+  "jp": "ほっと　ひといき・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E958",
+  "offset": 520536,
+  "size": 47,
+  "ptr": [],
+  "jp": "うつくしい　メロディが{nl}しずかに　ながれる・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E988",
+  "offset": 520584,
+  "size": 35,
+  "ptr": [],
+  "jp": "おおきな　あいを{nl}おもいだした・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E9AC",
+  "offset": 520620,
+  "size": 24,
+  "ptr": [],
+  "jp": "う～ん！　おとなのあじ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E9C8",
+  "offset": 520648,
+  "size": 31,
+  "ptr": [],
+  "jp": "{target}は{nl}かきごおりを　たべすぎた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008E9E8",
+  "offset": 520680,
+  "size": 41,
+  "ptr": [],
+  "jp": "あたまのうしろが{nl}ツーンと　いたくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EA14",
+  "offset": 520724,
+  "size": 45,
+  "ptr": [],
+  "jp": "おもわぬ　フラッシュに{nl}いっしゅん　ひるんだ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EA44",
+  "offset": 520772,
+  "size": 51,
+  "ptr": [],
+  "jp": "くちから　ひのでるような{nl}からさで　なにもできない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EA78",
+  "offset": 520824,
+  "size": 68,
+  "ptr": [],
+  "jp": "あまりのからさに{nl}からだが　あつくなって{nl}ひにたえられるようになった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EAC0",
+  "offset": 520896,
+  "size": 49,
+  "ptr": [],
+  "jp": "からさで　からだがあったまって{nl}ぽかぽかしてきた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EAF4",
+  "offset": 520948,
+  "size": 50,
+  "ptr": [],
+  "jp": "からさで　くちがマヒして{nl}{target}は{nl}ロレツがまわらない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EB28",
+  "offset": 521000,
+  "size": 43,
+  "ptr": [],
+  "jp": "カレンダーをめくって{nl}きぶん　リフレッシュ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EB54",
+  "offset": 521044,
+  "size": 39,
+  "ptr": [],
+  "jp": "ふしぎなちからで{nl}からだがつよくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EB7C",
+  "offset": 521084,
+  "size": 47,
+  "ptr": [],
+  "jp": "し　しみる～！{nl}けど　これがきいてる　しょうこ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EBAC",
+  "offset": 521132,
+  "size": 45,
+  "ptr": [],
+  "jp": "たべつけないと　えいようも{nl}どくと　おんなじ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EBDC",
+  "offset": 521180,
+  "size": 45,
+  "ptr": [],
+  "jp": "からだのまわりを{nl}ふしぎなオーラが　つつんだ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EC0C",
+  "offset": 521228,
+  "size": 35,
+  "ptr": [],
+  "jp": "にくの　あつさに{nl}ダメージもにぶる！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EC30",
+  "offset": 521264,
+  "size": 37,
+  "ptr": [],
+  "jp": "ぎゅうさしにして{nl}おいしくいただいた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EC58",
+  "offset": 521304,
+  "size": 33,
+  "ptr": [],
+  "jp": "つめたく　ひえていて{nl}おいしい～！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EC7C",
+  "offset": 521340,
+  "size": 45,
+  "ptr": [],
+  "jp": "しんせんな　やさいは{nl}そのままでも　おいしい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ECAC",
+  "offset": 521388,
+  "size": 34,
+  "ptr": [],
+  "jp": "あげたてだ！　きりょくじゅうじつ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ECD0",
+  "offset": 521424,
+  "size": 41,
+  "ptr": [],
+  "jp": "くっさ～！{nl}もうなにも　かんがえられない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ECFC",
+  "offset": 521468,
+  "size": 41,
+  "ptr": [],
+  "jp": "やっぱり　せんたくしたては{nl}きもちいい～！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ED28",
+  "offset": 521512,
+  "size": 42,
+  "ptr": [],
+  "jp": "{target}は{nl}おもわず　テレビに{nl}みいってしまった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ED54",
+  "offset": 521556,
+  "size": 47,
+  "ptr": [],
+  "jp": "ほどよい　さんみとあまさで{nl}とっても　おいしい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008ED84",
+  "offset": 521604,
+  "size": 35,
+  "ptr": [],
+  "jp": "{target}は{nl}まとめて　けを　ひきぬかれた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EDA8",
+  "offset": 521640,
+  "size": 31,
+  "ptr": [],
+  "jp": "かぐわしい　においに{nl}クラクラ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EDC8",
+  "offset": 521672,
+  "size": 47,
+  "ptr": [],
+  "jp": "せんいしつ　たっぷり！{nl}からだがげんきになった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EDF8",
+  "offset": 521720,
+  "size": 43,
+  "ptr": [],
+  "jp": "アザラシが　あらわれて{nl}てきをかくらんした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EE24",
+  "offset": 521764,
+  "size": 26,
+  "ptr": [],
+  "jp": "・・・おなかが　ふくれた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EE40",
+  "offset": 521792,
+  "size": 24,
+  "ptr": [],
+  "jp": "たきたての　ホッカホカ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EE5C",
+  "offset": 521820,
+  "size": 16,
+  "ptr": [],
+  "jp": "キモチわる～い！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EE70",
+  "offset": 521840,
+  "size": 29,
+  "ptr": [],
+  "jp": "パチーン！{nl}きあいがはいった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EE90",
+  "offset": 521872,
+  "size": 27,
+  "ptr": [],
+  "jp": "サッカーボールは{nl}ともだち！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EEAC",
+  "offset": 521900,
+  "size": 27,
+  "ptr": [],
+  "jp": "サバ　だけに{nl}サバをよんだ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EEC8",
+  "offset": 521928,
+  "size": 26,
+  "ptr": [],
+  "jp": "う～ん　しょくにんのあじ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EEE4",
+  "offset": 521956,
+  "size": 31,
+  "ptr": [],
+  "jp": "おばけのマネを　したくなった！{nl}",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EF04",
+  "offset": 521988,
+  "size": 24,
+  "ptr": [],
+  "jp": "なんでやねん！　バシン！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EF20",
+  "offset": 522016,
+  "size": 37,
+  "ptr": [],
+  "jp": "パン！{nl}おもわず　かしわで　をうった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EF48",
+  "offset": 522056,
+  "size": 37,
+  "ptr": [],
+  "jp": "パン！{nl}おもわず　かしわで　をうった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EF70",
+  "offset": 522096,
+  "size": 24,
+  "ptr": [],
+  "jp": "ひんやり　きもちいい～！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EF8C",
+  "offset": 522124,
+  "size": 68,
+  "ptr": [],
+  "jp": "だんしゃくが　あらわれた！{nl}だんしゃくは{nl}こごとをいって　たちさった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EFD4",
+  "offset": 522196,
+  "size": 20,
+  "ptr": [],
+  "jp": "こぼねが　ささった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008EFEC",
+  "offset": 522220,
+  "size": 41,
+  "ptr": [],
+  "jp": "このかわのところが{nl}たまらなく　おいしい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F018",
+  "offset": 522264,
+  "size": 16,
+  "ptr": [],
+  "jp": "めに　はいった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F02C",
+  "offset": 522284,
+  "size": 18,
+  "ptr": [],
+  "jp": "あたまがスッキリ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F040",
+  "offset": 522304,
+  "size": 33,
+  "ptr": [],
+  "jp": "つめたい　のどごしが{nl}たまらない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F064",
+  "offset": 522340,
+  "size": 26,
+  "ptr": [],
+  "jp": "みずが　こわくなくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F080",
+  "offset": 522368,
+  "size": 24,
+  "ptr": [],
+  "jp": "おとなのあじがした・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F09C",
+  "offset": 522396,
+  "size": 14,
+  "ptr": [],
+  "jp": "ショウガない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F0AC",
+  "offset": 522412,
+  "size": 49,
+  "ptr": [],
+  "jp": "さいしんのニュースにふれて{nl}きぶん　リフレッシュ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F0E0",
+  "offset": 522464,
+  "size": 39,
+  "ptr": [],
+  "jp": "じてんしゃの　しゅうだんが{nl}あらわれた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F108",
+  "offset": 522504,
+  "size": 10,
+  "ptr": [],
+  "jp": "すっぱ～！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F114",
+  "offset": 522516,
+  "size": 41,
+  "ptr": [],
+  "jp": "からだが　やわらかくなって{nl}ちょうしいい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F140",
+  "offset": 522560,
+  "size": 33,
+  "ptr": [],
+  "jp": "からだが　しんから{nl}あったまった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F164",
+  "offset": 522596,
+  "size": 36,
+  "ptr": [],
+  "jp": "ふしぎなひかりが　からだをつつんだ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F18C",
+  "offset": 522636,
+  "size": 30,
+  "ptr": [],
+  "jp": "むすうのかふんが　まいちった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F1AC",
+  "offset": 522668,
+  "size": 41,
+  "ptr": [],
+  "jp": "これで　とつぜんのひかりにも{nl}まけないぞ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F1D8",
+  "offset": 522712,
+  "size": 35,
+  "ptr": [],
+  "jp": "{target}は{nl}こどものころを　おもいだした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F1FC",
+  "offset": 522748,
+  "size": 44,
+  "ptr": [],
+  "jp": "{target}は{nl}むりやり　はこうとして{nl}くつずれになった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F22C",
+  "offset": 522796,
+  "size": 30,
+  "ptr": [],
+  "jp": "フットワークが　かるくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F24C",
+  "offset": 522828,
+  "size": 45,
+  "ptr": [],
+  "jp": "ごまを　すって{nl}てきから　みのがしてもらった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F27C",
+  "offset": 522876,
+  "size": 33,
+  "ptr": [],
+  "jp": "ごまの　えいようで{nl}パワーアップ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F2A0",
+  "offset": 522912,
+  "size": 45,
+  "ptr": [],
+  "jp": "なぜか　なつかしくなって{nl}なみだしてしまった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F2D0",
+  "offset": 522960,
+  "size": 54,
+  "ptr": [],
+  "jp": "むずかしいこと　ばかりで{nl}{target}は{nl}あたまが　いたくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F308",
+  "offset": 523016,
+  "size": 35,
+  "ptr": [],
+  "jp": "バリバリバリバリ！{nl}か・い・か・ん！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F32C",
+  "offset": 523052,
+  "size": 27,
+  "ptr": [],
+  "jp": "{target}は{nl}ドキドキしてきた・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F348",
+  "offset": 523080,
+  "size": 27,
+  "ptr": [],
+  "jp": "イッタ～イ！{nl}なみだがでた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F364",
+  "offset": 523108,
+  "size": 28,
+  "ptr": [],
+  "jp": "そばの　かおりがたまらない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F384",
+  "offset": 523140,
+  "size": 23,
+  "ptr": [],
+  "jp": "{target}は{nl}すべってころんだ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F39C",
+  "offset": 523164,
+  "size": 28,
+  "ptr": [],
+  "jp": "フットワークが　よくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F3BC",
+  "offset": 523196,
+  "size": 20,
+  "ptr": [],
+  "jp": "なはタイをあらわす！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F3D4",
+  "offset": 523220,
+  "size": 26,
+  "ptr": [],
+  "jp": "てさきが　きようになった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F3F0",
+  "offset": 523248,
+  "size": 16,
+  "ptr": [],
+  "jp": "からだに　いい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F404",
+  "offset": 523268,
+  "size": 31,
+  "ptr": [],
+  "jp": "ブルマーすがたに{nl}ビリビリきた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F424",
+  "offset": 523300,
+  "size": 35,
+  "ptr": [],
+  "jp": "おもわず　てにとって{nl}すきができた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F448",
+  "offset": 523336,
+  "size": 32,
+  "ptr": [],
+  "jp": "だれも　ちかよらなくなった・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F46C",
+  "offset": 523372,
+  "size": 26,
+  "ptr": [],
+  "jp": "めのさめるような　うまさ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F488",
+  "offset": 523400,
+  "size": 41,
+  "ptr": [],
+  "jp": "ヌルヌルして　ベトベト！{nl}キモチわる～い！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F4B4",
+  "offset": 523444,
+  "size": 20,
+  "ptr": [],
+  "jp": "えいよう　まんてん！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F4CC",
+  "offset": 523468,
+  "size": 27,
+  "ptr": [],
+  "jp": "{target}は{nl}なみだが　とまらない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F4E8",
+  "offset": 523496,
+  "size": 18,
+  "ptr": [],
+  "jp": "カドが　あたった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F4FC",
+  "offset": 523516,
+  "size": 35,
+  "ptr": [],
+  "jp": "ひらいしんの{nl}かわりにちょうどいい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F520",
+  "offset": 523552,
+  "size": 20,
+  "ptr": [],
+  "jp": "えいよう　まんてん！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F538",
+  "offset": 523576,
+  "size": 16,
+  "ptr": [],
+  "jp": "これは　イタイ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F54C",
+  "offset": 523596,
+  "size": 49,
+  "ptr": [],
+  "jp": "ジャンジャン　バリバリ！{nl}ひらいた！　チャ～ンス！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F580",
+  "offset": 523648,
+  "size": 22,
+  "ptr": [],
+  "jp": "こころが　やすらいだ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F598",
+  "offset": 523672,
+  "size": 29,
+  "ptr": [],
+  "jp": "あまりの　うまさに{nl}ぜつめい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F5B8",
+  "offset": 523704,
+  "size": 41,
+  "ptr": [],
+  "jp": "あまりの　うまさに{nl}おもわず　なみだした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F5E4",
+  "offset": 523748,
+  "size": 10,
+  "ptr": [],
+  "jp": "あま～い！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F5F0",
+  "offset": 523760,
+  "size": 12,
+  "ptr": [],
+  "jp": "らくち～ん！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F600",
+  "offset": 523776,
+  "size": 20,
+  "ptr": [],
+  "jp": "おっと　ふかづめだ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F618",
+  "offset": 523800,
+  "size": 18,
+  "ptr": [],
+  "jp": "おもりが　ヒット！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F62C",
+  "offset": 523820,
+  "size": 53,
+  "ptr": [],
+  "jp": "・・・・・・つれない！{nl}だけど　こころが　おちついた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F664",
+  "offset": 523876,
+  "size": 25,
+  "ptr": [],
+  "jp": "{target}は{nl}からだが　ムキムキ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F680",
+  "offset": 523904,
+  "size": 28,
+  "ptr": [],
+  "jp": "てぬぐいが{nl}{target}に{nl}まきついた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F6A0",
+  "offset": 523936,
+  "size": 43,
+  "ptr": [],
+  "jp": "だいずの　ほのかなあまさで{nl}きぶんそうかい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F6CC",
+  "offset": 523980,
+  "size": 50,
+  "ptr": [],
+  "jp": "{target}は{nl}つぶを　かぞえるのに{nl}むちゅうに　なっている！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F700",
+  "offset": 524032,
+  "size": 35,
+  "ptr": [],
+  "jp": "みずみずしくて{nl}えいよう　たっぷり！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F724",
+  "offset": 524068,
+  "size": 8,
+  "ptr": [],
+  "jp": "うまい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F730",
+  "offset": 524080,
+  "size": 33,
+  "ptr": [],
+  "jp": "ねっぷうファイヤー！{nl}ブオーッ！！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F754",
+  "offset": 524116,
+  "size": 33,
+  "ptr": [],
+  "jp": "ねっぷうファイヤー！{nl}ブオーッ！！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F778",
+  "offset": 524152,
+  "size": 51,
+  "ptr": [],
+  "jp": "みとのごいんきょ　とうじょう！{nl}カツを　いれられた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F7AC",
+  "offset": 524204,
+  "size": 31,
+  "ptr": [],
+  "jp": "おとなのあじ・・・{nl}にっが～い！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F7CC",
+  "offset": 524236,
+  "size": 31,
+  "ptr": [],
+  "jp": "おとなのあじ・・・{nl}にっが～い！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F7EC",
+  "offset": 524268,
+  "size": 22,
+  "ptr": [],
+  "jp": "スタミナが　つくぞ～！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F804",
+  "offset": 524292,
+  "size": 31,
+  "ptr": [],
+  "jp": "うまに　なったような{nl}きがする！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F824",
+  "offset": 524324,
+  "size": 22,
+  "ptr": [],
+  "jp": "きょ～れつな　におい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F83C",
+  "offset": 524348,
+  "size": 22,
+  "ptr": [],
+  "jp": "きょ～れつな　におい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F854",
+  "offset": 524372,
+  "size": 35,
+  "ptr": [],
+  "jp": "ねつがでたときは{nl}これが　よくきく！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F878",
+  "offset": 524408,
+  "size": 27,
+  "ptr": [],
+  "jp": "きが　ひきしまる！{nl}キュッ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F894",
+  "offset": 524436,
+  "size": 23,
+  "ptr": [],
+  "jp": "{target}は{nl}あしを　とられた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F8AC",
+  "offset": 524460,
+  "size": 39,
+  "ptr": [],
+  "jp": "ラッキー！{nl}なぜか　かたこりが　とれた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F8D4",
+  "offset": 524500,
+  "size": 16,
+  "ptr": [],
+  "jp": "めが　ぱっちり！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F8E8",
+  "offset": 524520,
+  "size": 28,
+  "ptr": [],
+  "jp": "ぼうぐの　すきまを　うめた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F908",
+  "offset": 524552,
+  "size": 43,
+  "ptr": [],
+  "jp": "とっても　カゲキすぎて{nl}めが　とびでそうだ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F934",
+  "offset": 524596,
+  "size": 19,
+  "ptr": [],
+  "jp": "{target}は{nl}びっくりした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F948",
+  "offset": 524616,
+  "size": 19,
+  "ptr": [],
+  "jp": "{target}は{nl}びっくりした！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F95C",
+  "offset": 524636,
+  "size": 70,
+  "ptr": [],
+  "jp": "からだに　ぬった！{nl}ちょっと　きもちわるいけど{nl}さむさに　つよくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F9A4",
+  "offset": 524708,
+  "size": 39,
+  "ptr": [],
+  "jp": "ほうふな　えいようで{nl}あたま　スッキリ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F9CC",
+  "offset": 524748,
+  "size": 41,
+  "ptr": [],
+  "jp": "おさないころの　おもいでが{nl}よみがえった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008F9F8",
+  "offset": 524792,
+  "size": 22,
+  "ptr": [],
+  "jp": "あまい　かおりがする！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FA10",
+  "offset": 524816,
+  "size": 39,
+  "ptr": [],
+  "jp": "おいしさに　おもわず{nl}せんい　そうしつ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FA38",
+  "offset": 524856,
+  "size": 41,
+  "ptr": [],
+  "jp": "おいし～い！{nl}しかも　おなかが　ふくれた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FA64",
+  "offset": 524900,
+  "size": 43,
+  "ptr": [],
+  "jp": "おもわず　てにとって{nl}てに　トゲがささった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FA90",
+  "offset": 524944,
+  "size": 39,
+  "ptr": [],
+  "jp": "ふっくら　やきたて{nl}まだ　あったかいぞ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FAB8",
+  "offset": 524984,
+  "size": 45,
+  "ptr": [],
+  "jp": "きらっちゃ　いけない！{nl}ほんとは　おいしいぞ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FAE8",
+  "offset": 525032,
+  "size": 45,
+  "ptr": [],
+  "jp": "ひこうきふうせんが{nl}みがわりに　なってくれる！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FB18",
+  "offset": 525080,
+  "size": 28,
+  "ptr": [],
+  "jp": "ピザのきじが　からみついた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FB38",
+  "offset": 525112,
+  "size": 28,
+  "ptr": [],
+  "jp": "あまくて　とってもおいしい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FB58",
+  "offset": 525144,
+  "size": 33,
+  "ptr": [],
+  "jp": "ぶあつい　おにくで{nl}みを　まもる！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FB7C",
+  "offset": 525180,
+  "size": 20,
+  "ptr": [],
+  "jp": "おなかが　ふくれた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FB94",
+  "offset": 525204,
+  "size": 23,
+  "ptr": [],
+  "jp": "{target}は{nl}スマキに　された！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FBAC",
+  "offset": 525228,
+  "size": 49,
+  "ptr": [],
+  "jp": "ふかふかの　ふとんが{nl}てきのこうげきを　はんげん！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FBE0",
+  "offset": 525280,
+  "size": 33,
+  "ptr": [],
+  "jp": "かんぜんぶそうで{nl}こわいものなし！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FC04",
+  "offset": 525316,
+  "size": 31,
+  "ptr": [],
+  "jp": "ほのおのあらしが{nl}まきおこった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FC24",
+  "offset": 525348,
+  "size": 27,
+  "ptr": [],
+  "jp": "ちょっと　はずかしい・・・{nl}",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FC40",
+  "offset": 525376,
+  "size": 47,
+  "ptr": [],
+  "jp": "とっても　がんじょう！{nl}あかちゃんを　まもるぞ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FC70",
+  "offset": 525424,
+  "size": 10,
+  "ptr": [],
+  "jp": "バチーン！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FC7C",
+  "offset": 525436,
+  "size": 33,
+  "ptr": [],
+  "jp": "ぎゅっと　しめて{nl}きあいをいれた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FCA0",
+  "offset": 525472,
+  "size": 45,
+  "ptr": [],
+  "jp": "あしもとが　きれいになり{nl}うごきやすくなった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FCD0",
+  "offset": 525520,
+  "size": 28,
+  "ptr": [],
+  "jp": "すごいポスターに　かんどう！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FCF0",
+  "offset": 525552,
+  "size": 31,
+  "ptr": [],
+  "jp": "{target}は{nl}はっきりと　しゃべれない！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FD10",
+  "offset": 525584,
+  "size": 31,
+  "ptr": [],
+  "jp": "なぞのマスクで{nl}パワーアップ！？",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FD30",
+  "offset": 525616,
+  "size": 42,
+  "ptr": [],
+  "jp": "{target}は{nl}じぶんの　うつくしさに{nl}みとれている！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FD5C",
+  "offset": 525660,
+  "size": 33,
+  "ptr": [],
+  "jp": "{target}は{nl}おもわず　すいつづけている！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FD80",
+  "offset": 525696,
+  "size": 43,
+  "ptr": [],
+  "jp": "ほどよい　すっぱさが{nl}たまらなく　おいしい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FDAC",
+  "offset": 525740,
+  "size": 37,
+  "ptr": [],
+  "jp": "ツボをついた　うまさに{nl}とびあがった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FDD4",
+  "offset": 525780,
+  "size": 47,
+  "ptr": [],
+  "jp": "ピラミッドパワーで{nl}ふしぎなオーラを　まとった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FE04",
+  "offset": 525828,
+  "size": 49,
+  "ptr": [],
+  "jp": "ピラミッドパワーのおかげで{nl}きりょく　じゅうじつ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FE38",
+  "offset": 525880,
+  "size": 12,
+  "ptr": [],
+  "jp": "からうま～！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FE48",
+  "offset": 525896,
+  "size": 53,
+  "ptr": [],
+  "jp": "あしたこそ　せんたくしよう！{nl}このけついは　かたいぞ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FE80",
+  "offset": 525952,
+  "size": 56,
+  "ptr": [],
+  "jp": "コシのあるめん！{nl}コクのあるスープ！{nl}おなかも　まんぞく！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FEBC",
+  "offset": 526012,
+  "size": 38,
+  "ptr": [],
+  "jp": "{target}は{nl}まぶしさのあまり{nl}めが　くらんだ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FEE4",
+  "offset": 526052,
+  "size": 66,
+  "ptr": [],
+  "jp": "ラジオから　ながれる{nl}メロディーをきいて{nl}たびに　でたくなった・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FF28",
+  "offset": 526120,
+  "size": 45,
+  "ptr": [],
+  "jp": "いいきになって　たべすぎて{nl}ねつが　でてきた！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FF58",
+  "offset": 526168,
+  "size": 45,
+  "ptr": [],
+  "jp": "つめたい　くちざわりが{nl}たまらなく　おいしい！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8008FF88",
+  "offset": 526216,
+  "size": 24,
+  "ptr": [],
+  "jp": "かんぞう　パワーアップ！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090498",
+  "offset": 527512,
+  "size": 46,
+  "ptr": [],
+  "jp": "ほどよいスッパさに{nl}{target}は{nl}つかれが　ふっとんだ！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800904C8",
+  "offset": 527560,
+  "size": 48,
+  "ptr": [],
+  "jp": "ほどよい　あまじおのあじが{nl}{target}の{nl}つかれをとった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800904FC",
+  "offset": 527612,
+  "size": 38,
+  "ptr": [],
+  "jp": "ほどよいからさに{nl}{target}の{nl}つかれがとれた！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090524",
+  "offset": 527652,
+  "size": 48,
+  "ptr": [],
+  "jp": "タマゴが　ほんのりあま～い！{nl}{target}は{nl}まんぞくした！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090558",
+  "offset": 527704,
+  "size": 62,
+  "ptr": [],
+  "jp": "ほどよくじゅくせいされたハムが{nl}{target}の{nl}いぶくろをまんぞくさせた！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090598",
+  "offset": 527768,
+  "size": 32,
+  "ptr": [],
+  "jp": "まった～り！{nl}{target}は{nl}まんぞくした！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800905BC",
+  "offset": 527804,
+  "size": 40,
+  "ptr": [],
+  "jp": "おいしい！{nl}{target}は{nl}うれしくて　めがさめた！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800905E8",
+  "offset": 527848,
+  "size": 50,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}{target}は{nl}からだが　もとにもどった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009061C",
+  "offset": 527900,
+  "size": 45,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}からだが　もとにもどった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009064C",
+  "offset": 527948,
+  "size": 58,
+  "ptr": [],
+  "jp": "しんせんなネタだ！{nl}おもわず「パン！」と{nl}かしわでをうった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090688",
+  "offset": 528008,
+  "size": 62,
+  "ptr": [],
+  "jp": "う　うまい！{nl}なんかもう　すっごくうまい！{nl}{target}は　じょうきげん！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800906C8",
+  "offset": 528072,
+  "size": 66,
+  "ptr": [],
+  "jp": "まったりくっきりすっきり{nl}はっきりしゃっきり！{nl}うまさによろこんだ！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009070C",
+  "offset": 528140,
+  "size": 48,
+  "ptr": [],
+  "jp": "おいしい！{nl}なんかいたべても{nl}たべあきないあじだ！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090740",
+  "offset": 528192,
+  "size": 42,
+  "ptr": [],
+  "jp": "はんじゅくのしあがりに{nl}{target}は{nl}まんぞくした！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009076C",
+  "offset": 528236,
+  "size": 62,
+  "ptr": [],
+  "jp": "そうぎょう３００ねんのあじに{nl}{target}は{nl}ほっぺたがおちそうになった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800907AC",
+  "offset": 528300,
+  "size": 72,
+  "ptr": [],
+  "jp": "「うーーん　さむいときには{nl}やっぱりコレだねぇ！{nl}からだがあったまるよ！」",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800907F8",
+  "offset": 528376,
+  "size": 72,
+  "ptr": [],
+  "jp": "「うーーん　さむいときには{nl}やっぱりコレだねぇ！{nl}からだがあったまるよ！」",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090844",
+  "offset": 528452,
+  "size": 46,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}{target}は{nl}じょうきげんになった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090874",
+  "offset": 528500,
+  "size": 48,
+  "ptr": [],
+  "jp": "{target}は{nl}コシのあるうどんに{nl}たたかいのごくいをみた！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800908A8",
+  "offset": 528552,
+  "size": 49,
+  "ptr": [],
+  "jp": "やったーー！　ふたごのたまごで{nl}ちょっとラッキー！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800908DC",
+  "offset": 528604,
+  "size": 45,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}みんなのやるきがあがった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009090C",
+  "offset": 528652,
+  "size": 46,
+  "ptr": [],
+  "jp": "「かんどうてきだ！」{nl}{target}は{nl}めがしらをおさえた！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009093C",
+  "offset": 528700,
+  "size": 49,
+  "ptr": [],
+  "jp": "ヨードぶんたっぷりのたまごは{nl}えいようがバッチリ！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090970",
+  "offset": 528752,
+  "size": 39,
+  "ptr": [],
+  "jp": "あまりのうまさに{nl}めからウロコがおちた！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090998",
+  "offset": 528792,
+  "size": 51,
+  "ptr": [],
+  "jp": "１ちゅうやねかしたカレーは{nl}もう　さいこうにウマイ！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800909CC",
+  "offset": 528844,
+  "size": 70,
+  "ptr": [],
+  "jp": "ぎゅうにくのコクと　カラさの{nl}ほどよいハーモニーに{nl}おもわず　ニッコリ！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090A14",
+  "offset": 528916,
+  "size": 55,
+  "ptr": [],
+  "jp": "あまりのからさとうまさで{nl}からだのうごきがはやくなった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090A4C",
+  "offset": 528972,
+  "size": 45,
+  "ptr": [],
+  "jp": "あまりのこうばしさに{nl}{target}はきげんがよくなった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090A7C",
+  "offset": 529020,
+  "size": 48,
+  "ptr": [],
+  "jp": "うつくしいほどのうまさに　きりょくがみなぎった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090AB0",
+  "offset": 529072,
+  "size": 48,
+  "ptr": [],
+  "jp": "うつくしいほどのうまさに　きりょくがみなぎった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090AE4",
+  "offset": 529124,
+  "size": 51,
+  "ptr": [],
+  "jp": "うーーーーーーーーん！{nl}のりのやきかげんがサイコウ！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090B18",
+  "offset": 529176,
+  "size": 38,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}{target}は{nl}まんぞくした！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090B40",
+  "offset": 529216,
+  "size": 41,
+  "ptr": [],
+  "jp": "みんなのいちょうのちょうしが{nl}よくなった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090B6C",
+  "offset": 529260,
+  "size": 41,
+  "ptr": [],
+  "jp": "あまりのうまさに　めから{nl}ウロコがおちた！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090B98",
+  "offset": 529304,
+  "size": 47,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}みちなるパワーがそなわった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090BC8",
+  "offset": 529352,
+  "size": 47,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}フットワークがかるくなった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090BF8",
+  "offset": 529400,
+  "size": 60,
+  "ptr": [],
+  "jp": "チーズのなかにはいってる{nl}えいようそが{nl}からだをげんきにする！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090C38",
+  "offset": 529464,
+  "size": 60,
+  "ptr": [],
+  "jp": "チーズのなかにはいってる{nl}えいようそが{nl}からだをげんきにする！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090C78",
+  "offset": 529528,
+  "size": 47,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}フットワークがかるくなった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090CA8",
+  "offset": 529576,
+  "size": 50,
+  "ptr": [],
+  "jp": "{target}は{nl}あまりのおいしさに{nl}びっくりするしかなかった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090CDC",
+  "offset": 529628,
+  "size": 47,
+  "ptr": [],
+  "jp": "ほどよいあまさとつめたさが{nl}からだにしみわたる！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090D0C",
+  "offset": 529676,
+  "size": 41,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}あたまがスッキリした！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090D38",
+  "offset": 529720,
+  "size": 45,
+  "ptr": [],
+  "jp": "たべてみるとヤサイも{nl}けっこうおいしいもんだ！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090D68",
+  "offset": 529768,
+  "size": 41,
+  "ptr": [],
+  "jp": "ごぼうだけに{nl}どわすれからまもってくれた！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090D94",
+  "offset": 529812,
+  "size": 42,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}{target}は{nl}きおくがもどった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090DC0",
+  "offset": 529856,
+  "size": 38,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}{target}は{nl}とびあがった！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090DE8",
+  "offset": 529896,
+  "size": 38,
+  "ptr": [],
+  "jp": "あまりのおいしさに{nl}{target}は{nl}びっくりした！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090E10",
+  "offset": 529936,
+  "size": 47,
+  "ptr": [],
+  "jp": "あったかーい　とんじるが{nl}からだをいやしていく！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090E40",
+  "offset": 529984,
+  "size": 57,
+  "ptr": [],
+  "jp": "うっまい！　なんかもうすっごく{nl}えもいえぬぐらいにウマイ！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090E7C",
+  "offset": 530044,
+  "size": 30,
+  "ptr": [],
+  "jp": "あしたはナベだ！　うれしいな！",
+  "en": "",
+  "max": null,
+  "box": "cooking",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090E9C",
+  "offset": 530076,
+  "size": 4,
+  "ptr": [],
+  "jp": "不明",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090EA4",
+  "offset": 530084,
+  "size": 30,
+  "ptr": [],
+  "jp": "しもふりがたまらなくおいしい！",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090EC4",
+  "offset": 530116,
+  "size": 47,
+  "ptr": [],
+  "jp": "ジューシーなやきかげんに{nl}みんながまんぞくした！",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090EF4",
+  "offset": 530164,
+  "size": 52,
+  "ptr": [],
+  "jp": "あまりのめでたさに{nl}{target}は{nl}こころがウキウキしはじめた！",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090F2C",
+  "offset": 530220,
+  "size": 70,
+  "ptr": [],
+  "jp": "とろけるようなあまさに{nl}からだのつかれがとれて{nl}ちからがみなぎってきた！",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090F74",
+  "offset": 530292,
+  "size": 43,
+  "ptr": [],
+  "jp": "ひのようなからさが{nl}びんしょうさをあたえた！",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090FA0",
+  "offset": 530336,
+  "size": 49,
+  "ptr": [],
+  "jp": "りょうやくくちにニガし！{nl}おもいきってのみこんだ！",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80090FD4",
+  "offset": 530388,
+  "size": 59,
+  "ptr": [],
+  "jp": "うまさここに　きわまれり！{nl}こころもからだもさいこうちょう！",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091010",
+  "offset": 530448,
+  "size": 47,
+  "ptr": [],
+  "jp": "あでやかなうまさに{nl}からだがリフレッシュされた！",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091040",
+  "offset": 530496,
+  "size": 74,
+  "ptr": [],
+  "jp": "これぞ　これぞ！{nl}まさしく　しんずいのあじ！{nl}こうこつに　からだがふるえる！",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009108C",
+  "offset": 530572,
+  "size": 77,
+  "ptr": [],
+  "jp": "カオルが　ユキトにあててかいたものらしい{nl}ふうがしてあって　なかみはわからない",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800910DC",
+  "offset": 530652,
+  "size": 79,
+  "ptr": [],
+  "jp": "ゆめのちょうとっきゅう　ウララごうのきっぷだ{nl}アルバイトをして　やっとてにいれた",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009112C",
+  "offset": 530732,
+  "size": 20,
+  "ptr": [],
+  "jp": "ホテルのへやのキーだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091144",
+  "offset": 530756,
+  "size": 44,
+  "ptr": [],
+  "jp": "ピーコにもらった　ゆうれいサーカスのチケット",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091174",
+  "offset": 530804,
+  "size": 38,
+  "ptr": [],
+  "jp": "アネスカホークの　とうじょうチケットだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009119C",
+  "offset": 530844,
+  "size": 24,
+  "ptr": [],
+  "jp": "いいんかいほんぶのかぎだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800911B8",
+  "offset": 530872,
+  "size": 59,
+  "ptr": [],
+  "jp": "げいひんかんで　てにいれた{nl}ヒャクダチばしのつうこうしょうだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800911F4",
+  "offset": 530932,
+  "size": 65,
+  "ptr": [],
+  "jp": "ハルマとうに　あたらしくできた{nl}しんいいんかいほんぶの　もんのかぎ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091238",
+  "offset": 531000,
+  "size": 67,
+  "ptr": [],
+  "jp": "ＹＵＫＩＴ　というもじが　おおきくあみこまれている{nl}あみかけのままだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009127C",
+  "offset": 531068,
+  "size": 30,
+  "ptr": [],
+  "jp": "キラキラしている　ビンのふただ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009129C",
+  "offset": 531100,
+  "size": 59,
+  "ptr": [],
+  "jp": "カオルのきもちが　つづられている{nl}とちゅうで　よむのをやめた",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800912D8",
+  "offset": 531160,
+  "size": 18,
+  "ptr": [],
+  "jp": "たんなるてつくずだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800912EC",
+  "offset": 531180,
+  "size": 16,
+  "ptr": [],
+  "jp": "ヒ　ヒトのほねだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091300",
+  "offset": 531200,
+  "size": 12,
+  "ptr": [],
+  "jp": "ダンボールだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091310",
+  "offset": 531216,
+  "size": 20,
+  "ptr": [],
+  "jp": "カオルのにおいがする",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091328",
+  "offset": 531240,
+  "size": 57,
+  "ptr": [],
+  "jp": "かんようしょくぶつなどを　そだてる{nl}プラスチックの　はちだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091364",
+  "offset": 531300,
+  "size": 28,
+  "ptr": [],
+  "jp": "サクランタワーの　おみやげだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091384",
+  "offset": 531332,
+  "size": 22,
+  "ptr": [],
+  "jp": "おいしそうなおべんとう",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009139C",
+  "offset": 531356,
+  "size": 44,
+  "ptr": [],
+  "jp": "おいしそうなおべんとう　べにジャケがうまそう",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800913CC",
+  "offset": 531404,
+  "size": 44,
+  "ptr": [],
+  "jp": "おいしそうなおべんとう　からあげがおいしそう",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800913FC",
+  "offset": 531452,
+  "size": 44,
+  "ptr": [],
+  "jp": "おいしそうなおべんとう　しせんふう　だそうだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009142C",
+  "offset": 531500,
+  "size": 44,
+  "ptr": [],
+  "jp": "おいしそうなおべんとう　わふうでまとめてある",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009145C",
+  "offset": 531548,
+  "size": 67,
+  "ptr": [],
+  "jp": "おいしそうなおべんとう{nl}レジスタンスの　しきんげんになっているらしい",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800914A0",
+  "offset": 531616,
+  "size": 45,
+  "ptr": [],
+  "jp": "フジのやまの　いしだ{nl}フジのやまの　おみやげだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800914D0",
+  "offset": 531664,
+  "size": 57,
+  "ptr": [],
+  "jp": "フジのやまが　えがかれたペナント{nl}フジのやまの　おみやげだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009150C",
+  "offset": 531724,
+  "size": 6,
+  "ptr": [],
+  "jp": "サメだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091514",
+  "offset": 531732,
+  "size": 16,
+  "ptr": [],
+  "jp": "ススでまっくろだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091528",
+  "offset": 531752,
+  "size": 71,
+  "ptr": [],
+  "jp": "いろんなぶたいえんもくの　せつめいがかかれている{nl}アリーナのパンフレット",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091570",
+  "offset": 531824,
+  "size": 59,
+  "ptr": [],
+  "jp": "たけでできていて　かるい{nl}ほんものそっくりの　かたなのようだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800915AC",
+  "offset": 531884,
+  "size": 71,
+  "ptr": [],
+  "jp": "よくわからないが　かなりのねんだいものらしい{nl}みためは　ひびだらけなのに",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800915F4",
+  "offset": 531956,
+  "size": 71,
+  "ptr": [],
+  "jp": "えらいひとがかいた　ねうちものらしい{nl}いいしごとしてますなあ　といわれた",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009163C",
+  "offset": 532028,
+  "size": 22,
+  "ptr": [],
+  "jp": "ちょんまげがついている",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091654",
+  "offset": 532052,
+  "size": 53,
+  "ptr": [],
+  "jp": "ひこうきのえがかれた　ペナントだ{nl}くうこうの　おみやげ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x8009168C",
+  "offset": 532108,
+  "size": 69,
+  "ptr": [],
+  "jp": "くうこうがかんせいしたときの　きねんひんのようだ{nl}くうこうの　おみやげ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800916D4",
+  "offset": 532180,
+  "size": 59,
+  "ptr": [],
+  "jp": "ザッショさばくのすなが　つまったビン{nl}ザッショの　おみやげだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091710",
+  "offset": 532240,
+  "size": 32,
+  "ptr": [],
+  "jp": "みつめていると　めがまわりそうだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091734",
+  "offset": 532276,
+  "size": 18,
+  "ptr": [],
+  "jp": "じょせいようらしい",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091748",
+  "offset": 532296,
+  "size": 69,
+  "ptr": [],
+  "jp": "ピラミッドと　ラクダがえがかれた　ペナントだ{nl}ピラミッドの　おみやげだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091790",
+  "offset": 532368,
+  "size": 28,
+  "ptr": [],
+  "jp": "むずかしくて　よくわからない",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800917B0",
+  "offset": 532400,
+  "size": 81,
+  "ptr": [],
+  "jp": "えらいひとのはなしが　たくさんかかれている{nl}がいこくのひとのはなし　ではなさそうだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091804",
+  "offset": 532484,
+  "size": 30,
+  "ptr": [],
+  "jp": "ユキトが　このみそうな　ほんだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091824",
+  "offset": 532516,
+  "size": 24,
+  "ptr": [],
+  "jp": "いろんなことがかいてある",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091840",
+  "offset": 532544,
+  "size": 36,
+  "ptr": [],
+  "jp": "ゆびから　ぬけなくなったらたいへんだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091868",
+  "offset": 532584,
+  "size": 57,
+  "ptr": [],
+  "jp": "かわいらしい　デザインの　イヤリング{nl}でも　みみがいたそう",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800918A4",
+  "offset": 532644,
+  "size": 18,
+  "ptr": [],
+  "jp": "すごく　たかそうだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800918B8",
+  "offset": 532664,
+  "size": 42,
+  "ptr": [],
+  "jp": "おんなのこがもつと　まほうがつかえるらしい",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800918E4",
+  "offset": 532708,
+  "size": 22,
+  "ptr": [],
+  "jp": "いわゆる　くちべに　だ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800918FC",
+  "offset": 532732,
+  "size": 24,
+  "ptr": [],
+  "jp": "なんか　すごくハズカシイ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091918",
+  "offset": 532760,
+  "size": 24,
+  "ptr": [],
+  "jp": "ちょっと　けいじなきぶん",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091934",
+  "offset": 532788,
+  "size": 14,
+  "ptr": [],
+  "jp": "おもしろそうだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091944",
+  "offset": 532804,
+  "size": 34,
+  "ptr": [],
+  "jp": "スポンジのだんりょくが　きもちいい",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091968",
+  "offset": 532840,
+  "size": 36,
+  "ptr": [],
+  "jp": "けなみがそろっていて　あたたかそうだ",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091990",
+  "offset": 532880,
+  "size": 46,
+  "ptr": [],
+  "jp": "アール　デコちょうのもようが　おりこまれている",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800919C0",
+  "offset": 532928,
+  "size": 16,
+  "ptr": [],
+  "jp": "さすがに　おもい",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800919D4",
+  "offset": 532948,
+  "size": 18,
+  "ptr": [],
+  "jp": "たけで　できている",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800919E8",
+  "offset": 532968,
+  "size": 40,
+  "ptr": [],
+  "jp": "みずにぬれても　だいじょうぶなものらしい",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091A14",
+  "offset": 533012,
+  "size": 26,
+  "ptr": [],
+  "jp": "けなみが　ツヤツヤしている",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091A30",
+  "offset": 533040,
+  "size": 26,
+  "ptr": [],
+  "jp": "ひんやりして　きもちがいい",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091A4C",
+  "offset": 533068,
+  "size": 45,
+  "ptr": [],
+  "jp": "ゆうしゃがもつ　けん　らしい{nl}やくにたつのかな",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091A7C",
+  "offset": 533116,
+  "size": 67,
+  "ptr": [],
+  "jp": "ゆうしゃのための　よろいらしい{nl}でも　よろいの　やくめをはたすのかな",
+  "en": "",
+  "max": null,
+  "box": "description",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091B20",
+  "offset": 533280,
+  "size": 24,
+  "ptr": [
+   "0x80091C84"
+  ],
+  "jp": "にらまれてしまった・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091B3C",
+  "offset": 533308,
+  "size": 25,
+  "ptr": [
+   "0x80091C88"
+  ],
+  "jp": "{target}は{nl}へんなかおをしている",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091B58",
+  "offset": 533336,
+  "size": 26,
+  "ptr": [
+   "0x80091C8C",
+   "0x80091C98",
+   "0x80091CA4"
+  ],
+  "jp": "しかし　なにもおきなかった",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091B74",
+  "offset": 533364,
+  "size": 16,
+  "ptr": [
+   "0x80091C90"
+  ],
+  "jp": "かわったにおいだ",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091B88",
+  "offset": 533384,
+  "size": 22,
+  "ptr": [
+   "0x80091C94"
+  ],
+  "jp": "なんともいいようがない",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091BA0",
+  "offset": 533408,
+  "size": 21,
+  "ptr": [
+   "0x80091C9C"
+  ],
+  "jp": "{target}を{nl}おこらせたようだ",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091BB8",
+  "offset": 533432,
+  "size": 16,
+  "ptr": [
+   "0x80091CA0"
+  ],
+  "jp": "むしされた・・・",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091BCC",
+  "offset": 533452,
+  "size": 61,
+  "ptr": [
+   "0x80091CA8"
+  ],
+  "jp": "「まけられないんだ　オレは」{nl}パレは　かなしそうに　つぶやいた",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091C0C",
+  "offset": 533516,
+  "size": 47,
+  "ptr": [
+   "0x80091CAC"
+  ],
+  "jp": "ふたりで　よくでかけた{nl}ひだまりの　においがした",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091C3C",
+  "offset": 533564,
+  "size": 47,
+  "ptr": [
+   "0x80091CB0"
+  ],
+  "jp": "「すまん　パル・・・」{nl}パレは　すまなそうにした",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x80091C6C",
+  "offset": 533612,
+  "size": 23,
+  "ptr": [
+   "0x80091CB4"
+  ],
+  "jp": "パレは{nl}ＨＰがさがった！",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B71E8",
+  "offset": 686568,
+  "size": 6,
+  "ptr": [
+   "0x800104F4"
+  ],
+  "jp": "めがみ",
+  "en": "",
+  "max": null,
+  "box": "summon",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7240",
+  "offset": 686656,
+  "size": 6,
+  "ptr": [
+   "0x80088E04"
+  ],
+  "jp": "シイラ",
+  "en": "",
+  "max": null,
+  "box": "character",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7248",
+  "offset": 686664,
+  "size": 6,
+  "ptr": [
+   "0x80088D74"
+  ],
+  "jp": "インバ",
+  "en": "",
+  "max": null,
+  "box": "character",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7250",
+  "offset": 686672,
+  "size": 6,
+  "ptr": [
+   "0x80088D50"
+  ],
+  "jp": "ハルマ",
+  "en": "",
+  "max": null,
+  "box": "character",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B738C",
+  "offset": 686988,
+  "size": 6,
+  "ptr": [
+   "0x80089A78"
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7394",
+  "offset": 686996,
+  "size": 6,
+  "ptr": [
+   "0x80089A70"
+  ],
+  "jp": "１２３",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B739C",
+  "offset": 687004,
+  "size": 6,
+  "ptr": [
+   "0x800899A8"
+  ],
+  "jp": "しこう",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73A4",
+  "offset": 687012,
+  "size": 6,
+  "ptr": [
+   "0x80089918"
+  ],
+  "jp": "プリン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73AC",
+  "offset": 687020,
+  "size": 4,
+  "ptr": [
+   "0x80089900"
+  ],
+  "jp": "ピザ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73B4",
+  "offset": 687028,
+  "size": 6,
+  "ptr": [
+   "0x800897C0"
+  ],
+  "jp": "すずり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73BC",
+  "offset": 687036,
+  "size": 4,
+  "ptr": [
+   "0x800897B8"
+  ],
+  "jp": "ふで",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73C4",
+  "offset": 687044,
+  "size": 6,
+  "ptr": [
+   "0x80089748"
+  ],
+  "jp": "ゆびわ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73CC",
+  "offset": 687052,
+  "size": 6,
+  "ptr": [
+   "0x80089718"
+  ],
+  "jp": "ベール",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73D4",
+  "offset": 687060,
+  "size": 6,
+  "ptr": [
+   "0x800896F0"
+  ],
+  "jp": "かつら",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73DC",
+  "offset": 687068,
+  "size": 4,
+  "ptr": [
+   "0x800896C0"
+  ],
+  "jp": "サメ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73E4",
+  "offset": 687076,
+  "size": 6,
+  "ptr": [
+   "0x80089668"
+  ],
+  "jp": "もうふ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73EC",
+  "offset": 687084,
+  "size": 6,
+  "ptr": [
+   "0x80089600"
+  ],
+  "jp": "きっぷ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73F4",
+  "offset": 687092,
+  "size": 4,
+  "ptr": [
+   "0x800895F0"
+  ],
+  "jp": "レバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B73FC",
+  "offset": 687100,
+  "size": 6,
+  "ptr": [
+   "0x800895E0"
+  ],
+  "jp": "ラジオ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7404",
+  "offset": 687108,
+  "size": 6,
+  "ptr": [
+   "0x800895D8"
+  ],
+  "jp": "ライト",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B740C",
+  "offset": 687116,
+  "size": 4,
+  "ptr": [
+   "0x800895B0"
+  ],
+  "jp": "みそ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7414",
+  "offset": 687124,
+  "size": 6,
+  "ptr": [
+   "0x80089598"
+  ],
+  "jp": "マスク",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B741C",
+  "offset": 687132,
+  "size": 6,
+  "ptr": [
+   "0x80089588"
+  ],
+  "jp": "ほうき",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7424",
+  "offset": 687140,
+  "size": 6,
+  "ptr": [
+   "0x80089580"
+  ],
+  "jp": "ベルト",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B742C",
+  "offset": 687148,
+  "size": 6,
+  "ptr": [
+   "0x80089560"
+  ],
+  "jp": "ふとん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7434",
+  "offset": 687156,
+  "size": 6,
+  "ptr": [
+   "0x80089550"
+  ],
+  "jp": "ふがし",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B743C",
+  "offset": 687164,
+  "size": 4,
+  "ptr": [
+   "0x80089530"
+  ],
+  "jp": "パン",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7444",
+  "offset": 687172,
+  "size": 4,
+  "ptr": [
+   "0x80089528"
+  ],
+  "jp": "バラ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B744C",
+  "offset": 687180,
+  "size": 4,
+  "ptr": [
+   "0x80089520"
+  ],
+  "jp": "ハム",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7454",
+  "offset": 687188,
+  "size": 6,
+  "ptr": [
+   "0x80089518"
+  ],
+  "jp": "バニラ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B745C",
+  "offset": 687196,
+  "size": 6,
+  "ptr": [
+   "0x80089510"
+  ],
+  "jp": "はなび",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7464",
+  "offset": 687204,
+  "size": 6,
+  "ptr": [
+   "0x80089500"
+  ],
+  "jp": "バター",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B746C",
+  "offset": 687212,
+  "size": 4,
+  "ptr": [
+   "0x800894E8"
+  ],
+  "jp": "のり",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7474",
+  "offset": 687220,
+  "size": 4,
+  "ptr": [
+   "0x800894C8"
+  ],
+  "jp": "ネギ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B747C",
+  "offset": 687228,
+  "size": 4,
+  "ptr": [
+   "0x800894B0"
+  ],
+  "jp": "ニラ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7484",
+  "offset": 687236,
+  "size": 6,
+  "ptr": [
+   "0x80089488"
+  ],
+  "jp": "トマト",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B748C",
+  "offset": 687244,
+  "size": 6,
+  "ptr": [
+   "0x80089478"
+  ],
+  "jp": "とうふ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7494",
+  "offset": 687252,
+  "size": 4,
+  "ptr": [
+   "0x80089450"
+  ],
+  "jp": "つえ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B749C",
+  "offset": 687260,
+  "size": 6,
+  "ptr": [
+   "0x80089428"
+  ],
+  "jp": "チーズ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74A4",
+  "offset": 687268,
+  "size": 6,
+  "ptr": [
+   "0x80089410"
+  ],
+  "jp": "タマゴ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74AC",
+  "offset": 687276,
+  "size": 4,
+  "ptr": [
+   "0x80089408"
+  ],
+  "jp": "だし",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74B4",
+  "offset": 687284,
+  "size": 6,
+  "ptr": [
+   "0x80089400"
+  ],
+  "jp": "タイツ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74BC",
+  "offset": 687292,
+  "size": 4,
+  "ptr": [
+   "0x800893E0"
+  ],
+  "jp": "タイ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74C4",
+  "offset": 687300,
+  "size": 6,
+  "ptr": [
+   "0x800893B8"
+  ],
+  "jp": "ずかん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74CC",
+  "offset": 687308,
+  "size": 6,
+  "ptr": [
+   "0x800893B0"
+  ],
+  "jp": "スルメ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74D4",
+  "offset": 687316,
+  "size": 6,
+  "ptr": [
+   "0x80089378"
+  ],
+  "jp": "スープ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74DC",
+  "offset": 687324,
+  "size": 2,
+  "ptr": [
+   "0x80089370"
+  ],
+  "jp": "す",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74E0",
+  "offset": 687328,
+  "size": 6,
+  "ptr": [
+   "0x80089330"
+  ],
+  "jp": "シャケ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74E8",
+  "offset": 687336,
+  "size": 6,
+  "ptr": [
+   "0x80089320"
+  ],
+  "jp": "しっぷ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74F0",
+  "offset": 687344,
+  "size": 6,
+  "ptr": [
+   "0x80089300"
+  ],
+  "jp": "サラミ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B74F8",
+  "offset": 687352,
+  "size": 4,
+  "ptr": [
+   "0x800892F8"
+  ],
+  "jp": "サバ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7500",
+  "offset": 687360,
+  "size": 4,
+  "ptr": [
+   "0x800892D8"
+  ],
+  "jp": "こめ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7508",
+  "offset": 687368,
+  "size": 6,
+  "ptr": [
+   "0x800892C0"
+  ],
+  "jp": "ゴボウ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7510",
+  "offset": 687376,
+  "size": 6,
+  "ptr": [
+   "0x800892B0"
+  ],
+  "jp": "けぬき",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7518",
+  "offset": 687384,
+  "size": 6,
+  "ptr": [
+   "0x80089240"
+  ],
+  "jp": "カメラ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7520",
+  "offset": 687392,
+  "size": 4,
+  "ptr": [
+   "0x80089230"
+  ],
+  "jp": "カキ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7528",
+  "offset": 687400,
+  "size": 6,
+  "ptr": [
+   "0x80089218"
+  ],
+  "jp": "おちゃ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7530",
+  "offset": 687408,
+  "size": 6,
+  "ptr": [
+   "0x80089208"
+  ],
+  "jp": "えほん",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7538",
+  "offset": 687416,
+  "size": 4,
+  "ptr": [
+   "0x80089200"
+  ],
+  "jp": "エビ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7540",
+  "offset": 687424,
+  "size": 6,
+  "ptr": [
+   "0x800891E8"
+  ],
+  "jp": "うなぎ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7548",
+  "offset": 687432,
+  "size": 4,
+  "ptr": [
+   "0x800891C8"
+  ],
+  "jp": "イカ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7550",
+  "offset": 687440,
+  "size": 4,
+  "ptr": [
+   "0x800891A8"
+  ],
+  "jp": "あみ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7558",
+  "offset": 687448,
+  "size": 4,
+  "ptr": [
+   "0x80089198"
+  ],
+  "jp": "アジ",
+  "en": "",
+  "max": null,
+  "box": "item",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B75C0",
+  "offset": 687552,
+  "size": 6,
+  "ptr": [],
+  "jp": "・・・",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7694",
+  "offset": 687764,
+  "size": 2,
+  "ptr": [],
+  "jp": "　",
+  "en": "",
+  "max": null,
+  "box": "system",
+  "status": "data",
+  "notes": "padding"
+ },
+ {
+  "id": "SLPS:0x800B7894",
+  "offset": 688276,
+  "size": 4,
+  "ptr": [
+   "0x8008E06C"
+  ],
+  "jp": "した",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B789C",
+  "offset": 688284,
+  "size": 4,
+  "ptr": [
+   "0x8008E068"
+  ],
+  "jp": "みぎ",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B78A4",
+  "offset": 688292,
+  "size": 6,
+  "ptr": [
+   "0x8008E064"
+  ],
+  "jp": "ひだり",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B78AC",
+  "offset": 688300,
+  "size": 4,
+  "ptr": [
+   "0x8008E060"
+  ],
+  "jp": "うえ",
+  "en": "",
+  "max": null,
+  "box": "config",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B78D4",
+  "offset": 688340,
+  "size": 4,
+  "ptr": [],
+  "jp": "００",
+  "en": "",
+  "max": null,
+  "box": "counter",
+  "status": "data",
+  "notes": "numeric template"
+ },
+ {
+  "id": "SLPS:0x800B7958",
+  "offset": 688472,
+  "size": 6,
+  "ptr": [],
+  "jp": "{target}たち",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SLPS:0x800B7960",
+  "offset": 688480,
+  "size": 2,
+  "ptr": [],
+  "jp": "{target}",
+  "en": "",
+  "max": null,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

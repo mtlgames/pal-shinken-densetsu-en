@@ -1,0 +1,114 @@
+[
+ {
+  "id": "SN:KKO01_13.BIN:0",
+  "offset": 2052605,
+  "size": 4,
+  "ptr": [
+   16
+  ],
+  "jp": "M017",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KKO01_13.BIN:1",
+  "offset": 2052614,
+  "size": 1,
+  "ptr": [
+   39
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:KKO01_13.BIN:2",
+  "offset": 2052620,
+  "size": 5,
+  "ptr": [
+   59
+  ],
+  "jp": "パレ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO01_13.BIN:3",
+  "offset": 2052630,
+  "size": 19,
+  "ptr": [
+   58
+  ],
+  "jp": "「なんだよここは？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO01_13.BIN:4",
+  "offset": 2052654,
+  "size": 25,
+  "ptr": [
+   57
+  ],
+  "jp": "　ここが　うわさにきいた{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO01_13.BIN:5",
+  "offset": 2052684,
+  "size": 18,
+  "ptr": [
+   56
+  ],
+  "jp": "　てんごくかな？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO01_13.BIN:6",
+  "offset": 2052707,
+  "size": 23,
+  "ptr": [
+   62
+  ],
+  "jp": "　オレら　ひょっとして{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:KKO01_13.BIN:7",
+  "offset": 2052735,
+  "size": 22,
+  "ptr": [
+   61
+  ],
+  "jp": "　しんじまったのか？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

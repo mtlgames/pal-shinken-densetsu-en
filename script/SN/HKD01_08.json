@@ -1,0 +1,792 @@
+[
+ {
+  "id": "SN:HKD01_08.BIN:0",
+  "offset": 1875026,
+  "size": 9,
+  "ptr": [
+   11,
+   33
+  ],
+  "jp": "やくにん{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:1",
+  "offset": 1875044,
+  "size": 25,
+  "ptr": [
+   10
+  ],
+  "jp": "「なんだ　おまえたちは？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:2",
+  "offset": 1875074,
+  "size": 21,
+  "ptr": [
+   9
+  ],
+  "jp": "　・・・いいんかい？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:3",
+  "offset": 1875100,
+  "size": 26,
+  "ptr": [
+   8
+  ],
+  "jp": "　それなら　いてんしたぞ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:4",
+  "offset": 1875131,
+  "size": 27,
+  "ptr": [
+   14
+  ],
+  "jp": "　どこに　うつったっけな？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:5",
+  "offset": 1875163,
+  "size": 32,
+  "ptr": [
+   13
+  ],
+  "jp": "　あれ？　ドわすれしちゃったな{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:6",
+  "offset": 1875200,
+  "size": 25,
+  "ptr": [
+   18
+  ],
+  "jp": "　たしか　ひがしのはしを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:7",
+  "offset": 1875230,
+  "size": 27,
+  "ptr": [
+   17
+  ],
+  "jp": "　わたったところ　だったと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:8",
+  "offset": 1875262,
+  "size": 26,
+  "ptr": [
+   16
+  ],
+  "jp": "　おもったんだけど・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:9",
+  "offset": 1875293,
+  "size": 17,
+  "ptr": [
+   21
+  ],
+  "jp": "　くわしいことは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:10",
+  "offset": 1875315,
+  "size": 20,
+  "ptr": [
+   20
+  ],
+  "jp": "　おもいだせないや{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:11",
+  "offset": 1875340,
+  "size": 23,
+  "ptr": [
+   32
+  ],
+  "jp": "「このまちの　ひがしに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:12",
+  "offset": 1875368,
+  "size": 22,
+  "ptr": [
+   31
+  ],
+  "jp": "　はしが　あるんだが{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:13",
+  "offset": 1875395,
+  "size": 29,
+  "ptr": [
+   36
+  ],
+  "jp": "　つうこうしょうが　なければ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:14",
+  "offset": 1875429,
+  "size": 22,
+  "ptr": [
+   35
+  ],
+  "jp": "　とおしてもらえんぞ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:15",
+  "offset": 1875456,
+  "size": 4,
+  "ptr": [
+   55
+  ],
+  "jp": "S002",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HKD01_08.BIN:16",
+  "offset": 1875465,
+  "size": 7,
+  "ptr": [
+   60,
+   68
+  ],
+  "jp": "パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:17",
+  "offset": 1875481,
+  "size": 13,
+  "ptr": [
+   59,
+   67
+  ],
+  "jp": "あまいこなを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:18",
+  "offset": 1875503,
+  "size": 14,
+  "ptr": [
+   58
+  ],
+  "jp": "てにいれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:19",
+  "offset": 1875522,
+  "size": 4,
+  "ptr": [
+   62
+  ],
+  "jp": "M028",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HKD01_08.BIN:20",
+  "offset": 1875531,
+  "size": 10,
+  "ptr": [
+   66
+  ],
+  "jp": "みつけた{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:21",
+  "offset": 1875546,
+  "size": 32,
+  "ptr": [
+   70
+  ],
+  "jp": "しかし　もてないのであきらめた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:22",
+  "offset": 1875583,
+  "size": 4,
+  "ptr": [
+   88
+  ],
+  "jp": "K013",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:HKD01_08.BIN:23",
+  "offset": 1875592,
+  "size": 7,
+  "ptr": [
+   106,
+   116
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:24",
+  "offset": 1875608,
+  "size": 25,
+  "ptr": [
+   105
+  ],
+  "jp": "「カオルを　おってきたら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:25",
+  "offset": 1875638,
+  "size": 21,
+  "ptr": [
+   104
+  ],
+  "jp": "　こんなにも　ながく{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:26",
+  "offset": 1875664,
+  "size": 20,
+  "ptr": [
+   103
+  ],
+  "jp": "　たびをしたんだね{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:27",
+  "offset": 1875689,
+  "size": 23,
+  "ptr": [
+   110
+  ],
+  "jp": "　ほんとのたびだったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:28",
+  "offset": 1875717,
+  "size": 31,
+  "ptr": [
+   109
+  ],
+  "jp": "　まちのあちこちを　ゆっくりと{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:29",
+  "offset": 1875753,
+  "size": 26,
+  "ptr": [
+   108
+  ],
+  "jp": "　みてまわってみたいのに{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:30",
+  "offset": 1875784,
+  "size": 27,
+  "ptr": [
+   115
+  ],
+  "jp": "「はやく　ザッショへゆこう{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:31",
+  "offset": 1875816,
+  "size": 25,
+  "ptr": [
+   114
+  ],
+  "jp": "　なにか　だいじなものが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:32",
+  "offset": 1875846,
+  "size": 22,
+  "ptr": [
+   113
+  ],
+  "jp": "　あるみたいだからさ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:33",
+  "offset": 1875873,
+  "size": 11,
+  "ptr": [
+   126,
+   135
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:34",
+  "offset": 1875893,
+  "size": 21,
+  "ptr": [
+   125
+  ],
+  "jp": "「にんげんのせかいも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:35",
+  "offset": 1875919,
+  "size": 16,
+  "ptr": [
+   124
+  ],
+  "jp": "　かわったねえ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:36",
+  "offset": 1875940,
+  "size": 29,
+  "ptr": [
+   130
+  ],
+  "jp": "　でも　にんげんのすることは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:37",
+  "offset": 1875974,
+  "size": 19,
+  "ptr": [
+   129
+  ],
+  "jp": "　いつのじだいでも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:38",
+  "offset": 1875998,
+  "size": 24,
+  "ptr": [
+   128
+  ],
+  "jp": "　かわりゃしないんだね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:39",
+  "offset": 1876027,
+  "size": 29,
+  "ptr": [
+   134
+  ],
+  "jp": "「なにを　ボーッとしてんだい{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:40",
+  "offset": 1876061,
+  "size": 30,
+  "ptr": [
+   133
+  ],
+  "jp": "　ザッショへ　いそぐよ　パル{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:41",
+  "offset": 1876096,
+  "size": 21,
+  "ptr": [
+   138
+  ],
+  "jp": "　せっかく　みんなが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:42",
+  "offset": 1876122,
+  "size": 30,
+  "ptr": [
+   137
+  ],
+  "jp": "　てをかしてくれるんだからさ{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:43",
+  "offset": 1876157,
+  "size": 13,
+  "ptr": [
+   148,
+   161
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:44",
+  "offset": 1876179,
+  "size": 19,
+  "ptr": [
+   147
+  ],
+  "jp": "「ケッ！　み～んな{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:45",
+  "offset": 1876203,
+  "size": 24,
+  "ptr": [
+   146
+  ],
+  "jp": "　セコセコしやがって！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:46",
+  "offset": 1876232,
+  "size": 17,
+  "ptr": [
+   152
+  ],
+  "jp": "　しょうめんから{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:47",
+  "offset": 1876254,
+  "size": 23,
+  "ptr": [
+   151
+  ],
+  "jp": "　いいんかいのヤツラを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:48",
+  "offset": 1876282,
+  "size": 18,
+  "ptr": [
+   150
+  ],
+  "jp": "　ぶっとばしてさ{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:49",
+  "offset": 1876305,
+  "size": 19,
+  "ptr": [
+   155
+  ],
+  "jp": "　さっさとカオルを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:50",
+  "offset": 1876329,
+  "size": 28,
+  "ptr": [
+   154
+  ],
+  "jp": "　たすけにいこうぜ　パル！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:51",
+  "offset": 1876362,
+  "size": 27,
+  "ptr": [
+   160
+  ],
+  "jp": "「ザッショにゆくんだったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:52",
+  "offset": 1876394,
+  "size": 25,
+  "ptr": [
+   159
+  ],
+  "jp": "　うしろがみでもつかって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:53",
+  "offset": 1876424,
+  "size": 18,
+  "ptr": [
+   158
+  ],
+  "jp": "　パーッと・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:54",
+  "offset": 1876447,
+  "size": 23,
+  "ptr": [
+   164
+  ],
+  "jp": "　いけないんだったっけ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:HKD01_08.BIN:55",
+  "offset": 1876475,
+  "size": 26,
+  "ptr": [
+   163
+  ],
+  "jp": "　あさぢえだった　スマン{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

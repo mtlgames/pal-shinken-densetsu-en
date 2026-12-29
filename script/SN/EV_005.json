@@ -1,0 +1,188 @@
+[
+ {
+  "id": "SN:EV_005.BIN:0",
+  "offset": 545202,
+  "size": 1,
+  "ptr": [
+   5,
+   20,
+   37
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_005.BIN:1",
+  "offset": 545216,
+  "size": 7,
+  "ptr": [
+   12,
+   30,
+   54
+  ],
+  "jp": "カオル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:2",
+  "offset": 545236,
+  "size": 29,
+  "ptr": [
+   11
+  ],
+  "jp": "「パルと　パレって　ホントに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:3",
+  "offset": 545270,
+  "size": 16,
+  "ptr": [
+   10
+  ],
+  "jp": "　なかよしだね{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:4",
+  "offset": 545291,
+  "size": 31,
+  "ptr": [
+   29
+  ],
+  "jp": "「・・・わたしと　ユキトくんも{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:5",
+  "offset": 545327,
+  "size": 21,
+  "ptr": [
+   28
+  ],
+  "jp": "　パルたち　みたいに{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:6",
+  "offset": 545353,
+  "size": 32,
+  "ptr": [
+   27
+  ],
+  "jp": "　なかよしだったらよかったのに{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:7",
+  "offset": 545390,
+  "size": 24,
+  "ptr": [
+   53
+  ],
+  "jp": "「・・・ごめんね　パル{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:8",
+  "offset": 545419,
+  "size": 31,
+  "ptr": [
+   57
+  ],
+  "jp": "　やっぱり　うちでは　おまえを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:9",
+  "offset": 545455,
+  "size": 24,
+  "ptr": [
+   56
+  ],
+  "jp": "　かえなくなっちゃった{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:10",
+  "offset": 545484,
+  "size": 21,
+  "ptr": [
+   61
+  ],
+  "jp": "　ホントに　ごめんね{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:11",
+  "offset": 545510,
+  "size": 33,
+  "ptr": [
+   60
+  ],
+  "jp": "　しんぱいしなくても　いいなんて{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_005.BIN:12",
+  "offset": 545548,
+  "size": 26,
+  "ptr": [
+   59
+  ],
+  "jp": "　いっておきながら・・・{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

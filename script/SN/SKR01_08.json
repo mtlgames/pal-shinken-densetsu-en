@@ -1,0 +1,405 @@
+[
+ {
+  "id": "SN:SKR01_08.BIN:0",
+  "offset": 2923877,
+  "size": 4,
+  "ptr": [
+   44,
+   72,
+   106
+  ],
+  "jp": "M012",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:1",
+  "offset": 2923894,
+  "size": 4,
+  "ptr": [
+   65,
+   99
+  ],
+  "jp": "S002",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:2",
+  "offset": 2923907,
+  "size": 7,
+  "ptr": [
+   70,
+   78,
+   104,
+   112
+  ],
+  "jp": "パルは{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:3",
+  "offset": 2923931,
+  "size": 13,
+  "ptr": [
+   69,
+   77
+  ],
+  "jp": "シャンプーを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:4",
+  "offset": 2923953,
+  "size": 14,
+  "ptr": [
+   68,
+   102
+  ],
+  "jp": "てにいれた！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:5",
+  "offset": 2923976,
+  "size": 10,
+  "ptr": [
+   76,
+   110
+  ],
+  "jp": "みつけた{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:6",
+  "offset": 2923995,
+  "size": 32,
+  "ptr": [
+   80,
+   114
+  ],
+  "jp": "しかし　もてないのであきらめた{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:7",
+  "offset": 2924036,
+  "size": 11,
+  "ptr": [
+   103,
+   111
+  ],
+  "jp": "しんぶんを{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:8",
+  "offset": 2924056,
+  "size": 4,
+  "ptr": [
+   136
+  ],
+  "jp": "M029",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:9",
+  "offset": 2924065,
+  "size": 6,
+  "ptr": [
+   140
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:10",
+  "offset": 2924076,
+  "size": 6,
+  "ptr": [
+   143
+  ],
+  "jp": "E044.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:11",
+  "offset": 2924087,
+  "size": 3,
+  "ptr": [
+   148
+  ],
+  "jp": "m13",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:12",
+  "offset": 2924095,
+  "size": 3,
+  "ptr": [
+   146
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:13",
+  "offset": 2924103,
+  "size": 3,
+  "ptr": [
+   156
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:14",
+  "offset": 2924111,
+  "size": 2,
+  "ptr": [
+   167
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:15",
+  "offset": 2924118,
+  "size": 4,
+  "ptr": [
+   170
+  ],
+  "jp": "keep",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:SKR01_08.BIN:16",
+  "offset": 2924127,
+  "size": 7,
+  "ptr": [
+   181
+  ],
+  "jp": "ユキト{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:17",
+  "offset": 2924139,
+  "size": 13,
+  "ptr": [
+   180
+  ],
+  "jp": "「なあ　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:18",
+  "offset": 2924157,
+  "size": 29,
+  "ptr": [
+   179
+  ],
+  "jp": "　カオルは　このまちにいると{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:19",
+  "offset": 2924191,
+  "size": 16,
+  "ptr": [
+   178
+  ],
+  "jp": "　おもうかい？{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:20",
+  "offset": 2924212,
+  "size": 11,
+  "ptr": [
+   187
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:21",
+  "offset": 2924228,
+  "size": 25,
+  "ptr": [
+   186
+  ],
+  "jp": "「どうしたんだい　パル？{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:22",
+  "offset": 2924258,
+  "size": 23,
+  "ptr": [
+   185
+  ],
+  "jp": "　やられそうになったら{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:23",
+  "offset": 2924286,
+  "size": 34,
+  "ptr": [
+   184
+  ],
+  "jp": "　すぐに　かいふく　するんだよ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:24",
+  "offset": 2924325,
+  "size": 13,
+  "ptr": [
+   193
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:25",
+  "offset": 2924343,
+  "size": 23,
+  "ptr": [
+   192
+  ],
+  "jp": "「このまちに　カオルが{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:26",
+  "offset": 2924371,
+  "size": 21,
+  "ptr": [
+   191
+  ],
+  "jp": "　いたらいいな　パル{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:SKR01_08.BIN:27",
+  "offset": 2924397,
+  "size": 28,
+  "ptr": [
+   190
+  ],
+  "jp": "　がんばって　さがそうぜ！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,266 @@
+[
+ {
+  "id": "SN:EV_184.BIN:0",
+  "offset": 1239439,
+  "size": 5,
+  "ptr": [
+   14
+  ],
+  "jp": "DASSH",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:1",
+  "offset": 1239449,
+  "size": 6,
+  "ptr": [
+   18
+  ],
+  "jp": "A/EV.A",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:2",
+  "offset": 1239460,
+  "size": 6,
+  "ptr": [
+   21
+  ],
+  "jp": "E306.P",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:3",
+  "offset": 1239471,
+  "size": 3,
+  "ptr": [
+   42
+  ],
+  "jp": "fc2",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:4",
+  "offset": 1239479,
+  "size": 3,
+  "ptr": [
+   26,
+   28,
+   30,
+   36,
+   38,
+   40
+  ],
+  "jp": "atl",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:5",
+  "offset": 1239507,
+  "size": 3,
+  "ptr": [
+   24,
+   34
+  ],
+  "jp": "atn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:6",
+  "offset": 1239519,
+  "size": 3,
+  "ptr": [
+   32
+  ],
+  "jp": "m11",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:7",
+  "offset": 1239527,
+  "size": 3,
+  "ptr": [
+   50,
+   56,
+   62,
+   68,
+   74,
+   80,
+   86,
+   92
+  ],
+  "jp": "ANM",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:8",
+  "offset": 1239563,
+  "size": 2,
+  "ptr": [
+   103,
+   114,
+   125,
+   136,
+   147,
+   158,
+   176,
+   187,
+   205,
+   216,
+   227
+  ],
+  "jp": "an",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:9",
+  "offset": 1239610,
+  "size": 2,
+  "ptr": [
+   165,
+   194,
+   234
+  ],
+  "jp": "pn",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ },
+ {
+  "id": "SN:EV_184.BIN:10",
+  "offset": 1239625,
+  "size": 11,
+  "ptr": [
+   254
+  ],
+  "jp": "やまのかみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_184.BIN:11",
+  "offset": 1239641,
+  "size": 12,
+  "ptr": [
+   253
+  ],
+  "jp": "「ユキト！{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_184.BIN:12",
+  "offset": 1239658,
+  "size": 13,
+  "ptr": [
+   257
+  ],
+  "jp": "びんぼうがみ{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_184.BIN:13",
+  "offset": 1239676,
+  "size": 34,
+  "ptr": [
+   256
+  ],
+  "jp": "「ノストラダムスは　このなかか？{wait}{reset}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_184.BIN:14",
+  "offset": 1239715,
+  "size": 31,
+  "ptr": [
+   260
+  ],
+  "jp": "　あのヤロウ　こいつをつかって{nl}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_184.BIN:15",
+  "offset": 1239751,
+  "size": 22,
+  "ptr": [
+   259
+  ],
+  "jp": "　にげるつもりだな！{wait}{page}",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SN:EV_184.BIN:16",
+  "offset": 1239778,
+  "size": 1,
+  "ptr": [
+   288,
+   437
+  ],
+  "jp": "D",
+  "en": "",
+  "max": null,
+  "box": "scenario",
+  "status": "data",
+  "notes": "internal ID"
+ }
+]
