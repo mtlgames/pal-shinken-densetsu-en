@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_139:5",
+  "box": "speech",
+  "speaker": "はなびしのゲンさん",
+  "by": "はなびしのゲンさん",
+  "jp": "「よかったぞ～！",
+  "en": "That was greaaat!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_139:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_139:8",
+  "box": "speech",
+  "speaker": "はなやのチカコさん",
+  "by": "はなやのチカコさん",
+  "jp": "「かっこよかったわ！",
+  "en": "You looked so cool out there!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_139:8-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_139:12",
+  "box": "speech",
+  "speaker": "いたまえのショウさん",
+  "by": "いたまえのショウさん",
+  "jp": "「みせつけやがって / よ～　にくいぜ　このぉ！",
+  "en": "What a show-off! Ooh, you devil, you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_139:12-10"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_139:16",
+  "box": "speech",
+  "speaker": "とうふやのミネさん",
+  "by": "とうふやのミネさん",
+  "jp": "「あんたには　５０ねんぶりに / こいを　してしまったわい！",
+  "en": "You've made me fall in love for the first time in 50 years!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_139:16-14"
+  ],
+  "status": "done"
+ }
+]

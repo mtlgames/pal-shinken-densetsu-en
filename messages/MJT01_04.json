@@ -1,0 +1,128 @@
+[
+ {
+  "id": "MJT01_04:32",
+  "box": "speech",
+  "speaker": "おとこのこえ",
+  "by": "おとこのこえ",
+  "jp": "「ぜんぜん　ダメ / かんたんには　みつからないのが / ゆうしゃ　なんだろうけどな",
+  "en": "None at all. I guess it wouldn't be a hero if it were easy to find one.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_04:32-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_04:37",
+  "box": "speech",
+  "speaker": "おとこのこえ",
+  "by": "おとこのこえ",
+  "jp": "「おれも　ダメ / このよのなかに　ゆうしゃなんて / いねぇんじゃねぇか",
+  "en": "No luck here, either. Maybe there's no such thing as a hero in this world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_04:37-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_04:41",
+  "box": "speech",
+  "speaker": "おとこのこえ",
+  "by": "おとこのこえ",
+  "jp": "「さいきん　ちょうろうも / もうろくして　きたからな",
+  "en": "The Elder's been going a bit senile lately, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_04:41-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_04:46",
+  "box": "speech",
+  "speaker": "おとこのこえ",
+  "by": "おとこのこえ",
+  "jp": "「やっぱり　みんな　ダメか？ / オレは　ゆうしゃらしき　ものの / めぼしが　ついたぜ！",
+  "en": "So nobody's had any luck? Well, I've got my eye on someone who looks like the hero!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_04:46-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_04:49",
+  "box": "speech",
+  "speaker": "おとこのこえ",
+  "by": "おとこのこえ",
+  "jp": "「な　なにぃ！",
+  "en": "Wh-What!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_04:49-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_04:53",
+  "box": "speech",
+  "speaker": "おとこのこえ",
+  "by": "おとこのこえ",
+  "jp": "「まぁ　そのうち　つれてくるから / たのしみに　しておいてくれ",
+  "en": "Oh, I'll bring him along one of these days. You can look forward to it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_04:53-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_04:84",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・パル　パル",
+  "en": "...Pal. Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_04:84-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_04:91",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ひさしぶりに　ゆっくりと / りょうりのほんが",
+  "en": "I finally had time to sit down and read my cookbook,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_04:91-90"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_04:94",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "よめたんだけど / たべものが　なくってね",
+  "en": "but I don't have any food, you see...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_04:94-93"
+  ],
+  "status": "done"
+ }
+]

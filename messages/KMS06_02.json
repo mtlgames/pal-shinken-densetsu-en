@@ -1,0 +1,91 @@
+[
+ {
+  "id": "KMS06_02:326",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「おらぁ～ / ソバやのいじをみせてやるぜ！",
+  "en": "Raaah! I'll show 'em what a soba man's made of!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_02:326-324"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_02:412",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル / ビビッちまったのかよ",
+  "en": "Pal, you ain't getting cold feet, are you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS06_02:412-410",
+   "KMS06_03:236-234"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_02:416",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだよ / ここは　ハラくくんなきゃ",
+  "en": "That's right. Now's the time to stand firm!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS06_02:416-414",
+   "KMS06_03:240-238"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_02:419",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いこう！　パル",
+  "en": "Let's go, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_02:419-418",
+   "KMS06_03:243-242"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_02:493",
+  "box": "speech",
+  "speaker": "ひとびと",
+  "by": "ひとびと",
+  "jp": "「やるぞ　やるぞ　やるぞ / やるぞ　やるぞ",
+  "en": "We'll beat them! We'll beat them! We'll beat them! We'll beat them! We'll beat them!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_02:493-491",
+   "KMS06_02:531-529",
+   "KMS06_02:645-643",
+   "KMS06_02:759-757",
+   "KMS06_02:873-871",
+   "KMS06_02:988-986",
+   "KMS06_02:1113-1111",
+   "KMS06_02:1232-1230",
+   "KMS06_02:1351-1349",
+   "KMS06_02:1470-1468",
+   "KMS06_02:1589-1587",
+   "KMS06_02:1694-1692",
+   "KMS06_03:277-275",
+   "KMS06_03:363-361",
+   "KMS06_03:397-395",
+   "KMS06_03:460-458",
+   "KMS06_03:512-510"
+  ],
+  "status": "done"
+ }
+]

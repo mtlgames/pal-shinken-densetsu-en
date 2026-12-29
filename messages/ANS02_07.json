@@ -1,0 +1,142 @@
+[
+ {
+  "id": "ANS02_07:33",
+  "box": "text",
+  "speaker": "",
+  "by": "イヤミなおんな",
+  "jp": "すがたすべてが　どうみても / びんぼうそうざますけど / とまるきなんざぁますか？",
+  "en": "You look dreadfully poor from head to toe, but do you really mean to stay here, I ask you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_07:33-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_07:53",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「さてと・・・ / きょうは　くうこうにいって",
+  "en": "Well, now... Today I'll go to the airport...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_07:53-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_07:56",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "あの　うわさの / ちょうおんそくりょかくき",
+  "en": "...and maybe have a look at that supersonic airliner everybody's talking about...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_07:56-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_07:59",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "アネスカホークでも / みにいくか！",
+  "en": "...the Anesca Hawk!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_07:59-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_07:64",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「さてと・・・　きょうは / くうこうにいって・・・",
+  "en": "Well, now... Today I'll go to the airport...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_07:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_07:68",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "とおもったけど / アネスカホークのじこで / へいさちゅうなんだよなぁ",
+  "en": "...or so I thought, but it's closed because of the Anesca Hawk accident.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_07:68-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_07:99",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「わたしのカレは　パイロットなの / いまウワサのアネスカホークって / ひこうきにのってるわ！",
+  "en": "My boyfriend is a pilot. He flies the Anesca Hawk, that plane everybody's talking about!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_07:99-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_07:105",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「わたしのカレは　パイロットなの / こんどのじこに / まきこまれなくって　よかったわ",
+  "en": "My boyfriend is a pilot. I'm so glad he wasn't caught up in that accident!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_07:105-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_07:129",
+  "box": "text",
+  "speaker": "",
+  "by": "フロント",
+  "jp": "しゅくはくりょうきんの　ほうは / １ぱく　￥{var:010B5601}になりますが / よろしいですか？",
+  "en": "Our rate is ￥{var:010B5601} for one night. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS02_07:129-127"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_07:140",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "では　おきゃくさま / へやは　こちらのほうになります / ごゆっくり　おくつろぎください",
+  "en": "Your room is this way. Please relax and make yourself at home.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_07:140-138"
+  ],
+  "status": "done"
+ }
+]

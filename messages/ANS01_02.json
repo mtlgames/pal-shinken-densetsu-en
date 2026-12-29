@@ -1,0 +1,457 @@
+[
+ {
+  "id": "ANS01_02:16",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ほんとうは　わたしたち / にんげんを　たのしませるほうが / すきなのに・・・",
+  "en": "To tell the truth, we'd much rather be giving humans a good time...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:16-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:21",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ほんとうに / ありがとうございます",
+  "en": "Thank you so very much.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:21-19",
+   "ANS03_02:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:25",
+  "box": "text",
+  "speaker": "",
+  "by": "ゆうれい",
+  "jp": "きょうから　にんげんを / よろこばせられるとおもうと / たのしくなってきます",
+  "en": "To think that from today on we can make humans happy... I'm starting to enjoy myself already.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:25-23",
+   "ANS03_02:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:43",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「おねがいします / まいにち　こんなことしてるの / ほんとうにいやなんです",
+  "en": "Please help us. We truly hate having to do this every single day.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:43-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:48",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ありがとうございます / だけど・・・",
+  "en": "Thank you very much. But...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:48-46",
+   "ANS03_02:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:51",
+  "box": "text",
+  "speaker": "",
+  "by": "ゆうれい",
+  "jp": "にんげんは　なにをすれば / よろこんでくれるのでしょう？",
+  "en": "What should we do to make humans happy, I wonder?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:51-50",
+   "ANS03_02:52-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:69",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ピーコから　ききました / ガリレオたいさって　つよいけど / がんばってください",
+  "en": "Piko told us all about it. Colonel Galileo is strong, but please do your best.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:69-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:74",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「あの　ガリレオたいさを / やっつけるなんて　スゴイですね",
+  "en": "You beat that Colonel Galileo! That's amazing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:74-72",
+   "ANS03_02:88-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:78",
+  "box": "text",
+  "speaker": "",
+  "by": "ゆうれい",
+  "jp": "さぁて　なにをして　にんげんを / よろこばせようかな / なにか　いいアイデアあります？",
+  "en": "Now then, how shall we make the humans happy? You wouldn't have any good ideas, would you?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:78-76",
+   "ANS03_02:92-90"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:96",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「かんけいのない　あなたがたに / ごめいわくを　おかけして・・・ / なんと　おわびすればよいのやら",
+  "en": "You had nothing to do with this, and we've caused you such trouble... How can we ever apologize?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:96-93"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:102",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ありがとうございました / このごおんは　いっしょう / わすれません！",
+  "en": "Thank you so much. We won't forget this kindness as long as we live!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:102-99",
+   "ANS03_02:122-119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:114",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「いま　ガリレオたいさは / このさきの　ぼちにいます",
+  "en": "Colonel Galileo is in the graveyard up ahead right now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:114-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:117",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "ここが　ひみつのぬけみちに / なってます",
+  "en": "There's a secret passage here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:117-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:120",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "さきに　いってるので / おいかけて　きてください",
+  "en": "I'll go on ahead, so please come after me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:120-119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:124",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "わたしは　あなたたちのゆうきを / しんじています / とくに　あなたのゆうきを・・・",
+  "en": "I believe in the courage you all have. And in yours most of all...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:124-122"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:133",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・おい　おい / とくに　あなたって？ / いったい　だれのこったい",
+  "en": "...Hey, hold on. \"Yours most of all\"? Who's she talking about?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:133-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:136",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「さぁ？",
+  "en": "Who knows?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:136-135"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:139",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「やっぱ　オレっちの　ことかな？",
+  "en": "Gotta be yours truly, huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:139-138"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:142",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「バカいってんじゃないよ！",
+  "en": "Don't talk such nonsense!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:142-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:413",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「みんなで　はなしあって / なにか　おれいをしようと / おもっていたんだけど・・・",
+  "en": "We all talked it over, and we wanted to thank you somehow, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:413-410"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:416",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "わたしたち　なにも / もっていないから・・・",
+  "en": "We ghosts don't own anything...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:416-415"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:419",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "この　そらから　ふってきた / なみだのいしを　あげようって",
+  "en": "So we decided to give you this tear stone that fell from the sky.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:419-418"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:423",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "とても　かなしいいろを / してるけど　もっていると / なぜか　ゆうきが　わいてくるの",
+  "en": "It's such a sad color, but when you hold it, somehow it fills you with courage.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:423-421"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:425",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "うけとってください！",
+  "en": "Please, take it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:425-425"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:433",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "かなしいいろの　なみだいしは / なつかしい　においがした",
+  "en": "The sad-colored tear stone had a smell Pal knew from long ago.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:433-432"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:435",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "それは　キバだった！",
+  "en": "It was a fang!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:435-435"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:447",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "からだじゅうに　むかしの / やせいが　よみがえってくる",
+  "en": "The wild nature of old came rushing back through Pal's whole body.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:447-446"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:464",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「ホテルは　このさきのみちを / きたへ　いったところです",
+  "en": "For the hotel, take the road up ahead and go north.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:464-462"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:467",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "・・・あの・・・いえ・・・ / ・・・なんでもありません",
+  "en": "...Um... No... ...It's nothing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:467-466"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:469",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "みなさん　おきをつけて",
+  "en": "Take care, everyone.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:469-469"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:534",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おいおい　いまさら / おじけづいたってんじゃ / ねぇだろうな？　パル",
+  "en": "Hey, hey. Don't tell me you're getting cold feet now of all times, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_02:534-531"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_02:537",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「さぁ　はやく　おいかけようよ",
+  "en": "Come on, let's hurry and follow.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_02:537-536"
+  ],
+  "status": "done"
+ }
+]

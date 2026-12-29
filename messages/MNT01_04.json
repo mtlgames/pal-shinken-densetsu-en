@@ -1,0 +1,170 @@
+[
+ {
+  "id": "MNT01_04:16",
+  "box": "speech",
+  "speaker": "ママ",
+  "by": "ママ",
+  "jp": "「いらっしゃいませぇ～",
+  "en": "Welcooome!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_04:16-15",
+   "MNT02_04:16-15",
+   "MNT03_04:16-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:18",
+  "box": "text",
+  "speaker": "",
+  "by": "ママ",
+  "jp": "なんにするぅ～？",
+  "en": "What'll it beee?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "MNT01_04:18-18",
+   "MNT02_04:18-18",
+   "MNT03_04:18-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:57",
+  "box": "speech",
+  "speaker": "ママ",
+  "by": "ママ",
+  "jp": "「また　いらしてねぇ～",
+  "en": "Do come agaaain!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_04:57-56",
+   "MNT02_04:57-56",
+   "MNT03_04:57-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:61",
+  "box": "speech",
+  "speaker": "ママ",
+  "by": "ママ",
+  "jp": "「{var:01075601}？",
+  "en": "{var:01075601}?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_04:61-60",
+   "MNT02_04:61-60",
+   "MNT03_04:61-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:65",
+  "box": "text",
+  "speaker": "",
+  "by": "ママ",
+  "jp": "{var:01085601}にんまえで / ￥{var:01095601}に / なるけど　いいかしら～？",
+  "en": "That's {var:01085601} for ￥{var:01095601}. Is that all right, deeear?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "MNT01_04:65-63",
+   "MNT02_04:65-63",
+   "MNT03_04:65-63"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:76",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ウフフ　ア・リ・ガ・ト！",
+  "en": "Mm-hmm-hmm. Thank... you... sweetie!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_04:76-76",
+   "MNT02_04:76-76",
+   "MNT03_04:76-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:87",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ダメよぉ　おきゃくさんたら / ちょっと￥が / たりないわぁ～",
+  "en": "Oh, you naughty customer! You're a little short on ￥, you knowww.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_04:87-85",
+   "MNT02_04:87-85",
+   "MNT03_04:87-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:100",
+  "box": "speech",
+  "speaker": "たったひとりのきゃく",
+  "by": "たったひとりのきゃく",
+  "jp": "「ん？ / ひとりでいて　たのしいかって？",
+  "en": "Hm? Is it any fun being here all alone?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_04:100-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:102",
+  "box": "text",
+  "speaker": "",
+  "by": "たったひとりのきゃく",
+  "jp": "ちがうよ　おれはサクラだよ！",
+  "en": "You've got it wrong. I'm a plant!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_04:102-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:105",
+  "box": "text",
+  "speaker": "",
+  "by": "たったひとりのきゃく",
+  "jp": "おれは　あそこのママの / おとうとなの",
+  "en": "See, I'm Mama's little brother.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_04:105-104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_04:109",
+  "box": "text",
+  "speaker": "",
+  "by": "たったひとりのきゃく",
+  "jp": "・・・あんまり / ヒマそうなんで　ほっとけなくてさ",
+  "en": "...Business looked so slow, I just couldn't leave her to it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_04:109-107"
+  ],
+  "status": "done"
+ }
+]

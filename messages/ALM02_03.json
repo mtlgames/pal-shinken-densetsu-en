@@ -1,0 +1,100 @@
+[
+ {
+  "id": "ALM02_03:17",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「いいか　やろうども / パルくんに　めいわく / かけるんじゃねぇぞ！",
+  "en": "Now listen, lads! Don't you go making trouble for Pal-kun!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_03:17-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_03:20",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「まかせるでやんす",
+  "en": "Leave it to us, aye!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_03:20-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_03:23",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・がんばってみる",
+  "en": "...I'll try.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_03:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_03:29",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「あいつらは / パルくんに　めいわく / かけたかい？",
+  "en": "Did my lads make any trouble for you, Pal-kun?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_03:29-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_03:33",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いいえ　ボク　なんか / たすけてもらいましたよ",
+  "en": "Not at all. In fact, they even rescued me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_03:33-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_03:37",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「それは　よかった！ / あいつらも　うみのおとこだな",
+  "en": "Glad to hear it! So they're real men of the sea, after all.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_03:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_03:50",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「うっ　うっ　うっ・・・ / アタイは　あのこむすめより / みりょくないのね・・・",
+  "en": "*Sob, sob*... So that chit of a girl has more charm than I do...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_03:50-47"
+  ],
+  "status": "done"
+ }
+]

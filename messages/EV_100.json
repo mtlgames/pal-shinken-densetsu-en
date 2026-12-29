@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_100:2",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「わしか？　わ　わしは / ただのりょこうしゃじゃ",
+  "en": "Me? I-I'm just a traveler, that's all.",
+  "pre": "{callback:011A}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_100:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_100:6",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "ここは　うみのそこだけあって / さかなが　うまくてな / おもわず　たべすぎて・・・",
+  "en": "This being the sea floor, the fish is so good... Before I knew it, I'd eaten too much...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_100:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_100:8",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "う　うう・・・いかん",
+  "en": "Ooh... Oooh... This is bad.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_100:8-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_100:11",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "おなかが・・・ / すまんが　これでしつれいするぞ",
+  "en": "My stomach... I'm sorry, but you'll have to excuse me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_100:11-10"
+  ],
+  "status": "done"
+ }
+]

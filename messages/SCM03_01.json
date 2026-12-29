@@ -1,0 +1,166 @@
+[
+ {
+  "id": "SCM03_01:222",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「ちょっと　やりすぎたか？",
+  "en": "Did we overdo it a bit?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM03_01:222-221"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:226",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "まぁ　いいか / こっちの　ふねは / しゅうりしたことだし・・・",
+  "en": "Well, never mind. Our own boat's all patched up, so...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM03_01:226-224"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:234",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「パルくん　たいへんだったな / せんしつで　ゆっくり / やすんで　くれたまえ",
+  "en": "You've had a rough time of it, Pal-kun. Go and have a good rest in the cabin.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM03_01:234-231"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:247",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「せんちょうは　おこらせると / かいぞくより　こわいでやんす",
+  "en": "Get the Captain angry and he's scarier than any pirate, aye.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM03_01:247-245"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:259",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・パルを　みならって / ちょっと　ゆうきを　だしてみたよ",
+  "en": "...Copied Pal. Tried being a little brave.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM03_01:259-257"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:339",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは　ぼうえんきょうを / のぞこうとした",
+  "en": "Pal tried to look through the telescope.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM03_01:339-338",
+   "SCM03_01:355-354"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:343",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "かいぞくせんのほうだんで / レンズが　われてしまっていて / のぞくことができなかった",
+  "en": "But the pirate ship's cannon fire had cracked the lens, and he couldn't see a thing.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM03_01:343-341",
+   "SCM03_01:359-357"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:499",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「かいぞくと　たたかったことを / がっこうのみんなにいっても / しんじてくれないだろうな",
+  "en": "Even if I tell everyone at school that we fought pirates, I don't think they'll believe me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM03_01:499-496",
+   "SCM03_02:44-41",
+   "SCM03_03:84-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:504",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ケガ　しなかったかい？ / まあいいさ　みんなぶじだったし",
+  "en": "You're not hurt, are you? Well, never mind. We're all safe, and that's what counts.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM03_01:504-502",
+   "SCM03_02:49-47",
+   "SCM03_03:89-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:507",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "しかし　にんげんのなかには / わるいやつらが　おおいねぇ",
+  "en": "Honestly, though, there are a lot of bad sorts among those humans.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM03_01:507-506",
+   "SCM03_02:52-51",
+   "SCM03_03:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM03_01:513",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「さっきは　だいかつやくだったな！ / しかし　むちゃは　いけねぇぜ / カオルにあうまではな",
+  "en": "You were a real star back there! But don't go doing anything crazy, got it? Not till you've found Kaoru.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM03_01:513-510",
+   "SCM03_02:58-55",
+   "SCM03_03:98-95"
+  ],
+  "status": "done"
+ }
+]

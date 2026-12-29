@@ -1,0 +1,338 @@
+[
+ {
+  "id": "EV_029:487",
+  "box": "speech",
+  "speaker": "へんなおとこ",
+  "by": "へんなおとこ",
+  "jp": "「ここを　つきとめるとは / たいしたやつらだ / ちょっと　おどろいたぞ",
+  "en": "You managed to track me down here? You really are something. I was a little surprised.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:487-484"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:491",
+  "box": "text",
+  "speaker": "",
+  "by": "へんなおとこ",
+  "jp": "おはつに　おめにかかる！ / わたしの　なまえは / コペルニクスさんとうへい！",
+  "en": "A pleasure to make your acquaintance! My name is Private Third Class Copernicus!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:491-489"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:496",
+  "box": "speech",
+  "speaker": "コペルニクスさんとうへい",
+  "by": "コペルニクスさんとうへい",
+  "jp": "「わたしを　おどろかせた / おまえたちには　ほうびとして / いいことを　おしえてやろう",
+  "en": "You have surprised me, and as your reward, I'm going to let you in on something good.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:496-493"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:498",
+  "box": "text",
+  "speaker": "",
+  "by": "コペルニクスさんとうへい",
+  "jp": "ききたいかね？",
+  "en": "Do you want to hear it?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_029:498-498"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:502",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ほほう　わたしのはなしに / きょうみが　あるというわけか",
+  "en": "Oho! So you're interested in what I have to say, are you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:502-501"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:505",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "じつに　いいこころがけだ / じっくりと　きかせてやろう",
+  "en": "Now that's what I call the right attitude. Let me tell you all about it, from start to finish.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:505-504"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:508",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "な　なにぃ　ききたくない！？",
+  "en": "Wh-what!? You don't want to hear it!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:508-508"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:512",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "せっかく　このわたしが / おしえてやろうというのに / きょうみが　ないだと！？",
+  "en": "Here I am, going out of my way to tell you, and you say you're not interested!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:512-510"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:516",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・まぁいい　そもそも / おまえらに　たずねたのが / まちがいというもの",
+  "en": "...Oh, never mind. It was a mistake to ask the likes of you in the first place.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:516-514"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:519",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "このさいだから / むりやり　きかせてやろう！",
+  "en": "Since it's come to this, I'll make you listen whether you like it or not!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:519-518"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:522",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わたしのうしろにある / このきかい！",
+  "en": "This machine right behind me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:522-521"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:525",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "これこそ / せいきの　だいはつめい！",
+  "en": "This is the greatest invention of the century!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:525-524"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:528",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そのなも！ / かんじょうマシーン！！！",
+  "en": "And its name! The Emotion Machine!!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:528-527"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:533",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "これを　つかえば / にんげんの　かんじょうが / じゆうじざいに / あやつれるのだ！",
+  "en": "Use this, and you can control human emotions any way you please!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:533-530"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:535",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それだけじゃないぞ！",
+  "en": "And that's not all!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:535-535"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:539",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "まぁ　これは　わたしが / このまちで　じっけんしてみて / わかったことだが",
+  "en": "Well, I only found this next part out by trying it on this town, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:539-537"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:543",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "な　な　なんと！！ / あらゆるものに　かんじょうを / もたせることが　できるのだ！",
+  "en": "J-j-just listen to this!! It can give emotions to anything and everything!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:543-541"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:547",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "りろんじょうは　おおきさに / かんけいなく　つくえにも / いすにも　タンスにも・・・",
+  "en": "In theory, size makes no difference. Desks, chairs, wardrobes...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:547-545"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:551",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とにかく　いろ～んなものに / にんげんのような　かんじょうを / もたせることができるのだぁ！",
+  "en": "In short, it can give human-like emotions to aaall kinds of things!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:551-549"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:553",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "どうだ　おどろいたかぁ！",
+  "en": "Well? Surprised!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:553-553"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:558",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・さて / こんな　シークレットな / じょうほうを　おまえたちに / おしえたのには　わけがある",
+  "en": "...Now then. There's a reason why I've told you all this top-secret information.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:558-555"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:560",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それは・・・",
+  "en": "And that reason is...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:560-560"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:563",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おまえたちは / ここで　しぬからだ！！",
+  "en": "...that you're going to die right here!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_029:563-562"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_029:568",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ノストラダムスいいんかいで / もっとも　くちのかたいおとこ！ / この　コペルニクスさまが / おまえたちを　だまらせてやる！",
+  "en": "The Nostradamus Committee's most tight-lipped man! I, Copernicus-sama, will shut you up for good!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_029:568-565"
+  ],
+  "status": "done"
+ }
+]

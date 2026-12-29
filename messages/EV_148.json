@@ -1,0 +1,34 @@
+[
+ {
+  "id": "EV_148:2",
+  "box": "speech",
+  "speaker": "ガードロボット",
+  "by": "ガードロボット",
+  "jp": "「トウロクシャ　イガイノ / タチイリヲ　キンジマス",
+  "en": "NO ENTRY TO UNREGISTERED PERSONS.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_148:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_148:14",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ガードロボットがあらわれた！",
+  "en": "A Guard Robot appeared!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_148:14-14",
+   "EV_149:14-14",
+   "EV_150:9-9",
+   "EV_151:11-11",
+   "EV_153:14-14"
+  ],
+  "status": "done"
+ }
+]

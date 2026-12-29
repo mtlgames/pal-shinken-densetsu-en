@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_140F:1",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やったぁ！",
+  "en": "We did it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140F:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140F:5",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「やっぱり　あのにおいは / まだ　しんでなかったみたいだね",
+  "en": "Just as I thought. From that smell, the tree wasn't dead yet.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140F:5-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140F:9",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "たしかに　ひかりのじゅつで / くさきは　そだつんだけど / それにしても　よくそだったわ",
+  "en": "The Art of Light does make plants grow, I know, but my, how this one grew!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140F:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140F:12",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "このきは　いわのせいで / ずっと　ガマンしてたみたいだね",
+  "en": "It must have been holding itself in all this time because of that boulder.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140F:12-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140F:15",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　かあちゃん！",
+  "en": "Hey, Ma!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140F:15-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140F:19",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ぶつくさいってないで / はやいとこ　タツとかってヤツの / いえに　いこうぜ！",
+  "en": "Quit your muttering and let's get over to that Dragon guy's house, quick!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140F:19-17"
+  ],
+  "status": "done"
+ }
+]

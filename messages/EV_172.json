@@ -1,0 +1,688 @@
+[
+ {
+  "id": "EV_172:23",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「ちょっとまってくれ　パル！",
+  "en": "Hold on a second, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:39",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「おまえたち / またムチャしようなんて / かんがえているのか？",
+  "en": "You lot aren't thinking of doing something reckless again, are you?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:39-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:110",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「それならそれで・・・ん？",
+  "en": "Well, if that's how it is, then... Huh?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:110-109"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:748",
+  "box": "speech",
+  "speaker": "きょうふのこえ",
+  "by": "きょうふのこえ",
+  "jp": "「われは　いだいなるよげんしゃ / そして　このよのしはいしゃ / ノストラダムスである",
+  "en": "I am the great prophet and the ruler of this world. I am Nostradamus.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:748-745"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:751",
+  "box": "speech",
+  "speaker": "ノストラダムスのこえ",
+  "by": "ノストラダムスのこえ",
+  "jp": "「われは　ここに　せんげんする！",
+  "en": "Here and now, I make this proclamation!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:751-750"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:754",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムスのこえ",
+  "jp": "これより　われと　わが / ノストラダムスいいんかいは",
+  "en": "From this moment, I and my Nostradamus Committee...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:754-753"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:759",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムスのこえ",
+  "jp": "おろかなる　じんるいを / そのほろびの　うんめいから / すくうべく　ぜんせかいを / しはいする！",
+  "en": "...shall rule the entire world, in order to save foolish humankind from its fate of destruction!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:759-756"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:764",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムスのこえ",
+  "jp": "おそれることはない / わが　だいかんじょうマシーンは / いってきの　ちも / ながすことなく",
+  "en": "There is nothing to fear. Without shedding a single drop of blood, my Grand Emotion Machine...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:764-761"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:768",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムスのこえ",
+  "jp": "いっしゅんのうちに / かんぜんなる　しはいを / じつげんするであろう",
+  "en": "...shall bring about perfect dominion in the space of an instant.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:768-766"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:772",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムスのこえ",
+  "jp": "その　おろかなるがゆえに / いまだ　みずからのうんめいを / しらぬ　じんるいよ",
+  "en": "Humankind, who in your foolishness still do not know your own fate...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:772-770"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:776",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムスのこえ",
+  "jp": "なんじらの　みらいを / しるがよい / そして　ぜつぼうせよ",
+  "en": "...behold your future. And despair.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:776-774"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:781",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムスのこえ",
+  "jp": "われの　かんぜんなるしはいこそ / おまえたちに　のこされた / ゆいいつの　みらいであると / きづくがよい",
+  "en": "Understand that my perfect dominion is the one and only future left to you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:781-778"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:797",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "コノヨノ　コトワリ　ミダス / ２ツアシノモノタチ　アラワレ / カミノシンピ　オカストキ",
+  "en": "there shall rise the two-legged ones, who upset the order of this world. And when they trespass on the mystery of the gods,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:797-795"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:804",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "ソノホシニスマウ　イキモノタチ / ホシトトモニ　ウチクダカレ / ヤガテ　ムニキサン",
+  "en": "and all that lives upon that star shall be shattered with it, and at last return to nothing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:804-802"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:807",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "アマネク　チヘイニ　アフレデタ / アマタノイキモノタチ",
+  "en": "The countless living things that filled the world far and wide, over the horizon,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:807-806"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:811",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "オノレノチカラ　カシンシ / セイナルチ　ケガサントスルトキ / ココロナキモノ　メザメ",
+  "en": "shall put too much faith in their own power. And when they would defile the holy ground, the heartless one shall awake,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:811-809"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:818",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "スベテノイキモノ　スマウホシ / ヒカリトトモニ　ウチクダカレ / ヤガテ　ムニキサン",
+  "en": "and the star where all things live shall be shattered with the light, and at last return to nothing.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:818-816"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:845",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「これは　われの　よちむを / さいげんしたものだ",
+  "en": "What you have seen is my own foreknowledge, made visible.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:845-843"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:848",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "おろかなるじんるいよ / われに　ひざまづけ",
+  "en": "Foolish humankind, kneel before me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:848-847"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:851",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "われを　しんのしはいしゃと / みとめぬかぎり・・・",
+  "en": "Unless you acknowledge me as your true ruler...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:851-850"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:855",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "いま　みた　わざわいは / げんじつのものとなって / おまえらを　ほろぼすであろう",
+  "en": "...the calamity you have just witnessed shall become reality, and it shall destroy you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:855-853"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:884",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そんなぁ！ / カオルが　どうして・・・",
+  "en": "No, it can't be! Why would Kaoru...?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:884-882"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:888",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "あれは　ぜったい / カオルじゃない！ / クローンにきまってるよ！",
+  "en": "That's definitely not Kaoru! It has to be a clone!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:888-886"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:892",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・なんか　はなしが / でっかくなって　きやがったな",
+  "en": "...Sounds like this whole business just got a heck of a lot bigger.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:892-890"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:902",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「・・・パル・・・",
+  "en": "...Pal...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:902-901"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:947",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「うわ！ / な　なんだ！？",
+  "en": "Whoa! Wh-What the!?",
+  "pre": "{callback:010A}",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:947-945"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1134",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「あ～？　なんだ　てめぇ！ / たてなおしたばかりの / オレのみせを～！",
+  "en": "Haaah? Who the heck are you!? I only just got my shop rebuilt, and you go and...!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1134-1131"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1139",
+  "box": "speech",
+  "speaker": "モグラ",
+  "by": "モグラ",
+  "jp": "「まあまあ / せかいが　あぶないって / ときなんだから",
+  "en": "Now, now, mate. The whole world's in danger, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1139-1136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1142",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "こまかいこと / きにしちゃダメっす",
+  "en": "No time to fret over the little things.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1142-1141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1146",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "それより　パルさん！ / じゅうようなことを / つたえにきたっす",
+  "en": "More to the point, Pal-san! Got something important to tell you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1146-1144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1151",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "さばくにおちた / ひこうきのしたに / なにやら　タカラモノが / あるらしいっす",
+  "en": "That plane that came down in the desert? Seems there's some kind of treasure underneath it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1151-1148"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1155",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "おそらく　パルさんたちが / あつめているタカラモノ / みたいっす",
+  "en": "Most likely one of those treasures you've all been collecting, Pal-san.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1155-1153"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1159",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "ところが　あのひこうきが / おそろしく　おもくて / うごかせないっす",
+  "en": "Trouble is, that plane's frightfully heavy, mate. Can't shift it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1159-1157"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1164",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "ひとと　どうぶつ / そうでで　おしても / ビクともしない　とんでもない / シロモノなんっす",
+  "en": "People and animals, all pushing together, and not so much as a wobble. A real monster, that thing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1164-1161"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1167",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "パルさんたちが　きてくだされば / なんとか　なるっすよ",
+  "en": "But if you and your friends come along, Pal-san, we'll manage it somehow.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1167-1166"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1171",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "そんなわけで　ネズミさんに / たのまれて　パルさんたちを / むかえにきたっす",
+  "en": "So that's why Rat-san asked me to come and fetch you all, Pal-san.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1171-1169"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1176",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "じゃあ　あっしは / ひとあしさきに　もぐってるっす / はなしがすんだら　あなのなかに / はいってきてくださいっす",
+  "en": "Righto, I'll head down first, then. Once you've finished talking, just hop in the hole after me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:1176-1173"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1287",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「たくっ！ / さっきから　ひとのはなしの / こしをおりやがって",
+  "en": "Sheesh! Cutting in every time a man tries to say his piece!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1287-1284"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1291",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "しかしなんだ / あのモグラ　ひとのことばを / しゃべりやがって・・・",
+  "en": "And another thing. What's that Mole doing, talking like people do...?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1291-1289"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1294",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "・・・おっと / そんなことは　どうでもいいや",
+  "en": "...Whoops. Never mind about that now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1294-1293"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1299",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "なにかやるんだったら / すこしぐらい / てつだってやろうと / おもっていたんだが・・・",
+  "en": "If you were up to something, I was thinking I might lend you a bit of a hand, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1299-1296"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1303",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "えぇ～い / パル！ / オレは　きめたぞ！",
+  "en": "Aw, what the heck! Pal! I've made up my mind!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1303-1301"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1307",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "せかいじゅうに　よびかけて / あのノストラダムスとかって / ヤロウに　たいこうするんだ！",
+  "en": "I'm gonna put out a call to the whole world, and we'll stand up to that Nostradamus, or whatever the creep's called!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1307-1305"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1311",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "なかまが　あつまるには / ちっとばかし　じかんがかかるが / なにもしないよりはマシだぜ！",
+  "en": "It'll take a little while for everybody to gather, but it sure beats doing nothing!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1311-1309"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1315",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "パル！ / おまえは　さばくにいってこい！ / だいじなもんを　とってこい",
+  "en": "Pal! You go to the desert! Go and get that important whatever-it-is!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1315-1313"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1319",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "そして　すぐ　もどってくるんだ / オレたちは　それまでに / じゅんびを　ととのえておく",
+  "en": "And then you come straight back here. We'll have everything ready by then.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1319-1317"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1323",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "オレたちの / みんしゅうパワーを / みせてやるぜ！",
+  "en": "We're gonna show 'em our people power!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1323-1321"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1328",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「さすが　アンタだ / いせいが　いいねぇ / きにいったぜ！",
+  "en": "That's the stuff! I like a guy with some fight in him! You're all right by me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_172:1328-1325"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_172:1332",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "よし　パル！ / おれたちゃ　はやいとこ / ザッショさばくへ　いこうぜ！",
+  "en": "Okay, Pal! Let's us get a move on and head for the Zassho Desert!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_172:1332-1330"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "id": "ALM02_07:14",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル　ボクだよ　ユキトだよ",
+  "en": "Pal, it's me. It's Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:18",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "このむらに　やってきたら / いきなり　アルマニアンが / おそいかかって　きたんだ",
+  "en": "When I got to this village, the Armanians attacked me out of nowhere.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:21",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "きづいたら　こんなカッコ / させられちゃってさ",
+  "en": "And before I knew it, they'd dressed me up like this.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:21-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:24",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクの　このカッコ / まんざらでも　ないだろ？",
+  "en": "I don't look half bad in it, though, do I?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:24-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:27",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "なんて　いまは　そんな / ばあいじゃないね",
+  "en": "Um, I suppose this isn't the time for that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:27-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:31",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "あっ　でも　ここのひとたちは / びんぼうがみさんのことと / かんけいないみたい",
+  "en": "Oh, but the people here don't seem to have anything to do with what happened to Binbogami-san.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:31-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:34",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ただ　それらしい　ふたりづれを / みたことは　あるってさ",
+  "en": "They did say they'd seen a couple who sounded like those two, though.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:38",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "・・・だけど　いまは / びんぼうがみさんのことより / じぶんのこと　だよなぁ",
+  "en": "...But right now, I think I should be worrying about myself, not Binbogami-san.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:38-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:41",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボク　どうなっちゃうんだろ？ / ・・・はぁ",
+  "en": "What's going to happen to me? ...*Sigh*",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:41-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:45",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "パル　たすけて　くれるんだろ？ / なんとか　あのリーダーに / はなして　みてくれないか？",
+  "en": "Pal, you'll save me, won't you? Could you try talking to that Leader somehow?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_07:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:56",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル　たのんだよ",
+  "en": "Pal, I'm counting on you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_07:56-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:113",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / タイツを / てにいれた！",
+  "en": "Pal got some Tights!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_07:113-111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:121",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / タイツを / みつけた",
+  "en": "Pal found some Tights.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_07:121-119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:162",
+  "box": "speech",
+  "speaker": "こえ",
+  "by": "こえ",
+  "jp": "「どこへ　いくんだよ　パル / ボクのこと　わすれたのかい？",
+  "en": "Where are you going, Pal? Have you forgotten about me?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_07:162-160"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_07:168",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「どこへ　いくんだよ　パル / なんとか　あのリーダーに / はなして　みてくれないか？",
+  "en": "Where are you going, Pal? Could you try talking to that Leader somehow?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_07:168-165"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,240 @@
+[
+ {
+  "id": "EV_066B:46",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「せんちょう　こっちも / たいへんでやんす！",
+  "en": "Captain! There's trouble over here too, aye!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:46-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:51",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「おうよ　すぐいく！ / パルくん！ / こっちは　まかせたぜ！",
+  "en": "Right! On my way! Pal-kun! I'm leaving this side to you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_066B:51-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:123",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「せんちょう！ / にんぎょうが・・・ / きりが　ないでやんす！",
+  "en": "Captain! These puppets... There's no end to them, aye!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_066B:123-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:137",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「くっ！　かずが　おおすぎる！",
+  "en": "Ngh! There's too many of them!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:137-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:141",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "パルくん！ / にんぎょうたちは　せんないから / ぞくぞくとでてくる",
+  "en": "Pal-kun! The puppets keep pouring out from inside that ship!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:141-139"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:145",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "かいぞくせんに　のりこんで / にんぎょうの　はっせいげんを / つきとめてくれないか",
+  "en": "Could you board the pirate ship and find out where they're all coming from?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:145-143"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:147",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "このままでは　ふねがきけんだ",
+  "en": "My boat won't last long at this rate.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_066B:147-147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:155",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ふねが！？",
+  "en": "The boat!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:155-154"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:160",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アタイらを　たすけてくれた / せんちょうさんのたのみだ / きいてあげようよ　アンタ",
+  "en": "The Captain saved our lives, and now he's asking for help. Come on, dear, let's do it for him.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:160-157"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:164",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あたぼうよ！ / オレはウミのオトコ！",
+  "en": "You bet I will! I'm a man of the sea!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:164-162"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:168",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なに　うかれてんだい / はやくいくよ　アンタ",
+  "en": "What are you getting so carried away for? Get a move on, you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:168-166"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:171",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "せんちょうさんたちが / たいへんなんだから",
+  "en": "The Captain and his crew are in real trouble, for goodness' sake.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:171-170"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:174",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「へいへい",
+  "en": "Yes, dear.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:174-173"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:179",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「せんちょうさんたち / ボクたちが　なんとかしますから / それまで　がまんしててください",
+  "en": "Captain, everyone, we'll do something about this! Please try to hold out until then!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:179-176"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:182",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「おう　まかせたぜ！",
+  "en": "Right! It's in your hands!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:182-181"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:185",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「がんばるでやんす",
+  "en": "Good luck in there, aye!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066B:185-184"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066B:188",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・がんばる",
+  "en": "...Do my best.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_066B:188-187"
+  ],
+  "status": "done"
+ }
+]

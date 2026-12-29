@@ -1,0 +1,44 @@
+[
+ {
+  "id": "EV_141B:287",
+  "box": "speech",
+  "speaker": "ダーウィンせんにん",
+  "by": "ダーウィンせんにん",
+  "jp": "「わ　わたしが / なぜ　こんなひよわそうな / ヤツに・・・",
+  "en": "Wh-Why should I, of all people... to such feeble-looking creatures...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_141B:287-284"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_141B:291",
+  "box": "text",
+  "speaker": "",
+  "by": "ダーウィンせんにん",
+  "jp": "こんな　なまいきそうなガキと / ちゅうねんのつがい　ごときに / はいぼくせねば　ならんのだぁ！",
+  "en": "to an impudent brat and a mere mated pair of middle-aged specimens... Why must I lose to them!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_141B:291-289"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_141B:307",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「どうくつが　くずれそうだ / はやく　だっしゅつしようよ！",
+  "en": "The cave looks like it's about to collapse! Let's get out of here, quickly!",
+  "pre": "{callback:0165}{callback:0166}{callback:0167}{callback:0168}",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_141B:307-305"
+  ],
+  "status": "done"
+ }
+]

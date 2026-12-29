@@ -1,0 +1,107 @@
+[
+ {
+  "id": "KKO03_11:124",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「パルよ",
+  "en": "Pal...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_11:124-123",
+   "SMS01_01:373-372"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_11:126",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "・・・・・・・・・・",
+  "en": "..........",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_11:126-126",
+   "SMS01_01:375-375"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_11:128",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "しゅっぱつしましょう",
+  "en": "Let us depart.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO03_11:128-128",
+   "SMS01_01:377-377"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_11:136",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「つきましたよ　パル！ / ここが　シュミセンのましたです",
+  "en": "We have arrived, Pal! This is the foot of Mount Shumisen.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_11:136-134",
+   "SMS01_01:385-383"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_11:139",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "マストを　のぼれば / なかに　はいれます",
+  "en": "Climb the mast, and you will be able to go inside.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_11:139-138",
+   "SMS01_01:388-387"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_11:142",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "たたかいに　つかれたら / いつでも　もどってきなさい",
+  "en": "Should you grow weary of battle, come back at any time.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO03_11:142-141",
+   "KKO03_11:166-165",
+   "SMS01_01:391-390"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_11:163",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「マストを　のぼれば / なかに　はいれます",
+  "en": "Climb the mast, and you will be able to go inside.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_11:163-161"
+  ],
+  "status": "done"
+ }
+]

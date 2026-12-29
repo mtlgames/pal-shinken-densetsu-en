@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_009:1",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「は～い　どなたですか？",
+  "en": "Coming! Who is it, please?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_009:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009:39",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・なんだ　カオルか",
+  "en": "...Oh, it's just you, Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009:39-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009:42",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・いま　へいき？",
+  "en": "...Is now a good time?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009:42-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009:47",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いま　べんきょうで / いそがしいんだけど・・・ / なんだい？",
+  "en": "I'm kind of busy studying right now... What is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009:47-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009:51",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ごめんね / じつは・・・",
+  "en": "I'm sorry. The thing is...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009:51-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009:55",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "・・・・・・・・・・・・・・・ / ・・・・・・・・・・・・・・・ / ・・・・・・・・・・・・・・・",
+  "en": "...............{nl}...............{nl}...............",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_009:55-53"
+  ],
+  "status": "done"
+ }
+]

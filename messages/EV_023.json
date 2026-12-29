@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_023:2",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「わりぃな　みせは / まだ　あけてないんでさぁ",
+  "en": "Sorry, folks. The shop's not open yet.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_023:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_023:6",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "しかし　あんたらには / やくそくしたから　いっちょ / ソバを　うってやるか",
+  "en": "But a promise is a promise, so how about I make you folks a batch of soba!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_023:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_023:61",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「な　なんだ　なんだ / こいつは　じしんか！ / お　おい！？",
+  "en": "Wh-what? What's this? Is it an earthquake!? H-hey!?",
+  "pre": "{callback:010E}",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_023:61-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_023:457",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「で　でたぁ！",
+  "en": "Th-there it is!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_023:457-456"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_023:543",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「いくよ　アンタ！",
+  "en": "Come on, dear, let's get them!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_023:543-542"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_023:546",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おうよ！",
+  "en": "You bet!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_023:546-545"
+  ],
+  "status": "done"
+ }
+]

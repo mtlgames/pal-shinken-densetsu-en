@@ -1,0 +1,226 @@
+[
+ {
+  "id": "EV_OP02:270",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「つめたい　あめ",
+  "en": "Such cold rain...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP02:270-269"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:276",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「いつまで　つづくんだろう",
+  "en": "I wonder how long it'll go on.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP02:276-275"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:348",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「こんにちは",
+  "en": "Hello.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP02:348-347"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:352",
+  "box": "speech",
+  "speaker": "スズキそばや",
+  "by": "スズキそばや",
+  "jp": "「おう　いまかえりかい？ / きょうは　さむいよなぁ",
+  "en": "Hey there! On your way home? Sure is a cold one today.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP02:352-350"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:357",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「ええ / このところ　いやなおてんきが / つづきますね",
+  "en": "It is. We've had nothing but nasty weather lately, haven't we?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP02:357-354"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:362",
+  "box": "speech",
+  "speaker": "スズキそばや",
+  "by": "スズキそばや",
+  "jp": "「まったくだ / あんたも　からだにだけは / きを　つけろよ",
+  "en": "You said it! Listen here, you take good care of yourself, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP02:362-359"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:366",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「ありがとう　おじさん / おじさんも　きをつけてね",
+  "en": "Thank you, mister. You take care too, okay?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP02:366-364"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:589",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「かわいそうに・・・ / ひとりぼっちで / ふるえているのね",
+  "en": "You poor thing... You're all alone, and you're shivering.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP02:589-586"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:603",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「そうだ / ねえ　おまえ / うちに　おいで",
+  "en": "I know! Hey, little one, come home with me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP02:603-600"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:616",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「うれしいの？ / わたしもよ",
+  "en": "Are you happy? So am I.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP02:616-614"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:620",
+  "box": "text",
+  "speaker": "",
+  "by": "しょうじょ",
+  "jp": "きっと　おまえは / カミさまが　くれた / おくりものだね",
+  "en": "You must be a present to me from the gods.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP02:620-618"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:634",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「・・・・・・ねえ / これから　おまえを / パルって　よぶね",
+  "en": "......Say, from now on, I'm going to call you Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP02:634-631"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:637",
+  "box": "text",
+  "speaker": "",
+  "by": "しょうじょ",
+  "jp": "おまえの　なまえ・・・ / パル",
+  "en": "That's your name... Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP02:637-636"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:653",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「え　わたし？",
+  "en": "Hm? Me?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP02:653-652"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:665",
+  "box": "speech",
+  "speaker": "しょうじょ",
+  "by": "しょうじょ",
+  "jp": "「わたしは　カオル・・・",
+  "en": "I'm Kaoru...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP02:665-664"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP02:667",
+  "box": "text",
+  "speaker": "",
+  "by": "しょうじょ",
+  "jp": "カオルって　いうのよ",
+  "en": "My name is Kaoru.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP02:667-667"
+  ],
+  "status": "done"
+ }
+]

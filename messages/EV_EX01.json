@@ -1,0 +1,338 @@
+[
+ {
+  "id": "EV_EX01:228",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「・・・はい / コーヒーと　やしょく",
+  "en": "...Here you go. Coffee and a midnight snack.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:228-226"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:236",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あ　ありがと",
+  "en": "Oh, thanks.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:236-235"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:244",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「ここ　おいとくね",
+  "en": "I'll leave it here, okay?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:244-243"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:247",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・うん",
+  "en": "...Okay.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:247-246"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:255",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なに　どうしたの？",
+  "en": "Hm? What is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:255-254"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:258",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「ううん　みてただけ",
+  "en": "Oh, nothing. I was just watching you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:258-257"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:261",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なんだ　それ？",
+  "en": "What's that supposed to mean?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:261-260"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:269",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あ～ぁ　かたこったな",
+  "en": "Ahh, my shoulders are so stiff.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:269-268"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:272",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「すこし　やすんだら？",
+  "en": "Why don't you rest a little?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:272-271"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:275",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・う～ん",
+  "en": "...Hmm.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:275-274"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:283",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「きれいな　ほし",
+  "en": "What pretty stars.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:283-282"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:286",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうだね",
+  "en": "Yes, they are.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:286-285"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:292",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・　・・・　・・・パル",
+  "en": "... ... ...Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:292-291"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:295",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクは　もう　らいねん / だいがくを　じゅけんするんだ",
+  "en": "Next year I'll already be taking my university entrance exams.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:295-294"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:298",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "まいにち　べんきょう / べんきょうで　やんなるよ",
+  "en": "It's study, study, study, every single day. I'm getting sick of it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:298-297"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:301",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "・・・でも　ボクは / しっている",
+  "en": "...But there's something I know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:301-300"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:304",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "がっこうにいける　よのなかって / とても　すばらしいことを",
+  "en": "I know how wonderful it is to live in a world where you can go to school.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:304-303"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:308",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "たぶん　このよのじゅけんせいで / ボクが　それを　いちばん / よく　しってると　おもう",
+  "en": "Of all the students cramming for exams in this world, I think I probably know that best.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:308-306"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:313",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "・・・なぜなら　ボクは / パル　きみと・・・ / そして　なかまたちと / たびを　していたから・・・",
+  "en": "...Because, Pal, I was on a journey with you... and with our friends...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:313-310"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:319",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「ありがとう",
+  "en": "Thank you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:319-318"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:327",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「えっ！？",
+  "en": "Huh!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:327-326"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:331",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「いま　パルさんと / はなしてたでしょ",
+  "en": "You were talking with Pal-san just now, weren't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX01:331-329"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:334",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あ　うん・・・",
+  "en": "Oh... Yes, I was...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:334-333"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX01:342",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あ　ゆきだ",
+  "en": "Oh, it's snowing.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX01:342-341"
+  ],
+  "status": "done"
+ }
+]

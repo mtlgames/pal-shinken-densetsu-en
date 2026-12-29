@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_161:71",
+  "box": "speech",
+  "speaker": "シブいおとこ",
+  "by": "シブいおとこ",
+  "jp": "「お　おい　パルじゃねぇか！ / おれだよ　オレ / ソバやのスズキだ",
+  "en": "H-Hey, if it isn't Pal! It's me, it's me! Suzuki, from the soba shop!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_161:71-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_161:76",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「なにやら　さわがしかったんで / なにかとおもって　ようすを / みにきたら・・・",
+  "en": "There was some kind of ruckus going on, so I came to see what it was all about, and...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_161:76-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_161:79",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "あんのじょう　おまえら / パルたちのしわざだったのか",
+  "en": "...just as I figured, it was you, Pal! You and your friends!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_161:79-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_161:82",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "たちばなしも　なんだし / あとで　みせによってくれよ",
+  "en": "No sense standing around talking out here. Drop by my shop later, all right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_161:82-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_161:86",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "どうやら　あの / ピタゴラスきょうだんとやらが / あやしくなってきたんでな",
+  "en": "Looks like that Pythagoras Cult, or whatever they call themselves, is up to something fishy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_161:86-84"
+  ],
+  "status": "done"
+ }
+]

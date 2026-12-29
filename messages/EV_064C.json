@@ -1,0 +1,59 @@
+[
+ {
+  "id": "EV_064C:172",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「よくやったな　パルくん / ぜんいん　ぶじだった / みてぇ　じゃねぇか",
+  "en": "Nice work, Pal-kun! Looks like everybody made it back safe.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_064C:172-169"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_064C:174",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "みんな　そろって　なによりだ",
+  "en": "All of you together again. Can't ask for better than that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_064C:174-174"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_064C:184",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "おい　やろうども！ / しゅっぱつのじゅんびだ！",
+  "en": "All right, lads! Make ready to sail!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_064C:184-183"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_064C:214",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「しおかぜが　しょっぱいぜ！",
+  "en": "That sea breeze sure tastes salty!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_064C:214-213",
+   "SCM02_01:241-240"
+  ],
+  "status": "done"
+ }
+]

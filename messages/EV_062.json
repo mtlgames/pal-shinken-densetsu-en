@@ -1,0 +1,394 @@
+[
+ {
+  "id": "EV_062:62",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「でていけって　いったのに・・・",
+  "en": "And I told you to leave...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_062:62-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:211",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「とうとう　ここまで / きちゃったのね",
+  "en": "So you've come all this way after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:211-209"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:214",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "マルコポーロも　とんだ / やくたたずだわ",
+  "en": "Marco Polo turned out to be utterly useless, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:214-213"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:218",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "でも　アルマニアンたちや / このサルから　データは / じゅうぶんとれたし・・・",
+  "en": "But I got plenty of data out of the Armanians and this ape here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:218-216"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:223",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "ついでだから　あんたたちに / わたしの　けんきゅうせいかを / みせてあげようかしら？ / ね　ダーリン！",
+  "en": "While I'm at it, shall I show you people the fruits of my research? Right, darling?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:223-220"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:226",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「へい　ラブラブ",
+  "en": "Yeah, lovey-dovey!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_062:226-225"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:256",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「わたしの　けんきゅうテーマは / ラブラブパワーによる / たいふうの　はっせいと",
+  "en": "My research theme is creating typhoons with lovey-dovey power,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:256-253"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:258",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "そのコントロールよ",
+  "en": "and controlling them.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:258-258"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:260",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "そして　わたしのしめいは",
+  "en": "And my mission",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:260-260"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:263",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "パル　あんたたちを / たおすことなの",
+  "en": "is to defeat you, Pal, and all your friends.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:263-262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:266",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "この　へんぴなしまに / しせつをつくったのも",
+  "en": "Building a facility on this backwater island",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:266-265"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:269",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "いだいな　ノストラダムスさまの / ごめいれい",
+  "en": "was also by order of the great Nostradamus-sama.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:269-268"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:273",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "まさか　ほんとに / あんたたちが　くるなんて / おもわなかったけどね",
+  "en": "Not that I ever thought you people would really come.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:273-271"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:276",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "とにかく　あんたたちのたびは / ここで　おしまい！",
+  "en": "Anyway, your journey ends right here!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:276-275"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:280",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "こ～んな　ジジイを / たらしこんだ　かいが / あったってワケね！",
+  "en": "So it was worth my while to seduce an old geezer like thiiis!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_062:280-278"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:356",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「いくわよ～ / ダ～リ～ン",
+  "en": "Here we gooo, daaarling!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:356-354"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:359",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ラブラブ　ラブラブ～！",
+  "en": "Lovey-dovey, lovey-doveyyy!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:359-358"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:362",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「もっと　アイして　ダーリン！",
+  "en": "Love me more, darling!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:362-361"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:365",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "もっと　もっと　もっと / もっとぉ！",
+  "en": "More! More! More! Mooore!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:365-364"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:368",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・！　すごいかぜだ！",
+  "en": "...! What a wind!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:368-367"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:371",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「あらいやだ　ふきとばされるよ！",
+  "en": "Oh, my goodness! We'll be blown away!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:371-370"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:376",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「ホホホ！ / わたしの　ちゅうこくを / きかなかったのが　うんのつき！",
+  "en": "Hohoho! You should have listened to my warning. Now your luck's run out!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:376-373"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:379",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "ノストラダムスいいんかいで / もっとも　アイにうえたオンナ！",
+  "en": "The Nostradamus Committee's most love-starved woman!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:379-378"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:383",
+  "box": "text",
+  "speaker": "",
+  "by": "ワット",
+  "jp": "この　ワットじょしが / おまえたちの　アイを / こわしてあげるわ！",
+  "en": "I, Madame Watt, will smash that love of yours!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:383-381"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:388",
+  "box": "speech",
+  "speaker": "ワットじょし",
+  "by": "ワットじょし",
+  "jp": "「さあ！　わたしのつくった / たいふうに　ふきとばされて / おしまい！！",
+  "en": "Now! Get blown away by the typhoon I made! It's all over for you!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_062:388-385"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:429",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「くそ！　すごいかぜだ！",
+  "en": "Damn! What a wind!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:429-428"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:433",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ！ / いまたすけるからね！",
+  "en": "Dear! I'll save you right now!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_062:433-431"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_062:437",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "アタイたちの　あいは / これっぽっちのことで / まけやしないよ！",
+  "en": "Our love won't be beaten by a piddling little thing like this!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_062:437-435"
+  ],
+  "status": "done"
+ }
+]

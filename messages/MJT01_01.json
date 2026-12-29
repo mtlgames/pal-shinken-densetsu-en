@@ -1,0 +1,466 @@
+[
+ {
+  "id": "MJT01_01:368",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「ここらには　ひとくいザメが / うろちょろ　してるから / とにかく　あぶねぇんだ",
+  "en": "There are man-eating sharks prowling these waters, so it's mighty dangerous.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:368-365"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:371",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "なるべく　いそいで / もどってこいよ！",
+  "en": "Get back here as quick as you can!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:371-370"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:409",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・はいよ",
+  "en": "...Aye.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:409-408"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:433",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「あっしは　サメが　にがてなんで / ここで　またして　もらいやす",
+  "en": "Me, I'm no good with sharks, so if it's all the same to you, I'll wait here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:433-431"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:439",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「パルさん　ともだちが / つぎつぎと　みつかって / よかったでやんすね",
+  "en": "Your friends keep turning up one after another, Pal-san. That's grand, aye!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:439-436"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:529",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは　ぼうえんきょうをのぞいた",
+  "en": "Pal looked through the telescope.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:529-529"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:531",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "？？？　なぜか　まっくらだ",
+  "en": "??? For some reason it's pitch-black.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:531-531"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:553",
+  "box": "speech",
+  "speaker": "えらそうなこえ",
+  "by": "えらそうなこえ",
+  "jp": "「おい　おまえたち！ / はやく　ゆうしゃを / みつけてくるのだ！",
+  "en": "You there, all of you! Hurry up and find me the hero!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:553-550",
+   "MJT01_04:20-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:560",
+  "box": "speech",
+  "speaker": "おとこのこえ",
+  "by": "おとこのこえ",
+  "jp": "「なぁ　みんな　ゆうしゃは / みつかりそうか？",
+  "en": "Hey, everyone, any luck finding the hero?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:560-558",
+   "MJT01_04:27-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:565",
+  "box": "speech",
+  "speaker": "べつのおとこのこえ",
+  "by": "べつのおとこのこえ",
+  "jp": "「ぜんぜん　ダメ / かんたんには　みつからないのが / ゆうしゃ　なんだろうけどな",
+  "en": "None at all. I guess it wouldn't be a hero if it were easy to find one.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:565-562"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:570",
+  "box": "speech",
+  "speaker": "またべつのおとこのこえ",
+  "by": "またべつのおとこのこえ",
+  "jp": "「おれも　ダメ / このよのなかに　ゆうしゃなんて / いねぇんじゃねぇか",
+  "en": "No luck here, either. Maybe there's no such thing as a hero in this world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:570-567"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:574",
+  "box": "speech",
+  "speaker": "まえにきいたおとこのこえ",
+  "by": "まえにきいたおとこのこえ",
+  "jp": "「さいきん　ちょうろうも / もうろくして　きたからな",
+  "en": "The Elder's been going a bit senile lately, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:574-572"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:579",
+  "box": "speech",
+  "speaker": "またまたべつのおとこのこえ",
+  "by": "またまたべつのおとこのこえ",
+  "jp": "「やっぱり　みんな　ダメか？ / オレは　ゆうしゃらしき　ものの / めぼしが　ついたぜ！",
+  "en": "So nobody's had any luck? Well, I've got my eye on someone who looks like the hero!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:579-576"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:582",
+  "box": "speech",
+  "speaker": "おおぜいのおとこのこえ",
+  "by": "おおぜいのおとこのこえ",
+  "jp": "「な　なにぃ！",
+  "en": "Wh-What!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:582-581"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:586",
+  "box": "speech",
+  "speaker": "じまんげなおとこのこえ",
+  "by": "じまんげなおとこのこえ",
+  "jp": "「まぁ　そのうち　つれてくるから / たのしみに　しておいてくれ",
+  "en": "Oh, I'll bring him along one of these days. You can look forward to it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:586-584"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:594",
+  "box": "speech",
+  "speaker": "おとこのこえ",
+  "by": "おとこのこえ",
+  "jp": "「なんか　ここも　さいきん / きゃくが　すくなくなって / しまった",
+  "en": "We haven't been getting many customers here lately, either.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:594-591",
+   "MJT01_04:61-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:598",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこえ",
+  "jp": "・・・う～ん / やっぱり　マンネリに / なって　きたからだな",
+  "en": "...Hmm. It must be because the place is getting stale.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:598-596",
+   "MJT01_04:65-63"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:602",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこえ",
+  "jp": "そうだ！ / ちょっと　モンスターを / つよくしてやろう",
+  "en": "I know! I'll make the monsters a little tougher.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:602-600",
+   "MJT01_04:69-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:606",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこえ",
+  "jp": "ゴーレムを　いつもより / おおく　でてくるように / せってい　しておこう",
+  "en": "And I'll set it so that more Golems than usual come out.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:606-604",
+   "MJT01_04:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:617",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「{callback:0106}パル！",
+  "en": "{callback:0106}Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:617-616"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:621",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "もしかして　ボクを / たすけに　きてくれたのか？ / ちょうど　よかったよ",
+  "en": "Did you come to rescue me, by any chance? What good timing!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:621-619",
+   "MJT01_04:88-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:626",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ひさしぶりに　ゆっくりと / りょうりのほんを / よめたんだけど / ざいりょうが　なくってね",
+  "en": "I finally had time to sit down and read my cookbook, but I don't have any ingredients, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:626-623"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:640",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ユキトは / あたらしい　りょうりを / おぼえた！",
+  "en": "Yukito learned a new recipe!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:640-638",
+   "MJT01_04:101-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:667",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「パルさん！ / サメが　こないうちに　はやく / こっちへ　わたるでやんす！",
+  "en": "Pal-san! Get across to this side, quick, before the sharks come, aye!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:667-664",
+   "MJT01_04:117-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:729",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「もしかしたら　もしかしたらだよ / このまま　ボクたち / かえれなかったりして・・・",
+  "en": "What if... Just what if, okay? What if we never get home from here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:729-726",
+   "MJT01_02:21-18",
+   "MJT01_03:25-22",
+   "MJT01_04:158-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:732",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ゴメン　なんかへんなこと / いっちゃったね",
+  "en": "Sorry. That was a strange thing to say, wasn't it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:732-731",
+   "MJT01_02:24-23",
+   "MJT01_03:28-27",
+   "MJT01_04:161-160"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:737",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「みはらしが　よくて / きれいなうみ　なんだけどねえ",
+  "en": "It's a grand view, and the sea's lovely, but goodness me,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:737-735",
+   "MJT01_02:29-27",
+   "MJT01_03:33-31",
+   "MJT01_04:166-164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:740",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ほかには / なんにも　みえないわねえ",
+  "en": "there's not another thing to be seen, is there?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:740-739",
+   "MJT01_02:32-31",
+   "MJT01_03:36-35",
+   "MJT01_04:169-168"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:746",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「どうやら　むじんとうに / ついたみたいだな / なーに　しんぱいするなって",
+  "en": "Looks like we've washed up on a desert island. Aw, don't you worry!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:746-743",
+   "MJT01_02:38-35",
+   "MJT01_03:42-39",
+   "MJT01_04:175-172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:750",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "うみのおとこの　このオレが / ついてるんだ / なんとかなるさ",
+  "en": "You've got me with you, a real man of the sea! We'll manage somehow.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MJT01_01:750-748",
+   "MJT01_02:42-40",
+   "MJT01_03:46-44",
+   "MJT01_04:179-177"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MJT01_01:753",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "えっ！ / やくしゃが　ちがうってか",
+  "en": "What!? I'm the wrong guy for the part, you say?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MJT01_01:753-752",
+   "MJT01_02:45-44",
+   "MJT01_03:49-48",
+   "MJT01_04:182-181"
+  ],
+  "status": "done"
+ }
+]

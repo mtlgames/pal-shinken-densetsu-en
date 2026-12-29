@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_213:518",
+  "box": "speech",
+  "speaker": "やさしいこえ",
+  "by": "やさしいこえ",
+  "jp": "「わたしは　すこしだけときを / すすめました",
+  "en": "I have moved time forward, just a little.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_213:518-516"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_213:521",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "もうすぐ　そのえんせいじゅに / きのみが　なるはずです",
+  "en": "Soon, that Ensei Tree should bear its fruit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_213:521-520"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_213:525",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "パル　あなたは　また / じぶんのなりたいものに / うまれかわることが　できます",
+  "en": "Pal, you can be reborn once more, as whatever you wish to be.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_213:525-523"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_213:528",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "ヒトになるのも　カミになるのも / あなたのじゆうです",
+  "en": "To become a human, or to become a god: you are free to choose.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_213:528-527"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_213:566",
+  "box": "voice",
+  "speaker": "",
+  "by": "",
+  "jp": "「・・・パル？",
+  "en": "\"...Pal?\"",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_213:566-566"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_213:568",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パル！？",
+  "en": "Pal!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_213:568-568"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_213:570",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パル！",
+  "en": "Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_213:570-570"
+  ],
+  "status": "done"
+ }
+]

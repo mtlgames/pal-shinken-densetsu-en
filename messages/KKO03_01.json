@@ -1,0 +1,100 @@
+[
+ {
+  "id": "KKO03_01:370",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "いまは　はいることができない",
+  "en": "You cannot enter now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO03_01:370-370"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_01:884",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「・・・バカやろう / また　カオルを　さらわれちまった",
+  "en": "...You idiot. You let them take Kaoru again.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_01:884-882"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_01:886",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "おまえは　いつも　そうなんだよ",
+  "en": "You're always like that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_01:886-886"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_01:890",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "ドジで　ノロマで　グズで / おれが　いなきゃ　なにも / できなかった・・・",
+  "en": "Clumsy, slow, always dawdling. You never could do a thing without me...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_01:890-888"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_01:893",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・しちふくじんたちは / このしたのしゅぎょうじょうだ",
+  "en": "...The Seven Lucky Gods are in the training ground, right below here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_01:893-892"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_01:897",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "さぁ　パル！ / オレのこのからだを　はいに / しちまってくれ！",
+  "en": "C'mon, Pal! Burn this body of mine to ashes!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO03_01:897-895"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_01:903",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「さぁ　パル！ / オレのこのからだを　はいに / しちまってくれ！",
+  "en": "C'mon, Pal! Burn this body of mine to ashes!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO03_01:903-900"
+  ],
+  "status": "done"
+ }
+]

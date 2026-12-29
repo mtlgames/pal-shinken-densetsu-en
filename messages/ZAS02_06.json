@@ -1,0 +1,72 @@
+[
+ {
+  "id": "ZAS02_06:104",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ん？",
+  "en": "Hm?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_06:104-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_06:239",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「どわぁ～！",
+  "en": "Whoaaa!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_06:239-238"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_06:296",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おっさん　カニあるきに / なってんぞ",
+  "en": "Hey, old-timer, you're walking sideways like a crab.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_06:296-294"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_06:300",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「なにが　でてきたかと / おもったよ！",
+  "en": "You scared me! I didn't know what was coming out at me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_06:300-298"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_06:304",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "どうやってはいったかしらないが / このダンジョンは / すごくあぶないんだよ",
+  "en": "I don't know how you got in here, but this dungeon is really dangerous.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_06:304-302"
+  ],
+  "status": "done"
+ }
+]

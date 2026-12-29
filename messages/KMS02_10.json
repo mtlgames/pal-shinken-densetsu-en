@@ -1,0 +1,117 @@
+[
+ {
+  "id": "KMS02_10:11",
+  "box": "speech",
+  "speaker": "しゅふ",
+  "by": "しゅふ",
+  "jp": "「ノストラダムスいいんかい？ / あ～　ダメダメ！",
+  "en": "The Nostradamus Committee? Oh, no, no. Hopeless!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_10:11-9",
+   "KMS03_15:11-9",
+   "KMS04_17:11-9",
+   "KMS05_15:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_10:14",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "どんなそしきを　つくっても / このくには　よくならないわよ",
+  "en": "It doesn't matter what organization they set up. This country won't get any better.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_10:14-13",
+   "KMS03_15:14-13",
+   "KMS04_17:14-13",
+   "KMS05_15:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_10:19",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "ぜいきんは　たかいし / ぶっかも　たかいし / ちあんは　わるくなる / いっぽうだし・・・",
+  "en": "Taxes are high, prices are high, and the streets just keep getting more dangerous...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_10:19-16",
+   "KMS03_15:19-16",
+   "KMS04_17:19-16",
+   "KMS05_15:19-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_10:23",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "ながい　ふけいきで / ダンナのボーナスなんて / カットされちゃったのよ！",
+  "en": "With this endless recession, they even cut my husband's bonus!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_10:23-21",
+   "KMS03_15:23-21",
+   "KMS04_17:23-21",
+   "KMS05_15:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_10:27",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "れんぽうせいふは　せきにんを / ノストラダムスって　ひとに / おしつけているだけなのよ",
+  "en": "The Federal Government is just pushing all the responsibility onto this Nostradamus person.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_10:27-25",
+   "KMS03_15:27-25",
+   "KMS04_17:27-25",
+   "KMS05_15:27-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_10:51",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / てつアレイを / てにいれた！",
+  "en": "Pal got an Iron Dumbbell!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_10:51-49",
+   "DJY01_01:538-536"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_10:59",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / てつアレイを / みつけた",
+  "en": "Pal found an Iron Dumbbell.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_10:59-57",
+   "DJY01_01:547-545"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,640 @@
+[
+ {
+  "id": "MNT01_01:694",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「あたしの　パパがね",
+  "en": "You know what my daddy said?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:694-693"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:698",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのこ",
+  "jp": "ここに　はっこうのびしょうじょ / がいたら　すごく　えになるって / いってたんだけど・・・",
+  "en": "He said if we had a beauty with a spoiled childhood here, it'd make a really pretty picture...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:698-696"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:701",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのこ",
+  "jp": "はっこうのびしょうじょって / なあに？",
+  "en": "What's a beauty with a spoiled childhood?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:701-700"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:703",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのこ",
+  "jp": "ひょっとして　くさってるの？",
+  "en": "Does that mean she's gone off?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:703-703"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:713",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「ち　ちがうの？",
+  "en": "Oh... I-It doesn't?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:713-712"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:725",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「さいきん　へんなにんげんが / マンホールに　はいっていくけど",
+  "en": "There've been strange folk climbing down the manhole lately.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:725-723"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:728",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "なかは　そんなに / つまっとるんかね",
+  "en": "Are the drains really as blocked as all that?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:728-727"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:741",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おれは　まいにち / じんじゃに　おまいりに / きているんだが",
+  "en": "I come to this shrine to pray every single day.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:741-738"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:744",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ちっっっっっとも！ / ごりやくが　ないんだよ",
+  "en": "And it hasn't done me the teeeeeniest bit of good!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:744-743"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:748",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "こんなことなら　シラクサにある / ヘルスセンターにでも / いったほうが　マシだったな",
+  "en": "I'd have been better off going to the Health Center in Syracuse.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:748-746"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:760",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「あの　だんせいのかた　まいにち / きてるようなんですが",
+  "en": "That gentleman over there seems to come here every day.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:760-758"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:764",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "どうも　おんなうんを　いのって / いるんです / ここは　たいりょうきがんなのに",
+  "en": "I gather he's praying for luck with women. But this shrine is for good catches at sea...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:764-762"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:775",
+  "box": "speech",
+  "speaker": "へんなきゃく",
+  "by": "へんなきゃく",
+  "jp": "「フヘヘヘ・・・みてるだけぇ・・・",
+  "en": "Heh heh heh... Just lookiiing...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:775-774"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:787",
+  "box": "speech",
+  "speaker": "しゅふ",
+  "by": "しゅふ",
+  "jp": "「まだまだ　ぶっかが / たかいわね",
+  "en": "Prices are still so high, aren't they?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:787-785"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:791",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "はやく　けいきがよくなるように / ノストラダムスいいんかいには / きたいしているんだけど・・・",
+  "en": "I'm counting on the Nostradamus Committee to get the economy going again soon, but...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:791-789"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:805",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「はいはいはいはいはいーーーっ！ / やすいよ！　やすいよ！ / じゃんじゃんやすいよ！",
+  "en": "Yes, yes, yes, yes, yeeesss! It's cheap! It's cheap! It's all dirt, dirt cheap!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:805-802"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:819",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「ここは　おろしせんもんでね / いっぱんには　うってないんだよ！ / ごめんね",
+  "en": "We're strictly wholesale. We don't sell to the public! Sorry!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:819-816"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:833",
+  "box": "speech",
+  "speaker": "じゅうぎょういん",
+  "by": "じゅうぎょういん",
+  "jp": "「いま　かいそうちゅうなの！ / こうじが　おわったら / また　みにきてね！",
+  "en": "We're being renovated right now! Come and see us again when the work's done!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:833-830"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:846",
+  "box": "speech",
+  "speaker": "まちのひと",
+  "by": "まちのひと",
+  "jp": "「ようこそ　ミナトまちへ！ / ここは　しずかでいいまちだよ！",
+  "en": "Welcome to Minato! It's a nice, quiet town!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:846-844"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:850",
+  "box": "text",
+  "speaker": "",
+  "by": "まちのひと",
+  "jp": "まちの　きたには / シラクサヘルスセンターという / ゆうえんちが　あるよ",
+  "en": "North of town there's an amusement park called the Syracuse Health Center.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:850-848"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:855",
+  "box": "text",
+  "speaker": "",
+  "by": "まちのひと",
+  "jp": "ヘルスセンターの　よこには / ふなつきばがあって / そこから　カミシマまで / ていきせんが　でているんだ",
+  "en": "Next to the Health Center there's a pier. That's where the regular boat to Kamishima leaves from.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:855-852"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:858",
+  "box": "text",
+  "speaker": "",
+  "by": "まちのひと",
+  "jp": "まっ / のんびりしていくと　いいよ",
+  "en": "Anyway, take it easy while you're here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:858-857"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:871",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「フジのやまがふんかするっていう / ノストラダムスさんの　よげんが / あたったんだってね！",
+  "en": "I hear Nostradamus-san predicted that Mount Fuji would erupt, and it really did!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:871-868"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:876",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "みらいが　わかるなんて / すごいねぇ！ / いいんかいの　かつやくが / たのしみだね！！",
+  "en": "Imagine being able to see the future! I can't wait to see what the Committee does next!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:876-873"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:889",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おれも / ノストラダムスいいんかいの / メンバーになりたいなぁ",
+  "en": "I wish I could be a member of the Nostradamus Committee, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:889-886"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:893",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "メンバーになれたら / うまれ　そだった　このまちを / もっと　いいまちにしたいな",
+  "en": "If they let me in, I'd make this town where I was born and raised an even better place.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:893-891"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:938",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「・・・そうか　ユキト / まにあわなかったか",
+  "en": "...I see. So you didn't make it in time, Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:938-936",
+   "EV_071D:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:941",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・",
+  "en": "...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:941-940"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:946",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「なにが　あったか　しらないけど / カオルを　なかしたら / アタイが　しょうちしないよ！",
+  "en": "I don't know what went on between you two, but make Kaoru cry and you'll have me to deal with!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:946-943",
+   "EV_071D:10-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:951",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「ユキトのやつ　なんであんなに / あわててるんだい？",
+  "en": "What's Yukito in such a flap about?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:951-949"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:969",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「さぁ / ヘルスセンターのふなつきばから / カミシマに　かえろうかね",
+  "en": "Come on, now. Let's get back to Kamishima from the pier at the Health Center.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:969-966"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:972",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「さっさと　いくか",
+  "en": "Let's get a move on.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:972-971"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:977",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「もう　たびも　おわりだね / カミシマにもどれば　カオルが / いるんだからね",
+  "en": "So this is the end of our journey. Once we're back in Kamishima, Kaoru will be there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:977-974"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:982",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「だけど　あれだな / さいしょから　どこにも / いかなければ　よかったな",
+  "en": "You know, though... We'd have been better off never going anyplace to begin with.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:982-979"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:986",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクたち　ちょっと / いそぎすぎたかもね",
+  "en": "Maybe we were in a bit too much of a hurry.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:986-984"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:991",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「まぁ　そのおかげで　けっこう / たのしい　たびだったから / よかったんじゃないの",
+  "en": "Now, now, we had a pretty good time on the road thanks to that, so it all worked out, didn't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:991-988"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:995",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「それも　そうだな / さっさと　のりにいくか",
+  "en": "Guess you got a point there. Let's go catch that boat.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:995-993"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:1060",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01615601}ですね？",
+  "en": "{var:01615601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:1060-1059",
+   "MNT02_01:878-877"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:1064",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01625601}こで / ￥{var:01635601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01625601} for ￥{var:01635601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "MNT01_01:1064-1062",
+   "MNT02_01:882-880"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:1093",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ここは　しおのかおりがする / いいまちだね",
+  "en": "You can smell the sea here. It's a nice town.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:1093-1091",
+   "MNT01_02:38-36",
+   "MNT01_03:537-535",
+   "MNT01_04:136-134",
+   "MNT01_06:114-112",
+   "MNT01_07:136-134",
+   "SHC01_01:1883-1881",
+   "SHC01_02:95-93",
+   "SHC01_03:898-896"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:1099",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「へぇ！　にんげんのまちにも / こんな　のんびりしたところが / あるんだね",
+  "en": "Well! So the human world has nice, easygoing places like this too!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:1099-1096",
+   "MNT01_02:44-41",
+   "MNT01_03:543-540",
+   "MNT01_04:142-139",
+   "MNT01_06:120-117",
+   "MNT01_07:142-139",
+   "SHC01_01:1912-1909",
+   "SHC01_02:124-121",
+   "SHC01_03:927-924"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:1104",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「これが　しおのかおりって / やつか・・・",
+  "en": "So this is that \"smell of the sea\" they talk about, huh...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_01:1104-1102",
+   "MNT01_02:49-47",
+   "MNT01_03:548-546",
+   "MNT01_04:147-145",
+   "MNT01_06:125-123",
+   "MNT01_07:147-145",
+   "SHC01_01:1943-1941",
+   "SHC01_02:155-153",
+   "SHC01_03:958-956"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_01:1106",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ちっと　なまぐさくねぇか？",
+  "en": "Ain't it kind of fishy?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_01:1106-1106",
+   "MNT01_02:51-51",
+   "MNT01_03:550-550",
+   "MNT01_04:149-149",
+   "MNT01_06:127-127",
+   "MNT01_07:149-149",
+   "SHC01_01:1945-1945",
+   "SHC01_02:157-157",
+   "SHC01_03:960-960"
+  ],
+  "status": "done"
+ }
+]

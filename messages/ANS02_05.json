@@ -1,0 +1,130 @@
+[
+ {
+  "id": "ANS02_05:12",
+  "box": "speech",
+  "speaker": "しはいにん",
+  "by": "しはいにん",
+  "jp": "「ゆうれいたちの　おかげで / こどもたちのえがおが / かえってきました",
+  "en": "Thanks to the ghosts, the children are smiling once again.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_05:12-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_05:15",
+  "box": "text",
+  "speaker": "",
+  "by": "しはいにん",
+  "jp": "これからも　サーカスは / ふめつです！！",
+  "en": "Now and forever, the circus is immortal!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_05:15-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_05:28",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここ　さいきんの / とくさつぎじゅつも　ほんとに / レベルアップしてるな",
+  "en": "Special effects have really come a long way lately, haven't they?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_05:28-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_05:30",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "いくら　かかったのだろう？",
+  "en": "I wonder how much all that cost.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_05:30-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_05:43",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「ほんとうに　ゆうれいって / いるのね　わたし　きょう / はじめてみたわ",
+  "en": "So there really are such things as ghosts! Today was the first time I've ever seen one.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_05:43-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_05:56",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「おもしろかったですか / みんなで　よるおそくまで / れんしゅうしたんです",
+  "en": "Did you enjoy the show? We all practiced together until late at night.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_05:56-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_05:69",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「どうぞ / むりょうで　かまいません",
+  "en": "Go right ahead. There's no charge.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_05:69-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_05:129",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:010E5601}ですね？",
+  "en": "{var:010E5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_05:129-128",
+   "ANS02_10:167-166"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_05:134",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "てんいん / {var:010F5601}こで / ￥{var:01105601}に / なりますが　よろしいですか？",
+  "en": "Shop Clerk{nl}That's {var:010F5601} for ￥{var:01105601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS02_05:134-131",
+   "ANS02_10:172-169"
+  ],
+  "status": "done"
+ }
+]

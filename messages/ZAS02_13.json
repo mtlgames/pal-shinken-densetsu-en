@@ -1,0 +1,44 @@
+[
+ {
+  "id": "ZAS02_13:182",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ガラクタを / てにいれた！",
+  "en": "Pal got some Junk!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_13:182-180"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_13:190",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ガラクタを / みつけた",
+  "en": "Pal found some Junk.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_13:190-188"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_13:224",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / おうかんを / みつけた",
+  "en": "Pal found a Bottle Cap.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_13:224-222"
+  ],
+  "status": "done"
+ }
+]

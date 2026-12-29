@@ -1,0 +1,30 @@
+[
+ {
+  "id": "SCM01_03:23",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / チョコレートを / てにいれた！",
+  "en": "Pal got some Chocolate!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_03:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_03:31",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / チョコレートを / みつけた",
+  "en": "Pal found some Chocolate.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_03:31-29"
+  ],
+  "status": "done"
+ }
+]

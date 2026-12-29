@@ -1,0 +1,745 @@
+[
+ {
+  "id": "KMS04_01:766",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01975601}ですね？",
+  "en": "{var:01975601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:766-765",
+   "KMS04_01:849-848",
+   "KMS04_01:942-941"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:770",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01985601}こで / ￥{var:01995601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01985601} for ￥{var:01995601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KMS04_01:770-768",
+   "KMS04_01:853-851",
+   "KMS04_01:946-944"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1043",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「なんか　ここさいきんの / きおくが　なくなっているんだ / おかしいなぁ",
+  "en": "My memory of the last little while is just gone. That's weird...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1043-1040",
+   "KMS05_01:924-921"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1048",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「サンはうつくしい・・・ / サンはきよらか・・・",
+  "en": "Three is beautiful... Three is pure...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1048-1046"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1052",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "そして　サンは・・・ / なによりもまして / せいなるもの・・・",
+  "en": "And three... is holier than all else...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1052-1050"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1056",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "サンのちからにより / ピタゴラスきょうだんは / えいえんに　ふめつだ！",
+  "en": "By the power of three, the Pythagoras Cult shall stand forever and ever!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1056-1054"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1081",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「さいきんのきおくが / ないのよね",
+  "en": "I can't remember a thing from the last few days.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1081-1079",
+   "KMS05_01:936-934"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1086",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "だんなのかいしゃが / とうさんして / あまりに　ショック / だったからかな？",
+  "en": "Maybe it's because my husband's company went bankrupt, and the shock was just too much for me?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1086-1083",
+   "KMS05_01:941-938"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1091",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「サンは　このよでもっとも / うつくしいかず",
+  "en": "Three is the most beautiful number in all the world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1091-1089"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1095",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "サンは　びようにもいいなんて / ピタゴラスさまの　おしえは / すばらしいわ・・・",
+  "en": "And to think that three is good for your looks, too! Pythagoras-sama's teachings are simply wonderful...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1095-1093"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1097",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "あなたも　はいらない？",
+  "en": "Won't you join us?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1097-1097"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1116",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「きづいたら / いしょを　かいとった / えんぎでもない！",
+  "en": "Next thing I knew, I'd gone and written my will. Talk about bad luck!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1116-1113",
+   "KMS05_01:955-952"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1118",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "まだ　まだ　しねんわい",
+  "en": "I'm not dying yet, not by a long shot!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1118-1118",
+   "KMS05_01:957-957"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1124",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「そろそろ　むすこたちのために / いサンそうぞくの　けいサンを / しといて　やらんとなぁ",
+  "en": "It's about time I worked out the in-THREE-ritance for those boys of mine, I suppose.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1124-1121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1142",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「ピタゴラスきょうだんって / かいさんしたらしいわ / よかった　よかった",
+  "en": "I hear the Pythagoras Cult has broken up. Oh, what a relief!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1142-1139",
+   "KMS05_01:970-967"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1148",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「このごろ　このまちはへんなのよ / みんな　さんにんそろって / こうどうしてるのよ",
+  "en": "This town's been strange lately. Everybody goes around in groups of three.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1148-1145"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1152",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "それも　これも　みんな / ピタゴラスきょうだんが / このまちに　きてからよ",
+  "en": "And it's all been like this ever since that Pythagoras Cult came to town.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1152-1150"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1169",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ピタゴラスきょうだんは / かいさんしたらしいね",
+  "en": "Sounds like the Pythagoras Cult has broken up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1169-1167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1172",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "いぬごやは　たんなる / かざりだったのかな？",
+  "en": "So was that doghouse just there for decoration?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1172-1171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1175",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "もしかして　ひみつのぬけあな / だったのかもしれない！",
+  "en": "Or maybe it was really a secret passage!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1175-1174"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1181",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ピタゴラスきょうだんの / ほんぶって　イヌをかってる / わけでもないのに",
+  "en": "You know the Pythagoras Cult's headquarters? It's not like they keep a dog there...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1181-1178"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1184",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "なんで　いぬごやが / あるんだろう？",
+  "en": "...so why is there a doghouse?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1184-1183",
+   "KMS05_01:986-985",
+   "KMS07_01:666-665"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1202",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「すこしまえまで / なにか　わるい　ゆめでも / みていたきがする",
+  "en": "I feel like I was having some kind of bad dream until just a little while ago.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1202-1199"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1208",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「まったく！ / よのなか　ヤなことだらけだ！ / イヤんなるぜ！",
+  "en": "Damn it all! There's nothing but rotten stuff in this world! I'm sick of it!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1208-1205"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1226",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「ぼく　すこしまえまで / やってたことが / おもいだせないよ",
+  "en": "I can't remember what I was doing until a little while ago.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1226-1223"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1229",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "いまさっきのことも・・・ / なんでなの",
+  "en": "Or even what I was doing just now... How come?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1229-1228"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1235",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「キーッ！ / よのなか　イケナイコトばかり！ / もう　やだよ～！！",
+  "en": "Eeek! The world's full of nothing but naughty things! I can't take it anymooore!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1235-1232"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1248",
+  "box": "speech",
+  "speaker": "けいさつかん",
+  "by": "けいさつかん",
+  "jp": "「ききこみなどの / はんざいそうさに / ごきょうりょくを",
+  "en": "We ask for your cooperation with door-to-door inquiries and other criminal investigations.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1248-1245"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1265",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「えーと・・・ / なにか　すこしまえまで",
+  "en": "Ummm... Until a little while ago, I think I was...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1265-1263"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1269",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "ねっしんにとりくんで / いたことが　あったような / きがする・・・",
+  "en": "...working really hard at something or other... At least, I've got a feeling I was...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1269-1267"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1275",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「サンよ！ / このよで　もっともとうとき / すうじ　サンよ！",
+  "en": "O Three! Most precious number in all this world! O Three!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1275-1272"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1279",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "なんじの　うつくしきかたち！ / せかいをつつむ　そのちから！ / えいえんなれ～！",
+  "en": "How beautiful thy shape! How thy power enfolds the world! Be thou eternaaal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1279-1277"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1283",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "えへへへっ　ピタゴラスさまの / まねなんだけど / かっこいいだろう？",
+  "en": "Eheheh! That's my Pythagoras-sama impression. Pretty cool, huh?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1283-1281"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1302",
+  "box": "speech",
+  "speaker": "ようむいんのおじさん",
+  "by": "ようむいんのおじさん",
+  "jp": "「はぁ～あ / まだ　がっこうは / しまったまま・・・",
+  "en": "Haaah... And the school's still shut up tight...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1302-1299",
+   "KMS05_01:1014-1011",
+   "KMS07_01:731-728"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1305",
+  "box": "text",
+  "speaker": "",
+  "by": "ようむいんのおじさん",
+  "jp": "あんな　ワルガキどもあいてでも / あえないと　さみしもんじゃ",
+  "en": "Even with little brats like those, a man gets lonely when he can't see them.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1305-1304"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1310",
+  "box": "speech",
+  "speaker": "ようむいんのおじさん",
+  "by": "ようむいんのおじさん",
+  "jp": "「このまちも　すっかり / へんになっちまった",
+  "en": "This whole town's gone funny in the head.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1310-1308"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1313",
+  "box": "text",
+  "speaker": "",
+  "by": "ようむいんのおじさん",
+  "jp": "あれから　がっこうは　ずっと / へいこうして　しまったまま",
+  "en": "The school's been closed ever since. Shut up tight the whole time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1313-1312"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1316",
+  "box": "text",
+  "speaker": "",
+  "by": "ようむいんのおじさん",
+  "jp": "たまにくるせいとは　あたまが / おかしくなっとるし・・・",
+  "en": "And the few students who do turn up aren't right in the head...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1316-1315"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1320",
+  "box": "text",
+  "speaker": "",
+  "by": "ようむいんのおじさん",
+  "jp": "・・・は～ぁ　こんなことじゃ / ここにいても　しょうがないよな / だけど　はなれられないし・・・",
+  "en": "...Haaah. With things like this, there's no use in my staying here. But I can't tear myself away, either...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1320-1318"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1331",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「どうぞ　おとおりください",
+  "en": "Please, go right on through.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1331-1330"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1344",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "バリケードのために / これいじょう　すすめない！",
+  "en": "The barricade is in the way. There's no going any further!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1344-1343"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1411",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここは / ピタゴラスきょうだんのほんぶ / であ～る",
+  "en": "Thiiis is the headquarters of the Pythagoras Cult!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1411-1408"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1573",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ひじょうじいがい　しようきんし / カミシマちゅうがく",
+  "en": "Emergency use only{nl}Kamishima Middle School",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1573-1572"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1945",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル！ / そっちじゃないぞ！",
+  "en": "Pal! It ain't that way!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1945-1943"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1987",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・・・",
+  "en": ".....",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1987-1986",
+   "KMS04_02:78-77",
+   "KMS04_03:70-69",
+   "KMS04_04:91-90",
+   "KMS04_05:152-151",
+   "KMS04_06:570-569",
+   "KMS04_10:101-100",
+   "KMS04_11:263-262",
+   "KMS04_12:99-98",
+   "KMS04_13:312-311",
+   "KMS04_14:630-629",
+   "KMS04_15:37-36",
+   "KMS04_16:40-39",
+   "KMS04_17:51-50",
+   "KMS04_18:49-48",
+   "HAL02_04:540-539"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1993",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「こんどばかりは　アタイ / ほんきのホンキで / はらがたったよ！",
+  "en": "This time I am really and truly, one hundred percent angry!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_01:1993-1990",
+   "KMS04_02:84-81",
+   "KMS04_03:76-73",
+   "KMS04_04:97-94",
+   "KMS04_05:158-155",
+   "KMS04_06:576-573",
+   "KMS04_10:107-104",
+   "KMS04_11:269-266",
+   "KMS04_12:105-102",
+   "KMS04_13:318-315",
+   "KMS04_14:636-633",
+   "KMS04_15:43-40",
+   "KMS04_16:46-43",
+   "KMS04_17:57-54",
+   "KMS04_18:55-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:1997",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "パル！ / ぜったい　ノストラダムスの / ウスラトンカチをやっつけるよ！",
+  "en": "Pal! We're going to give that blockhead Nostradamus a good thrashing, no matter what!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:1997-1995",
+   "KMS04_02:88-86",
+   "KMS04_03:80-78",
+   "KMS04_04:101-99",
+   "KMS04_05:162-160",
+   "KMS04_06:580-578",
+   "KMS04_10:111-109",
+   "KMS04_11:273-271",
+   "KMS04_12:109-107",
+   "KMS04_13:322-320",
+   "KMS04_14:640-638",
+   "KMS04_15:47-45",
+   "KMS04_16:50-48",
+   "KMS04_17:61-59",
+   "KMS04_18:59-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_01:2002",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「けっきょくカオルを / みつけられなかったな！",
+  "en": "So we never did find Kaoru, after all that!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_01:2002-2000",
+   "KMS04_02:93-91",
+   "KMS04_03:85-83",
+   "KMS04_04:106-104",
+   "KMS04_05:167-165",
+   "KMS04_06:585-583",
+   "KMS04_10:116-114",
+   "KMS04_11:278-276",
+   "KMS04_12:114-112",
+   "KMS04_13:327-325",
+   "KMS04_14:645-643",
+   "KMS04_15:52-50",
+   "KMS04_16:55-53",
+   "KMS04_17:66-64",
+   "KMS04_18:64-62"
+  ],
+  "status": "done"
+ }
+]

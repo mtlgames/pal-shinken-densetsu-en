@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_143:63",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「あんたたち　どうやら / いいんかいの　にんげんじゃ / なさそうだな",
+  "en": "So it looks like you people aren't with the Committee after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_143:63-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_143:66",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "むしろ　そのぎゃくのたちば / らしいな",
+  "en": "If anything, you seem to be on the opposite side.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_143:66-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_143:69",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "つまり　おれたちのみかた / かもしれないって　わけだ",
+  "en": "Which means you just might be on our side.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_143:69-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_143:73",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "もし　レジスタンスのいちいんに / なるきが　あるんだったら / ボーリングじょうあとに　こい",
+  "en": "If you feel like becoming members of the Resistance, come to the old bowling alley.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_143:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_143:77",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "おれたちのリーダーがいる / あんたらみたいに　つよいヤツは / だいかんげいだ",
+  "en": "Our Leader is there. Fighters as strong as you are more than welcome.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_143:77-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_143:81",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "えんが　あったら / また　あえるかもな / それじゃ",
+  "en": "If fate allows, we may meet again. So long.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_143:81-79"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_143:120",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだぁ　あいつら？ / いきなり　ケンカを　うってきて / みかただの　なんだのって",
+  "en": "What's with those guys? They pick a fight outta nowhere, then it's \"you're on our side\" and all that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_143:120-117"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_143:125",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「でも　ねっからの　あくにんには / みえなかったわよねぇ / まぁ　パル　さきにすすもうよ",
+  "en": "But they didn't look like bad people at heart, did they? Well, Pal, let's be on our way.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_143:125-122"
+  ],
+  "status": "done"
+ }
+]

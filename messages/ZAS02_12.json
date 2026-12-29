@@ -1,0 +1,60 @@
+[
+ {
+  "id": "ZAS02_12:196",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ふるいさらを / てにいれた！",
+  "en": "Pal got an Old Plate!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_12:196-194",
+   "ZAS02_13:250-248"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_12:204",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ふるいさらを / みつけた",
+  "en": "Pal found an Old Plate.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_12:204-202",
+   "ZAS02_13:258-256"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_12:230",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ルージュを / てにいれた！",
+  "en": "Pal got a Lipstick!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_12:230-228"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_12:238",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ルージュを / みつけた",
+  "en": "Pal found a Lipstick.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_12:238-236"
+  ],
+  "status": "done"
+ }
+]

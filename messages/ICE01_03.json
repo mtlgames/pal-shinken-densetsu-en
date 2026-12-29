@@ -1,0 +1,30 @@
+[
+ {
+  "id": "ICE01_03:10",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「どうやら　このへやは　はぐるまを / うまくりようして　すすまなくちゃ / いけねぇみたいだぜ！",
+  "en": "Looks like we gotta make good use of the gears if we wanna get through this room!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ICE01_03:10-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_03:14",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あしばが　ないところから / おちると　ダメってわけか",
+  "en": "So if we fall where there's no footing, we're done for, is that it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ICE01_03:14-12"
+  ],
+  "status": "done"
+ }
+]

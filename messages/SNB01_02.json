@@ -1,0 +1,758 @@
+[
+ {
+  "id": "SNB01_02:16",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「やったわ！ / これで　そうおんのない / せいかつができるのね！",
+  "en": "We did it! Now we can live without all that noise!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:16-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:22",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「ノストラダムスのやつから / せかいをまもるため　われわれは / たたかっているのよ！",
+  "en": "We are fighting to protect the world from that fiend Nostradamus!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:22-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:40",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「なにを　うかれてる！ / こういうときこそ　にゅうねんな / くんれんが　ひつようなんだ",
+  "en": "What are you all so giddy about!? It's times like these that call for thorough training!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:40-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:43",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "そこ！ / うでたてふせ　１００かいだ",
+  "en": "You there! One hundred push-ups!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:43-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:48",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「なんだ　おまえ！ / しんいりか？",
+  "en": "Who are you!? A new recruit?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:48-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:52",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "ぼ～っとしている / ヒマがあったら / くんれんを　やっておけ！",
+  "en": "If you've got time to stand there gawking, get some training in!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:52-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:70",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「やったわ！ / これで　こうがいのない / せいかつができるのね！",
+  "en": "We did it! Now we can live without all that pollution!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:70-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:76",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「きいたよ！ / あんたらも　ノストラダムスと / たたかってるんだって？",
+  "en": "I heard! You folks are fighting Nostradamus too, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:76-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:79",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "おたがい　しょうりのひまで / がんばろう！",
+  "en": "Let's both keep at it till the day of victory!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:79-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:96",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「ノストラダムスを　たおしたぞ！ / はい　いっしょに！",
+  "en": "We beat Nostradamus! All together now!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:96-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:98",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "ノストラダムスを　たおしたぞ！",
+  "en": "We beat Nostradamus!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:98-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:103",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「しょうりのひまで　がんばるぞ！ / はい　いっしょに！",
+  "en": "We fight on till the day of victory! All together now!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:103-101"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:105",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "しょうりのひまで　がんばるぞ！",
+  "en": "We fight on till the day of victory!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:105-105"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:121",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「ふっ　とうぜんのけっかだわ",
+  "en": "Hmph. The outcome was never in doubt.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:121-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:127",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「いいんかいは　てごわい / しかし　われわれは / まけるわけにはいかないのよ！",
+  "en": "The Committee is a tough foe. But we cannot afford to lose!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:127-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:145",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「やっぱり　バリケードなんて / ないほうがいいよな / オレも　そうおもう",
+  "en": "Life's better without a barricade after all, isn't it? Yeah, I think so too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:145-142"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:151",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「そとからの　しんにゅうしゃに / そなえて　はしに　バリケードを / つくったんだ",
+  "en": "We built a barricade on the bridge to guard against intruders from outside.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:151-148"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:169",
+  "box": "speech",
+  "speaker": "リーダー",
+  "by": "リーダー",
+  "jp": "「バンザーイ！　え？ / こんどは　カミさまが　カオルを / さらっていった？",
+  "en": "Hooray! Huh? Now the gods have carried Kaoru off?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:169-166"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:173",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "う～ん　ど　どうしよう / オ　オレは　オ　オバケとか / ・・・そのう　ニガテで・・・",
+  "en": "Uhh, wh-what do I do? I-I'm, you know... not so good with ghosts and that sort of thing...",
+  "pre": "{callback:0813}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:173-171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:175",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "カオに　ひやあせがでている",
+  "en": "A cold sweat has broken out on his face.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:175-175"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:184",
+  "box": "speech",
+  "speaker": "リーダー",
+  "by": "リーダー",
+  "jp": "「がんばれよ",
+  "en": "Give it all you've got.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:184-183"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:189",
+  "box": "speech",
+  "speaker": "リーダー",
+  "by": "リーダー",
+  "jp": "「あんたたちのはなしは / なかまから　きいている",
+  "en": "My comrades have told me about you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:189-187"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:193",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "ふしぎなちからを　つかって / いいんかいのやつらと / たたかったそうだな・・・",
+  "en": "They say you used mysterious powers to fight the Committee's men...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:193-191"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:197",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "・・・・・・・・・・ / あんたたちなら　おしえても / かまわないだろう",
+  "en": ".......... I suppose there's no harm in telling you people.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:197-195"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:201",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "おれは　このまちの / レジスタンスのリーダーを / やらせてもらってる",
+  "en": "I serve as leader of the Resistance in this town.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:201-199"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:204",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "われわれのもくてきは / ただひとつ！",
+  "en": "We have but one goal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:204-203"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:208",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "なんとしても！　なんとしても！ / ノストラダムスいいんかいを / たおし　せかいをすくうことだ！",
+  "en": "Whatever it takes! Whatever it takes! We will bring down the Nostradamus Committee and save the world!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:208-206"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:211",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "われわれが　てにいれた / じょうほうによるとだ！",
+  "en": "Now, according to the intelligence we've obtained!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:211-210"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:215",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "ノストラダムスは / カオルって　おんなのこをつかい / せかいを　ほろぼすつもりらしい",
+  "en": "Nostradamus apparently means to use a girl named Kaoru to destroy the world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:215-213"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:219",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "おれたちは　そのこをだっかいし / ノストラダムスに　こうふくを / せまるつもりだ！",
+  "en": "We intend to seize that girl and force Nostradamus to surrender!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:219-217"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:224",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボ　ボクたちは / そのカオルを　さがして / ここまで　きたんです！",
+  "en": "B-but we came all this way looking for that very same Kaoru!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:224-221"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:229",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そのカオルってこがさぁ / このこたち・・・パルとユキトの / ともだちなんだよ",
+  "en": "You see, this Kaoru is a friend of these boys here... of Pal and Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:229-226"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:234",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あらそいも　いいけどよ / もし　あんたがたが　さきに / そのこをみつけたら",
+  "en": "Fighting's all well and good, but if you folks happen to find the girl first...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:234-231"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:238",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "なんにも　いわずに / かえしてやっちゃ / くれねえか？",
+  "en": "...couldn't you just hand her back to us, no questions asked?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:238-236"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:242",
+  "box": "speech",
+  "speaker": "リーダー",
+  "by": "リーダー",
+  "jp": "「それは　できん！ / できんそうだんだ！",
+  "en": "That I cannot do! It's out of the question!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:242-240"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:247",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なにも　タダでとは　いわねぇ！ / ノストラダムスを　たおすんなら / おれたちも　てをかすぜ！",
+  "en": "I ain't asking for a freebie! If you're out to beat Nostradamus, we'll lend you a hand too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:247-244"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:252",
+  "box": "speech",
+  "speaker": "リーダー",
+  "by": "リーダー",
+  "jp": "「たとえそうでも　きけないな / カオルは　われわれにとっても / ひつようなのだ！",
+  "en": "Even so, the answer is no. We need Kaoru just as much as you do!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:252-249"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:257",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そんなぁ！　もくてきのためには / しゅだんをえらばない　なんて / そんなことをしたら",
+  "en": "That's awful! You'd stop at nothing to reach your goal? If you do a thing like that...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:257-254"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:260",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "あなたたちも　ノストラダムスと / おなじじゃないか！",
+  "en": "...then you're no different from Nostradamus!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:260-259"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:264",
+  "box": "speech",
+  "speaker": "リーダー",
+  "by": "リーダー",
+  "jp": "「われわれは　せかいを / すくおうとしているんだ！",
+  "en": "We are trying to save the world!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:264-262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:267",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "ノストラダムスなんかとは / いっしょにしてほしくないな",
+  "en": "I'd rather not be lumped in with the likes of Nostradamus.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:267-266"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:272",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なにいってんだい！ / カオルが　なにをしたって / わけじゃないだろ！",
+  "en": "What are you talking about! It's not as if Kaoru ever did anything wrong!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:272-269"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:277",
+  "box": "speech",
+  "speaker": "リーダー",
+  "by": "リーダー",
+  "jp": "「これいじょう　はなしても / ムダなようだな / そろそろ　おかえりいただこう",
+  "en": "It seems there's no use talking any further. It's time you were leaving.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:277-274"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:280",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "ただし　こんご　われわれの / ジャマをしようとするなら",
+  "en": "But if you mean to get in our way from now on...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:280-279"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:283",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "こちらにも　それそうおうの / かんがえが・・・！！",
+  "en": "...then we'll have to think about taking suitable measures!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:283-282"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:385",
+  "box": "speech",
+  "speaker": "リーダー",
+  "by": "リーダー",
+  "jp": "「むぅ　あんたら　なかなかやるな / さっきのことばは / てっかいしよう",
+  "en": "Hmm. You people are pretty good. I take back what I said earlier.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:385-382"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:388",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "しょうじきいって　ここまでの / ちからをもっているとは・・・",
+  "en": "To be honest, I never thought you'd be this strong...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:388-387"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:392",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "あんたらの　ほしがってる / じょうほうを　やろう / いいか　よくきけ・・・",
+  "en": "I'll give you the information you're after. All right? Listen carefully...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:392-390"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:396",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "カオルという　おんなのこは / ヒャクダチって　まちにある / げいひんかんに　とらわれている",
+  "en": "The girl named Kaoru is being held in the State Guest House, in a town called Hyakudachi.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:396-394"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:399",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "だが　けいかいが　げんじゅうで / はいろうにも　はいれないのさ",
+  "en": "But security is so tight that we couldn't get in if we tried.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:399-398"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:403",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "はしを　わたれるように / してやるから / いきたきゃ　いってみな",
+  "en": "I'll see to it that you can cross the bridge. If you want to go, go and see for yourselves.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:403-401"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:407",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なんで　きゅうに　はなすきに / なったんだい？",
+  "en": "What's made you so willing to talk all of a sudden?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:407-405"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:412",
+  "box": "speech",
+  "speaker": "リーダー",
+  "by": "リーダー",
+  "jp": "「なに・・・あんたらに / かけてみたくなったんだ / かりを　つくっちまったしな",
+  "en": "Oh... I just felt like placing a bet on you. And now I owe you one, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_02:412-409"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_02:415",
+  "box": "text",
+  "speaker": "",
+  "by": "リーダー",
+  "jp": "だから　なにかあったら / おれたちは　ちからを　かすぜ！",
+  "en": "So if anything comes up, you can count on our strength!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_02:415-414"
+  ],
+  "status": "done"
+ }
+]

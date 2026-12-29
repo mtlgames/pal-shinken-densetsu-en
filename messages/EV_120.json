@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_120:16",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　パル　たいへんだ！ / ユキトと　カオルが / いねえんだよ！",
+  "en": "Hey, Pal, we got trouble! Yukito and Kaoru ain't here!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_120:16-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_120:19",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ねぼけてる　ばあいじゃねぇ / さきに　いってるぞ",
+  "en": "This ain't no time to be half asleep! I'm going on ahead!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_120:19-18"
+  ],
+  "status": "done"
+ }
+]

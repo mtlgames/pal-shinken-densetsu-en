@@ -1,0 +1,58 @@
+[
+ {
+  "id": "SKR01_08:70",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / シャンプーを / てにいれた！",
+  "en": "Pal got some Shampoo!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_08:70-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_08:78",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / シャンプーを / みつけた",
+  "en": "Pal found some Shampoo.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_08:78-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_08:104",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / しんぶんを / てにいれた！",
+  "en": "Pal got a Newspaper!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_08:104-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_08:112",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / しんぶんを / みつけた",
+  "en": "Pal found a Newspaper.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_08:112-110"
+  ],
+  "status": "done"
+ }
+]

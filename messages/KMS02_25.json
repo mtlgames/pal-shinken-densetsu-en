@@ -1,0 +1,328 @@
+[
+ {
+  "id": "KMS02_25:11",
+  "box": "speech",
+  "speaker": "きっぷうり",
+  "by": "きっぷうり",
+  "jp": "「こちら　とっきゅうれっしゃの / きっぷを　はんばいしています",
+  "en": "We sell tickets for the super-express train here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:24",
+  "box": "text",
+  "speaker": "",
+  "by": "きっぷうり",
+  "jp": "ゆめの　とっきゅうれっしゃ / ウララごう　フジゆきですね",
+  "en": "The super-express train of your dreams, the Urara Express, bound for Fuji. Is that right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:24-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:32",
+  "box": "text",
+  "speaker": "",
+  "by": "きっぷうり",
+  "jp": "ユキトは　ポケットから / きっぷだいを　てわたした",
+  "en": "Yukito took the ticket money out of his pocket and handed it over.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:32-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:36",
+  "box": "speech",
+  "speaker": "きっぷうり",
+  "by": "きっぷうり",
+  "jp": "「たしかに / ４にんぶん　いただきました",
+  "en": "Thank you. That's the exact fare for 4 people.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:36-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:46",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・と　いいたいのですが / じつは　うりきれなんです / すみません",
+  "en": "...is what I'd like to say, but the truth is, we're sold out. I'm sorry.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:46-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:52",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "４にんぶんで・・・っと / すいません　おきゃくさまの / おてもちでは　すこしたりない / ようですね",
+  "en": "Let's see, for 4 people... I'm sorry, but it looks like you don't have quite enough money with you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:52-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:54",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "また　おこしください",
+  "en": "Please come again.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:54-54"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:58",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ずいぶんと / ふっかけてやがるな",
+  "en": "Talk about highway robbery!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:58-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:62",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「とにかく　もっと￥が / ひつようだね",
+  "en": "Anyway, I think we need more ￥.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:62-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:65",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "どこかで　アルバイトでも / できればなぁ・・・",
+  "en": "If only we could find a part-time job somewhere...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:65-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:70",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "あれ？　おきゃくさん / いちど　おかいあげに / なったじゃ　ありませんか",
+  "en": "Oh? But you've already bought your tickets once, haven't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:70-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:73",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "あやうく　むだづかいを / するところ　でしたね",
+  "en": "You very nearly wasted your money there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:73-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:76",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "はっはっは / また　よろしくおねがいします",
+  "en": "Ha ha ha! We look forward to serving you again.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:76-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:99",
+  "box": "speech",
+  "speaker": "えきいん",
+  "by": "えきいん",
+  "jp": "「もうすぐ　ウララごうが / はっしゃしますから / ごじょうしゃしてください",
+  "en": "The Urara Express will be departing soon. Please board the train.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:99-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:105",
+  "box": "speech",
+  "speaker": "えきいん",
+  "by": "えきいん",
+  "jp": "「もうすぐ　ウララごうが / とうちゃくしますから / ホームのほうで　おまちください",
+  "en": "The Urara Express will be arriving soon. Please wait on the platform.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:105-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:110",
+  "box": "speech",
+  "speaker": "えきいん",
+  "by": "えきいん",
+  "jp": "「はい　きっぷを / はいけんします",
+  "en": "Hello. May I see your tickets, please?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:110-108",
+   "KMS02_25:154-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:118",
+  "box": "text",
+  "speaker": "",
+  "by": "えきいん",
+  "jp": "はい　たしかに　４めいさま / どうぞ　おとおりください",
+  "en": "Thank you. That's a party of 4. Please go on through.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:118-117",
+   "KMS02_25:162-161"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:130",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ダメ　ダメ！ / きっぷが　ないと / とおれませんよ",
+  "en": "No, no! You can't go through without a ticket.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:130-128",
+   "KMS02_25:174-172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:133",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "きっぷは　きっぷうりばで / かってください",
+  "en": "Please buy your ticket at the ticket counter.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:133-132",
+   "KMS02_25:177-176"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:216",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル　はやくのろう！ / これで　やっと　ウララごうに / のることができるんだ！",
+  "en": "Pal, let's hurry and get on! We finally get to ride the Urara Express!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:216-213"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:222",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「もうすぐ　ウララごうが / とうちゃくするから / はやく　もどってこようよ",
+  "en": "The Urara Express is arriving soon, so let's not be long getting back.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_25:222-219"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:593",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01375601}ですね？",
+  "en": "{var:01375601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_25:593-592"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_25:597",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01385601}こで / ￥{var:01395601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01385601} for ￥{var:01395601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KMS02_25:597-595"
+  ],
+  "status": "done"
+ }
+]

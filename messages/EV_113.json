@@ -1,0 +1,142 @@
+[
+ {
+  "id": "EV_113:48",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「・・・さすがだ　パル",
+  "en": "...Splendid, Pal. I expected no less.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_113:48-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_113:51",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "さいごに　おまえと・・・ / ・・・たたかえて　よかった",
+  "en": "I am glad... that my last battle... ...was against you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_113:51-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_113:54",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "・・・あんしんしろ　やくそくは / ま　も　る・・・",
+  "en": "...Do not worry. I keep... my... word...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_113:54-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_113:161",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「これは　ホテルのキーだ",
+  "en": "This is a hotel key.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_113:161-160"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_113:165",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「やくそくは　まもる・・・ / だれかとは　おおちがいだね",
+  "en": "A man who keeps his word... Quite unlike somebody I know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_113:165-163"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_113:170",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「だれかって　どうせ / オレのことだろ？ / まったく　うるせぇんだよ",
+  "en": "By \"somebody\" you mean me, right? Sheesh, ain't you ever gonna let up?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_113:170-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_113:174",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「アネスカには　ホテルがあったな / カオルは　そこか・・・",
+  "en": "There was a hotel in Anesca, wasn't there? So that's where Kaoru is...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_113:174-172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_113:228",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　ユキト　どこいくんだ！",
+  "en": "Hey, Yukito! Where are you off to!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_113:228-227"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_113:307",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「あのひと　あんなに / ひっしに・・・",
+  "en": "Look at him, he's so desperate...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_113:307-305"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_113:310",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "カオルって　いったい / どんなひと？",
+  "en": "This Kaoru... What kind of person is she?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_113:310-309"
+  ],
+  "status": "done"
+ }
+]

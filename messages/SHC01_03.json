@@ -1,0 +1,158 @@
+[
+ {
+  "id": "SHC01_03:347",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そらから　なにかが / おちてきた",
+  "en": "Something fell from the sky.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_03:347-346"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:424",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それはキバだった！",
+  "en": "It was a fang!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_03:424-424"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:433",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ちからが　ふつふつと / わきあがってくる！",
+  "en": "Power came bubbling up from deep inside!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_03:433-432"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:630",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「さいきん　わたしのニセモノが / あらわれて　ヘルスセンターを / はかいしたんですよ",
+  "en": "A fake pretending to be me turned up recently and destroyed the Health Center.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_03:630-627"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:634",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "えっ！？ / アンタたちも　ダマされたって / それは　すいませんね",
+  "en": "What!? He tricked you people too? I'm so sorry about that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_03:634-632"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:638",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "なんとか　しゅうりして / また　あそべるように　しますから / そのとき　きてくださいね",
+  "en": "I'll get it repaired somehow so everyone can have fun here again. Please come back then.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_03:638-636"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:646",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「しゅうりするって　いっても / いつまで　かかるんだろう / ・・・はぁ～あ",
+  "en": "I say I'll repair it, but how long is that going to take? ...Haaah.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_03:646-643"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:659",
+  "box": "speech",
+  "speaker": "かかりいん",
+  "by": "かかりいん",
+  "jp": "「すいません　ふなつきばが / こわれてしまって　ふねは / とうぶん　うごきません",
+  "en": "I'm sorry. The pier has been destroyed, so the boats won't be running for some time.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_03:659-656"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:691",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルの / つかれがとれた",
+  "en": "Pal felt refreshed.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_03:691-690"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:770",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:013C5601}ですね？",
+  "en": "{var:013C5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_03:770-769",
+   "SHC01_03:847-846"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_03:774",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:013D5601}こで / ￥{var:013E5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:013D5601} for ￥{var:013E5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SHC01_03:774-772",
+   "SHC01_03:851-849"
+  ],
+  "status": "done"
+ }
+]

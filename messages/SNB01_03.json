@@ -1,0 +1,30 @@
+[
+ {
+  "id": "SNB01_03:84",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「このまちの　はしを / わたったところにある / ヒャクダチでは",
+  "en": "They say that in Hyakudachi, just across this town's bridge...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_03:84-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_03:88",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "とっても　おいし～い / アイスクリームが / たべられるらしいぞ",
+  "en": "...you can eat some really deeelicious ice cream!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_03:88-86"
+  ],
+  "status": "done"
+ }
+]

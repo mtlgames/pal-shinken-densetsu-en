@@ -1,0 +1,72 @@
+[
+ {
+  "id": "COH01_03:183",
+  "box": "speech",
+  "speaker": "スッチーロボ",
+  "by": "スッチーロボ",
+  "jp": "「シキュウ　オウエンコウ / オウエンコウ・・・！",
+  "en": "REQUESTING BACKUP AT ONCE. REQUESTING BACKUP...!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_03:183-181"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_03:453",
+  "box": "speech",
+  "speaker": "ライトしまい",
+  "by": "ライトしまい",
+  "jp": "「うつくしい / うつくしい",
+  "en": "So beautiful,{nl}So beautiful,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_03:453-451"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_03:456",
+  "box": "text",
+  "speaker": "",
+  "by": "ライトしまい",
+  "jp": "わたしたち　ふたりの / わたしたち　ふたりの",
+  "en": "the two of us, in{nl}the two of us, in",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_03:456-455"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_03:459",
+  "box": "text",
+  "speaker": "",
+  "by": "ライトしまい",
+  "jp": "うつくしくない / うつくしくない",
+  "en": "so unbeautiful{nl}so unbeautiful",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_03:459-458"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_03:462",
+  "box": "text",
+  "speaker": "",
+  "by": "ライトしまい",
+  "jp": "はいぼく～ / はいぼく～",
+  "en": "a defeaaat!{nl}a defeaaat!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_03:462-461"
+  ],
+  "status": "done"
+ }
+]

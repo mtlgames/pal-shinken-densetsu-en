@@ -1,0 +1,478 @@
+[
+ {
+  "id": "EV_188:2",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パル！？",
+  "en": "Pal!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:2-2"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:4",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パル！",
+  "en": "Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:4-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:43",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　パル！ / やっと　めがさめたか？",
+  "en": "Hey, Pal! You awake at last?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:43-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:96",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・パル / ほんとうに　ありがとう",
+  "en": "...Pal. Thank you. Thank you so much.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:96-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:100",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お　ブチュ～っと　いくか？ / ブチュ～っと？",
+  "en": "Ooh, time for a big smoooch? A big, juicy smoooch?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:100-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:105",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　やめなよ / なんで　こう　いつも / ゲヒンなのかね",
+  "en": "You stop that. Honestly! Why must you always be so vulgar?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:105-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:109",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・あくしゅ / あくしゅ　してもらえますか？",
+  "en": "...A handshake. Would you shake hands with me?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_188:109-107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:115",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　パル！ / グウで　あくしゅは / できねぇだろ？",
+  "en": "Hey, Pal! You can't shake hands with a fist, can you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:115-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:121",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そりゃそうだ / グウじゃ　あくしゅは / できねぇよな",
+  "en": "Well, sure. Nobody can shake hands with a fist.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:121-118"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:124",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "・・・おい　パル / なにを　にぎっているんだ？",
+  "en": "...Hey, Pal. What's that you're holding?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:124-123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:127",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なんだい　それ？",
+  "en": "What is it, now?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:127-126"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:130",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・それは",
+  "en": "...That's...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:130-129"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:141",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それは　キバだった",
+  "en": "It was a fang.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:141-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:157",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ながく　つらいたたかいのひびが / ここちよい　ほてりへと / かわっていく",
+  "en": "The long, hard days of battle were turning into a pleasant glow.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:157-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:208",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「パル　よかったね / ようやく　カオルを / たすけだせたんだね",
+  "en": "I'm so glad for you, Pal. You've rescued Kaoru at last.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:208-205"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:212",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「これで　オレたちも / おやくゴメンってわけだ",
+  "en": "And that means our job here's done, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:212-210"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:216",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「これで　きもちよく / おわかれできるってもんだよね？",
+  "en": "Now we can say our goodbyes with a light heart, can't we?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_188:216-214"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:221",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "うん　いいこだ / ほんとうに　いいこだ / いいこだ　パルは・・・",
+  "en": "Yes, you're a good boy. You really are a good boy. Such a good boy, Pal...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:221-219"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:225",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なに　いいだすんだい / このコったら・・・",
+  "en": "What's this you're saying? Honestly, this child...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:225-224"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:230",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　なくなよ / かあちゃん・・・ / なんか　おいらまでよォ・・・",
+  "en": "Hey, don't cry, Ma... You're gonna set me off, too...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:230-227"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:257",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・あ・・・あれは！？",
+  "en": "...Wh... What's that!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:257-256"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:642",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「いよいよ　おむかえか？",
+  "en": "So they've come to fetch us at last, huh?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:642-641"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:722",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・しちふくじんさま / みずから！？",
+  "en": "...The Seven Lucky Gods, in person!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:722-720"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:779",
+  "box": "speech",
+  "speaker": "やまのかみ・びんぼうがみ",
+  "by": "やまのかみ・びんぼうがみ",
+  "jp": "「ははぁ～～～",
+  "en": "At your commaaand!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:779-778"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:807",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「むかえにきた / こちらへ　まいれ",
+  "en": "We have come to fetch you. Come forward.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:807-805"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:920",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「・・・バカめ！ / おまえたちではない！",
+  "en": "...Fools! Not you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:920-918"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:954",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「さぁ　こちらにまいるのだ！ / ・・・カオルよ",
+  "en": "Now, come over here! ...Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:954-952"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:958",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「パル　このひとたち / いったい　なんなの？",
+  "en": "Pal, who are these people?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:958-956"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:961",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "なぜだか　わからないけど / わたし　とてもこわい！",
+  "en": "I don't know why, but I'm so scared!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:961-960"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:966",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「しちふくじんさま / ごじょうだんは / おやめくださいまし",
+  "en": "O Seven Lucky Gods, please, spare us your little jokes.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:966-963"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:995",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「あ　アンタ！",
+  "en": "D-dear!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:995-994"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:1012",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「おまえと　はなしてはおらぬ！ / さぁ　くるのだ / カオルよ！！",
+  "en": "I am not speaking to you! Now come, Kaoru!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:1012-1009"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:1053",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「だいぶ　つよくなったようだな / パルよ・・・",
+  "en": "You have grown a good deal stronger, it seems, Pal...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_188:1053-1051"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_188:1058",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "ひとつ　このわしが / あいてをしてやろう / ぞんぶんに　うちかかって / まいるがよい！　ゆくぞ！",
+  "en": "Very well, I shall be your opponent. Come at me with all you have! Here I come!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_188:1058-1055"
+  ],
+  "status": "done"
+ }
+]

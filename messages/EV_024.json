@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_024:123",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「まったく　しつれいな / れんちゅうだな / けいさつを　よびますよ！",
+  "en": "How rude can you people be? I'm going to call the police!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_024:123-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024:296",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「な　なんだ？ / うわぁ～っ！",
+  "en": "Wh-what's that? Waaah!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_024:296-294"
+  ],
+  "status": "done"
+ }
+]

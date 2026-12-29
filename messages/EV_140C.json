@@ -1,0 +1,310 @@
+[
+ {
+  "id": "EV_140C:28",
+  "box": "speech",
+  "speaker": "イヌ",
+  "by": "イヌ",
+  "jp": "「こんにちワン",
+  "en": "How do you woof?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140C:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:61",
+  "box": "speech",
+  "speaker": "サル",
+  "by": "サル",
+  "jp": "「ウッキー！ / どうも　いい　てんキーですね",
+  "en": "Ook! Ook at that sky! Lovely weather, isn't it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140C:61-59"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:75",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「い　いまの・・・みた？",
+  "en": "D-Did you... see that just now?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:75-74"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:78",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あぁ　このめで　しっかりな",
+  "en": "Yeah. With my own two eyes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:78-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:83",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アタイらのくにでも / ふつうのイヌが　しゃべってる / ところなんて　みたことないよ！",
+  "en": "Even back home where we come from, I've never seen an ordinary dog talk!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:83-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:86",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こりゃあ　どういうこった",
+  "en": "What in blazes is going on here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:86-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:91",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「しかも　なかがわるい / サルとイヌが　いっしょに / あいさつしてたよね",
+  "en": "And dogs and monkeys are supposed to hate each other, but those two said hello together.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:91-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:96",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そういえば　さっきのモグラも / しゃべってたよな / ふしぎなことも　あるもんだなぁ",
+  "en": "Come to think of it, that mole back there could talk, too. Well, it's a funny old world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:96-93"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:100",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なに　のんきなこと / いってんのよ！",
+  "en": "How can you be so easygoing about it!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:100-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:104",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「まぁまぁ / そう　めくじらたてんなよ",
+  "en": "Now, now, don't go getting all worked up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:104-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:108",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "べつに　おれたちを / とってくおうって　わけじゃ / なさそうだしよ",
+  "en": "It ain't like they look ready to catch us and eat us or anything.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:108-106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:111",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "それに　はなしが　できるんなら / こっちは　ねがったりじゃねぇか",
+  "en": "And if they can talk, that's just what we need, ain't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:111-110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:115",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「あ　そうか！ / そうだよ　パル！",
+  "en": "Oh, of course! He's right, Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:115-113"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:118",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "これで　ヒャクダチのはなしも / きけるんだよ！",
+  "en": "Now we can ask them about Hyakudachi, too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:118-117"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:122",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そ　そうだね / ・・・ちょっと　きみわるいけど",
+  "en": "Y-Yes, I suppose so... It's a little creepy, though.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:122-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:126",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「よっしゃ！ / そんなら　そこらにいる",
+  "en": "All right! Then let's go up to",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:126-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:130",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "けだものたちに / かたっぱしから / はなしかけようぜ！",
+  "en": "every beast we see around here, one after another, and get talking!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:130-128"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:134",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "それで / はやいとこ　ヒャクダチに / カオルをたすけに　いこうぜ！",
+  "en": "And then it's off to Hyakudachi, quick as we can, to save Kaoru!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:134-132"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:138",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ちょ　ちょっと　アンタ / くちには　きをつけなよ！",
+  "en": "H-Hey, you! Watch your mouth!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:138-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:142",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "なんたって　むこうも / こっちのいってることが / わかってんだからね",
+  "en": "They can understand every word we say too, you know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:142-140"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:145",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "にどと　けだもの　なんて / いうんじゃないよ",
+  "en": "Don't you ever call them beasts again.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140C:145-144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140C:149",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おっと　そうだったな / すまねぇ　すまねぇ",
+  "en": "Whoops, right you are. Sorry, sorry.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140C:149-147"
+  ],
+  "status": "done"
+ }
+]

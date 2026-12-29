@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_066:86",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「どうし・・・た　ああっ！",
+  "en": "What's going... Aaah!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_066:86-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_066:89",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「・・・かいぞくせん？",
+  "en": "...A pirate ship?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_066:89-88"
+  ],
+  "status": "done"
+ }
+]

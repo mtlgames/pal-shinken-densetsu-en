@@ -1,0 +1,140 @@
+[
+ {
+  "id": "KMS03_03:56",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「ふっふっふっ / ばかなやつらだ / これでおれも・・・",
+  "en": "Heh heh heh. What a pack of fools. Now I'm finally gonna...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_03:56-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_03:94",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パルは　しらないだろうが / けいむしょって　けっこう / いごこちがいいらしいぜ",
+  "en": "You wouldn't know this, Pal, but they say prison's actually a pretty comfy place to stay.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_03:94-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_03:103",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・・・・",
+  "en": "......",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_03:103-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_03:144",
+  "box": "speech",
+  "speaker": "コロンブスたいし",
+  "by": "コロンブスたいし",
+  "jp": "「・・・はぁ～あ",
+  "en": "...Haaah...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_03:144-143",
+   "KMS04_03:22-21",
+   "KMS05_03:42-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_03:148",
+  "box": "speech",
+  "speaker": "コロンブスたいし",
+  "by": "コロンブスたいし",
+  "jp": "「お　おまえは　パル！",
+  "en": "Y-you! You're Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_03:148-147",
+   "KMS04_03:26-25",
+   "KMS05_03:22-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_03:151",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "おまえのせいで　オレのじんせい / だいなしだ！",
+  "en": "My life's a wreck, and it's all your fault!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_03:151-150",
+   "KMS04_03:29-28",
+   "KMS05_03:25-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_03:154",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "せっかく　ここのはこに / しょちょうを　かくして・・・",
+  "en": "I went to all the trouble of hiding the Police Chief in this box here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_03:154-153",
+   "KMS04_03:32-31",
+   "KMS05_03:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_03:158",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "クローンカオルをつかって / おまえらを　おびきよせるまでは / うまくいってたのに・・・",
+  "en": "I used Clone Kaoru to lure you lot in, and up to then it was all going so well...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_03:158-156",
+   "KMS04_03:36-34",
+   "KMS05_03:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_03:162",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "このしっぱいで　また / にとうへいから　やりなおし / ・・・はぁ～あ",
+  "en": "Now that I've botched it, I have to start over again from Private Second Class... Haaah...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_03:162-160",
+   "KMS04_03:40-38",
+   "KMS05_03:36-34"
+  ],
+  "status": "done"
+ }
+]

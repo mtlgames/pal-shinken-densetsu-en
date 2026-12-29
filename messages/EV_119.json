@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_119:94",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ごめんなさい / とつぜん　おしかけちゃって",
+  "en": "I'm sorry for dropping in on you all of a sudden.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_119:94-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_119:110",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「どうしても　あって / おれいを　いいたかったの",
+  "en": "I just had to see you, and say thank you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_119:110-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_119:114",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "それから　さっきは　あなたに / しつれいなこと　しちゃって / きを　わるくしないでね",
+  "en": "And I was rude to you earlier. Please don't feel bad about it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_119:114-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_119:117",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "けっして　わるぎが / あったわけじゃ　ないの",
+  "en": "I really didn't mean any harm.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_119:117-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_119:136",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ユキトくんに　ひさしぶりに / あえた　うれしさで / われを　わすれちゃって・・・",
+  "en": "I hadn't seen Yukito-kun for so long. I was so happy, I forgot myself...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_119:136-133"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_119:154",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「もし・・・ / よかったら　でいいんだけど",
+  "en": "If... Only if you don't mind, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_119:154-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_119:158",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "わたしのともだちの / イヌと　ネコのはなしを / きいてくれない？",
+  "en": "Would you listen to a story about my friends, a dog and a cat?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_119:158-156"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_119:180",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「あのね　とっても　おかしな / イヌと　ネコなの・・・",
+  "en": "You see, they're a very funny dog and cat...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_119:180-178"
+  ],
+  "status": "done"
+ }
+]

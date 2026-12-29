@@ -1,0 +1,63 @@
+"""How English is laid out in Pal's boxes. tools/batches.py checks with it and the build must insert with it.
+
+A dialogue window is 36 cells x 4 rows (docs/boxes.tsv). A speaker's name takes the first row. English is stored as
+running text; wrap() breaks it. {nl} forces a break. Menu groups are drawn with tools/menufont.py and measured in pixels.
+"""
+import re
+
+import menufont
+
+COLS = 36
+ROWS = 4
+CODE = re.compile(r"\{[^}]*\}")
+# Longest expansion of each macro, in cells: the longest names and numbers the game can substitute.
+SIZES = {"target": 18, "actor": 18, "item": 16, "status": 10, "element": 7, "spell": 10, "number": 7, "heart": 2}
+VAR = 10
+# Pixels for the menu renderer: item column before the quantity, effect rows, status fields, one-line choices.
+PIXELS = {"item": 72, "effect": 100, "party": 64, "equipment": 65, "choice": 132}
+
+
+def size(word):
+    """Cells one unbroken word can take on screen."""
+    total = 0
+    for part in re.split(r"(\{[^}]*\}|L?%s)", word):
+        if part.endswith("%s"):
+            total += 3 if part[0] == "L" else 16  # a level (L99); a name
+        elif part.startswith("{"):
+            name = part[1:-1].partition(":")[0]
+            total += VAR if name == "var" else SIZES.get(name, 0)
+        else:
+            total += len(part)
+    return total
+
+
+def wrap(text, cols=COLS):
+    """Fewest lines, then the most even ones, so no line ends up holding a lone word."""
+    out = []
+    for block in text.split("{nl}"):
+        words = block.split(" ")
+        n = len(words)
+        widths = [size(w) for w in words]
+        best = [None]*n + [(0, 0, n)]
+        for i in range(n-1, -1, -1):
+            used = -1
+            for j in range(i, n):
+                used += widths[j] + 1
+                if used > cols and j > i:
+                    break
+                lines, cost, _ = best[j+1]
+                slack = max(cols-used, 0)
+                option = (lines+1, cost + (slack*slack if j+1 < n else slack*slack//4), j+1)
+                if best[i] is None or option < best[i]:
+                    best[i] = option
+        i = 0
+        while i < n:
+            j = best[i][2]
+            out.append(" ".join(words[i:j]))
+            i = j
+    return out
+
+
+def pages(text):
+    """Text between button waits and window resets: each part starts on an empty window."""
+    return [p for p in re.split(r"(?:\{(?:wait|reset|page)\})+", text) if p.strip()]

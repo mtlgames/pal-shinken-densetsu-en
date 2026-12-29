@@ -1,0 +1,96 @@
+[
+ {
+  "id": "ZAS01_06:21",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ダンボールを / てにいれた！",
+  "en": "Pal got some Cardboard!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_06:21-19",
+   "ZAS02_06:21-19",
+   "ZAS02_14:181-179",
+   "KKO03_08:34-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_06:32",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ダンボールを / みつけた",
+  "en": "Pal found some Cardboard.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_06:32-30",
+   "ZAS02_06:30-28",
+   "ZAS02_14:189-187",
+   "KKO03_08:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_06:57",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / じゅうたんを / てにいれた！",
+  "en": "Pal got a Carpet!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_06:57-55",
+   "ZAS02_06:55-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_06:68",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / じゅうたんを / みつけた",
+  "en": "Pal found a Carpet.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_06:68-66",
+   "ZAS02_06:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_06:83",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「このなかは / ダンジョンになってて",
+  "en": "It's a dungeon in there,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_06:83-81",
+   "ZAS02_06:79-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_06:85",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "すごく　あぶないんだ",
+  "en": "and it's really dangerous.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_06:85-85",
+   "ZAS02_06:81-81"
+  ],
+  "status": "done"
+ }
+]

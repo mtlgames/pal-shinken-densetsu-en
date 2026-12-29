@@ -1,0 +1,664 @@
+[
+ {
+  "id": "KKU01_01:337",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「やっと　かえってきたな / なんだか　なつかしいぜ / おまえもそうおもうだろ？　パル",
+  "en": "Home at last! Kinda takes you back, don't it? Bet you feel the same, eh, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:337-334"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:339",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "え？　みおぼえがない？",
+  "en": "Huh? You don't recognize it?",
+  "pre": "{callback:0265}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:339-339"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:343",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "！　そうか　おまえは / ウラにきたのは / はじめてなんだな",
+  "en": "Oh! That's right, this is your first time on the back side, ain't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:343-341"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:346",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ここは　カミのクニの / ウラがわなんだ",
+  "en": "This here's the back side of the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:346-345"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:350",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おれたちみたいに　まだまだ / しゅぎょうのたりねえ / カミがすんでいるのさ",
+  "en": "It's where gods like us live, the ones who still got a whole lotta training to do.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:350-348"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:354",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "しちふくじんさまたちみてえな / りっぱな　カミさまは / オモテがわに　すんでるんだ",
+  "en": "The fine, upstanding gods, like the Seven Lucky Gods, they live over on the front side.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:354-352"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:359",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ！　そんなことより / はやいとこ　うしろがみさんに / あいにいこうよ！",
+  "en": "Never mind all that, you! Let's hurry up and go see Ushirogami-san!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:359-356"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:363",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おう　そうだったな / さ　いこうぜ！　パル",
+  "en": "Oh yeah, that's right. Okay, let's get a move on, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:363-361"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:388",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「カミのクニには　オモテと / ウラがあってのう",
+  "en": "The Land of the Gods has a front side and a back side, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:388-386"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:392",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "このウラには　わしらのような / まだまだ　とくのひくいカミが / くらしておる",
+  "en": "Here on the back side live gods like us, who are still rather low in virtue.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:392-390"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:396",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "オモテには　しちふくじんさまの / ような　とくのたかいかたがたが / いらっしゃるのじゃ",
+  "en": "On the front side are those of high virtue, such as the Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:396-394"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:405",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "カミのクニのオモテには / ほくてんもんを　とおって / いくのじゃが・・・",
+  "en": "To reach the front side of the Land of the Gods, one passes through the North Heaven Gate...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:405-403"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:409",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "ほくてんもんは / そのなのとおり　きたの / まんなかあたりにある",
+  "en": "The North Heaven Gate, as the name says, is up north, around the middle.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:409-407"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:412",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "４ひきのキツネが　めじるしの / おおきなほこらじゃよ",
+  "en": "It's a big shrine. Look for the four foxes that mark the spot.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:412-411"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:417",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わしらも　いずれは / オモテでくらしたい / もんじゃのう",
+  "en": "Ah, how I'd love for us to live on the front side too, one of these days.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:417-415"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:447",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「たすけがみのいえに / いきたいのか？",
+  "en": "You want to go to Tasukegami's house?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:447-445"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:450",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "たすけがみのいえは / くもがみのいえの　みなみじゃ",
+  "en": "Tasukegami's house is south of Kumogami's house.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:450-449"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:455",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「はやてがみのいえに / いきたいのか？",
+  "en": "You want to go to Hayategami's house?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:455-453"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:459",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "はやてがみのいえは / めがみのいえから / ずっとひがしにいったあたりじゃ",
+  "en": "Hayategami's house is a long way east of Megami's house.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:459-457"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:464",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「めがみのいえに / いきたいのか？",
+  "en": "You want to go to Megami's house?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:464-462"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:468",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "めがみのいえは / おにがみのいえの / みなみのほうにあるぞ",
+  "en": "Megami's house is to the south of Onigami's house.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:468-466"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:473",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「くもがみのいえに / いきたいのか？",
+  "en": "You want to go to Kumogami's house?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:473-471"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:476",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "くもがみのいえは / たすけがみのいえの　きたじゃ",
+  "en": "Kumogami's house is north of Tasukegami's house.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:476-475"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:481",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「おにがみのいえに / いきたいのか？",
+  "en": "You want to go to Onigami's house?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:481-479"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:485",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "おにがみのいえは / たすけがみのいえの / ほくせいじゃ",
+  "en": "Onigami's house is northwest of Tasukegami's house.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:485-483"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:490",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「うしろがみのいえに / いきたいのか？",
+  "en": "You want to go to Ushirogami's house?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:490-488"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:494",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "うしろがみのいえは / ほくてんもんの / みなみのほうにあるぞ",
+  "en": "Ushirogami's house is to the south of the North Heaven Gate.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:494-492"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:507",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ああ　うしろがみチャン・・・ / いったい　いつになれば / ふりむいてくれるのやら",
+  "en": "Ahh, Ushirogami-chan... When, oh when, will you ever look my way?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:507-504"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:520",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「わしとしたことが / だいじなまきものを　どこかで / おとしてしまってのう",
+  "en": "How careless of me. I've gone and dropped my precious scroll somewhere.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:520-517"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:524",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "こんなときに　めがみが / おってくれたら　すぐに / みつかるんじゃが・・・",
+  "en": "If only Megami were here at a time like this, it would turn up in no time...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:524-522"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:526",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "こまった　こまった",
+  "en": "Oh dear, oh dear.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:526-526"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:539",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「わしらカミのなかには / かわった　のうりょくをもった / れんちゅうがおってのう",
+  "en": "Among us gods, you see, there's a bunch with rather unusual abilities.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:539-536"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:544",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "とくしゅじゅつしん　といって / ほかの　カミたちとは / ちょっと　ちがうあつかいを / うけておるんじゃ",
+  "en": "They're known as the special gods, and they get treated a little differently from the rest of us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:544-541"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:549",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "ちからはよわいが / ほかのカミには　まねのできぬ / じぶんだけの　のうりょくを / もっておる・・・",
+  "en": "Their power is weak, but each has an ability all their own, one that no other god can copy...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:549-546"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:552",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "いわば　こせいはぞろいの / れんちゅうなのじゃ",
+  "en": "You might say every last one of them is a character.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:552-551"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:565",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「このところ　にんげんかいも / さわがしいようじゃが / どうなっとるのかのう",
+  "en": "The human world has been in an uproar of late as well. What can be going on down there?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:565-562"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:569",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "しちふくじんさまたちや / ゼウスさまも　シュミセンに / おこもりがちだそうな",
+  "en": "They say the Seven Lucky Gods and Zeus-sama are forever shut away on Shumisen, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:569-567"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:572",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "わしらの　しらぬところで / なにかが　おこっとるようじゃ",
+  "en": "Something seems to be happening that we know nothing about.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:572-571"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:585",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「とくしゅじゅつしんたちは / ふといきずなで / むすばれておるのでな",
+  "en": "The special gods are joined to one another by a powerful bond.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:585-582"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:589",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "なかまに　するためには / とくしゅじゅつしんたちの / はなしを　りかいすることだ",
+  "en": "To make them your companions, you must understand what each of the special gods tells you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:589-587"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:602",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「これよりさきのやしろのなかから / カミのクニのオモテがわに / つながっておる",
+  "en": "The shrine ahead leads through to the front side of the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:602-599"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:852",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なんか　こうごうしいね / あたりまえか！ / カミさまのクニだもんね",
+  "en": "It feels sort of holy here, doesn't it? Well, of course it does! It's the land of the gods, after all.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:852-849",
+   "KKU01_02:130-127",
+   "KKU01_03:141-138",
+   "KKU01_04:150-147",
+   "KKU01_05:142-139",
+   "KKU01_06:149-146",
+   "KKU01_07:116-113",
+   "KKU01_08:76-73",
+   "KKU01_10:58-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:858",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ちょっと　はなれただけなのに / ずいぶんと　るすにしたような / かんじだねぇ",
+  "en": "We weren't gone all that long, but it feels like we've been away for ages.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:858-855",
+   "KKU01_02:136-133",
+   "KKU01_03:147-144",
+   "KKU01_04:156-153",
+   "KKU01_05:148-145",
+   "KKU01_06:155-152",
+   "KKU01_07:122-119",
+   "KKU01_08:82-79",
+   "KKU01_10:64-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:863",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「にんげんの　せかいのほうが / おれは　すきだな",
+  "en": "If you ask me, I like the human world better.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_01:863-861",
+   "KKU01_02:141-139",
+   "KKU01_03:152-150",
+   "KKU01_04:161-159",
+   "KKU01_05:153-151",
+   "KKU01_06:160-158",
+   "KKU01_07:127-125",
+   "KKU01_08:87-85",
+   "KKU01_10:69-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_01:867",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "わかい　おねえちゃんもいるし / いろいろと / おもしろそうなものがあるしな",
+  "en": "It's got pretty young ladies, and all kinds of stuff that looks like a good time.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_01:867-865",
+   "KKU01_02:145-143",
+   "KKU01_03:156-154",
+   "KKU01_04:165-163",
+   "KKU01_05:157-155",
+   "KKU01_06:164-162",
+   "KKU01_07:131-129",
+   "KKU01_08:91-89",
+   "KKU01_10:73-71"
+  ],
+  "status": "done"
+ }
+]

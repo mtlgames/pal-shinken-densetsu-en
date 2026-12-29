@@ -1,0 +1,58 @@
+[
+ {
+  "id": "KMS07_04:11",
+  "box": "speech",
+  "speaker": "ユキトパパ",
+  "by": "ユキトパパ",
+  "jp": "「ユキトが　かえってきたら / かぞくで　べっそうにでも / いくとしよう",
+  "en": "When Yukito comes home, let us all go to our holiday house or some such place, as a family.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_04:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_04:15",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキトパパ",
+  "jp": "カオルちゃんも　さそって / あげれば　ユキトのヤツ / きっと　よろこぶぞ",
+  "en": "If we invite Kaoru-chan along, too, I am sure that Yukito will be delighted.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_04:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_04:17",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキトパパ",
+  "jp": "うん　そうしよう！",
+  "en": "Yes, let us do that!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_04:17-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_04:30",
+  "box": "speech",
+  "speaker": "ユキトママ",
+  "by": "ユキトママ",
+  "jp": "「ユキトったら / いつになったら / かえってくるのかしら？",
+  "en": "That Yukito. I wonder when he will ever come home?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_04:30-27"
+  ],
+  "status": "done"
+ }
+]

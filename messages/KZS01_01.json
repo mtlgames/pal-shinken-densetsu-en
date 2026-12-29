@@ -1,0 +1,430 @@
+[
+ {
+  "id": "KZS01_01:415",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「どうしたんだ？　ユキト",
+  "en": "What's up, Yukito?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:415-414",
+   "EV_088:36-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:419",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なんか　ここって　むかし / きたことがあるような・・・",
+  "en": "It's just... I have a feeling I've been here before, a long time ago...",
+  "pre": "{callback:0266}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:419-417"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:423",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「まさか？ / きのせいじゃないのかい？",
+  "en": "You can't have. Isn't it just your imagination?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:423-421"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:446",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・うん　まちがいない！ / ボクは　むかし　ここに / きたことがあるよ！",
+  "en": "...No, I'm sure of it! I have been here before, back when I was little!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:446-443"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:449",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お　おまえ・・・グレてたのか？",
+  "en": "Y-You... You used to be a juvenile delinquent?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:449-448"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:452",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "{callback:0865}{callback:0866}{callback:0867}きたことあるって / かいぞくせんだぞ　ここは",
+  "en": "{callback:0865}{callback:0866}{callback:0867}What do you mean, you've been here? This here's a pirate ship!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:452-451"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:455",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうだ！　シラクサでみたんだ！",
+  "en": "That's it! I saw it in Syracuse!",
+  "pre": "{callback:0566}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:455-454"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:458",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「シラクサ？",
+  "en": "Syracuse?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:458-457"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:469",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「うん！　これとおんなじセットの / かいぞくせんが　シラクサの / ヘルスセンターにあったんだよ！",
+  "en": "Yes! There was a pirate ship set just like this one at the Health Center in Syracuse!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:469-466"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:472",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだそりゃ？",
+  "en": "What the heck's that?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:472-471"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:475",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「だけど　どうして・・・？？？",
+  "en": "But then, why is it...???",
+  "pre": "{callback:0266}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:475-474"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:479",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「まあまあ　あんまし / こまかいこと　きにしないで！",
+  "en": "Now, now, don't sweat the small stuff!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:479-477"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:487",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "さきを　いそごうぜ！　パル！",
+  "en": "Let's keep moving, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_01:487-487"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:539",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なっ　なんだあ！？",
+  "en": "Wh-What the heck!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_01:539-538"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:585",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ふねに　とりついていた / じゃあくないしが / じったいとなって / おそいかかってきた！",
+  "en": "The Evil Will that possessed the ship took solid form and attacked!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_01:585-582"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:589",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いまのは？",
+  "en": "What was that just now?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:589-588"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:593",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「サクランのまちで / たたかったのと　にてたな",
+  "en": "Looked a lot like that thing we fought back in Sakuran.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:593-591"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:598",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ユキト / {callback:0266}「このかいぞくせんが / かんじょうマシーンと / かんけいあるのかな？",
+  "en": "Yukito{nl}{callback:0266}Do you think this pirate ship has something to do with an Emotion Machine?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:598-595"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:601",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "それらしい　きかいは / みあたらなかったけど・・・",
+  "en": "Didn't see any machine like that around here, though...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_01:601-600"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:672",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ライトを / てにいれた！",
+  "en": "Pal got a Flashlight!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_01:672-670"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:680",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ライトを / みつけた",
+  "en": "Pal found a Flashlight.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:680-678"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:706",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ラジオを / てにいれた！",
+  "en": "Pal got a Radio!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_01:706-704"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:714",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ラジオを / みつけた",
+  "en": "Pal found a Radio.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:714-712"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:722",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「かいぞくって / ほんとうに　いたんだね / ほんのなかでみるのは　いいけど",
+  "en": "So there really are such things as pirates. It's fine when they're in a book...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:722-719",
+   "KZS01_02:229-226",
+   "KZS01_03:561-558",
+   "KZS01_04:185-182",
+   "KZS01_05:104-101",
+   "KZS01_06:107-104",
+   "KZS01_07:24-21",
+   "KZS01_08:24-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:725",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "じっさいに / あうことになるなんてなあ",
+  "en": "But I never thought I'd actually meet any.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_01:725-724",
+   "KZS01_02:232-231",
+   "KZS01_03:564-563",
+   "KZS01_04:188-187",
+   "KZS01_05:107-106",
+   "KZS01_06:110-109",
+   "KZS01_07:27-26",
+   "KZS01_08:27-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:731",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「にんげんのせかいは　どうも / やっかいなれんちゅうが / はびこってるようだね",
+  "en": "The human world does seem to be crawling with troublesome types, doesn't it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_01:731-728",
+   "KZS01_02:238-235",
+   "KZS01_03:570-567",
+   "KZS01_04:194-191",
+   "KZS01_05:113-110",
+   "KZS01_06:116-113",
+   "KZS01_07:33-30",
+   "KZS01_08:33-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:736",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「しかし　にんげんてやつらは / ヒマなのが　おおいなあ",
+  "en": "Boy, an awful lot of these humans got too much time on their hands.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_01:736-734",
+   "KZS01_02:243-241",
+   "KZS01_03:575-573",
+   "KZS01_04:199-197",
+   "KZS01_05:118-116",
+   "KZS01_06:121-119",
+   "KZS01_07:38-36",
+   "KZS01_08:38-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_01:740",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "こんど　あいつらにまとめて / とりついて　すんごいびんぼうに / してやろうか",
+  "en": "Maybe I'll haunt the whole bunch of them one of these days and make them good and broke.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_01:740-738",
+   "KZS01_02:247-245",
+   "KZS01_03:579-577",
+   "KZS01_04:203-201",
+   "KZS01_05:122-120",
+   "KZS01_06:125-123",
+   "KZS01_07:42-40",
+   "KZS01_08:42-40"
+  ],
+  "status": "done"
+ }
+]

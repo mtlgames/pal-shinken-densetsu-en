@@ -1,0 +1,44 @@
+[
+ {
+  "id": "KMS07_15:12",
+  "box": "speech",
+  "speaker": "しゅふ",
+  "by": "しゅふ",
+  "jp": "「れんぽうせいふは　せきにんを / ノストラダムスって　ひとに / おしつけていたから",
+  "en": "The Federal Government kept pushing all the responsibility onto that Nostradamus person.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_15:12-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_15:15",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "あんな　だいじけんになるんだわ / ・・・でも　よくかんがえると",
+  "en": "That's how you get such a huge scandal. ...But now that I think about it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_15:15-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_15:19",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "わたしたちも　せきにんを / れんぽうせいふに / おしつけてるのかしら・・・？",
+  "en": "Maybe we're pushing our own responsibility onto the Federal Government, too...?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_15:19-17"
+  ],
+  "status": "done"
+ }
+]

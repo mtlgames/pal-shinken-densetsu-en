@@ -1,0 +1,156 @@
+[
+ {
+  "id": "EV_036:3",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あっ　うたが　きこえてきた！ / カオルから　きいた　うたと / まったく　おんなじだ",
+  "en": "Ah, I can hear the song! It's exactly the same as the one I heard from Kaoru!",
+  "pre": "{callback:0166}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:8",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おっ　そうか / じゃ　このちかくに　カオルが / いるんだな",
+  "en": "Oh yeah? Then Kaoru's gotta be somewhere close by.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:8-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:12",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「どうやら　あなのしたから / きこえてるよ",
+  "en": "I think it's coming from down in that hole.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:12-10"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:16",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あのあなのしたに / カオルが　いるんだな",
+  "en": "So Kaoru's down that hole, huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:16-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:20",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "つごうのいいことに / ハシゴまで　あるぜ / はやく　おりてみようぜ",
+  "en": "And look at that, there's even a ladder. What luck! C'mon, let's get down there!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:20-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:23",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「もう　アンタは　せっかちだね",
+  "en": "Honestly, you're always in such a rush.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:28",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おれは　せっかちじゃねぇ / おれは　パルのおもいを / かわりに　いってやってるだけだ",
+  "en": "I ain't in a rush! I'm just saying what Pal's thinking, on his behalf.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:28-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:30",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "なぁ　パル？",
+  "en": "Right, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:30-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:34",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "パル　なんで　そんなかお / するんだよ / はい　はい　オレがわるかったよ",
+  "en": "Pal, what're you making that face for? All right, all right, my mistake.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:34-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:39",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「とうちゃん！ / なに　いじけてんだよ / さっさと　いくよ！",
+  "en": "Dear! What are you sulking for? Come on, get a move on!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_036:39-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_036:42",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「かあちゃん　まって！",
+  "en": "Ma, wait for me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_036:42-41"
+  ],
+  "status": "done"
+ }
+]

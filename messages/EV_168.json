@@ -1,0 +1,268 @@
+[
+ {
+  "id": "EV_168:13",
+  "box": "speech",
+  "speaker": "ピタゴラスだいそうじょう",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "「ええい　うろたえるでない！",
+  "en": "Silence! Compose yourselves!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:13-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:18",
+  "box": "text",
+  "speaker": "",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "しれたこと / どちらか　かたほうが / みこのなを　かたる / にせものなり",
+  "en": "It is perfectly obvious. One of the two is an impostor, falsely claiming the name of shrine maiden.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:18-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:22",
+  "box": "text",
+  "speaker": "",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "おおかた / しっぱいさくが / まぎれこんだのであろう",
+  "en": "No doubt one of the failures has found its way in here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:26",
+  "box": "text",
+  "speaker": "",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "・・・ほんものの　はずはない / どちらにしろ / ほおっておけばよい",
+  "en": "...It cannot possibly be the real one. In either case, you may simply leave it be.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_168:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:51",
+  "box": "speech",
+  "speaker": "カオルのおばさん",
+  "by": "カオルのおばさん",
+  "jp": "「あ！　くせもの！",
+  "en": "Ah! Intruders!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:51-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:56",
+  "box": "speech",
+  "speaker": "ピタゴラスだいそうじょう",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "「！　きさまは　パル！？ / そうか　これは / きさまのしわざか",
+  "en": "! You are... Pal!? I see. So this is your doing!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:56-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:60",
+  "box": "text",
+  "speaker": "",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "きょうだんを　りようして / レジスタンスを　ほねぬきにする / このじゅうような　けいかく",
+  "en": "We are using the Cult to rob the Resistance of its backbone. In this vital plan...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:60-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:63",
+  "box": "text",
+  "speaker": "",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "これいじょうの　じゃまは / させん",
+  "en": "...I will tolerate no further interference!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:63-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:66",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なにを　しゃらくせい！",
+  "en": "Aw, stuff a sock in it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:66-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:71",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだよ / アタイたちを / だれだとおもってるんだい",
+  "en": "That's right! Just who do you think you're talking to?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:71-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:75",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おう！ / ほんものの　カミさまにむかって",
+  "en": "Yeah! You're standing in front of real live gods here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:75-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:78",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "カミをなのるなんざ / かたはら　いてえや",
+  "en": "...and you've got the nerve to call yourself one? Don't make me laugh!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:78-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:82",
+  "box": "speech",
+  "speaker": "ピタゴラスだいそうじょう",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "「！！ / カ　カミさま！？",
+  "en": "!! G-Gods!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:85",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「いけね",
+  "en": "Oops.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:85-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:89",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「さすが　うちのひと / いうときゃいうねぇ",
+  "en": "That's my old man! He can really tell them when he wants to!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:89-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:92",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「へっ　あたぼうよ",
+  "en": "Heh! You bet I can!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:97",
+  "box": "speech",
+  "speaker": "ピタゴラスだいそうじょう",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "「ばかめ　われらは / カミをこえた / ノストラダムスいいんかい",
+  "en": "Fools! We are the Nostradamus Committee, and we have surpassed the gods!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:97-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:101",
+  "box": "text",
+  "speaker": "",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "おまえらもまとめて / わが　しもべへと / いざなってやるわ",
+  "en": "I shall make obedient servants of you as well, every last one of you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_168:101-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_168:104",
+  "box": "text",
+  "speaker": "",
+  "by": "ピタゴラスだいそうじょう",
+  "jp": "・・・いでよ！ / かんじょうマッシーンッ！",
+  "en": "...Come forth! Emotion Machiiine!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_168:104-103"
+  ],
+  "status": "done"
+ }
+]

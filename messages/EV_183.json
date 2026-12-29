@@ -1,0 +1,142 @@
+[
+ {
+  "id": "EV_183:1",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・パル！",
+  "en": "...Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_183:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183:51",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだ　ピーコじゃねえか / どうした？",
+  "en": "Oh, it's just Piko. What's up?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_183:51-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183:55",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・いや　ちがう！ / キミは・・・カオルだね？",
+  "en": "...No, wait! You're... Kaoru, aren't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_183:55-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183:58",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ええ",
+  "en": "Yes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_183:58-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183:63",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なぬ！？　するってえと・・・ / ここにいるのが　ほんものの / カオルで・・・？？？",
+  "en": "Say what!? So that means... this one here's the real Kaoru, and...???",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_183:63-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183:68",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ノストラダムスが / つれさったのは / ピーコさんなの",
+  "en": "The one Nostradamus took away is Piko-san.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_183:68-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183:73",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こんがらがってきやがったぜ！ / いったい　いつのまに / すりかわったんだ？",
+  "en": "Now my head's in a tangle! When in blazes did you two switch?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_183:73-70"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183:78",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ピーコさんが　わたしに / このふくをきせて・・・ / ・・・わたしのみがわりに・・・",
+  "en": "Piko-san dressed me in these clothes... ...and took my place...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_183:78-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183:82",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・・・・・・・・・・ / ・・・ピーコ・・・・・・",
+  "en": "............ ...Piko......",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_183:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183:84",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "・・・ピーコ！",
+  "en": "...Piko!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_183:84-84"
+  ],
+  "status": "done"
+ }
+]

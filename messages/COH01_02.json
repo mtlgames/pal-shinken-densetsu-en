@@ -1,0 +1,157 @@
+[
+ {
+  "id": "COH01_02:43",
+  "box": "speech",
+  "speaker": "きちょう",
+  "by": "きちょう",
+  "jp": "「き　きんきゅうじたいだ！",
+  "en": "Th-This is an emergency!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_02:43-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:47",
+  "box": "text",
+  "speaker": "",
+  "by": "きちょう",
+  "jp": "みなさん！ / いそいで　ざせきに　ついて！ / シートベルトをしてください！",
+  "en": "Everyone! Please return to your seats at once! Fasten your seat belts!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_02:47-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:53",
+  "box": "speech",
+  "speaker": "きちょう",
+  "by": "きちょう",
+  "jp": "「さすがの　わたしも / こんかいばかりは / ほねがおれました",
+  "en": "Even for me, that was a backbreaking piece of work.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_02:53-50",
+   "ZAS01_03:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:58",
+  "box": "text",
+  "speaker": "",
+  "by": "きちょう",
+  "jp": "なんといっても / ドームにかこまれた　ばしょに / おろさなければ / いけませんでしたからね",
+  "en": "After all, I had to bring her down in a place enclosed by a dome.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_02:58-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:62",
+  "box": "text",
+  "speaker": "",
+  "by": "きちょう",
+  "jp": "てもとが　くるったら / だいさんじに / なるところでしたよ",
+  "en": "If my hand had slipped, it would have been a terrible disaster.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_02:62-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:94",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「ありがとうございました",
+  "en": "Thank you very much.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_02:94-93"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:97",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "いやあ　それにしても / みなさん　おつよいですね",
+  "en": "I must say, though, you're all remarkably strong.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_02:97-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:103",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「みなさん！ / いそいで　ざせきに　ついて！ / シートベルトをしてください！",
+  "en": "Everyone! Please return to your seats at once! Fasten your seat belts!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_02:103-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:107",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「さすがに　きちょうはスゴイです",
+  "en": "Our Pilot really is incredible.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_02:107-106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:111",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "あのじょうきょうで　れいせいに / ドームのすきまを / とらえるなんて",
+  "en": "To stay so calm in a situation like that and find the gap in the dome...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_02:111-109"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_02:114",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "まさに　カミわざとしか / いいようがありません！",
+  "en": "There's no other way to put it. It was an act of God!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_02:114-113"
+  ],
+  "status": "done"
+ }
+]

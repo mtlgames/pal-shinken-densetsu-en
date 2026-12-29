@@ -1,0 +1,128 @@
+[
+ {
+  "id": "EV_033:93",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「また　じしんだぁ～！",
+  "en": "Not another earthquake!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_033:93-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_033:97",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「まだ　まちが / うごきつづけて　いるんだね",
+  "en": "So the town is still moving, then.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_033:97-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_033:101",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "へんだな？　じしんを / おこしてたのは　さっきの / あのひとだったんだろ？",
+  "en": "That's strange. Wasn't it that man from before who was causing the earthquakes?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_033:101-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_033:105",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "もう　いなくなったのに / じしんが　また　おこるって / へんだよね",
+  "en": "He isn't here anymore, so it's odd for there to be another earthquake, don't you think?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_033:105-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_033:108",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだねぇ",
+  "en": "It certainly is.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_033:108-107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_033:112",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こいつが　さいごのひとはなって / やつじゃねぇか？",
+  "en": "You figure this is what they call going out with a bang?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_033:112-110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_033:115",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうかも・・・",
+  "en": "Maybe it is...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_033:115-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_033:163",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「な　な / あれは　なんなんじゃ？",
+  "en": "Wh-wh-what in blazes is that thing!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_033:163-161"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_033:170",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "サクランのまちに　やどっていた / じゃあくないしが / おそいかかってきた！",
+  "en": "The Evil Will dwelling in the town of Sakuran attacked!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_033:170-168"
+  ],
+  "status": "done"
+ }
+]

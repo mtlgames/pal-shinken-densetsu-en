@@ -1,0 +1,254 @@
+[
+ {
+  "id": "EV_EX07:454",
+  "box": "speech",
+  "speaker": "スカウトマン",
+  "by": "スカウトマン",
+  "jp": "「ちょうろうさま　こんどこそ / ほんとうのゆうしゃです",
+  "en": "Elder-sama, this time I've brought you the real thing. True heroes!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:454-452"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:457",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "わたしのめがねに　くるいは / ありません",
+  "en": "You can trust my eye. It is never wrong.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:457-456"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:460",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "うえから　したまで　ユユっと / ゆうしゃで　ありまして・・・",
+  "en": "From top to bottom, they are heroes, every last inch of them...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:460-459"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:464",
+  "box": "speech",
+  "speaker": "ちょうろう",
+  "by": "ちょうろう",
+  "jp": "「わかった　わかった / あえば　わかるんじゃ！",
+  "en": "All right, all right! I shall know when I meet them!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX07:464-462"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:472",
+  "box": "speech",
+  "speaker": "スカウトマン",
+  "by": "スカウトマン",
+  "jp": "「どうです　このものたちは！",
+  "en": "Well, sir? What do you say to these fellows!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:472-471"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:475",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "よろいのひかり　むねのあつさ / てにした　けんのするどさ",
+  "en": "The gleam of that armor, the depth of those chests, the keen edge of the swords in their hands...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:475-474"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:478",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "まさに　これぞ　ゆうしゃと / いうほか　ありますまい！",
+  "en": "Why, there is simply no other word for them but heroes!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:478-477"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:481",
+  "box": "speech",
+  "speaker": "ちょうろう",
+  "by": "ちょうろう",
+  "jp": "「・・・ちがうな",
+  "en": "...No.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX07:481-480"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:489",
+  "box": "speech",
+  "speaker": "スカウトマン",
+  "by": "スカウトマン",
+  "jp": "「えっ？",
+  "en": "Huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:489-488"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:494",
+  "box": "speech",
+  "speaker": "ちょうろう",
+  "by": "ちょうろう",
+  "jp": "「ちがうといったら　ちがう / よいか　ほんとうのゆうしゃはな / めで　きまるんじゃ",
+  "en": "When I say no, I mean no! Listen well. A true hero is known by the eyes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:494-491"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:497",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "ひとみのかがやきで / つたえるものなのじゃ",
+  "en": "It is the light in the eyes that tells the tale.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:497-496"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:499",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "わしゃ　もう　もどるぞ！",
+  "en": "I am going back now!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX07:499-499"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:507",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「ちょうろうさま！",
+  "en": "Elder-sama!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:507-506"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:510",
+  "box": "speech",
+  "speaker": "ちょうろう",
+  "by": "ちょうろう",
+  "jp": "「なんじゃ　おまえたち！",
+  "en": "What is it, you little ones!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:510-509"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:515",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「ちょうろうさま！ / また　ゆうしゃさまのはなしを / きかせて！",
+  "en": "Elder-sama! Tell us the story about the hero again!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:515-512"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:519",
+  "box": "speech",
+  "speaker": "ちょうろう",
+  "by": "ちょうろう",
+  "jp": "「・・・ふ～む　ずいぶん / むかしのはなし　じゃから・・・",
+  "en": "...Hmmm. That was a very long time ago, you know...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:519-517"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:522",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "すこし　わすれて　しまったが / それよりも・・・",
+  "en": "I have forgotten a little of it. But never mind that...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX07:522-521"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX07:526",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "ゆうしゃでは　ないが / とても　ゆうきを　もった / しょうねんのはなしをしてやろう",
+  "en": "He was no hero, but let me tell you the story of a boy who had great courage.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX07:526-524"
+  ],
+  "status": "done"
+ }
+]

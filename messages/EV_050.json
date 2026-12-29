@@ -1,0 +1,198 @@
+[
+ {
+  "id": "EV_050:2",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「まいったよ / これが　ひとめぼれってやつか？",
+  "en": "I'm done for. Is this what they call love at first sight?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:5",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「どうかしたんですか？",
+  "en": "Is something the matter?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:8",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「！　い　いやなんでもない",
+  "en": "! N-No, it's nothing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:8-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:12",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "ところで　パルくんの / ともだちがたの　なまえを / きいてなかったな",
+  "en": "By the way, I haven't heard the names of your friends yet, Pal-kun.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:12-10"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:15",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクは　ユキト",
+  "en": "I'm Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:15-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:18",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アタイは　やまのかみだよ",
+  "en": "And I'm Yamanokami.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:18-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:21",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「やまのかみさん　か・・・",
+  "en": "Yamanokami-san, eh...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:21-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:24",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ところで　パル",
+  "en": "By the way, Pal,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:24-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:28",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "とうちゃんの　すがたが / みえないんだけど / どこなんだい？",
+  "en": "I don't see my old man anywhere. Where's he got to?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:28-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:31",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「とうちゃん？",
+  "en": "Old man?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:31-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:34",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "・・・なんてこった！ / じゃあ　ひとづまってことか！",
+  "en": "...Well, blow me down! You mean she's a married woman!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:38",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだけど / それが　どうかしたのかい？",
+  "en": "That's right. Is something wrong with that?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:38-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:41",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「い　いや　なんでもない",
+  "en": "N-No, it's nothing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_050:41-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_050:43",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "やろうども　いかりをあげろ！",
+  "en": "Lads! Weigh anchor!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_050:43-43"
+  ],
+  "status": "done"
+ }
+]

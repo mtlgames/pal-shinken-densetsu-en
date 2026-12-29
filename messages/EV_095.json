@@ -1,0 +1,184 @@
+[
+ {
+  "id": "EV_095:158",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「ほんとうに　きみたちには / すまないことを　した",
+  "en": "I have truly done you all a great wrong. My sincere apologies.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_095:158-156"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:161",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "まさか　こんなことになるなんて / ゆめにも　おもって　いなかった",
+  "en": "Never in my wildest dreams did I imagine that it would come to this.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_095:161-160"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:165",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "ノストラダムスいいんかいが / あくじを　はたらくとは / かんがえられ　なかったのだ",
+  "en": "I simply could not conceive of the Nostradamus Committee engaging in criminal acts.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_095:165-163"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:176",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "これは　わたしこじんから / きみたちへのプレゼントだ",
+  "en": "This is a gift to you all, from me personally.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_095:176-175"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:180",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "パルは / かけじくを / てにいれた！",
+  "en": "Pal got the Hanging Scroll!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_095:180-178"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:194",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「なにか　ちからに　なれることが / あったら　いつでも　こえを / かけてくれたまえ",
+  "en": "If there is ever anything I can do to help, please do not hesitate to call on me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_095:194-191"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:199",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なにか　ちからに　なれることが / あったら　いつでも　こえを / かけてくれたまえ",
+  "en": "If there is ever anything I can do to help, please do not hesitate to call on me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_095:199-197"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:227",
+  "box": "speech",
+  "speaker": "コロンブスたいし",
+  "by": "コロンブスたいし",
+  "jp": "「くそーっ！",
+  "en": "Blast it all!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_095:227-226"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:231",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "クローンカオルで / おびきよせるところまでは / うまくいってたのにぃ！！",
+  "en": "Luring them in with Clone Kaoru was going so well, right up to there!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_095:231-229"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:234",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "おれのじんせい / だいなしだぁ～！！",
+  "en": "My life's a wreeeck!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_095:234-233"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:265",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「クローンカオル？ / クローンカオルって / なんのことだろう？",
+  "en": "Clone Kaoru? What does he mean, \"Clone Kaoru\"?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_095:265-262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:268",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「さてねぇ？",
+  "en": "Goodness, I couldn't tell you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_095:268-267"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_095:273",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カオル！？　そうだ！ / とにかく　カオルのようすを / みにいこうよ！",
+  "en": "Kaoru!? That's right! Anyway, let's go and see how Kaoru is doing!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_095:273-270"
+  ],
+  "status": "done"
+ }
+]

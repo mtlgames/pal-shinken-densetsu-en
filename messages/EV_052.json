@@ -1,0 +1,198 @@
+[
+ {
+  "id": "EV_052:3",
+  "box": "speech",
+  "speaker": "なぞのおんな",
+  "by": "なぞのおんな",
+  "jp": "「あなたたちが　ここにくることを / わたしの　おっとが / こばんでいます",
+  "en": "My husband doesn't want you people coming here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_052:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:5",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのおんな",
+  "jp": "そうよね？　ダーリン",
+  "en": "Isn't that right, darling?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_052:5-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:8",
+  "box": "speech",
+  "speaker": "ききおぼえのあるこえ",
+  "by": "ききおぼえのあるこえ",
+  "jp": "「そうだとも　マイハニー{heart}",
+  "en": "Right you are, my honey{heart}",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_052:8-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:66",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「{callback:0167}アンタ！",
+  "en": "{callback:0167}Dear!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_052:66-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:70",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ラブラブ　マイハニー / アイ　ニージュー",
+  "en": "Lovey-dovey, my honey! I neeed youuu!",
+  "pre": "{callback:0363}",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_052:70-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:200",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　アタイという / にょうぼうが　ありながら・・・",
+  "en": "How could you, when you've got me for a wife...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_052:200-198"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:203",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おまえとは　りこんだ　ヒヒヒ",
+  "en": "You and me are divorced! Hee hee hee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_052:203-202"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:206",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "あれこれ　うるさいしな / これで　せいせいするぜ！",
+  "en": "You're always nagging about this and that. Good riddance, I say!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_052:206-205"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:210",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ワットは　きれいだし　おとこを / たててくれるし　おまえなんか / くらべもんにならねぇな！",
+  "en": "Watt's a looker, and she knows how to make a man feel like a man. You ain't even in the running!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_052:210-208"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:215",
+  "box": "speech",
+  "speaker": "ワットというおんな",
+  "by": "ワットというおんな",
+  "jp": "「どっちにしろ / この　まよいのもりで / のたれじにするわよ",
+  "en": "Either way, you'll all drop dead in this Forest of Confusion.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_052:215-212"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:270",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・アンタ",
+  "en": "...Dear.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_052:270-269"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:274",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "・・・まさか　アンタと / こんな　わかれかたを / するなんて・・・",
+  "en": "...I never thought... you and I would part like this...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_052:274-272"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:344",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「やまのかみさんが　しんぱいだ / ・・・ちょっといってくるぜ",
+  "en": "I'm worried about Yamanokami-san. ...I'll just go and see to her.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_052:344-342"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_052:426",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やまのかみさんが　しんぱいだよ / もどってみよう",
+  "en": "I'm worried about Yamanokami-san. Let's go back.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_052:426-424"
+  ],
+  "status": "done"
+ }
+]

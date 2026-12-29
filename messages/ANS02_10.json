@@ -1,0 +1,100 @@
+[
+ {
+  "id": "ANS02_10:56",
+  "box": "text",
+  "speaker": "",
+  "by": "おきゃく",
+  "jp": "ひ　ひこうにのるときって / くつをぬぐんでしょうか！？",
+  "en": "D-Do you have to take your shoes off when you get on an airplane!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_10:56-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_10:87",
+  "box": "speech",
+  "speaker": "しんぷ",
+  "by": "しんぷ",
+  "jp": "「ふん　あんたなんかとは / かちかんが　あわないのよ！",
+  "en": "Hmph! You and I simply do not share the same values!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_10:87-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_10:305",
+  "box": "text",
+  "speaker": "",
+  "by": "はんばいいん",
+  "jp": "４まい￥{var:01105601}に / なりますがよろしいですか？",
+  "en": "That's 4 tickets for ￥{var:01105601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS02_10:305-304"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_10:316",
+  "box": "text",
+  "speaker": "",
+  "by": "はんばいいん",
+  "jp": "１まい￥{var:01105601}に / なりますがよろしいですか？",
+  "en": "That's 1 ticket for ￥{var:01105601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS02_10:316-315"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_10:336",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "もうしわけありませんが / ￥がたりないようです",
+  "en": "I'm very sorry, but you don't seem to have enough ￥.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_10:336-335"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_10:357",
+  "box": "speech",
+  "speaker": "かかりいん",
+  "by": "かかりいん",
+  "jp": "「ごぞんじかとは　おもいますが / アネスカホークの　チケットは / スゴイにんきなんです",
+  "en": "As I'm sure you already know, tickets for the Anesca Hawk are incredibly popular.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_10:357-354"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_10:361",
+  "box": "text",
+  "speaker": "",
+  "by": "かかりいん",
+  "jp": "いまからよやくしても / ３かげつさきまで / おまちいただくことになります",
+  "en": "Even if you book right now, you will have to wait three months for a seat.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_10:361-359"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,263 @@
+[
+ {
+  "id": "ANS03_01:1282",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ゆうれいのサーカスをみたかい？ / でも　あれは　ぜったいに / ゆうれいなんかじゃない！",
+  "en": "Did you see the ghost circus? But there's no way those are real ghosts!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1282-1279",
+   "ANS02_01:916-913"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1286",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "さいきん　はやりの / とくさつとか　いうやつだよ！ / ぜったい！",
+  "en": "It's those special effects that are all the rage these days! It has to be!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_01:1286-1284",
+   "ANS02_01:920-918"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1341",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「ＺｚＺｚ・・・",
+  "en": "Zzz, zzz...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_01:1341-1340",
+   "ANS02_01:968-967"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1368",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「ゆうれい　さわぎは / おさまったらしいね",
+  "en": "They say all that fuss about the ghosts has died down.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1368-1366"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1371",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "うちのじいさんも / ようやく　ねむれるわい",
+  "en": "My old man can finally get some sleep, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_01:1371-1370"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1398",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「このまえね　ゆうれいサーカスを / みにいったんだ / すんごく　たのしかったよ！",
+  "en": "You know what? I went to see the ghost circus the other day. It was super fun!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_01:1398-1395"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1416",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「わたしのかれ　ゆうれいを / あみで　つかまえるって / それで　ゆうめいになるんだって",
+  "en": "My boyfriend says he'll catch a ghost with a net, and that'll make him famous.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1416-1413"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1433",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「わたしのかれって　このまえまで / ゆうれいを　つかまえるって / いってたのに・・・",
+  "en": "Just the other day, my boyfriend was still saying he'd catch a ghost...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1433-1430",
+   "ANS02_01:1008-1005"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1436",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのこ",
+  "jp": "やっぱり　おとこのこって / あきっぽいのよねぇ",
+  "en": "Boys never do stick with anything for long, do they?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1436-1435",
+   "ANS02_01:1011-1010"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1443",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「うるさいなぁ！",
+  "en": "Oh, be quiet!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1443-1442",
+   "ANS02_01:1018-1017"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1452",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「なによ！ / そんなに　おこんなくても / いいじゃない！",
+  "en": "What!? You don't have to get so mad about it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1452-1449",
+   "ANS02_01:1027-1024"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1456",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのこ",
+  "jp": "わたしのこと　すきって / いったくせに・・・ / もう　きらいになったの？",
+  "en": "And after you said you liked me... Don't you like me anymore?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1456-1454",
+   "ANS02_01:1031-1029"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1459",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「そ　そんなことないよ・・・",
+  "en": "N-No, it's not like that...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_01:1459-1458",
+   "ANS02_01:1034-1033"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1571",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル　いってこい！ / おとこなら　おいかけろ！",
+  "en": "Get going, Pal! If you're a man, go after her!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1571-1569"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1575",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "あきらめるのは　おいかけて / カオルに　もういちど / あってからでも　おそくねぇ！",
+  "en": "Go after Kaoru and see her one more time. You can always give up after that!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_01:1575-1573"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1578",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "カオルも　きっと / パル　おまえを　まってるさ",
+  "en": "Bet your boots Kaoru's waiting for you too, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_01:1578-1577"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1584",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「オレらが　いくと / ヤボに　なっちまうだろ / さっさと　いけって",
+  "en": "If we tagged along, we'd only be in the way, wouldn't we? Go on, scram.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_01:1584-1581"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_01:1597",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「しんぱいなんだろ？ / パル　アタイたちはいいから / はやく　おゆき！",
+  "en": "You're worried, aren't you? Never mind us, Pal. Off you go, and quickly!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_01:1597-1594"
+  ],
+  "status": "done"
+ }
+]

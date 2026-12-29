@@ -1,0 +1,694 @@
+[
+ {
+  "id": "SKR01_01:1181",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そらから　ひかりかがやく / なにかが　パルのめのまえに / おちてきた",
+  "en": "Something shining brightly fell from the sky, right before Pal's eyes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1181-1179"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1183",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それは　キバだった！",
+  "en": "It was a fang!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1183-1183"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1198",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "こころに　むかしなつかしい / おもいでが　よみがえってくる",
+  "en": "Fond old memories came flooding back to his heart.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1198-1197"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1342",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ものほしざおを / てにいれた！",
+  "en": "Pal got a Laundry Pole!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1342-1340",
+   "KZS01_04:89-87",
+   "DBM01_11:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1350",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ものほしざおを / みつけた",
+  "en": "Pal found a Laundry Pole.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1350-1348",
+   "KZS01_04:97-95",
+   "DBM01_11:30-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1376",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / せんたくばさみを / てにいれた！",
+  "en": "Pal got a Clothespin!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1376-1374"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1384",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / せんたくばさみを / みつけた",
+  "en": "Pal found a Clothespin.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1384-1382"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1460",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ウェップ！ / オエッ！ / じしんによっちゃったんだ・・・",
+  "en": "Urp! Blech! That earthquake made me seasick...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1460-1458"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1705",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「これは　たたりじゃ！ / ぜったいに　そうにちがいない！",
+  "en": "It's a curse! It must be, there can be no mistake!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1705-1703"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1771",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「おつかい　おつかい / ルンルンルン",
+  "en": "Off to run an errand, off to run an errand, tra-la-la!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1771-1769"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1791",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「さっき　まちのそとにいったら / まわりの　ふうけいが / まるっきり　かわってたんだ！",
+  "en": "I went outside the town just now, and everything around us had totally changed!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1791-1788"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1821",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「さいきん　このサクランは / おかしく　なったんだ",
+  "en": "Things have gotten strange here in Sakuran lately.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1821-1819"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1826",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "まちのひとたちが / なんの　りゆうもないのに / きゅうに　おこったり / かなしんだりするんだ",
+  "en": "The people in town suddenly get angry or sad, for no reason at all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1826-1823"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1829",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "それも　これも　アイツが / このまちに　あらわれてからだ",
+  "en": "And it's all been going on ever since that guy showed up in this town.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1829-1828"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1837",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なかのようすは　わからないけど / あやしげな　おととかが / よなよな　きこえるんだ",
+  "en": "I don't know what it's like in there, but you can hear these creepy noises night after night.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1837-1835"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1840",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "まちのひとが　へんなのは / きっと　アイツのせいだぜ！",
+  "en": "If the people in town are acting weird, I bet it's that guy's fault!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1840-1839"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1844",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おまえたちが　アイツを / おいだして　くれると / たすかるんだけどな",
+  "en": "It'd be a big help if you folks could throw that guy out of here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1844-1842"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1848",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "アイツのいるばしょは / もんしょうがついている / いえだから　すぐにわかるさ",
+  "en": "He's in the house with the crest on it, so you'll spot it right away.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1848-1846",
+   "SKR01_01:1860-1858"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1856",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おまえたちが　アイツを / おいだして　くれると / たすかるんだけどな",
+  "en": "It'd be a big help if you folks could throw that guy out of here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1856-1853"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1871",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「さっき　へんなかっこうした / おとこが　タワーのほうへ / はしって　いったぜ",
+  "en": "Just now, some guy in a weird outfit went running off toward the tower.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1871-1868"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1876",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「あんたら　やってくれた / みたいだな",
+  "en": "Looks like you folks went and did it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1876-1874"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1880",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "アイツが　ベソかきながら / サクランタワーのほうへ / はしって　いったぜ！",
+  "en": "That guy went running off toward Sakuran Tower, blubbering the whole way!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1880-1878"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1884",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "あいつのカオったら・・・ / ププッ！　いや　ケッサク！ / あんたらにも　みせたかったよ！",
+  "en": "The look on his face... Pfft! Oh, it was priceless! I wish you could've seen it too!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1884-1882"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1892",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "どうやら　フジのむらまで / きちゃったらしいぜ！",
+  "en": "Looks like we've come all the way to Fuji Village!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1892-1891"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1923",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "だけど　さっきのじしんで / とまったみたいね / どこに　ついたのかしら？",
+  "en": "But it looks like that last earthquake stopped it. I wonder where we've arrived.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1923-1921"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1942",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「うぉぉ　すげえじしんだったなぁ / でも　このいえは　ビクとも / しなかったぜ",
+  "en": "Whoa, now that was one heck of an earthquake! But this house didn't budge an inch.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:1942-1939"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1946",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "なぜ　じまんするかって？ / おれの　ししょうが　うでを / ふるってるからなんだ",
+  "en": "Why am I the one bragging? Because it was my master who put his skill into building it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1946-1944"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:1951",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「あたらしく　いえができるんだ / どんなひとが　すむのかなぁ",
+  "en": "There's a new house going up. I wonder what kind of people are going to live in it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:1951-1949"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2001",
+  "box": "text",
+  "speaker": "",
+  "by": "しゃしょう",
+  "jp": "・・・これじゃ　ふっきゅうには / じかんが　かかりそうですね",
+  "en": "...From the look of this, it will take some time before service resumes.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:2001-2000"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2026",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「フジのむら？ / ここはサクランちょうですよ",
+  "en": "Fuji Village? This is Sakuran Town.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2026-2024"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2030",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "フジのやまでしたら / まちの　タワーから / みることができますよ",
+  "en": "If it's Mount Fuji you want, you can see it from the tower in town.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2030-2028"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2034",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "えっ！　フジのむら？　もう！ / なんどいえば　わかるんです？ / ここは　サクランちょうですよ！",
+  "en": "What!? Fuji Village? Oh, really! How many times must I tell you? This is Sakuran Town!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2034-2032"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2037",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "おわかいのに / みみがとおいのかしら・・・",
+  "en": "So young, and already hard of hearing...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2037-2036"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2040",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "ちょっと / かんちがいしているらしい・・・",
+  "en": "She seems to be a little mixed up...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:2040-2039"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2067",
+  "box": "text",
+  "speaker": "",
+  "by": "うりこ",
+  "jp": "まだ　けっこんだって / してないし・・・",
+  "en": "I haven't even gotten married yet...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:2067-2066"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2097",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "にんげんは　みんな / くらやみのなかの　めいろを / てさぐりで　あるいているんだ / ・・・ちょっと　キザだった？",
+  "en": "We're all walking through a maze in the dark, feeling our way along. ...Was that a bit too corny?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:2097-2094"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2110",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「こんなこというのも　なんだが / キセルしてたんで / じこってよかったよ",
+  "en": "I know I shouldn't say this, but I was dodging the fare, so I'm glad we had an accident.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:2110-2107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2128",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここから / にしにつづく　みちは / いきどまりだったんだけど・・・",
+  "en": "The road leading west from here used to be a dead end, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2128-2125",
+   "SKR01_01:2138-2135"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2132",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "さっきのじしんで　フジのむらに / つながった　みたいだよ / おどろきだねぇ・・・",
+  "en": "...that earthquake just now seems to have joined it up with Fuji Village. Isn't that something...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:2132-2130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2142",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "さっきのじしんで　フジのむらに / つながった　みたいだよ / おどろきだねぇ・・・",
+  "en": "...that earthquake just now seems to have joined it up with Fuji Village. Isn't that something...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2142-2140"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2145",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なんだって！",
+  "en": "What did you say!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2145-2144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2148",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「フジのむらっていうと・・・",
+  "en": "Fuji Village? Hang on, ain't that...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2148-2147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2152",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "オレたちが / ウララごうでいこうとした / むらか！",
+  "en": "...the village we were trying to get to on the Urara Express!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2152-2150"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2155",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いってみよう　パル！",
+  "en": "Let's go and see, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:2155-2154"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2172",
+  "box": "text",
+  "speaker": "",
+  "by": "やじうま",
+  "jp": "えっ　ここはどこだって？",
+  "en": "Huh? Where are we, you ask?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2172-2172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2175",
+  "box": "text",
+  "speaker": "",
+  "by": "やじうま",
+  "jp": "ああ　ここは / サクランってまちだよ",
+  "en": "Oh, this is a town called Sakuran.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:2175-2174"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2186",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "カオのようなものが / カベについている",
+  "en": "There is something like a face on the wall.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_01:2186-2185"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2236",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01965601}ですね？",
+  "en": "{var:01965601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_01:2236-2235"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_01:2240",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01975601}こで / ￥{var:01985601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01975601} for ￥{var:01985601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SKR01_01:2240-2238"
+  ],
+  "status": "done"
+ }
+]

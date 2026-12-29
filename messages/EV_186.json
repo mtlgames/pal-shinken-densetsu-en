@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_186:2",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「パルよ / なにをやっても　ムダだ！",
+  "en": "Pal. Whatever you do, it is useless!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_186:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_186:6",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "わたしには　おまえが　やろうと / おもっていることが　すべて / おみとおしなのだ！",
+  "en": "Everything you intend to do, I can see before you do it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_186:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_186:10",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "・・・なぜ　なぜだ / よちが / わが　かんぺきなるよちが・・・",
+  "en": "...Why? Why is this? My foresight... My perfect foresight...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_186:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_186:13",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "なぜ？・・・ / わたしのよちが・・・",
+  "en": "Why...? My foresight...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_186:13-12"
+  ],
+  "status": "done"
+ }
+]

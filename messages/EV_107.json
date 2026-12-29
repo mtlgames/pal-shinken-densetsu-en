@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_107:234",
+  "box": "speech",
+  "speaker": "キュリーにとうへい",
+  "by": "キュリーにとうへい",
+  "jp": "「とおいところから　ようこそ！ / はるばる　このじごくのまちに！",
+  "en": "Welcome, my dears, from so very far away! Welcome to this city of hell!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_107:234-232"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_107:236",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "ノストラダムスさま　いわく！",
+  "en": "Nostradamus-sama says!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_107:236-236"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_107:241",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "やぼうじつげんのためには / おまえたちが　じゃまだ / ということなの / とりあえず　きえてもらうわよ",
+  "en": "To make his ambition come true, you are simply in the way. So I'll have you disappear for now, my dears.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_107:241-238"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_107:245",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "さあ　みなさん / かれらを　ブルブルっと / ふるえあがらせて　やんなさい！",
+  "en": "Now, everyone, give them the shivers! Make them tremble from head to toe!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_107:245-243"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_107:247",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "しゅつどーう！",
+  "en": "Off you gooo!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_107:247-247"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_107:293",
+  "box": "speech",
+  "speaker": "キュリーにとうへい",
+  "by": "キュリーにとうへい",
+  "jp": "「じゃ　わたしは　みなさんに / おまかせして　ひとあしおさきに / しつれいしますね",
+  "en": "Well then, my dears, I shall leave everything in your hands and slip away a little early.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_107:293-290"
+  ],
+  "status": "done"
+ }
+]

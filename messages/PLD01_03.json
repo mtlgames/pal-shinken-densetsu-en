@@ -1,0 +1,86 @@
+[
+ {
+  "id": "PLD01_03:10",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ん？　なんだおまえは！？ / まあいい　みていってくれ",
+  "en": "Hm? Who are you!? Ah, never mind. Come and have a look.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "PLD01_03:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_03:14",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "ながい　じかんをかけて / かんせいした / おれの　じまんのゲージュツを！",
+  "en": "Behold the ART that is my pride and joy, finished at long, long last!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "PLD01_03:14-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_03:18",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "どれくらい　じかんを / かけたかって？ / ざっと　１まんねんぐらいかなぁ",
+  "en": "How long did it take me, you ask? Oh, about ten thousand years, give or take.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_03:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_03:29",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「あいつは　ヒマな　カミだよ・・・",
+  "en": "That one's a god with too much time to kill...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_03:29-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_03:44",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "この　ちょうぞうをみていると / せなかが / ムズムズしてくる！",
+  "en": "Looking at this sculpture makes your back itch all over!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_03:44-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_03:56",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なんだか　よくわからないが / これが　げいじゅつ / なのかもしれない",
+  "en": "It's hard to say what it is, but maybe this is what they call art.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_03:56-54"
+  ],
+  "status": "done"
+ }
+]

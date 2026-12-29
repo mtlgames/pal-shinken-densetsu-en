@@ -1,0 +1,62 @@
+[
+ {
+  "id": "ALM02_04:9",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「おまえたち　ねむいか？",
+  "en": "You people, are you sleepy?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ALM02_04:9-8",
+   "ALM03_06:18-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_04:13",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ねむくなったら　ねる / これ　じょうしき",
+  "en": "When you get sleepy, you sleep. This is common sense.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_04:13-12",
+   "ALM03_06:22-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_04:36",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「おきたくなったら　おきる / これ　じょうしき",
+  "en": "When you feel like getting up, you get up. This is common sense.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_04:36-34",
+   "ALM03_06:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_04:40",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうか・・・ / あまり　むりするな",
+  "en": "I see... Do not push yourself too hard.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_04:40-39",
+   "ALM03_06:49-48"
+  ],
+  "status": "done"
+ }
+]

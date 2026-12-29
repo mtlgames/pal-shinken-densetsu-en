@@ -1,0 +1,142 @@
+[
+ {
+  "id": "HAL02_06:37",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ユキトくん・・・",
+  "en": "Yukito-kun...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_06:37-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_06:49",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル　いくのか！？",
+  "en": "Pal, you're going after him!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_06:49-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_06:52",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "よくかんがえてみろ　パル！ / カオルは　とりもどしたんだぜ！",
+  "en": "Think it over, Pal! We got Kaoru back, didn't we?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_06:52-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_06:55",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "オレたちゃ　もくてきを / はたしたんだぜ！",
+  "en": "We did what we set out to do!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_06:55-54"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_06:57",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "それでも　いくのか？",
+  "en": "And you're still going?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HAL02_06:57-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_06:62",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・そうか　いくか / よし　わかった　さいごまで / つきあってやるか！",
+  "en": "...So you're going, huh? All right, you got it. I'm in to the bitter end!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_06:62-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_06:67",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ア　アンタッ！ / そうだよね　そうこなくっちゃね / アタイも　ついていくよ！",
+  "en": "O-oh, dear! That's right, that's more like it! I'm coming along, too!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_06:67-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_06:73",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・なにいってんだい / ほんとは　いくつもりのくせに / パル　みずくさいぞ！",
+  "en": "...What are you talking about? You mean to go, and you know it! Don't hold out on us, Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_06:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_06:76",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "オレたちも　いっしょだろうが！ / いくぞ　パル　かあちゃん！",
+  "en": "We're in this together, ain't we? Let's go, Pal! Ma!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_06:76-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_06:79",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「あいよ！",
+  "en": "Right you are, dear!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_06:79-78"
+  ],
+  "status": "done"
+ }
+]

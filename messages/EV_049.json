@@ -1,0 +1,198 @@
+[
+ {
+  "id": "EV_049:126",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「パルくん　けっこう / やるもんだな　みなおしたぜ！",
+  "en": "You're pretty good, Pal-kun! I had you all wrong!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_049:126-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:133",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「！？ / あぶない　はなれてろ！",
+  "en": "!? Look out! Get back!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_049:133-131"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:276",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「や　やまのかみさん！？",
+  "en": "Y-Yamanokami-san!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:276-275"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:287",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「パル　ユキト！ / ぶじだったのかい！",
+  "en": "Pal! Yukito! You're both safe!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:287-285"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:292",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やまのかみさんこそ / ぶじだったんだね / よかった～",
+  "en": "I'm just glad that you're safe, Yamanokami-san! What a relief!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:292-289"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:297",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「それにしても / ああ　きゅうくつだった / やっと　そとへでられたよ",
+  "en": "All the same, my, was it cramped in there! It's good to be out at last.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:297-294"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:301",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "うみにおちたと　おもったら / つぎのしゅんかんには / まわりは　まっくら",
+  "en": "One moment I was falling into the sea, and the next it was pitch-dark all around.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:301-299"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:305",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "どうも　くるしいと　おもったら / サメのはらのなかだったんだねぇ / ああ　たすかって　よかった",
+  "en": "I thought it was awfully stuffy, and there I was in a shark's belly! Oh, thank goodness I'm out.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:305-303"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:309",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "それにしても / なんて　なまぐさいんだろ / おふろに　はいりたいよ",
+  "en": "But goodness, I stink of fish! I could do with a bath.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:309-307"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:312",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ん？　パル / このひとたちは？",
+  "en": "Hm? Pal, who are these people?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:312-311"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:315",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「・・・おい",
+  "en": "...Hey.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:315-314"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:325",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "おい！　ぼけっとしてないで / さっさとふろのしたくだ！",
+  "en": "Hey! Don't just stand there gawking! Get a bath ready, on the double!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_049:325-324"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:328",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「へ・・・へい！",
+  "en": "Y... Yes, sir!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_049:328-327"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_049:392",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「お・・・おれのふねで / ゆっくりつかれを / とってくれよ",
+  "en": "Y... You just rest up nice and easy on my... on my boat, all right?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_049:392-389"
+  ],
+  "status": "done"
+ }
+]

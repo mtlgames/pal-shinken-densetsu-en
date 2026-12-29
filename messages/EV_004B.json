@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_004B:39",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「なぁなぁ　カオル / オレのおみやげは？",
+  "en": "Hey, hey, Kaoru! Where's my souvenir?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004B:39-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004B:42",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "ほんのサンマのホネで / いいんだけどさぁ",
+  "en": "Just some saury bones would do me fine, y'know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004B:42-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004B:45",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "オレには　おみやげないってか / ・・・ちぇっ",
+  "en": "So there's no souvenir for me, huh? ...Tch.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004B:45-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004B:51",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "まぁ　いいや / おまえのもらったからな",
+  "en": "Ah, never mind. I got to eat yours, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004B:51-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004B:54",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "とにかく　げんきだせよ / また　あそびに　くるからさ",
+  "en": "Anyway, cheer up, buddy. I'll come hang out again.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_004B:54-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004B:70",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「パレ　もういっちゃうの？",
+  "en": "Palle, are you leaving already?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_004B:70-69"
+  ],
+  "status": "done"
+ }
+]

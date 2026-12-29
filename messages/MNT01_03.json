@@ -1,0 +1,128 @@
+[
+ {
+  "id": "MNT01_03:445",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「ブツブツ・・・・・・",
+  "en": "Mumble, mumble......",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_03:445-444"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_03:449",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのこ",
+  "jp": "おつかいのないようを / わすれないように / くりかえしているようだ",
+  "en": "She seems to be repeating her shopping list so she won't forget it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_03:449-447"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_03:462",
+  "box": "speech",
+  "speaker": "しゅふ",
+  "by": "しゅふ",
+  "jp": "「おれ　しゅふ！ / おとこなのに　しゅふってヘンだと / おもうだろ？",
+  "en": "I'm a housewife! You're thinking it's weird for a guy to be a housewife, aren't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_03:462-459"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_03:466",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "おれんちは　ヨメさんが / かせいで　かじのとくいなおれは / かていをみるって　すんぽうさ！",
+  "en": "At our place the wife earns the money, and I look after the home, since I'm good at housework!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_03:466-464"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_03:477",
+  "box": "speech",
+  "speaker": "しゅふ",
+  "by": "しゅふ",
+  "jp": "「こんばん　なににしようかしら？",
+  "en": "Now, what shall I make for dinner tonight?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_03:477-476"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_03:491",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「まいにち　たいくつなのよ！ / シラクサのヘルスセンターにでも / あそびにいこうかしら",
+  "en": "Every day's such a bore! Maybe I'll go and have some fun at the Health Center in Syracuse.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_03:491-488"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_03:504",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「あれは　かったし / これは　もってるだろ / それは　いらないしなぁ",
+  "en": "I bought that one, I've already got this one, and I don't need that one...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_03:504-501"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_03:507",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "いやぁ　アイテムを / あつめているんですけどね",
+  "en": "Oh, you see, I'm collecting items.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT01_03:507-506"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT01_03:510",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "たいへん　くろうしますよ / ホントに　もう！",
+  "en": "It's an awful lot of work. It really is!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT01_03:510-509"
+  ],
+  "status": "done"
+ }
+]

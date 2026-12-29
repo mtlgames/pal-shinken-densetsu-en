@@ -1,0 +1,114 @@
+[
+ {
+  "id": "KKU01_03:20",
+  "box": "speech",
+  "speaker": "はやてがみ",
+  "by": "はやてがみ",
+  "jp": "「わたしのちからを / かりたいって？",
+  "en": "You want to borrow my power?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_03:20-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_03:23",
+  "box": "text",
+  "speaker": "",
+  "by": "はやてがみ",
+  "jp": "ともだちの　たすけがみが / いっしょなら　なかまになるぜ",
+  "en": "If my friend Tasukegami is with you, then count me in.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_03:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_03:28",
+  "box": "speech",
+  "speaker": "はやてがみ",
+  "by": "はやてがみ",
+  "jp": "「たすけがみが　いっしょだから / わたしも　いっしょに　いこう",
+  "en": "Tasukegami's with you. Then I'm coming too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_03:28-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_03:32",
+  "box": "text",
+  "speaker": "",
+  "by": "はやてがみ",
+  "jp": "このなかでは　びんぼうがみが / いっちばん　ニブそうだな / しょうがない　ついてってやるよ",
+  "en": "Out of this lot, Binbogami looks like the slowest by a mile. Can't be helped. I'll stick with him.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_03:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_03:35",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「いいたいこと　いいやがるぜ",
+  "en": "Don't hold back or nothing, will ya?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_03:35-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_03:38",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "はやてがみが / なかまになった！",
+  "en": "Hayategami joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_03:38-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_03:95",
+  "box": "speech",
+  "speaker": "はやてがみ",
+  "by": "はやてがみ",
+  "jp": "「え？　うしろがみは / どこにいるかって？",
+  "en": "Huh? Where's Ushirogami, you ask?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_03:95-93"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_03:112",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "このカミのカゼで / ものすごい　スピードで / うごけるのだ",
+  "en": "This god's wind lets you move at incredible speed.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_03:112-110"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "id": "KMS06_01:600",
+  "box": "speech",
+  "speaker": "ひとびと",
+  "by": "ひとびと",
+  "jp": "「やるぞ　やるぞ　やるぞ / やるぞ　やるぞ　やられるぞ / ま　まちがった",
+  "en": "We'll beat them! We'll beat them! We'll beat them! We'll beat them! We'll be beaten! Oops!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_01:600-597",
+   "KMS06_02:284-281",
+   "KMS06_02:314-311",
+   "KMS06_03:150-147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:616",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「まってたぜ　パル！",
+  "en": "I've been waiting for you, Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS06_01:616-615"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:618",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "みてくれよ　このひとびとを！",
+  "en": "Just look at all these people!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS06_01:618-618"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:621",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "オレたちのちからを　ぞんぶんに / みせてやろうぜ！",
+  "en": "Let's show 'em everything we've got!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS06_01:621-620"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:623",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "たたかいのじゅんびは　いいか？",
+  "en": "Are you ready for battle?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KMS06_01:623-623"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:627",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "よし　みんな！ / しゅっぱつだ！",
+  "en": "All right, everybody! Move out!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_01:627-626",
+   "KMS06_01:644-643"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:634",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "じゅんびができたら　いってくれ",
+  "en": "Say the word when you're ready.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_01:634-634",
+   "KMS06_01:647-647"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:640",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「たたかいのじゅんびは　いいか？",
+  "en": "Are you ready for battle?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KMS06_01:640-639"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:671",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おいおいおいおい！ / ぬけがけはなし！ / たばで　かかる！",
+  "en": "Hey, hey, hey, hey! No jumping the gun! We all go at them together!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_01:671-668"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:953",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いよいよだ！ / がんばろうぜ！　パル！",
+  "en": "This is it! Let's give it our all, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_01:953-951",
+   "KMS06_02:1736-1734",
+   "KMS06_03:550-548",
+   "KMS06_06:772-770"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:959",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「いくよ　パル！ / みんなで　カオルを / たすけにゆくんだ",
+  "en": "Here we go, Pal! We're all going to rescue Kaoru together.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_01:959-956",
+   "KMS06_02:1742-1739",
+   "KMS06_03:556-553",
+   "KMS06_06:778-775"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_01:964",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ノストラダムスのやろう！ / ほえづらを　かかせてやるぜ！",
+  "en": "That Nostradamus creep! I'm gonna make him howl!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_01:964-962",
+   "KMS06_02:1747-1745",
+   "KMS06_03:561-559",
+   "KMS06_06:783-781"
+  ],
+  "status": "done"
+ }
+]

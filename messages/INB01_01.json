@@ -1,0 +1,570 @@
+[
+ {
+  "id": "INB01_01:445",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なっ　なんだこれ / どうなってるの！？ / さかさまじゃないか？",
+  "en": "Wh-What is this!? What's going on!? Isn't everything upside down?",
+  "pre": "{callback:0166}",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:445-442"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:459",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ブツブツ・・・・",
+  "en": "Mumble, mumble...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:459-458"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:461",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "なにか　かんがえごとをしている",
+  "en": "The god seems to be deep in thought.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:461-461"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:472",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ここは　インバのまち",
+  "en": "This is the town of Inba.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:472-471"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:476",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "にんげんのせかいをまねて / つくられた / カミのほようじょ　なのじゃよ",
+  "en": "It's a holiday resort for gods, you see, built to look just like the human world.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:476-474"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:493",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ここは　カミのほようじょ / インバというまちじゃ",
+  "en": "This is a holiday resort for gods, the town of Inba.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:493-491"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:498",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ここは　カミのほようじょ / インバというまちじゃ",
+  "en": "This is a holiday resort for gods, the town of Inba.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:498-496"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:501",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "ふむ？　つれに　にんげんが / おるようじゃな",
+  "en": "Hm? I see you've a human along with you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:501-500"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:505",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "にんげんは　このようなところに / くるものではないぞ / いそぎ　たちさるがよかろう",
+  "en": "This is no place for a human to come. You had best be off at once.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:505-503"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:518",
+  "box": "speech",
+  "speaker": "めがみさま",
+  "by": "めがみさま",
+  "jp": "「もう！　だれよ！ / にんげんなんか　ここに / いれるんじゃないわよ！",
+  "en": "Hey! Who did this? Don't go letting humans in here!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:518-515"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:536",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ほほい！ / おまえさん　でんちゅうには / きをつけな！",
+  "en": "Ho-hoy! You there, watch out for the utility poles!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:536-533"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:539",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "でんちゅうは　べつせかいへ / つながっとるからの",
+  "en": "Those poles lead off to another world, you know.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:539-538",
+   "INB01_01:548-547"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:545",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ほほい！ / おまえさんがた　でんちゅうには / きをつけな！",
+  "en": "Ho-hoy! All of you there, watch out for the utility poles!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:545-542"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:560",
+  "box": "speech",
+  "speaker": "めがみさま",
+  "by": "めがみさま",
+  "jp": "「あ～ら　おにいさん　わたしと / ちょっと　あそんでいかない？",
+  "en": "Well, hello, handsome. Care to have a little fun with me?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:560-558"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:564",
+  "box": "text",
+  "speaker": "",
+  "by": "めがみさま",
+  "jp": "な～んてね！ / いちど　こういうセリフ / いってみたかったのよね！",
+  "en": "Just kidding! I've always wanted to say a line like that, just once!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:564-562"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:577",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「なんじゃい　めがみがたくさん / いるときいて　おったのに / すくないじゃないか",
+  "en": "What's all this? I heard there'd be lots of goddesses here, but there's hardly a one!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:577-574"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:580",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "おっと　いまいったことは / ないしょじゃぞ！",
+  "en": "Oops! You never heard me say that, all right?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:580-579"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:592",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「おや　おまえはにんげんか / ふ～む　すこしばかりちがうな",
+  "en": "Oh? Are you a human? Hmmm... No, there's something a little different about you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:592-590"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1156",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ここだ　えっへん！ / ここから　カミのクニに / ゆくことができるんだぜ",
+  "en": "Here it is. Ahem! From this very spot, you can go to the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1156-1153"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1158",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "カミのクニへゆきますか？",
+  "en": "Shall we proceed to the Land of the Gods?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "INB01_01:1158-1158"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1164",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　なにきどってんのよ / こんなヤツ　ほっといて / さっさといこう　パル",
+  "en": "What are you putting on airs for, you? Never mind him, Pal. Let's just go.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1164-1161"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1168",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「か　かあちゃん・・・ / ん？　ユキト？",
+  "en": "M-Ma...! Huh? Yukito?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1168-1166"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1173",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「こ　こんなたかい　ところからら / とびおおおりるなんて・・・ / きききいてないよ～！",
+  "en": "J-J-Jumping d-down from a p-place as h-high as this... N-N-Nobody t-told me about thaaat!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1173-1170"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1178",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なにいってるんだい？ / したにいくんじゃなくて / うえにいくんだよ",
+  "en": "What are you talking about? We're not going down, we're going up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1178-1175"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1181",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "カミのクニは　もっと / たかいところに　あるんだよ",
+  "en": "The Land of the Gods is in a place even higher than this.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1181-1180"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1185",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「よ～し　じゃ　パルからな / ３　２　１　はい！",
+  "en": "All right, Pal, you're first! Three, two, one, go!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:1185-1183"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1348",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ね　ねぇパル / もうちょっと　ここを / みていかないか？",
+  "en": "S-Say, Pal, why don't we look around here a bit longer?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1348-1345"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1352",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうするかい？　じゃもうすこし / みてまわろうか",
+  "en": "You want to? Then let's have a little more of a look around.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:1352-1350"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1370",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・ふう　たすかった / こんなところから　とびおりたら / しんじゃうよ",
+  "en": "...Phew, saved. Jumping from a place like this would kill me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1370-1367"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1373",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんかいったか？　ユキト",
+  "en": "You say something, Yukito?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1373-1372"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1376",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いや　ぜんぜん",
+  "en": "No, not a thing.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:1376-1375"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1385",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なにかのちからで / とびおりることができない",
+  "en": "Some kind of power is keeping you from jumping.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:1385-1384"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1389",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おや？　なにもおきないぞ",
+  "en": "Huh? Nothing's happening.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1389-1388"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1391",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おーい　だれかいないのか？",
+  "en": "Heyyy! Anybody there?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1391-1391"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1396",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「よんだって / だれも　へんじなんかしないよ / とうちゃん",
+  "en": "You can call all you like, dear. Nobody's going to answer.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_01:1396-1393"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1399",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そりゃ　そうだわな",
+  "en": "Yeah, guess not.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:1399-1398"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1704",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カミさまのないしょのまちなんて / だれに　はなしても / しんじてもらえないだろうな",
+  "en": "A secret town of the gods... I don't think anyone would believe me, no matter who I told.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:1704-1701",
+   "INB01_02:48-45",
+   "INB01_03:48-45",
+   "INB01_04:48-45",
+   "INB01_05:48-45",
+   "INB01_06:48-45",
+   "INB01_07:159-156",
+   "INB01_08:26-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1710",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ここは　アタイたち　カミの / ほようじょなんだよ / こんどは　ゆっくりきたいね！",
+  "en": "This is the holiday resort for us gods. Next time I'd like to come and take it nice and slow!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:1710-1707",
+   "INB01_02:54-51",
+   "INB01_03:54-51",
+   "INB01_04:54-51",
+   "INB01_05:54-51",
+   "INB01_06:54-51",
+   "INB01_07:165-162",
+   "INB01_08:32-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_01:1716",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ケッ　なにがインバだ！ / こんなとこより　おれは / さっきのゆうえんちのほうがいいや",
+  "en": "Bah! Inba, big deal! Give me that amusement park from before over this place any day.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_01:1716-1713",
+   "INB01_02:60-57",
+   "INB01_03:60-57",
+   "INB01_04:60-57",
+   "INB01_05:60-57",
+   "INB01_06:60-57",
+   "INB01_07:171-168",
+   "INB01_08:38-35"
+  ],
+  "status": "done"
+ }
+]

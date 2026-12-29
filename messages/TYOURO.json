@@ -1,0 +1,86 @@
+[
+ {
+  "id": "TYOURO:2",
+  "box": "speech",
+  "speaker": "ちょうろう",
+  "by": "ちょうろう",
+  "jp": "「そのむかし　このまちシイラに / しんのゆうしゃが　すんでおった",
+  "en": "Long, long ago, a true hero lived here in the city of Shiira.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "TYOURO:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "TYOURO:7",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "ただ　そのものは・・・",
+  "en": "And this hero...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "TYOURO:7-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "TYOURO:11",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "しんのゆうきと / しんのちからにより / しんのしめいを　はたそうとした",
+  "en": "With true courage and true strength, this hero set out to fulfill a true mission.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "TYOURO:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "TYOURO:14",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "てきは　あまりにもきょうだいで / そのものは　やぶれてしまった",
+  "en": "But the enemy was far too mighty, and the hero was defeated.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "TYOURO:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "TYOURO:34",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "このせかいが　ほろぶまえに / しんのゆうしゃを・・・",
+  "en": "Before this world comes to ruin, the true hero...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "TYOURO:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "TYOURO:38",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "かならず　しんのゆうしゃを / さがしださなければ / ならんのじゃ",
+  "en": "We must find that true hero, no matter what.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "TYOURO:38-36"
+  ],
+  "status": "done"
+ }
+]

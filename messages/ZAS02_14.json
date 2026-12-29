@@ -1,0 +1,30 @@
+[
+ {
+  "id": "ZAS02_14:215",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ちょうぜつのみを / てにいれた！",
+  "en": "Pal got a Sublime Fruit!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_14:215-213"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_14:223",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ちょうぜつのみを / みつけた",
+  "en": "Pal found a Sublime Fruit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_14:223-221"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "HAL01_01:487",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とびらは　ぶきみな / しずけさを　ただよわせている",
+  "en": "An eerie silence hangs about the door.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL01_01:487-486"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL01_01:500",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル　そっちはちがうよ！",
+  "en": "Pal, it's not that way!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL01_01:500-499"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL01_01:504",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　はやく / ザッショさばくへいこうぜ",
+  "en": "Hey, let's hurry up and get to the Zassho Desert.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL01_01:504-502"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL01_01:509",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだね / どうぶつたちも / まっているからね",
+  "en": "That's right. The animals are waiting for us, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL01_01:509-506"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL01_01:554",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ハルマもんのカギを / つかった！",
+  "en": "Pal used the Haruma Gate Key!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL01_01:554-552"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL01_01:827",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル！ / もし　ノストラダムスがいたら",
+  "en": "Pal! If Nostradamus is in there...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL01_01:827-825"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL01_01:830",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクにも　いっぱつぐらい / なぐらせてくれ！",
+  "en": "...let me get in at least one good punch, too!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL01_01:830-829"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL01_01:835",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「いよいよ　いいんかいほんぶだよ！ / きをひきしめて　いくよ！",
+  "en": "This is it, the Committee's headquarters! Look sharp, now, and let's go!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL01_01:835-833"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL01_01:841",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ノストラダムスのやろうに / おれさまの　じゅつを / ガーンとくらわしてやるぜ！",
+  "en": "I'm gonna let that Nostradamus creep have it with my arts! Wham!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL01_01:841-838"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_176:175",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「いっくぞぉ～ッ！！",
+  "en": "Here we gooo!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_176:175-174"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_176:438",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「もっと　おせ～ッ！",
+  "en": "Push harderrr!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_176:438-437"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_176:440",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "まけるなぁ！",
+  "en": "Don't give in!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_176:440-440"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_176:442",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "まだ　まだ　まだ　まだ！",
+  "en": "More! More! More! More!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_176:442-442"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_176:445",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "いけ　もう　すこしだ / おせ～っ！",
+  "en": "Go! Just a little further! Puuush!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_176:445-444"
+  ],
+  "status": "done"
+ }
+]

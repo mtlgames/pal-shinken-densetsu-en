@@ -1,0 +1,228 @@
+[
+ {
+  "id": "ALM02_14:93",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "たいふうが / おそいかかってきた！",
+  "en": "A typhoon came roaring in!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_14:93-92",
+   "ALM02_14:168-167",
+   "ALM02_14:261-260"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:184",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「グスン・・・",
+  "en": "*Sniffle*...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_14:184-183"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:188",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・ま　まぁ　そこらで / かんべんしといて　やろうぜ",
+  "en": "...W-Well, how about we let her off the hook now, eh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_14:188-186"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:190",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ないてあやまってんだしよぉ",
+  "en": "I mean, she's crying and saying sorry and all.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_14:190-190"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:343",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こいつが　おれをくるしめた / マシーンだなぁ！ / こんなヤツは　こうだ！",
+  "en": "So this is the machine that made me suffer! Here's what I think of you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_14:343-340"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:351",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「これから　いいんかいのことが / なにかわかるかも　しれないよ",
+  "en": "It might be able to tell us something about the Committee, you know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_14:351-349"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:354",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こんなヤツ！",
+  "en": "This piece of junk!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_14:354-353"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:360",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なにがっ！",
+  "en": "What's it gonna!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_14:360-360"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:366",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わかるんだ！",
+  "en": "Tell us, huh!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_14:366-366"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:374",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "エイ！ / ヤア！ / タア！",
+  "en": "Hah!{nl}Yah!{nl}Take that!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_14:374-372"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:395",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・",
+  "en": "...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_14:395-394"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:414",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「もう　きがすんだかい",
+  "en": "Feel better now?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_14:414-413"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:418",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「これだけ　なぐれば / もういいだろう",
+  "en": "I've walloped it enough. That oughta do it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_14:418-416"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:421",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクも　いっぱつ！",
+  "en": "Let me hit it once, too!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_14:421-420"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:465",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / こうすいを / てにいれた！",
+  "en": "Pal got some Perfume!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_14:465-463"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_14:473",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / こうすいを / みつけた",
+  "en": "Pal found some Perfume.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_14:473-471"
+  ],
+  "status": "done"
+ }
+]

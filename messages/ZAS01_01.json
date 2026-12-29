@@ -1,0 +1,749 @@
+[
+ {
+  "id": "ZAS01_01:369",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　どうするんだ / このままじゃ　ヒャクダチに / いけないぜ？",
+  "en": "Hey, what do we do now? We ain't gonna get to Hyakudachi like this.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:369-366"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:373",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「うしろがみちゃん / なんとか　ならないかねぇ",
+  "en": "Ushirogami-chan, isn't there anything you can do?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:373-371"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:377",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「う～ん・・・ / だめみたいね",
+  "en": "Hmmm... It looks like it's no good.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:377-375"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:381",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "ほら　ここって　うえに / とうめいの　てんじょうが / はってあるでしょ",
+  "en": "See, there's a clear ceiling stretched over the top of this place, isn't there?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:381-379"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:385",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "アタシ　へやのなかや / てんじょうのあるところからは / とべないのよ",
+  "en": "I can't warp from inside a room, or from anywhere with a ceiling.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:385-383"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:389",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そんじゃあ / うつてなしってわけかい・・・",
+  "en": "So we're plumb out of luck, huh...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:389-387"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:392",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ここはザッショさばくだよね？",
+  "en": "This is the Zassho Desert, isn't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:392-391"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:397",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "たしか　ほくせいのほうから / やまをこえていけば / ヒャクダチのほうに / いけたと　おもうよ",
+  "en": "If I remember right, we can go over the mountains from the northwest and get to Hyakudachi that way, I think.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:397-394"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:440",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おれ　ひこうきって / きらいだったんだけど / いまの　スリルがあじわえるなら",
+  "en": "I used to hate planes, but if I get to feel a thrill like that one,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:440-437"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:443",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "なんか　もういちどのっても / いいかなって・・・ふきんしん？",
+  "en": "I wouldn't mind flying again... Is that in bad taste?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:443-442"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:454",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「・・・・・・ハ？",
+  "en": "......Huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:454-453"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:457",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "じこのショックで　ぼうぜんと / している",
+  "en": "She is in a daze from the shock of the accident.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:457-456"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:471",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「ちょうとっきゅうウララごうの / ときといい　こんかいの / ことといい",
+  "en": "What with the time on the Urara Express, and now this...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:471-468"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:473",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "なんか　わしゃうんがええの！",
+  "en": "I do seem to be a lucky fellow!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:473-473"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:486",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「ケガはないかって？ / まごにあうまでは　まだしねんよ！",
+  "en": "Am I hurt, you ask? I'm not dying till I've seen my grandchild!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:486-484"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:499",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「このさばくから　きたにつづく / どうぶつこうえんまで / ドームにおおわれているんだ",
+  "en": "There's a dome over everything from this desert up to the Animal Park in the north.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:499-496"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:503",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "くるまなんかが　とおれるように / じめんから　すこし / うえにつくってあるんだけど",
+  "en": "It's built a little way up off the ground, so cars and things can get through.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:503-501"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:506",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "そのすきまに　じょうずに / ふじちゃくできたんだね",
+  "en": "And we managed to crash-land right through that gap.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:506-505"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:509",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "すごい　うでまえの / パイロットさんなんだね！",
+  "en": "That's one amazing pilot!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:509-508"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:522",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「こわかったかですって？ / いいえ！ / きちょうを　しんじてますもの！",
+  "en": "Was I scared, you ask? Not at all! I have complete faith in our Pilot!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:522-519"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:533",
+  "box": "speech",
+  "speaker": "ひこうきかいじん",
+  "by": "ひこうきかいじん",
+  "jp": "「ブーーン・・・ブン？",
+  "en": "Vrrrrm... Vrm?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:533-532"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:535",
+  "box": "text",
+  "speaker": "",
+  "by": "ひこうきかいじん",
+  "jp": "こわれてしまっているようだ！",
+  "en": "It seems to be broken!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:535-535"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:539",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こいつが　エンジンに / ひっかかっていたのか！",
+  "en": "So this is what got stuck in the engine!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:539-537"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:552",
+  "box": "speech",
+  "speaker": "モグラ",
+  "by": "モグラ",
+  "jp": "「ここは　モグラのあなほり / どうくつっす",
+  "en": "Welcome to the Mole's Digging Tunnel, mate.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:552-550"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:556",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "ここを　とおれば / どうぶつこうえんに / いけるっす",
+  "en": "Straight through here, and you're at the Animal Park.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:556-554",
+   "ZAS02_01:1097-1095"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:561",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "とちゅうに　￥が / あるかもしれないっす / もしかしたら　おたからも・・・ / でもなにがあるかは　なぞっす！",
+  "en": "Might be some ￥ along the way, mate. Maybe even treasure... But what's really down there? A mystery!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:561-558",
+   "ZAS02_01:1102-1099"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:563",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "はいるっすか？",
+  "en": "Coming in, mate?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ZAS01_01:563-563",
+   "ZAS02_01:1104-1104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:568",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうっすか　そいつは / ざんねんっすね / また　きてくださいっす",
+  "en": "No? Righto. Too bad. Come again, mate.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:568-566",
+   "ZAS02_01:1109-1107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:573",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "どんどん　すすむっすから / さゆうに　いきたいときは / かってに　うごいてほしいっす",
+  "en": "It's full speed ahead, mate. Want to go left or right? Just move over yourself.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:573-571",
+   "ZAS02_01:1114-1112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:576",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なんにも　しなければ / まっすぐ　すすむっす",
+  "en": "Do nothing, and it's straight on.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:576-575",
+   "ZAS02_01:1117-1116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:578",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "じゃ　いくっす",
+  "en": "Righto, down we go!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:578-578",
+   "ZAS02_01:1119-1119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:627",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "すごくきれいな　いずみがある / のんでみますか？",
+  "en": "There is a beautifully clear spring here. Will you have a drink?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ZAS01_01:627-626",
+   "ZAS02_01:861-860",
+   "ZAS02_13:273-272"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:643",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "すごくおいしい！ / からだのつかれがとれた",
+  "en": "Delicious! All the tiredness melted away.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:643-642",
+   "ZAS02_01:877-876",
+   "ZAS02_13:289-288"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:650",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルはちょっとためらった",
+  "en": "Pal hesitated a little.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:650-650",
+   "ZAS02_01:884-884",
+   "ZAS02_13:296-296"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:663",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここの　みずはうまいぜ / あるきつかれたなら / ここにくれば　だいじょうぶ",
+  "en": "The water here's good. If you're worn out from walking, come here and you'll be fine.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:663-660"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:665",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ところで",
+  "en": "By the way,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:665-665"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:668",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "おれは　せかいをまわって / アイテムを　あつめているんだ",
+  "en": "I'm traveling the world, collecting items.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:668-667"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:671",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ぜんぶ　あつめるのは / なかなか　たいへんらしいけど",
+  "en": "They say it's pretty tough to collect them all,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:671-670"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:674",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ぜんぶ　そろえたら / ごほうびが　あるらしいぜ！！",
+  "en": "but if you get the whole set, I hear there's a reward!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:674-673"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:723",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルたちは / ガラクタを{var:01585601}こ　じんこつを{var:01565601}こ / そのほかの　アイテムを{var:01575601}こ / ￥{var:01595601}を　てにいれた",
+  "en": "Pal and the others got Junk x{var:01585601}, Human Bone x{var:01565601}, other items x{var:01575601} and ￥{var:01595601}.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:723-720"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:728",
+  "box": "speech",
+  "speaker": "モグラ",
+  "by": "モグラ",
+  "jp": "「また　いっしょに / モグラのあなほりどうくつで / あそぼうっす",
+  "en": "Come and play in the Mole's Digging Tunnel with me again, mate.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:728-725",
+   "DBM02_01:1118-1115",
+   "ZAS02_01:1223-1220"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:904",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01665601}ですね？",
+  "en": "{var:01665601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:904-903",
+   "ZAS01_01:982-981",
+   "ZAS01_01:1059-1058"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:908",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01555601}こで / ￥{var:01595601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01555601} for ￥{var:01595601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ZAS01_01:908-906",
+   "ZAS01_01:986-984",
+   "ZAS01_01:1063-1061"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:1092",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ウララごうに　つづいて / ひこうきまで　おちるなんて",
+  "en": "First the Urara Express, and now even the plane goes down...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:1092-1090",
+   "ZAS01_02:146-144",
+   "ZAS01_03:60-58",
+   "ZAS01_05:152-150",
+   "ZAS01_06:109-107",
+   "ZAS01_07:122-120",
+   "ZAS01_08:122-120",
+   "ZAS01_11:51-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:1096",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "これで　カオルを / たすけられなかったら / ボクはカミさまをうらむからね！",
+  "en": "If I can't save Kaoru after all this, I'll never forgive the gods!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:1096-1094",
+   "ZAS01_02:150-148",
+   "ZAS01_03:64-62",
+   "ZAS01_05:156-154",
+   "ZAS01_06:113-111",
+   "ZAS01_07:126-124",
+   "ZAS01_08:126-124",
+   "ZAS01_11:55-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:1100",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "あっ　いまのはなし / ふたりには　ないしょにしてね / ふたりは　べつだから",
+  "en": "Oh, please don't tell those two I said that. They're different.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:1100-1098",
+   "ZAS01_02:154-152",
+   "ZAS01_03:68-66",
+   "ZAS01_05:160-158",
+   "ZAS01_06:117-115",
+   "ZAS01_07:130-128",
+   "ZAS01_08:130-128",
+   "ZAS01_11:59-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:1105",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なにを　ユキトと / ひそひそはなしてるんだい？",
+  "en": "What are you and Yukito whispering about?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:1105-1103",
+   "ZAS01_02:159-157",
+   "ZAS01_03:73-71",
+   "ZAS01_05:165-163",
+   "ZAS01_06:122-120",
+   "ZAS01_07:135-133",
+   "ZAS01_08:135-133",
+   "ZAS01_11:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:1111",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なに　ユキトと / はなしてたんだ？ / カオルのことなのか？",
+  "en": "What were you and Yukito talking about? Was it Kaoru?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_01:1111-1108",
+   "ZAS01_02:165-162",
+   "ZAS01_03:79-76",
+   "ZAS01_05:171-168",
+   "ZAS01_06:128-125",
+   "ZAS01_07:141-138",
+   "ZAS01_08:141-138",
+   "ZAS01_11:70-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_01:1115",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "なあ　そんなことより / ひこうきってやつは / なんだか　みみがツーンとするぞ",
+  "en": "Anyway, never mind that. These plane things sure make your ears feel all plugged up.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_01:1115-1113",
+   "ZAS01_02:169-167",
+   "ZAS01_03:83-81",
+   "ZAS01_05:175-173",
+   "ZAS01_06:132-130",
+   "ZAS01_07:145-143",
+   "ZAS01_08:145-143",
+   "ZAS01_11:74-72"
+  ],
+  "status": "done"
+ }
+]

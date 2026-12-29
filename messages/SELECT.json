@@ -1,0 +1,1640 @@
+[
+ {
+  "id": "SELECT:13",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＴＥＳＴ",
+  "en": "TEST",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:13-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:17",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＡＡ０１　ＡＡＡ０２　ＡＡＡ０３",
+  "en": "AAA01 AAA02 AAA03",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:17-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:21",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＡＡ０４　ＡＬＭ０１　ＡＬＭ０２",
+  "en": "AAA04 ALM01 ALM02",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:21-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:25",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＬＭ０３　ＡＮＳ０１　ＡＮＳ０２",
+  "en": "ALM03 ANS01 ANS02",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:25-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:29",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＮＳ０３　ＣＯＨ０１　ＤＢＭ０１",
+  "en": "ANS03 COH01 DBM01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:29-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:33",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＤＢＭ０２　ＤＪＹ０１　ＤＮＴ０１",
+  "en": "DBM02 DJY01 DNT01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:33-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:37",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＥＮＤ０１　ＦＬＤ０２　ＦＵＪ０１",
+  "en": "END01 FLD02 FUJ01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:37-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:41",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＦＵＪ０２　ＧＨＫ０１　ＨＡＬ０１",
+  "en": "FUJ02 GHK01 HAL01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:41-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:45",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＨＡＬ０２　ＨＡＬ０３　ＨＫＤ０１",
+  "en": "HAL02 HAL03 HKD01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:45-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:49",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＨＫＤ０２　ＩＣＥ０１　ＩＮＢ０１",
+  "en": "HKD02 ICE01 INB01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:49-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:53",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＫＯ０１　ＫＫＯ０２　ＫＫＯ０３",
+  "en": "KKO01 KKO02 KKO03",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:53-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:57",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＫＵ０１　ＫＫＵ０２　ＫＭＳ０１",
+  "en": "KKU01 KKU02 KMS01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:57-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:61",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＭＳ０２　ＫＭＳ０３　ＫＭＳ０４",
+  "en": "KMS02 KMS03 KMS04",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:61-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:65",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＭＳ０５　ＫＭＳ０６　ＫＭＳ０７",
+  "en": "KMS05 KMS06 KMS07",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:65-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:69",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＴＴ０１　ＫＴＴ０２　ＫＺＳ０１",
+  "en": "KTT01 KTT02 KZS01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:69-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:73",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＭＪＴ０１　ＭＮＴ０１　ＭＮＴ０２",
+  "en": "MJT01 MNT01 MNT02",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:73-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:77",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＭＮＴ０３　ＰＬＤ０１　ＳＣＭ０１",
+  "en": "MNT03 PLD01 SCM01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:77-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:81",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＣＭ０２　ＳＣＭ０３　ＳＥＡ０１",
+  "en": "SCM02 SCM03 SEA01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:81-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:85",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＨＣ０１　ＳＩＲ０１　ＳＩＲ０２",
+  "en": "SHC01 SIR01 SIR02",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:85-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:89",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＫＲ０１　ＳＫＲ０２　ＳＫＲ０３",
+  "en": "SKR01 SKR02 SKR03",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:89-89"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:93",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＭＳ０１　ＳＮＢ０１　ＵＲＡ０１",
+  "en": "SMS01 SNB01 URA01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:93-93"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:97",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＺＡＳ０１　ＺＡＳ０２",
+  "en": "ZAS01 ZAS02",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:97-97"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:215",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＡＡ０１＿０１",
+  "en": "AAA01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:215-215"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:219",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＡＡ０２＿０１",
+  "en": "AAA02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:219-219"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:223",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＡＡ０３＿０１",
+  "en": "AAA03_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:223-223"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:250",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＡＡ０４＿０１",
+  "en": "AAA04_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:250-250"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:254",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＬＭ０１＿０１",
+  "en": "ALM01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:254-254"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:258",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＬＭ０２＿０１",
+  "en": "ALM02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:258-258"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:285",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＬＭ０３＿０１",
+  "en": "ALM03_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:285-285"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:289",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＮＳ０１＿０１",
+  "en": "ANS01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:289-289"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:293",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＮＳ０２＿０１",
+  "en": "ANS02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:293-293"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:320",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＡＮＳ０３＿０１",
+  "en": "ANS03_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:320-320"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:324",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＣＯＨ０１＿０１",
+  "en": "COH01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:324-324"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:328",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＤＢＭ０１＿０１",
+  "en": "DBM01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:328-328"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:355",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＤＢＭ０２＿０１",
+  "en": "DBM02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:355-355"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:359",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＤＪＹ０１＿０１",
+  "en": "DJY01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:359-359"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:363",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＤＮＴ０１＿０１",
+  "en": "DNT01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:363-363"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:390",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＥＮＤ０１＿０１",
+  "en": "END01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:390-390"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:394",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＦＬＤ０２＿０１",
+  "en": "FLD02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:394-394"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:398",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＦＵＪ０１＿０１",
+  "en": "FUJ01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:398-398"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:425",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＦＵＪ０２＿０１",
+  "en": "FUJ02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:425-425"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:429",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＧＨＫ０１＿０１",
+  "en": "GHK01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:429-429"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:433",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＨＡＬ０１＿０１",
+  "en": "HAL01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:433-433"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:460",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＨＡＬ０２＿０１",
+  "en": "HAL02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:460-460"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:464",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＨＡＬ０３＿０１",
+  "en": "HAL03_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:464-464"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:468",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＨＫＤ０１＿０１",
+  "en": "HKD01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:468-468"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:495",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＨＫＤ０２＿０１",
+  "en": "HKD02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:495-495"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:499",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＩＣＥ０１＿０１",
+  "en": "ICE01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:499-499"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:503",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＩＮＢ０１＿０１",
+  "en": "INB01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:503-503"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:530",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＫＯ０１＿０１",
+  "en": "KKO01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:530-530"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:534",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＫＯ０２＿０１",
+  "en": "KKO02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:534-534"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:538",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＫＯ０３＿０１",
+  "en": "KKO03_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:538-538"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:565",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＫＵ０１＿０１",
+  "en": "KKU01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:565-565"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:569",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＫＵ０２＿０１",
+  "en": "KKU02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:569-569"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:573",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＭＳ０１＿０１",
+  "en": "KMS01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:573-573"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:603",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＭＳ０２＿０１",
+  "en": "KMS02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:603-603"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:607",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＭＳ０３＿０１",
+  "en": "KMS03_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:607-607"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:611",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＭＳ０４＿０１",
+  "en": "KMS04_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:611-611"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:638",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＭＳ０５＿０１",
+  "en": "KMS05_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:638-638"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:642",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＭＳ０６＿０１",
+  "en": "KMS06_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:642-642"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:646",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＭＳ０７＿０１",
+  "en": "KMS07_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:646-646"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:673",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＴＴ０１＿０１",
+  "en": "KTT01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:673-673"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:677",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＴＴ０２＿０１",
+  "en": "KTT02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:677-677"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:681",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＫＺＳ０１＿０１",
+  "en": "KZS01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:681-681"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:708",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＭＪＴ０１＿０１",
+  "en": "MJT01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:708-708"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:712",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＭＮＴ０１＿０１",
+  "en": "MNT01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:712-712"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:716",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＭＮＴ０２＿０１",
+  "en": "MNT02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:716-716"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:743",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＭＮＴ０３＿０１",
+  "en": "MNT03_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:743-743"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:747",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＰＬＤ０１＿０１",
+  "en": "PLD01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:747-747"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:751",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＣＭ０１＿０１",
+  "en": "SCM01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:751-751"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:778",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＣＭ０２＿０１",
+  "en": "SCM02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:778-778"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:782",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＣＭ０３＿０１",
+  "en": "SCM03_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:782-782"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:786",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＥＡ０１＿０１",
+  "en": "SEA01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:786-786"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:813",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＨＣ０１＿０１",
+  "en": "SHC01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:813-813"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:817",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＩＲ０１＿０１",
+  "en": "SIR01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:817-817"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:821",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＩＲ０２＿０１",
+  "en": "SIR02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:821-821"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:848",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＫＲ０１＿０１",
+  "en": "SKR01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:848-848"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:852",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＫＲ０２＿０１",
+  "en": "SKR02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:852-852"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:856",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＫＲ０３＿０１",
+  "en": "SKR03_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:856-856"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:883",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＭＳ０１＿０１",
+  "en": "SMS01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:883-883"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:887",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＳＮＢ０１＿０１",
+  "en": "SNB01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:887-887"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:891",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＵＲＡ０１＿０１",
+  "en": "URA01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:891-891"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:918",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＺＡＳ０１＿０１",
+  "en": "ZAS01_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:918-918"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:922",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＺＡＳ０２＿０１",
+  "en": "ZAS02_01",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:922-922"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:942",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ＬＯＡＤ",
+  "en": "LOAD",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:942-942"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:946",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "エンディングムービ",
+  "en": "Ending Movie",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:946-946"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:950",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "システムＳＥ",
+  "en": "System SE",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:950-950"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:954",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "フィールドＳＥ",
+  "en": "Field SE",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:954-954"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:958",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "せんとうＳＥ",
+  "en": "Battle SE",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:958-958"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:997",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ポン　　　　　　　　　１－０",
+  "en": "Pop 1-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:997-997"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1001",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "とりけし　　　　　　　２－０",
+  "en": "Cancel 2-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1001-1001"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1005",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "カーソルいどう　　　　３－０",
+  "en": "Move Cursor 3-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1005-1005"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1009",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "エラー　　　　　　　　４－０",
+  "en": "Error 4-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1009-1009"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1013",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "アイテム　　　　　　　５－０",
+  "en": "Item 5-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1013-1013"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1017",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "じゅつ　えいしょう　　６－０",
+  "en": "Chant Magic 6-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1017-1017"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1021",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "おかね　　　　　　　　７－０",
+  "en": "Money 7-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1021-1021"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1025",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "かいだん　　　　　　　８－０",
+  "en": "Stairs 8-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1025-1025"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1029",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "じなり　　　　　　　　９－０",
+  "en": "Rumbling 9-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1029-1029"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1130",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "レジ　　　　　　　　１０－１",
+  "en": "Cash Register 10-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1130-1130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1134",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "じんじゃ　　　　　　１１－１",
+  "en": "Shrine 11-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1134-1134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1138",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "にわとり　　　　　　１２－１",
+  "en": "Rooster 12-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1138-1138"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1142",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "のみこむ　　　　　　１３－１",
+  "en": "Swallow 13-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1142-1142"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1146",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "じゅつしん　　　　　１４－１",
+  "en": "Magic God 14-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1146-1146"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1150",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ひきど　　　　　　　１５－１",
+  "en": "Sliding Door 15-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1150-1150"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1154",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "とびら　　　　　　　１６－１",
+  "en": "Door 16-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1154-1154"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1158",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "うしろ［しっぱい］　１７－１",
+  "en": "Ushirogami [Fail] 17-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1158-1158"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1162",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "うしろ［せいこう］　１８－０",
+  "en": "Ushirogami [OK] 18-0",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1162-1162"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1262",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "こうげきミス　　　　１９－１",
+  "en": "Attack Miss 19-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1262-1262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1266",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "こうげきめいちゅう　２０－１",
+  "en": "Attack Hit 20-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1266-1266"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1270",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "じゅつむこう　　　　２１－１",
+  "en": "Magic No Effect 21-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1270-1270"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1274",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "グロッキー　　　　　２２－１",
+  "en": "Groggy 22-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1274-1274"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1278",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "じゅつ　しよう　　　２３－１",
+  "en": "Use Magic 23-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1278-1278"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1282",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "りょうり　　　　　　２４－１",
+  "en": "Cooking 24-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1282-1282"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1286",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "アイテムしよう　　　２５－１",
+  "en": "Use Item 25-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1286-1286"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1290",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "かいふく　　　　　　２６－１",
+  "en": "Recovery 26-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1290-1290"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1294",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ばくはつ１　　　　　２７－１",
+  "en": "Explosion 1 27-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1294-1294"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SELECT:1298",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ばくはつ２　　　　　２８－１",
+  "en": "Explosion 2 28-1",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SELECT:1298-1298"
+  ],
+  "status": "done"
+ }
+]

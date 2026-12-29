@@ -1,0 +1,171 @@
+[
+ {
+  "id": "KKU01_05:20",
+  "box": "speech",
+  "speaker": "くもがみ",
+  "by": "くもがみ",
+  "jp": "「ワシのちからを / かりたいって？",
+  "en": "So you want to borrow my power?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_05:20-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:23",
+  "box": "text",
+  "speaker": "",
+  "by": "くもがみ",
+  "jp": "めがみが　いっしょなら / ついていってやろう",
+  "en": "If Megami's going with you, I suppose I'll come along.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_05:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:27",
+  "box": "text",
+  "speaker": "",
+  "by": "くもがみ",
+  "jp": "あいつは　なにをするか / わからんヤツだから / おいていけんのだわ",
+  "en": "There's no telling what that one will get up to, so I can't very well let Megami go off alone.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_05:27-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:33",
+  "box": "speech",
+  "speaker": "くもがみ",
+  "by": "くもがみ",
+  "jp": "「よし　めがみがいるな / じゃあ　ワシも　おまえらと / いっしょに　いくとするか",
+  "en": "Well now, there's Megami. Then I suppose I'll be going along with you lot.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_05:33-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:37",
+  "box": "text",
+  "speaker": "",
+  "by": "くもがみ",
+  "jp": "そうじゃな・・・ / やまのかみさんや / よろしくたのむなぁ",
+  "en": "Let me see... Yamanokami-san, I'll be in your good hands.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_05:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:40",
+  "box": "text",
+  "speaker": "",
+  "by": "くもがみ",
+  "jp": "びんぼうがみとは / ちょ～っと　わけありでな",
+  "en": "Binbogami and I, you see, have a wee bit of history.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_05:40-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:44",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「オレは　いつから　そんなに / わるいやつになったんだ？",
+  "en": "Since when did I turn into such a bad guy?",
+  "pre": "{callback:0768}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_05:44-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:47",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタは　だまってるの",
+  "en": "You keep quiet, you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_05:47-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:50",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「はい・・・",
+  "en": "Yes, dear...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_05:50-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:53",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "くもがみが / なかまになった！",
+  "en": "Kumogami joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_05:53-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:110",
+  "box": "speech",
+  "speaker": "くもがみ",
+  "by": "くもがみ",
+  "jp": "「なに？　うしろがみは / どこにいるかって？",
+  "en": "What? Where's Ushirogami, you ask?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_05:110-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_05:113",
+  "box": "text",
+  "speaker": "",
+  "by": "くもがみ",
+  "jp": "うしろがみだったら / みなみのほうのいえにすんでるぞ",
+  "en": "If it's Ushirogami you're after, she lives in the house to the south.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_05:113-112",
+   "KKU01_06:107-106"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_191:352",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「もう　ダメだな / わるいけど　パル！ / オレたちに　かちめはねぇよ",
+  "en": "It's all over now. Sorry, Pal, but we can't win this.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_191:352-349"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_191:355",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "カオルは　ゼウスさまが / つれていったんだ",
+  "en": "It was Zeus-sama who took Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_191:355-354"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_191:358",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "きっと　オレたちはカミのクニへ / いくことすら　できねぇよ",
+  "en": "We won't even be able to get to the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_191:358-357"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_191:361",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ゼウスさまのちからは / ぜったいだからな・・・",
+  "en": "Zeus-sama's power is absolute...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_191:361-360"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_191:366",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「いいにくいことだけどね　パル / アタイらだって　いちおうカミだ / だから　わかるんだよ",
+  "en": "This is hard to say, Pal, but we're gods too, for what it's worth. So we can tell.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_191:366-363"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_191:370",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ゼウスさまや / しちふくじんさまには / ぜったい　かなわないって・・・",
+  "en": "There's just no beating Zeus-sama and the Seven Lucky Gods...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_191:370-368"
+  ],
+  "status": "done"
+ }
+]

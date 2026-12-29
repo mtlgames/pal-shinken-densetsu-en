@@ -1,0 +1,32 @@
+[
+ {
+  "id": "ZAS01_11:17",
+  "box": "speech",
+  "speaker": "うらないし",
+  "by": "うらないし",
+  "jp": "「うらなって　ほしいの？ / それは　むりというものよ",
+  "en": "You want your fortune told? I'm afraid that's asking too much.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_11:17-15",
+   "ZAS02_11:17-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_11:21",
+  "box": "text",
+  "speaker": "",
+  "by": "うらないし",
+  "jp": "だって　わたし / ふんいきを　もりあげるための / エキストラなんですもの",
+  "en": "You see, I'm only an extra, here to add a bit of atmosphere.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_11:21-19",
+   "ZAS02_11:21-19"
+  ],
+  "status": "done"
+ }
+]

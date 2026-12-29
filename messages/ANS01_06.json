@@ -1,0 +1,49 @@
+[
+ {
+  "id": "ANS01_06:11",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「このとしょかんは / オカルトかんけいの　ほんが / いっぱい　あるんだ",
+  "en": "This library is packed with books on the occult.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_06:11-8",
+   "ANS03_06:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_06:15",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "これだけ　そろってると / ・・・デヘヘッ / ほんとうに　うれしくなるな",
+  "en": "Such a complete collection... Dehehe! It makes me so very happy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_06:15-13",
+   "ANS03_06:15-13",
+   "ANS02_03:14-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_06:28",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「このとしょかんって　なんか / きもちわるくない？ / ししょさんが　いないのよ",
+  "en": "Doesn't this library give you the creeps? There's no librarian.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_06:28-25",
+   "ANS03_06:28-25",
+   "ANS02_03:27-24"
+  ],
+  "status": "done"
+ }
+]

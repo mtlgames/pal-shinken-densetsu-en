@@ -1,0 +1,310 @@
+[
+ {
+  "id": "COH01_04:651",
+  "box": "speech",
+  "speaker": "アナウンス",
+  "by": "アナウンス",
+  "jp": "「とうきは　ただいまより / りりくいたします",
+  "en": "This aircraft is now ready for takeoff.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:651-649"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:740",
+  "box": "speech",
+  "speaker": "アナウンス",
+  "by": "アナウンス",
+  "jp": "「まもなく　とうきは / ヒャクダチに　ちゃくりく / いたします",
+  "en": "We will shortly be landing in Hyakudachi.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:740-737"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:746",
+  "box": "speech",
+  "speaker": "アナウンス",
+  "by": "アナウンス",
+  "jp": "「まもなく　とうきは / アネスカに　ちゃくりく / いたします",
+  "en": "We will shortly be landing in Anesca.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:746-743"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:761",
+  "box": "speech",
+  "speaker": "アナウンス",
+  "by": "アナウンス",
+  "jp": "「おまたせいたしました",
+  "en": "Thank you for your patience.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:761-760"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:770",
+  "box": "text",
+  "speaker": "",
+  "by": "アナウンス",
+  "jp": "とうきは　よていどおり / ヒャクダチに / とうちゃく　いたしました",
+  "en": "We have now arrived in Hyakudachi, right on schedule.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:770-768"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:775",
+  "box": "text",
+  "speaker": "",
+  "by": "アナウンス",
+  "jp": "とうきは　よていどおり / アネスカに / とうちゃく　いたしました",
+  "en": "We have now arrived in Anesca, right on schedule.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:775-773"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:779",
+  "box": "text",
+  "speaker": "",
+  "by": "アナウンス",
+  "jp": "みなさまの　またの / ごりようを　おまちして / おります",
+  "en": "We look forward to welcoming you all aboard again.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:779-777"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:910",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「ごりよう / ありがとうございました",
+  "en": "Thank you for flying with us.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:910-908"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:987",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「むむむむ！ / いきますよ～ん",
+  "en": "Hrrrrngh! Here I gooo!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:987-985"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:993",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ふう・・・ / きあいの　いれすぎで / つかれてしまった",
+  "en": "Phew... I put so much oomph into it that I wore myself out.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:993-990"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1010",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「ヒャクダチから　アネスカって / すごくとおいのに",
+  "en": "It's such a long way from Hyakudachi to Anesca...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:1010-1008"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1014",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "なぜか　ひこうきを / りようするひとが / すくないのよ",
+  "en": "...and yet, for some reason, hardly anybody takes the plane.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:1014-1012"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1020",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「あのじこが　あってから / ひこうきを　りようする / ひとたちが　すくなくなったわ",
+  "en": "Not as many people have been flying since that accident happened.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:1020-1017"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1032",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「もうワイハーに / とうちゃくするのかいのう？",
+  "en": "Are we getting to Hawaii already, I wonder?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:1032-1030"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1056",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「まさか　じこなんて / おきないだろうねぇ",
+  "en": "Surely we're not going to have an accident or anything... are we?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:1056-1054"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1079",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「べ　べつに / ぼ　ぼくは / こ　こわくなんかないぞ！",
+  "en": "I-I'm n-not s-scared or anything!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:1079-1076"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1082",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "も　もうなんかいも / の　のっているもん！",
+  "en": "I-I've been on p-planes l-lots of times!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:1082-1081"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1101",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「これから　アネスカに / ゆうれいサーカスを / みにいくんですよ",
+  "en": "I'm on my way to Anesca to see the ghost circus.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:1101-1098"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1106",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「これから　ヒャクダチに / アイスをかいにいくんですよ",
+  "en": "I'm on my way to Hyakudachi to buy some ice cream.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:1106-1104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1124",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「あぁ～あ / なんどのっても / ひこうきってたいくつね",
+  "en": "Haaah... No matter how many times you fly, planes are just so boring.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_04:1124-1121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1128",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "なんかこう / おもしろいことないかしら / でも　じこはいやよ",
+  "en": "I wish something fun would happen. No accidents, though, please.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:1128-1126"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_04:1134",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「あのじこが　あってから / チケットをてに / いれやすくなったわ",
+  "en": "It's been easier to get tickets ever since that accident.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_04:1134-1131"
+  ],
+  "status": "done"
+ }
+]

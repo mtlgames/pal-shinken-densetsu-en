@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_089:42",
+  "box": "speech",
+  "speaker": "けいさつかん",
+  "by": "けいさつかん",
+  "jp": "「まってたぞ　ゆうかいはん！ / たいほする！",
+  "en": "We've been waiting for you, kidnappers! You're under arrest!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_089:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_089:49",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「な　なんだ　なんだぁ！？",
+  "en": "Wh-what? What's all this!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_089:49-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_089:71",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「はんにんは　げんばにもどる / というが・・・",
+  "en": "They do say that the culprit always returns to the scene of the crime...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_089:71-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_089:74",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "ずぼしだったようだな・・・ / さて　けいさつに　れんこうだ！",
+  "en": "It appears that was right on the mark... Now then, off to the police station with them!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_089:74-73"
+  ],
+  "status": "done"
+ }
+]

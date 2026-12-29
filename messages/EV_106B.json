@@ -1,0 +1,324 @@
+[
+ {
+  "id": "EV_106B:184",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「う～ん　いつみても / うみはいい！",
+  "en": "Ahhh, the sea is wonderful, no matter how often I see it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:184-182"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:187",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "おれの　にごったこころを / あらいながしてくれる・・・",
+  "en": "It washes my murky heart clean...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_106B:187-186"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:213",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "{callback:015E}うわっ　じしんか？",
+  "en": "{callback:015E}Whoa, an earthquake?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_106B:213-213"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:407",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「びっくりしたぜ",
+  "en": "That gave me a scare.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:407-406"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:410",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "{callback:025E}ん？　なんだ？ / このおとは？",
+  "en": "{callback:025E}Hm? What's that? What's that sound?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_106B:410-409"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:473",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ふうーっ　たぁすかった～～",
+  "en": "Phewww! We made iiit!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:473-472"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:477",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「みずがはいってきたときは / もう　どうなっちゃうかと・・・",
+  "en": "When the water came rushing in, I really thought it was all over for us...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_106B:477-475"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:502",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「こんどは　じしん？",
+  "en": "Now what, an earthquake?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_106B:502-501"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:669",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「{callback:014B}{callback:014C}{callback:014D}{callback:0165}・・・あ　ああ",
+  "en": "{callback:014B}{callback:014C}{callback:014D}{callback:0165}...Ah... Aah...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:669-668"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:672",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・す　すごく",
+  "en": "...That was... r-really...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:672-671"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:675",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「びっくり　した・・・",
+  "en": "...a shock...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:675-674"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:679",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「しかし　めのまえで / うみがなくなっちまうたあな",
+  "en": "But, man, the whole sea disappearing right before our eyes...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:679-677"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:684",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「すごかったよねえ　アンタ / あら？　あそこにたてものが / みえるわよ",
+  "en": "Wasn't that something, dear? Oh? I can see a building over there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:684-681"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:687",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "アタイのめが / へんになっちまったのかね",
+  "en": "Maybe there's something wrong with my eyes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:687-686"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:691",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ほんとだ　むこうに・・・ / まてよ　どっかでみたぞ？",
+  "en": "You're right, over there... Wait a minute. Haven't I seen that somewhere before?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:691-689"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:696",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ありゃ　うみのそこにあった / シイラのしんでん・・・ / じゃあねえかよ！",
+  "en": "Hey, that's the temple in Shiira... the one that was on the sea floor!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:696-693"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:699",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ってことは・・・",
+  "en": "Then that means...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_106B:699-698"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:707",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なにはともあれ / とりあえずは　おかに / もどってこれたんだ",
+  "en": "Well, whatever happened, at least we've made it back to dry land.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:707-704"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:710",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "みちくさ　しちゃったけど / いこう　パル",
+  "en": "We got a bit sidetracked, but let's go, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:710-709"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:715",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「まちのちかくに / でられたみたいだし / はらごしらえでもしてゆこうぜ",
+  "en": "Looks like we came out near a city. Let's get some grub in us before we move on!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:715-712"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:719",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクも　どうかん / そうしよう　パル",
+  "en": "I agree. Let's do that, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:719-717"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:722",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アタイもひとやすみしたいね",
+  "en": "I could do with a rest myself.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_106B:722-721"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_106B:727",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「きまった！ / ぜんは　いそげだ / な　パル",
+  "en": "That settles it! No time like the present, right, Pal?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_106B:727-724"
+  ],
+  "status": "done"
+ }
+]

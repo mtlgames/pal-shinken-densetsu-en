@@ -1,0 +1,36 @@
+[
+ {
+  "id": "FUJ01_07:26",
+  "box": "speech",
+  "speaker": "じゅうぎょういん",
+  "by": "じゅうぎょういん",
+  "jp": "「おいでませ！！",
+  "en": "Welcome, welcome!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_07:26-25",
+   "FUJ02_03:22-21",
+   "MNT01_07:18-17",
+   "MNT02_07:18-17",
+   "SNB01_03:26-25",
+   "MNT03_07:18-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_07:29",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅうぎょういん",
+  "jp": "１ぱく　￥{var:01055601}になります / おとまりになりますか？",
+  "en": "One night is ￥{var:01055601}. Will you be staying the night?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "FUJ01_07:29-28",
+   "SNB01_03:29-28"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "HKD02_04:17",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「おや　ひとりできなすったかね / うちでよけりゃ / ゆっくりしていくとええ",
+  "en": "Oh? All by yourself, are you? If my place will do, stay as long as you like.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_04:17-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_04:19",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "どうじゃ　とまっていくかね？",
+  "en": "How about it? Will you be staying the night?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HKD02_04:19-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_04:23",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうか　そうか / ゆっくりしてゆきなされや",
+  "en": "Good, good. Take it nice and easy, now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_04:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_04:55",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "こんな　じじいでも / はなしあいてになればと / おもったんじゃが・・・",
+  "en": "I only thought even an old codger like me might do for someone to talk to...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_04:55-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_04:57",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "きをつけて　ゆきなされ",
+  "en": "Take care on your way, now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_04:57-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_04:63",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「よく　きなすったなぁ / ここはレジスタンスの / かくれがじゃが",
+  "en": "Well, well, good of you to come. This is a Resistance hideout, mind you, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_04:63-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_04:66",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "おまえさんたちは　いつでも / だいかんげいじゃよ",
+  "en": "...you folks are always more than welcome.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_04:66-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_04:70",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "つかれておるようじゃのう / せまい　ところじゃが / やすんでいかんかね？",
+  "en": "You look tired. It's a cramped little place, but won't you rest here a while?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HKD02_04:70-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_04:75",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "こんなに　おおぜいで　ねるのは / まごが　あそびにきたとき / くらいじゃて",
+  "en": "The only other time I have this many folks sleeping here is when my grandchild comes to visit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_04:75-73"
+  ],
+  "status": "done"
+ }
+]

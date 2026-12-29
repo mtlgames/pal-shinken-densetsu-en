@@ -1,0 +1,33 @@
+[
+ {
+  "id": "EV_001:901",
+  "box": "voice",
+  "speaker": "",
+  "by": "",
+  "jp": "「・・・パル？",
+  "en": "\"...Pal?\"",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_001:901-901",
+   "EV_188:0-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_001:908",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルッ！",
+  "en": "Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_001:908-908",
+   "EV_188:6-6",
+   "EV_213:572-572"
+  ],
+  "status": "done"
+ }
+]

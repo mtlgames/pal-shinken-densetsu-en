@@ -1,0 +1,198 @@
+[
+ {
+  "id": "EV_056:2",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「いけにえ　はなせ？ / それ　できない",
+  "en": "Free the sacrifice? That we cannot do.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:5",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "ルク　たおして　くれるか？ / それなら　よい",
+  "en": "Will you beat the Roc for us? Then it is all right.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:7",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "たおせるか　おまえ？",
+  "en": "Can you beat it? You?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_056:7-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:12",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わかった / いけにえ　かえさない / いけにえ　ルク　つれてく",
+  "en": "Understood. We do not give back the sacrifice. The sacrifice goes to the Roc.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:12-10"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:14",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それで　いいのか？",
+  "en": "Is that all right with you?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_056:14-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:19",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "じゃ　いけにえ　つかう / でも　おまえ　いけにえ / たすける",
+  "en": "Then we use the sacrifice. But you save the sacrifice.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:23",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おれ　わかる / おまえ　いけにえ / とても　だいじ",
+  "en": "I can see it. This sacrifice is very dear to you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:26",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そろそろ　ぎしき　じかん / まだ　ルク　こない",
+  "en": "It is almost time for the ceremony. The Roc is not here yet.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:26-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:30",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それまで / おまえ　いけにえのこと / かんがえる",
+  "en": "Until then, you think about the sacrifice.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_056:30-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:35",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "じゃ　わかった / いけにえ　はなす / ただ　いけにえ　つかう",
+  "en": "Then it is understood. We free the sacrifice. But we still use the sacrifice.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:35-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:38",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "いけにえ　おとり / おまえら　たたかう",
+  "en": "The sacrifice is the bait. You people fight.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:38-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:41",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おまえら　ルク　たおす / いけにえ　たすかる",
+  "en": "You beat the Roc, and the sacrifice is saved.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:41-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:45",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おまえら　ルク　まける / いけにえ　さらわれる / いっしょ",
+  "en": "You lose to the Roc, and the sacrifice is carried off. Same as before.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_056:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_056:48",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そろそろ　ぎしき　じかん / ついてこい",
+  "en": "It is almost time for the ceremony. Follow me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_056:48-47"
+  ],
+  "status": "done"
+ }
+]

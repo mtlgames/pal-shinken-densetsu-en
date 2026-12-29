@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_117:30",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「はなしは　きいてたぜ / あいつ　なんだってんだ / いったい・・・",
+  "en": "We heard the whole thing. What the heck's gotten into him...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_117:30-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_117:34",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「のぼせあがって　わけわかんなく / なってんだよ",
+  "en": "He's so head over heels that he can't think straight.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_117:34-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_117:37",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ひとばん　ねむれば　あたまも / さめるだろうさ",
+  "en": "A good night's sleep will cool his head, I'm sure.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_117:37-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_117:39",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "パル　アタイたちも　やすもう",
+  "en": "Come on, Pal. Let's get some rest ourselves.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_117:39-39"
+  ],
+  "status": "done"
+ }
+]

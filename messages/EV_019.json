@@ -1,0 +1,492 @@
+[
+ {
+  "id": "EV_019:160",
+  "box": "speech",
+  "speaker": "ほてい",
+  "by": "ほてい",
+  "jp": "「わしらの　しゅぎょうを / おえるとは　みあげたやつらじゃ",
+  "en": "Oho! Finishing all our training! What a splendid pair they are.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:160-158"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:163",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「しかも　にひきも・・・",
+  "en": "And both of them, no less...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:163-162"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:167",
+  "box": "speech",
+  "speaker": "ふくろくじゅ",
+  "by": "ふくろくじゅ",
+  "jp": "「どちらかしか　おえられないと / おもっておったのに・・・",
+  "en": "And here I was expecting that only one of them would finish...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:167-165"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:170",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「では　にひきが　ゆうしゃに？",
+  "en": "Then both of them will become heroes?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:170-169"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:174",
+  "box": "speech",
+  "speaker": "じゅろうじん",
+  "by": "じゅろうじん",
+  "jp": "「・・・いや　ゼウスさまは / ひとりだと　いっていたはずじゃ",
+  "en": "...No, no. Zeus-sama said there would be only one, if I recall.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:174-172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:179",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「しかし　げんに　こうやって / にひきとも　しゅぎょうを / おえているではありませんか",
+  "en": "And yet here they are. Have they not both completed the training?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:179-176"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:182",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「そうだな　どうするかな？",
+  "en": "Indeed. What are we to do?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_019:182-181"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:320",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「・・・ゼウスさま",
+  "en": "...Zeus-sama.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:320-319"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:324",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「にひきとも　しゅぎょうを / おえたらしいな",
+  "en": "It seems that both of them have completed the training.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:324-322"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:327",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「はい",
+  "en": "Yes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:327-326"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:332",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「おまえたちも　しっているとおり / ゆうしゃに　なれるのは / ・・・ひとりだ",
+  "en": "As you know, only one of them... can become the hero.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:332-329"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:337",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「では　ゼウスさま / このもののどちらを　ゆうしゃに / するのですか？",
+  "en": "Then, Zeus-sama, which of these two will you make the hero?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:337-334"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:341",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「そう　せくな / いま　かんがえておるのだ",
+  "en": "Do not be so hasty. I am considering it now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:341-339"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:345",
+  "box": "speech",
+  "speaker": "ほてい",
+  "by": "ほてい",
+  "jp": "「にひきを　ゆうしゃに / することは　できないのですか？",
+  "en": "Oho, but couldn't we make heroes of them both?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:345-343"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:350",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「それは　むりだ / ゆうしゃに　なることができる / きのみは　ひとつしかないのだ",
+  "en": "That is impossible. There is only one fruit that can make a hero.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:350-347"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:353",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「・・・そういうわけなんですか",
+  "en": "...So that is how it stands.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:353-352"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:357",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「では　どちらか　いっぽうを / えらばなくては　なりませんね",
+  "en": "Then we must choose one or the other.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:357-355"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:361",
+  "box": "speech",
+  "speaker": "ふくろくじゅ",
+  "by": "ふくろくじゅ",
+  "jp": "「ゼウスさま　いつものほうほうで / きめませんか？",
+  "en": "Zeus-sama, why not decide it by the usual method?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:361-359"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:365",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「いつものほうほう？ / ・・・あぁ　ジャンケンか",
+  "en": "The usual method? ...Ah. Rock-paper-scissors.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:365-363"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:367",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "それでも　かまわんのだが・・・",
+  "en": "I would not mind that...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:367-367"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:371",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "せっかく　しゅぎょうを / おえた　このものたちが / なっとくできんだろう",
+  "en": "But these two have gone to the trouble of completing the training. They would not be satisfied.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:371-369"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:374",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「どうやって　きめましょうか？",
+  "en": "Now then, how shall we decide?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:374-373"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:378",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「・・・このほうほうしか / あるまい",
+  "en": "...There is only this method.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:378-376"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:381",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "たたかいによって　けっちゃくを / つけるしかあるまい",
+  "en": "It must be settled by combat.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_019:381-380"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:396",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「さぁ　おまえたち！ / ゆうしゃになれるのは / かたほうだけだ",
+  "en": "Now, you two. Only one of you can become the hero.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:396-393"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:399",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "そのつちかったちからで / ゆうしゃを　きめるのだ",
+  "en": "With the strength you have gained, decide who the hero will be.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:399-398"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:401",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "さぁ　たたかえ！",
+  "en": "Now, fight.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_019:401-401"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:508",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「こんなことに　なるなんてな / カミさまも / ひどいこと　するよな",
+  "en": "Never thought it'd come to this. The gods sure can be cruel, huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:508-505"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:512",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・でも　どっちが / かったとしても　カオルを / たすけだすのは　おなじだ",
+  "en": "...But whichever one of us wins, Kaoru still gets rescued. That part's the same.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:512-510"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:514",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "そうだろ　パル？",
+  "en": "Right, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:514-514"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:517",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・そうか / パルも　そうおもうか",
+  "en": "...Yeah. So you think so too, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:517-516"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:520",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・じゃ　たたかうか / これが　パルとは　さいごだな",
+  "en": "...Well, let's fight. Guess this is goodbye, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:520-519"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:523",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・さいごだから / いっておくが",
+  "en": "...Since it's the last time, there's something I gotta tell you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:523-522"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:527",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "あの　あめのひに / おまえのもうふを / ぬすんだのは　オレだ",
+  "en": "That rainy day, the one who stole your blanket... it was me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_019:527-525"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_019:530",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "あのときは　わるかったな / ごめんな　パル",
+  "en": "That was a rotten thing to do. Sorry, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_019:530-529"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,254 @@
+[
+ {
+  "id": "EV_104:6",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「おお　ホッターなら / もう　えんとつに　はいっとるよ",
+  "en": "Oh, if it's Hotter you want, he's already up the chimney.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_104:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:81",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「いや～　わかった　わかった！",
+  "en": "Well, well! Mystery solved, mystery solved!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:81-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:84",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "この　えんとつのてっぺんは / いけに　なっとるんだが・・・",
+  "en": "You see, at the very top of this chimney there's a pond...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:84-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:88",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "そのいけが　どういうわけか / こおって　おったんだ / ふしぎなこともあるもんだ・・・",
+  "en": "...and for some reason or other, that pond was frozen solid. Strange things do happen...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:88-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:91",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "まぁ　なんとか　とかしたから / もう　だいじょうぶだろう",
+  "en": "Anyway, I managed to melt it, so it should be fine now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:91-90"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:94",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "カジさん！ / ためしに　うごかして　みてよ",
+  "en": "Kaji-san! Try starting it up!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:94-93"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:97",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「よし　わかった！",
+  "en": "Right, got it!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_104:97-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:139",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「それじゃ　うごかすぞぉ",
+  "en": "Here goes, then. I'm starting it up!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_104:139-138"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:286",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「これで　かんりょうだ / もう　とびらは　ひらいとるよ",
+  "en": "There, all done. The door's open now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:286-284"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:290",
+  "box": "text",
+  "speaker": "",
+  "by": "カジ",
+  "jp": "その　かいていトンネルを / とおれば　アネスカには / すぐ　いけるはずだ",
+  "en": "Go through that undersea tunnel and you'll be in Anesca in no time.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_104:290-288"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:303",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やっと　アネスカってまちに / いけるんだ",
+  "en": "We can finally go to this Anesca city.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:303-301"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:306",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "まちから　でられることになって / ひとあんしんだよ",
+  "en": "It's a relief to know we can get out of here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:306-305"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:310",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「やれやれ　やっとシャバに / でられるぜ",
+  "en": "Whew, back to the outside at last! Feels like I've done my time.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_104:310-308"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:314",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタいつから　そんなとこに / いたのさ",
+  "en": "And since when were you ever in a place like that?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_104:314-312"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:349",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「え？　い　いやあ～ / ことばのあやってやつで・・・ / ねえ　ユキトくん",
+  "en": "Huh? Uh, n-no, see, it's just a figure of speech... Ain't that right, Yukito-kun?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:349-346"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:354",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「び　びんぼうがみさんって / カミさまなのに　そんなとこに / いたんですか？",
+  "en": "B-Binbogami-san, you're a god, and you were in a place like that?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:354-351"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:357",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・・・・",
+  "en": "......",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_104:357-356"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_104:361",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「まったく　いつになったら / そのくちぐせが　なおるのかねえ",
+  "en": "Honestly, when are you ever going to drop that way of talking?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_104:361-359"
+  ],
+  "status": "done"
+ }
+]

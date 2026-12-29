@@ -1,0 +1,86 @@
+[
+ {
+  "id": "HKD01_03:11",
+  "box": "speech",
+  "speaker": "おんなのかんじゃ",
+  "by": "おんなのかんじゃ",
+  "jp": "「もう　ここって　ヤブじゃないの / カゼなのに　ぜんぜん / なおらないわよ",
+  "en": "Really, isn't this doctor just a quack? It's only a cold, and it's not getting any better!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_03:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_03:25",
+  "box": "speech",
+  "speaker": "いしゃ",
+  "by": "いしゃ",
+  "jp": "「わたしは　ヤブいしゃじゃないぞ / これでも　れっきとした / エリート・・・だったのに・・・",
+  "en": "I am not a quack! I'll have you know I'm a bona fide member of the elite... or I was...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_03:25-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_03:37",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「ねぇねぇ　クイズに / こたえてよ！",
+  "en": "Hey, hey! Answer my quiz!",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HKD01_03:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_03:41",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "チェッ！ / なんだよ　ケチ！",
+  "en": "Tch! Fine, be that way, meanie!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_03:41-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_03:46",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "じゃあいくよ！ / ・・・・・・・・・・ / ・・・・・・・・・・・・",
+  "en": "Okay, here goes! .......... ............",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_03:46-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_03:50",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ご　ごめん / にゅういん　していて / いま　ネタぎれちゅう　なんだ",
+  "en": "S-sorry. I've been stuck in here so long, I'm all out of questions right now.",
+  "pre": "{callback:0835}",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_03:50-48"
+  ],
+  "status": "done"
+ }
+]

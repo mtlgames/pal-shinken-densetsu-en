@@ -1,0 +1,205 @@
+[
+ {
+  "id": "KMS02_01:614",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なぁ　パル / これから　どうするんだ？",
+  "en": "So, Pal, what's the plan now?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_01:614-612"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_01:618",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "そうだ！ / カオルのいえに　いってみねぇか / なにか　わかるかもしれんぞ",
+  "en": "I know! How about we go by Kaoru's house? Bet we could learn something there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_01:618-616"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_01:622",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタも　たまには / いいこというね",
+  "en": "Well, you do have a good idea once in a while.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_01:622-620"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_01:626",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「たまにはは　よけいだろ / いつもだろ　いつも",
+  "en": "You can leave out the \"once in a while\"! I always have good ideas! Always!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_01:626-624"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_01:629",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「はい　はい",
+  "en": "Yes, yes, dear.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_01:629-628",
+   "EV_EX08:537-536"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_01:642",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "あなを　みつけた！",
+  "en": "Pal found a hole!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_01:642-642",
+   "KMS02_02:44-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_01:644",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ちいさくて　はいれない！",
+  "en": "It's too small to get through!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_01:644-644",
+   "KMS02_02:46-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_01:691",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ところでさあ　パル / カオルとは　ほんとのところ / どういう　しりあいなんだい",
+  "en": "By the way, Pal, how do you really know Kaoru? What are you to each other?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_01:691-688",
+   "KMS02_02:72-69",
+   "KMS02_03:145-142",
+   "KMS02_04:118-115",
+   "KMS02_05:1579-1576",
+   "KMS02_06:344-341",
+   "KMS02_07:154-151",
+   "KMS02_08:49-46",
+   "KMS02_09:52-49",
+   "KMS02_10:97-94",
+   "KMS02_11:61-58",
+   "KMS02_12:738-735",
+   "KMS02_13:732-729",
+   "KMS02_14:423-420",
+   "KMS02_19:199-196",
+   "KMS02_20:210-207",
+   "KMS02_21:220-217",
+   "KMS02_22:113-110",
+   "KMS02_23:111-108",
+   "KMS02_24:218-215",
+   "KMS02_25:627-624"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_01:697",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「パル　げんきだしな / きっと　カオルってコは / みつかるよ",
+  "en": "Chin up, Pal. We'll find that Kaoru girl, I'm sure of it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_01:697-694",
+   "KMS02_02:78-75",
+   "KMS02_03:151-148",
+   "KMS02_04:124-121",
+   "KMS02_05:1585-1582",
+   "KMS02_06:350-347",
+   "KMS02_07:160-157",
+   "KMS02_08:55-52",
+   "KMS02_09:58-55",
+   "KMS02_10:103-100",
+   "KMS02_11:67-64",
+   "KMS02_12:744-741",
+   "KMS02_13:738-735",
+   "KMS02_14:429-426",
+   "KMS02_19:205-202",
+   "KMS02_20:216-213",
+   "KMS02_21:226-223",
+   "KMS02_22:119-116",
+   "KMS02_23:117-114",
+   "KMS02_24:224-221",
+   "KMS02_25:633-630"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_01:703",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ここが　パルがうまれたところか / ふーん　なんだか / セカセカしたまちだな",
+  "en": "So this is where you were born, Pal? Huh. Kind of a rat race of a town, ain't it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_01:703-700",
+   "KMS02_02:84-81",
+   "KMS02_03:157-154",
+   "KMS02_04:130-127",
+   "KMS02_05:1591-1588",
+   "KMS02_06:356-353",
+   "KMS02_07:166-163",
+   "KMS02_08:61-58",
+   "KMS02_09:64-61",
+   "KMS02_10:109-106",
+   "KMS02_11:73-70",
+   "KMS02_12:750-747",
+   "KMS02_13:744-741",
+   "KMS02_14:435-432",
+   "KMS02_19:211-208",
+   "KMS02_20:222-219",
+   "KMS02_21:232-229",
+   "KMS02_22:125-122",
+   "KMS02_23:123-120",
+   "KMS02_24:230-227",
+   "KMS02_25:639-636"
+  ],
+  "status": "done"
+ }
+]

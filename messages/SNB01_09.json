@@ -1,0 +1,44 @@
+[
+ {
+  "id": "SNB01_09:101",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「きょうは　ソバでも　くうか / いつも　うどんばかりで / あきてきたしな",
+  "en": "Maybe I'll have soba today. It's always udon, udon, udon, and I'm getting tired of it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_09:101-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_09:114",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「わたし　おこづかいが / すくなくて　かけソバしか / たべられないんです",
+  "en": "I don't get much pocket money, so plain soba is all I can afford.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_09:114-111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_09:118",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "でも　きょうは　タマゴが / はいるんで　ちょっと / ルンルンって　きぶんなの",
+  "en": "But today there's an egg in it, so I'm in a bit of a tra-la-la mood!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_09:118-116"
+  ],
+  "status": "done"
+ }
+]

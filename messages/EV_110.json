@@ -1,0 +1,254 @@
+[
+ {
+  "id": "EV_110:3",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「あっ！ / キュリーにとうへいもいる・・・ / なにを　はなしているのかしら",
+  "en": "Oh! Private Second Class Curie is here too... What are they talking about, I wonder?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_110:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:67",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「しかし　いつもながら / エジソンだいしょうぐんの / はつめいは　すばらしい",
+  "en": "Grand General Edison's inventions are, as always, superb.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:67-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:71",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "かんじょうマシーンといい / この　ゆうれいを　あやつれる / ゆうれいせんこうといい",
+  "en": "The Emotion Machine, and this Ghost Incense that lets us control the ghosts...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:71-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:74",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "ひの　うちどころがない / すばらしい　はつめいばかりだ",
+  "en": "Every one of them a superb invention, beyond all criticism.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:74-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:79",
+  "box": "speech",
+  "speaker": "キュリーにとうへい",
+  "by": "キュリーにとうへい",
+  "jp": "「ほんとに　そうですわね / それにしても　ゆうれいたちは / よく　はたらきますわ",
+  "en": "Oh, simply divine, aren't they? And my, how hard those ghosts do work!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:79-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:83",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "いまごろ　パルたちを / こてんぱんに　こらしめて / いることでしょう",
+  "en": "By now they must be giving Pal and his friends a perfectly dreadful beating.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:83-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:86",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "なにもしらずに / いいきなものですわ",
+  "en": "And they haven't the faintest idea, the blissful little dears.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:86-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:90",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "わたしたちから　すれば / ただの　つかいすての / へいたいなのに",
+  "en": "To us, they're nothing but disposable soldiers, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:90-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:94",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「たいへん！ / みんなにしらせなきゃ",
+  "en": "Oh no! I have to tell everyone!",
+  "pre": "{callback:0152}",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_110:94-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:137",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「むむ！　くせものか！？",
+  "en": "Hm! Who goes there!?",
+  "pre": "{callback:0153}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:137-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:141",
+  "box": "speech",
+  "speaker": "キュリーにとうへい",
+  "by": "キュリーにとうへい",
+  "jp": "「おまえたち！ / まだ　いきていたの！？",
+  "en": "You lot! You're still alive!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:141-139"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:144",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "ゆうれいたちめ / しくじったのね！",
+  "en": "Those wretched ghosts! They've bungled it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:144-143"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:148",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "ガリレオたいさ！ / このばは / わたくしに　おまかせを！",
+  "en": "Colonel Galileo! Do leave this to me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:148-146"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:151",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「よし　たのんだぞ",
+  "en": "Very well. I am counting on you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_110:151-150"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:182",
+  "box": "speech",
+  "speaker": "キュリーにとうへい",
+  "by": "キュリーにとうへい",
+  "jp": "「きたわね　とんでひにいる / なつのむし！",
+  "en": "So you've come, my dears! Like moths to a flame!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:182-180"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:185",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "せんこうのまえで　しぬなんて / おまえたちに　ぴったりだわ！",
+  "en": "And to drop dead in front of the incense! Why, it suits you perfectly!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:185-184"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:189",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "ノストラダムスいいんかいで / もっとも　ツヤツヤなハダの / おとこ！",
+  "en": "The Nostradamus Committee's man with the most radiant skin!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_110:189-187"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_110:193",
+  "box": "text",
+  "speaker": "",
+  "by": "キュリーにとうへい",
+  "jp": "このキュリーにとうへいが / おまえたちを　ちみどろに / メイクしてあげる！！",
+  "en": "I, Private Second Class Curie, shall give you all a bloody makeover!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_110:193-191"
+  ],
+  "status": "done"
+ }
+]

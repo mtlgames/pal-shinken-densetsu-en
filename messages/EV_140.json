@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_140:3",
+  "box": "speech",
+  "speaker": "きちょう",
+  "by": "きちょう",
+  "jp": "「あのまま　こうげきされていたら / たいへんなことに / なっていました",
+  "en": "If they had gone on attacking us like that, it would have ended very badly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140:7",
+  "box": "text",
+  "speaker": "",
+  "by": "きちょう",
+  "jp": "きちょうとして　おれいを / もうしあげます / ほんとうに　ありがとう",
+  "en": "As the Pilot of this plane, allow me to express my gratitude. Thank you, truly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140:11",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「き　きちょう！ / たいへんです",
+  "en": "P-Pilot! We have a problem!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140:14",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "こうどが　どんどん / さがっています",
+  "en": "We're losing altitude, and fast!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140:20",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "けいきは　すべて / いじょうありません！",
+  "en": "All the instruments read normal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140:20-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140:23",
+  "box": "speech",
+  "speaker": "きちょう",
+  "by": "きちょう",
+  "jp": "「な　なに！",
+  "en": "Wh-What!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140:26",
+  "box": "text",
+  "speaker": "",
+  "by": "きちょう",
+  "jp": "すいませんが　おせきに / もどっていてください",
+  "en": "I'm sorry, but would you please go back to your seats?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140:26-25"
+  ],
+  "status": "done"
+ }
+]

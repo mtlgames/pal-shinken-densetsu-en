@@ -51,5 +51,47 @@ Because the game is set in modern Japan, several world/environment TIMs contain 
 | BG-06 | `A/MP.A` → `022.M` | `和仁病院` | Wani Hospital entrance sign |
 | BG-07 | `A/MP.A` → `038.M` | `三越`, `百館` (`JEWEL`, `HYAKUDACHI AIRPORT` already English) | Department store / building signs |
 
-> [!NOTE]
-> Phase 5's marker tour and Phase 2's warps (menus, shops, battle, minigames, game over, chapter transitions, ending) will confirm whether any additional runtime-generated or palette-masked TIMs (e.g. `E106.P_c6`, `E232.P`, `MG06/MG14/MG16` which use non-default palettes) contain text; add any newly discovered screen to this table before Phase 6.
+The pictures with odd palettes (`E106.P`, `E232.P`, `MG06.P`, `MG11.P`, `MG14.P`, `MG16.P`, `MG22.P`) were looked at in phase 6 with the palette
+flattened: no text.
+
+## 3. English redraws (phase 6)
+
+Every row above is redrawn. `tools/gfx_draw.py` draws `gfx/en/<name>.png` and writes `gfx/rects.tsv` (what each redraw may change);
+`tools/gfx_credits.py` draws the credits cards. `python -X utf8 tools/gfx.py check` proves each picture against the original.
+Nothing is in the build yet: that is phase 7. All of them pack smaller than the originals (`tools/gfx.py sizes`), so each can go back in place.
+
+| Row | Picture | English |
+|---|---|---|
+| GFX-01 | `logo_toei` | TOEI VIDEO CO., LTD. / TOEI TOKYO STUDIOS. **Kept Japanese:** 東映 inside the triangle, the company's registered mark |
+| GFX-02 | `opn_banner` | Legend of the Divine Dog |
+| GFX-03, 04, 05 | `opn_title`, `opn_shadow`, `ending_title` | the same subtitle; 戦闘 BATTLE, 守島 ISLAND |
+| GFX-06 | `save` | Location:, FILE 1, FILE 2, FILE 3 |
+| GFX-07 | `badges` | ATTACK DEFEND HEAL ENEMY ALLY ALL ONE FOOD, 32x12 plates in the font atlas's last kana row (v=96) |
+| GFX-08, 09 | `menu1`, `menu2` | labels in place; command, tab, flag, skill, god and element kanji as 32x8 words |
+| GFX-10 | `mg04` | 0 to 9, 10, kan |
+| GFX-11 | `credits/<frame>.png` | 23 cards, from `gfx/credits.tsv` (transcription, English, frame ranges) |
+| BG-01 | `kiba`, `e095` | FANG |
+| BG-02 | `e051` | VOID (the picture is chunk 0 of the packed TIMs) |
+| BG-03 | `town` | TANAKA, SAFETY, DO ONE KIND ACT A DAY (一日一善, read as 百番 in the survey), CLINIC, WATER |
+| BG-04 | `bento` | POKA + BENTO: the sign is ぽか[ぽか]弁当, Pokapoka Bento |
+| BG-05 | `market`, `market2` | ANTIQUES, RICE |
+| BG-06 | `hospital` | WAJIN HOSPITAL (the script reads it ワジンびょういん) |
+| BG-07 | `store`, `hyakudachi` | FUTAKOSHI (the sign is 二越, the script's ふたこしデパート); 百館 is Hyakudachi, already in letters beside it: an aeroplane |
+
+### What phase 7 has to do for them
+- **Icon words.** `gfx/words.tsv` maps each old 16x16 cell (picture, old_u, old_v) to its word (u, v, w, h). Same texture page and palette. The sprite
+  grows to 32x8 (badges 32x12): x-8, y+4 (badges y+2). Every command and face icon is drawn by one call, `0x8002D840` (`jal 0x80037930`; a2 and a3 are
+  the width and height, set to 16 at `0x8002D820`/`0x8002D824`; u, v and the position come from a table through s0). A face (v=16) must keep 16x16.
+  Badges are drawn at `0x8003495C`. `ALL` in `menu2` is 16x8. The other icons (tabs, 済 無, dog skills, gods, elements) still need their call traced
+  with `tools/debug/sprites.lua`. A cell left on the old u, v shows blank.
+- **Diamonds**, for placing: `0x8002D994` (0,32 48x32) and (208,200 48x32); selected one `0x80031994`; 誰が？ `0x8002E0BC` (168,64 48x16).
+  Stat labels come through `0x8006DB44` from `0x800499FC`, `0x8004A3D4`, `0x8004A40C`.
+- **Menu font.** `tools/menufont.py`: glyphs flush left, advance from its width table through the hook that exists already (`tools/english.asm`, sp+1C);
+  digits and characters without a glyph 6 px, space 3 px. `batches.py check` measures item names, effects and choices with it, so the fixed
+  6 px font would overflow.
+- **`￥`** is one byte, 0x5C: put the yen glyph in the backslash's slot in both fonts.
+- **`mg04`** prints the weight with a cell per digit plus 十 and 貫. In English 23 is "2 3 kan": skip the ten cell between digits, and write 10 as
+  "10" (that cell alone).
+- **Credits.** Encode each card over its frames in `MOV/END.STR` (still frames, so the patch stays small), keep the short fades by blending the card with
+  paper white, and leave the photographs alone. おわり is written letter by letter from about frame 3905: fade "The End" in over the same frames.
+- **Town tilesets** occur packed, byte for byte the same, in several maps (`town` 4, `bento` 4, `market` 8, `hospital` 9, `hyakudachi` 13, `market2` 2): replace all.

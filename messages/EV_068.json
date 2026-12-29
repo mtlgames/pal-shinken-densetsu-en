@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_068:210",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「おれのふねに / きずをつけた　バツだ / おう　やっちまえ！",
+  "en": "That's what you get for putting holes in my boat! All right, let them have it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_068:210-207"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_068:213",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「がってん　しょうちっ！！",
+  "en": "Right you are, aye!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_068:213-212"
+  ],
+  "status": "done"
+ }
+]

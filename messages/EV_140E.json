@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_140E:2",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「このいわで　ダムをつくって / かわを　せきとめられないかな",
+  "en": "Couldn't we use this boulder to build a dam and hold back the river?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140E:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140E:7",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おっ　いいこというな / だけど　こんなデカい　いわは / かあちゃんでも　うごかせねぇぞ",
+  "en": "Hey, now you're talking! But a boulder this huge? Even Ma can't budge that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140E:7-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140E:10",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・そうだねぇ",
+  "en": "...No, I suppose not.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140E:10-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140E:14",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "・・・うん / いわのしたに / きのにおいが・・・",
+  "en": "...Hm. I can smell a tree under this boulder...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140E:14-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140E:19",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ちょっと　まった！ / ここで　だれか / ひかりのじゅつを / つかってみて",
+  "en": "Hold on a moment! Somebody try using the Art of Light here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140E:19-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140E:23",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "したのきが　まだ　いきていれば / もしかしたら　いわを / もちあげられるかも・・・",
+  "en": "If the tree underneath is still alive, it might just lift the boulder...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140E:23-21"
+  ],
+  "status": "done"
+ }
+]

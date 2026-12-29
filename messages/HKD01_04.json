@@ -1,0 +1,89 @@
+[
+ {
+  "id": "HKD01_04:12",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「おまえさん　パルさんじゃね？ / サンバレのリーダーから / はなしは　きいておるよ",
+  "en": "You'd be Pal-san, wouldn't you? The Leader in Sun Valley has told me all about you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_04:12-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_04:15",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "ここは　レジスタンスの / かくれがのひとつなんじゃ",
+  "en": "This here is one of the Resistance's hideouts, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_04:15-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_04:19",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "つかれておるようじゃったら / せまい　ところじゃが / どうじゃ？　やすんでいくかね？",
+  "en": "If you're feeling tired... It's a cramped little place, but how about it? Care to rest here a while?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HKD01_04:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_04:24",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "こんなにおおぜいで　ねるのは / まごが　あそびにきたとき / くらいじゃて",
+  "en": "The only other time I have this many folks sleeping here is when my grandchild comes to visit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_04:24-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_04:28",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "たのしい　ゆめが / みれそうじゃわい / ふぉっ　ふぉっ　ふぉっ",
+  "en": "I do believe I'll have pleasant dreams tonight. Ho, ho, ho!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_04:28-26",
+   "HKD02_04:79-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_04:51",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「としをとると / あさがはやくてのう",
+  "en": "When you get to my age, morning comes awfully early.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_04:51-49",
+   "HKD02_04:46-44",
+   "HKD02_04:102-100"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "id": "HKD01_02:11",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここは　サナトリウムって / いうばしょだ",
+  "en": "This place is what they call a sanatorium.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_02:11-9",
+   "HKD02_02:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_02:15",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "まぁ　しんりょうじょと / びょういんのちゅうかん / みたいなもんさ",
+  "en": "Well, think of it as something halfway between a clinic and a hospital.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_02:15-13",
+   "HKD02_02:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_02:39",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ラジコンカーを / てにいれた！",
+  "en": "Pal got an RC Car!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_02:39-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_02:47",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ラジコンカーを / みつけた",
+  "en": "Pal found an RC Car.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_02:47-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_02:73",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / オーバーオールを / てにいれた！",
+  "en": "Pal got some Overalls!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_02:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_02:81",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / オーバーオールを / みつけた",
+  "en": "Pal found some Overalls.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_02:81-79"
+  ],
+  "status": "done"
+ }
+]

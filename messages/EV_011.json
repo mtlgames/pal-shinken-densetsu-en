@@ -1,0 +1,322 @@
+[
+ {
+  "id": "EV_011:39",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ちょっと　まっててね",
+  "en": "Wait here a minute, okay?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_011:39-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:243",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「あれ？　パル？ / こんなとこで　なにやってんだ",
+  "en": "Huh? Pal? What're you doing in a place like this?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:243-241"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:247",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "そうか　さては　おまえ / カオルに　ここまで / つれてこられたんだな",
+  "en": "Oh, I get it. Kaoru brought you all the way out here, didn't she?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:247-245"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:250",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "けっきょく　あそこのいえ / おいだされちまったか",
+  "en": "So they finally kicked you out of that house.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:250-249"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:253",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "まぁ　そんなに　めげるなって / しょうがないって",
+  "en": "Hey, don't take it so hard. These things happen.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:253-252"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:256",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "カオルんちのばばぁ　スッゴく / イヤなヤツだからさ",
+  "en": "That old hag at Kaoru's place is one seriously nasty piece of work.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:256-255"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:260",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "でも　よかったな！ / きょうから　おまえも / ノラってわけだ",
+  "en": "But hey, good for you! From today on, you're a stray too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:260-258"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:263",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "ノラってのは　まいにち / きらくで　たのしいぜ！",
+  "en": "A stray's life is easy and fun, every single day!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:263-262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:266",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "まぁ　わかんないことがあったら / なんでも　オレに　きいてくれ",
+  "en": "And if there's anything you don't know, just ask me, buddy.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:266-265"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:269",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "あれ？　・・・そういえば / カオルは　どこにいるんだ",
+  "en": "Huh? ...Come to think of it, where is Kaoru, anyway?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_011:269-268"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:295",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「・・・おいていかれたってわけか / いまから　オレと　いっしょに / カオルを　さがしにいくか？",
+  "en": "...So she went and left you here. Wanna come with me and look for Kaoru right now?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_011:295-292"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:298",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "さすが　パル　はなしが　はやい",
+  "en": "That's Pal for you! Quick to catch on.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:298-298"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:300",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "よし　ちょっと　まってろ！",
+  "en": "All right, hang on a sec!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_011:300-300"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:390",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「よしっ！",
+  "en": "All right!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:390-389"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:392",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "せっかく　じゆうに　なれたんだ",
+  "en": "You're finally a free dog, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:392-392"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:396",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "じぶんのすきなところを / じゆうに　あるきまわるのも / いいもんだぜ！",
+  "en": "Wandering around wherever you like, free as can be, isn't half bad either!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:396-394"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:398",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "んじゃ　しゅっぱつ！",
+  "en": "Okay, off we go!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_011:398-398"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:409",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "どうせ　ヒマなんだろうし / カオルを　さがそうぜ / なっ　いいだろ？",
+  "en": "You've got nothing better to do anyway, right? Let's go look for Kaoru. C'mon, what do you say?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_011:409-407"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:413",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ずっと　カオルを　まつってか？ / そんな　つれないこというなって",
+  "en": "You're gonna sit and wait for Kaoru forever? C'mon, don't be so cold.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_011:413-412"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:416",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なぁ　いっしょに　さがそうぜ！ / なっ　いいだろ？",
+  "en": "Hey, let's go look for her together! C'mon, what do you say?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_011:416-415"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_011:434",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なにも　なかった",
+  "en": "There was nothing there.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_011:434-434",
+   "KMS01_02:107-107",
+   "KMS01_02:701-701",
+   "KMS02_05:1222-1222",
+   "KMS02_12:384-384",
+   "URA01_01:1030-1030",
+   "SKR01_01:1165-1165",
+   "SKR01_01:2051-2051",
+   "SKR02_01:1207-1207",
+   "SKR02_01:1509-1509",
+   "FUJ01_05:43-43",
+   "FUJ01_05:53-53",
+   "FUJ01_05:64-64",
+   "FUJ02_02:43-43",
+   "FUJ02_02:53-53",
+   "FUJ02_02:64-64",
+   "SKR03_01:1279-1279",
+   "SKR03_01:1601-1601",
+   "SHC01_01:1142-1142",
+   "KMS03_01:1729-1729",
+   "KMS03_03:120-120",
+   "DBM01_01:1169-1169",
+   "HKD01_01:1258-1258",
+   "GHK01_09:8-8",
+   "KMS04_01:1471-1471",
+   "KMS05_01:1296-1296",
+   "HAL02_01:638-638"
+  ],
+  "status": "done"
+ }
+]

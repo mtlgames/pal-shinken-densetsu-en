@@ -1,0 +1,394 @@
+[
+ {
+  "id": "KKO01_04:24",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「ふむ・・・ / おまえが　パルか / なかなか　よいめを　しているな",
+  "en": "Hmm... So you are Pal. You have a good look in your eyes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:24-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:27",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "わしは　だいこくてん / しちふくじんの　ひとりだ",
+  "en": "I am Daikokuten, one of the Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:27-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:31",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "ここにある　しなものは / われら　しちふくじんの / それぞれの　もちものだ",
+  "en": "The articles you see here are the belongings of each of us Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:31-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:35",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "うらとおもてがある / カミのクニでは　すべてのことが / バランスで　なりたっておる",
+  "en": "The Land of the Gods has a back side and a front side, and everything in it rests on balance.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:35-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:39",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "きよいこころが　なければ / バランスを　とることなど / できはしない・・・",
+  "en": "Without a pure heart, one cannot hope to keep that balance...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:39-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:43",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "そこで　わしは / おまえに　きよいこころが / あるかどうか　ためそうとおもう",
+  "en": "I shall therefore test whether or not you have a pure heart.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:43-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:47",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "これらの　しなものを / わしのうしろにある　てんびんで / ひとしく　つりあうように",
+  "en": "You see the scales behind me? To bring them into perfect balance,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:47-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:49",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "ふたつに　わけてもらいたいのだ",
+  "en": "you must divide these articles into two groups of equal weight.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:49-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:52",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "どちらかが　おもくてもいかんぞ / きっちり　にとうぶんだ",
+  "en": "Neither side may be the heavier. Two exactly equal halves.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:52-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:56",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "しなものは　けっていを / おすことによって / くちに　くわえる",
+  "en": "Press the Confirm button to pick up an article in your mouth.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:56-54"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:60",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "そして　けっていを / もういちど　おすことにより / したに　おくように　なっておる",
+  "en": "Press the Confirm button once more to set it down.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:60-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:64",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "てんびんの　さらに / すべてのものを / のせるのじゃ",
+  "en": "Place every one of the articles on the pans of the scales.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:68",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "そうしたら / わしが　てんびんを / うごかしてやろう",
+  "en": "When that is done, I shall set the scales in motion.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:68-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:72",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "てんびんが　つりあわなければ / はじめから　やりなおしだ / わかったな？",
+  "en": "If they do not balance, you start again from the beginning. Is that understood?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KKO01_04:72-70"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:81",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しょうがない / もういっかい　はなしてやろう",
+  "en": "It cannot be helped. I shall explain it once more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:81-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:88",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なんと！　まだ　わからんのか？ / しょうがないのぉ・・・ / もういっかい　はなしてやろう",
+  "en": "What! You still do not understand? It cannot be helped... I shall explain it once more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:88-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:96",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "では　はじめるのだ",
+  "en": "Then begin.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_04:96-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:100",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "やれやれ　やっとわかったか / では　はじめるがよい",
+  "en": "Good grief, you understand at last. Then you may begin.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_04:100-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:111",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「さて　きちんと　ふたつに / わけることができたか？ / では　みてみるとしよう",
+  "en": "Well, have you divided them properly into two? Let us have a look, then.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_04:111-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:119",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「うむ！　みごとだ　パル！ / みごとに　つりあっておる！",
+  "en": "Yes! Splendid, Pal! They are in perfect balance!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:119-117"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:123",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "みごと！ / みごとじゃ　パル！ / よくぞ　やりとげたな！",
+  "en": "Splendid! Simply splendid, Pal! You have done well to see it through!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:123-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:125",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "さあ　ゆくがよい",
+  "en": "Now, go forth.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:125-125"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:142",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「ふーむ　もういちどだな・・・ / よし　ひとつ　おしえてやろう",
+  "en": "Hmm, you must try again... Very well, I shall teach you one thing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:142-140"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:146",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "しなものの　おもさは / すべて　ことなることに / ちゅうい　すべきだな",
+  "en": "Take note that no two of the articles weigh the same.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_04:146-144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:156",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「また　だめだったか・・・ / もういちど　やりなおしだな",
+  "en": "You have failed again... You must start over once more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:156-154"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:159",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "かるそうな　ものから / じゅんばんに・・・",
+  "en": "Start with whichever looks lightest and work your way up...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:159-158"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:163",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "おっと / こころを　みだすようなことを / くちばしって　しまった",
+  "en": "Oh dear. I have let slip something that may disturb your concentration.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_04:163-161"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_04:167",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "コホン！ / すべては　バランス / きもに　めいじておくがよい",
+  "en": "Ahem! Balance is everything. Engrave that upon your heart.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_04:167-165"
+  ],
+  "status": "done"
+ }
+]

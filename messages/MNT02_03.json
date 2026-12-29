@@ -1,0 +1,195 @@
+[
+ {
+  "id": "MNT02_03:438",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「たまには　ばんごはんを / つくんなきゃねぇ",
+  "en": "I really should cook dinner once in a while.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_03:438-436",
+   "MNT03_03:446-444"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:441",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "いつも　ピザだとこどもの / けんこうにもよくないから",
+  "en": "Having pizza all the time isn't good for the children's health.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_03:441-440",
+   "MNT03_03:449-448"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:453",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「はぁ　こんなわかいみそらで / おとこのせわにおわれるとは・・・",
+  "en": "Sigh... So young, and already run off my feet looking after a man...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_03:453-451",
+   "MNT03_03:461-459"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:457",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "あらやだ　パパのことよ！ / うちのパパって　おとこやもめに / なんとやらなのよ",
+  "en": "Oh, goodness, I mean my dad! You know what they say about a man with no wife and the state of his house...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_03:457-455",
+   "MNT03_03:465-463"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:471",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「うーーーーーん　めんどうくさいわ / きょうは　れいとうしょくひんに / しようかしら",
+  "en": "Uuuuugh, what a bother. Maybe I'll just do frozen food today.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_03:471-468",
+   "MNT03_03:478-475"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:473",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "てぬきだなんていわないで",
+  "en": "Don't you go calling me lazy.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_03:473-473",
+   "MNT03_03:480-480"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:477",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "まいにちの　こんだてを / かんがえるのって　けっこう / たいへんなんだから！",
+  "en": "Coming up with a menu every single day is pretty hard work, you know!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_03:477-475",
+   "MNT03_03:484-482"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:490",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「いらっしゃいませ！ / どうぞ　ごゆっくりおかいものを / おたのしみください！",
+  "en": "Welcome! Please take your time and enjoy your shopping!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_03:490-487"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:504",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「きょうのとくばいひん / わたしが　かえるころまで / のこっててくれるかしら",
+  "en": "I wonder if today's specials will still be here by the time I get off work.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_03:504-501"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:516",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「こんばん　なににしようかしら",
+  "en": "Now, what shall I make for dinner tonight?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_03:516-515",
+   "MNT03_03:508-507"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:528",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「オレは　アイテムあつめを / やめたよ",
+  "en": "I've given up collecting items.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_03:528-526",
+   "MNT03_03:520-518"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:531",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "だって　しぬほど / めんどう　なんだもん",
+  "en": "I mean, it's such a pain it could kill you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_03:531-530",
+   "MNT03_03:523-522"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_03:534",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "でも　いいことがあるって / すごく　きになるんだよな",
+  "en": "But they say something good happens if you do, and that really bugs me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_03:534-533",
+   "MNT03_03:526-525"
+  ],
+  "status": "done"
+ }
+]

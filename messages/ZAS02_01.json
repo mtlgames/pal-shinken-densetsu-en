@@ -1,0 +1,710 @@
+[
+ {
+  "id": "ZAS02_01:575",
+  "box": "speech",
+  "speaker": "キリン",
+  "by": "キリン",
+  "jp": "「じゅんびばんたんです / はやく　おしてください",
+  "en": "Everything's ready. Please hurry up and push.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:575-573"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:586",
+  "box": "speech",
+  "speaker": "ゾウ",
+  "by": "ゾウ",
+  "jp": "「じゅんびは　ととのってるゾウ",
+  "en": "We're all ready here, toot!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:586-585"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:597",
+  "box": "speech",
+  "speaker": "ウシ",
+  "by": "ウシ",
+  "jp": "「モウ　はやく　おしてよ",
+  "en": "Moo-ve it along and push already!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:597-596"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:609",
+  "box": "speech",
+  "speaker": "トラ",
+  "by": "トラ",
+  "jp": "「ガーッと　おせ！ / ガーッと！",
+  "en": "Just GRRAB it and push! GRRAB it, I say!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:609-607"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:621",
+  "box": "speech",
+  "speaker": "ウサギ",
+  "by": "ウサギ",
+  "jp": "「もう　ウロウロしてないで / はやく　おすピョン！",
+  "en": "Quit wandering around and hop to it! Push!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:621-619"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:633",
+  "box": "speech",
+  "speaker": "ヘビ",
+  "by": "ヘビ",
+  "jp": "「こんかいは　かなりヘビーに / プッシュしないと　うごかないぞ",
+  "en": "It'll take a ssseriously heavy push to get this thing to budge.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:633-631"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:645",
+  "box": "speech",
+  "speaker": "ウマ",
+  "by": "ウマ",
+  "jp": "「こんかいばかりは　ヒンよく / できそうもないな",
+  "en": "Neigh, I'm afraid there's no doing this one with class.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:645-643"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:658",
+  "box": "speech",
+  "speaker": "ヒツジ",
+  "by": "ヒツジ",
+  "jp": "「もう　いや / なんで　わたしまで・・・ / メェわくな　はなしだわ",
+  "en": "Oh, I can't stand it. Why do I have to do this too...? What a baa-ther!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:658-655"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:671",
+  "box": "speech",
+  "speaker": "サル",
+  "by": "サル",
+  "jp": "「はやく　おしてくれ！ / さっきから　うごかなくて / ウッキーに　なりそうだから",
+  "en": "Hurry up and push! It hasn't budged all this time, and I'm about to go ook!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:671-668"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:683",
+  "box": "speech",
+  "speaker": "ニワトリ",
+  "by": "ニワトリ",
+  "jp": "「ケッコー　ケッコー　ケッコー / はやく　ひこうきをおして",
+  "en": "Cluck, cluck, cluck! That's quite enough! Hurry up and push the plane!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:683-681"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:694",
+  "box": "speech",
+  "speaker": "イヌ",
+  "by": "イヌ",
+  "jp": "「はやく　おしてくれワン",
+  "en": "Hurry up and push, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:694-693"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:705",
+  "box": "speech",
+  "speaker": "イノシシ",
+  "by": "イノシシ",
+  "jp": "「ウリウリ　はやくおしてくれよう",
+  "en": "Snort, snort! Come ooon, hurry up and push!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:705-704"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:718",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「じゅんびは　ととのってるぜ！ / あとは　うしろから / おすだけだ！",
+  "en": "We're all set! All that's left is to push from behind!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:718-715"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:730",
+  "box": "speech",
+  "speaker": "きちょう",
+  "by": "きちょう",
+  "jp": "「お～し　もえてきたぁ！ / いけいけ～！！",
+  "en": "All riiight, now I'm fired up! Go, go, gooo!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:730-728"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:743",
+  "box": "speech",
+  "speaker": "ひこうきかいじん",
+  "by": "ひこうきかいじん",
+  "jp": "「どうぶつたち　たすけてくれた / わたし　からだ　よくなった / たすけること　たいせつ",
+  "en": "The animals helped me. My body is better now. Helping is important.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:743-740"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:746",
+  "box": "text",
+  "speaker": "",
+  "by": "ひこうきかいじん",
+  "jp": "どうぶつたち　こまってる / わたし　たすける",
+  "en": "The animals are in trouble. I help.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:746-745"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:750",
+  "box": "text",
+  "speaker": "",
+  "by": "ひこうきかいじん",
+  "jp": "じゅんびばんたん / ひこうき　おせ / わたし　たすける",
+  "en": "All is ready. Push the plane. I help.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:750-748"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:762",
+  "box": "speech",
+  "speaker": "ネズミ",
+  "by": "ネズミ",
+  "jp": "「だいじな　タカラモノでチュー / がんばってチュー",
+  "en": "It's a very important treasure. Give it all you've got, squeak!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:762-760"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:774",
+  "box": "speech",
+  "speaker": "ネズミ",
+  "by": "ネズミ",
+  "jp": "「パルさん　だいじなものは / みつかったようでチューね",
+  "en": "Pal-san, it looks as if you've found that important something, squeak!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:774-772"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:778",
+  "box": "text",
+  "speaker": "",
+  "by": "ネズミ",
+  "jp": "なんでも　このせかいの / うんめいを　かけた / たたかいときいてまチュー",
+  "en": "I'm told this is a battle with the fate of the entire world riding on it, squeak.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:778-776"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:781",
+  "box": "text",
+  "speaker": "",
+  "by": "ネズミ",
+  "jp": "だから　わたしたちも / ガンバっておうえんするでチュー",
+  "en": "And so we will do our best to cheer you on too, squeak!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:781-780"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:784",
+  "box": "text",
+  "speaker": "",
+  "by": "ネズミ",
+  "jp": "あ　パルさん / ひとつ　わすれていたでチュー",
+  "en": "Oh, Pal-san! There's one thing I forgot, squeak.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:784-783"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:787",
+  "box": "text",
+  "speaker": "",
+  "by": "ネズミ",
+  "jp": "じゅつが　つかえるように / しておいたでチュー",
+  "en": "I have made it so that you can use your arts here, squeak.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:787-786"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:792",
+  "box": "text",
+  "speaker": "",
+  "by": "ネズミ",
+  "jp": "ザッショには　てんじょうが / あったんでチューが / とりたちにたのんで　あなを / あけてもらったんでチュー",
+  "en": "Zassho had a ceiling over it, you see, so I asked the birds to open up a hole for us, squeak.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:792-789"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:795",
+  "box": "text",
+  "speaker": "",
+  "by": "ネズミ",
+  "jp": "さぁ　いそいで！ / みんなが　たいきチューよ",
+  "en": "Now, hurry! Everyone is standing by, squeak!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:795-794"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:820",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「たいせつなものは / みつかりましたか？",
+  "en": "Did you find what you were looking for?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:820-818"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:897",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここの　みずはうまいぜ / あるきつかれたなら / ここにくれば　だいじょうぶ",
+  "en": "The water here's good. If you're worn out from walking, come here and you'll be fine.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:897-894"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1086",
+  "box": "speech",
+  "speaker": "モグラ",
+  "by": "モグラ",
+  "jp": "「ど～も　パルさん / アレですか？",
+  "en": "Well, hello there, Pal-san. So it's one of those, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1086-1084"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1090",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "ひとしごとおえた　おとこの / ひとりたびって　やつっすね / カッコイイすね",
+  "en": "A man and his solo journey, with a good job behind him. Very cool, mate.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1090-1088"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1093",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "それより　ここは / モグラのあなほり　どうくつっす",
+  "en": "Anyway, this here's the Mole's Digging Tunnel.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1093-1092"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1153",
+  "box": "speech",
+  "speaker": "モグラ",
+  "by": "モグラ",
+  "jp": "「おたからは / みつかったみたいっすね / おめでとうっす！",
+  "en": "Looks like you found the treasure, mate. Congratulations!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1153-1150"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1157",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "はるばる　カミシマまで / パルさんをよびにいった / カイもあったってもんす！",
+  "en": "Well worth going all the way to Kamishima to fetch you, Pal-san!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1157-1155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1161",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "さあ　あとは / ネズミさんの　ところにいって / はなしを　きくっすよ！！",
+  "en": "Righto, now just pop over to Rat-san and hear what he's got to say!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:1161-1159"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1166",
+  "box": "speech",
+  "speaker": "モグラ",
+  "by": "モグラ",
+  "jp": "「ひこうきのしたには / おたからが　あるっす",
+  "en": "There's treasure under that plane, mate.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1166-1164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1168",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "はやく　とりにいくっすよ！",
+  "en": "Off you go and get it, quick!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:1168-1168"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1212",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ガラクタを{var:019A5601}こ　じんこつを{var:01985601}こ / そのほかの　アイテムを{var:01995601}こ / ￥{var:019B5601}を　てにいれた",
+  "en": "Pal got Junk x{var:019A5601}, Human Bone x{var:01985601}, other items x{var:01995601} and ￥{var:019B5601}.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1212-1209"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1218",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルたちは / ガラクタを{var:019A5601}こ　じんこつを{var:01985601}こ / そのほかの　アイテムを{var:01995601}こ / ￥{var:019B5601}を　てにいれた",
+  "en": "Pal and the others got Junk x{var:019A5601}, Human Bone x{var:01985601}, other items x{var:01995601} and ￥{var:019B5601}.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1218-1215"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1247",
+  "box": "speech",
+  "speaker": "モグラ",
+  "by": "モグラ",
+  "jp": "「さぁ　みなさん / ザッショさばくに / ついたっすよ！",
+  "en": "Righto, everybody! Here we are, the Zassho Desert!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1247-1244"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1251",
+  "box": "text",
+  "speaker": "",
+  "by": "モグラ",
+  "jp": "タツさんが　まってるっす / はやく　ひこうきのところに / むかうっす！！",
+  "en": "Dragon-san's waiting. Off to the plane, quick as you can!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:1251-1249"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1309",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01A45601}ですね？",
+  "en": "{var:01A45601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1309-1308",
+   "ZAS02_01:1387-1386",
+   "ZAS02_01:1464-1463"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1313",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01975601}こで / ￥{var:019B5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01975601} for ￥{var:019B5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ZAS02_01:1313-1311",
+   "ZAS02_01:1391-1389",
+   "ZAS02_01:1468-1466"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1498",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「さばくはあついし / あのロボットも　いいんかいも / いまいましいし",
+  "en": "The desert's hot, and I can't stand that robot, or the Committee either...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1498-1495",
+   "ZAS02_02:75-72",
+   "ZAS02_03:32-29",
+   "ZAS02_05:177-174",
+   "ZAS02_06:329-326",
+   "ZAS02_07:149-146",
+   "ZAS02_08:149-146",
+   "ZAS02_09:69-66",
+   "ZAS02_10:205-202",
+   "ZAS02_11:78-75",
+   "ZAS02_12:280-277",
+   "ZAS02_13:302-299",
+   "ZAS02_14:231-228"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1500",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "はらがたつことばっかりだ！",
+  "en": "Everything is making me angry!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:1500-1500",
+   "ZAS02_02:77-77",
+   "ZAS02_03:34-34",
+   "ZAS02_05:179-179",
+   "ZAS02_06:331-331",
+   "ZAS02_07:151-151",
+   "ZAS02_08:151-151",
+   "ZAS02_09:71-71",
+   "ZAS02_10:207-207",
+   "ZAS02_11:80-80",
+   "ZAS02_12:282-282",
+   "ZAS02_13:304-304",
+   "ZAS02_14:233-233"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1505",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「いまは　はなしかけないで / ちょうだい！",
+  "en": "Don't talk to me just now!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS02_01:1505-1503",
+   "ZAS02_02:82-80",
+   "ZAS02_03:39-37",
+   "ZAS02_05:184-182",
+   "ZAS02_06:336-334",
+   "ZAS02_07:156-154",
+   "ZAS02_08:156-154",
+   "ZAS02_09:76-74",
+   "ZAS02_10:212-210",
+   "ZAS02_11:85-83",
+   "ZAS02_12:287-285",
+   "ZAS02_13:309-307",
+   "ZAS02_14:238-236"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1509",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "はらがたってるから / なんか　とても / ひどいこといいそうだよ",
+  "en": "I'm so cross, I'm liable to say something really awful.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:1509-1507",
+   "ZAS02_02:86-84",
+   "ZAS02_03:43-41",
+   "ZAS02_05:188-186",
+   "ZAS02_06:340-338",
+   "ZAS02_07:160-158",
+   "ZAS02_08:160-158",
+   "ZAS02_09:80-78",
+   "ZAS02_10:216-214",
+   "ZAS02_11:89-87",
+   "ZAS02_12:291-289",
+   "ZAS02_13:313-311",
+   "ZAS02_14:242-240"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS02_01:1515",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル！ / ぜったい　ノストラのやろうを / やっつけようぜ！",
+  "en": "Pal! We're gonna beat that Nostra creep, no matter what!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS02_01:1515-1512",
+   "ZAS02_02:92-89",
+   "ZAS02_03:49-46",
+   "ZAS02_05:194-191",
+   "ZAS02_06:346-343",
+   "ZAS02_07:166-163",
+   "ZAS02_08:166-163",
+   "ZAS02_09:86-83",
+   "ZAS02_10:222-219",
+   "ZAS02_11:95-92",
+   "ZAS02_12:297-294",
+   "ZAS02_13:319-316",
+   "ZAS02_14:248-245"
+  ],
+  "status": "done"
+ }
+]

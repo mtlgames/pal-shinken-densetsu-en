@@ -1,0 +1,53 @@
+[
+ {
+  "id": "KMS02_09:10",
+  "box": "speech",
+  "speaker": "しゅふ",
+  "by": "しゅふ",
+  "jp": "「さいきんは　ヘンなひとが / おおくなったわよねえ",
+  "en": "There are so many strange people around these days, aren't there?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_09:10-8",
+   "KMS03_14:10-8",
+   "KMS04_16:10-8",
+   "KMS05_14:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_09:13",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "へんてこな　いいんかいなんて / つくっちゃって・・・",
+  "en": "Setting up weird things like that Committee...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_09:13-12",
+   "KMS03_14:13-12",
+   "KMS04_16:13-12",
+   "KMS05_14:13-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_09:16",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "いったい　なにをきめる / あつまりなのかしら？",
+  "en": "What on earth do they get together to decide, I wonder?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_09:16-15",
+   "KMS03_14:16-15",
+   "KMS04_16:16-15",
+   "KMS05_14:16-15"
+  ],
+  "status": "done"
+ }
+]

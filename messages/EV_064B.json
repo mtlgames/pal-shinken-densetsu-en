@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_064B:63",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「おまえ　よくやった / シャネリアン　もどってきた / ほうび　やる",
+  "en": "You did well. The Chanelians are back. We give you a reward.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_064B:63-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_064B:109",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「この　やじり / てんから　ふってきた / おれのたから　これ　やる",
+  "en": "This arrowhead fell from sky. It is my treasure. I give it to you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_064B:109-106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_064B:180",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / キバを　てにいれた！",
+  "en": "Pal got a fang!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_064B:180-179"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_064B:183",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "からだじゅうに　ここちよい / やせいのちが　かけめぐる",
+  "en": "The blood of his wild nature coursed pleasantly through his whole body.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_064B:183-182"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "KMS04_04:15",
+  "box": "speech",
+  "speaker": "ユキトパパ",
+  "by": "ユキトパパ",
+  "jp": "「・・・そうか　カオルちゃん / まだ　みつからないか",
+  "en": "...I see. So you still haven't found Kaoru-chan.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_04:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_04:19",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキトパパ",
+  "jp": "ユキト　がんばるんだぞ / はやく　べんきょうのおくれを / とりもどさないとな",
+  "en": "Do your best, Yukito. You must catch up on your studies as soon as you can.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_04:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_04:24",
+  "box": "speech",
+  "speaker": "ユキトパパ",
+  "by": "ユキトパパ",
+  "jp": "「・・・えっ　カオルちゃんが / まだ　みつかってない！？",
+  "en": "...What? You still haven't found Kaoru-chan!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_04:24-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_04:28",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキトパパ",
+  "jp": "そんなことはないぞ！ / カオルちゃんは / かえってきているぞ",
+  "en": "But that can't be right! Kaoru-chan has come home.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_04:28-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_04:32",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキトパパ",
+  "jp": "いえのちかくで　カオルちゃんを / なんかいか　みかけたから / まちがいない",
+  "en": "I've seen Kaoru-chan near her house several times, so there's no mistake about it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_04:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_04:50",
+  "box": "speech",
+  "speaker": "ユキトママ",
+  "by": "ユキトママ",
+  "jp": "「このまえのしゅうきょうさわぎ / カオルちゃんが　きょうそさま / だったんだってね",
+  "en": "About all that cult business the other day... I hear Kaoru-chan was their holy leader.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_04:50-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_04:55",
+  "box": "speech",
+  "speaker": "ユキトママ",
+  "by": "ユキトママ",
+  "jp": "「そういえば　カオルちゃんが / もどってきてからよね",
+  "en": "Come to think of it, it was after Kaoru-chan came back, wasn't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_04:55-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_04:58",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキトママ",
+  "jp": "このまちに　へんなしゅうきょうが / ハヤりだしたの",
+  "en": "That was when that strange religion started to catch on in this town.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_04:58-57"
+  ],
+  "status": "done"
+ }
+]

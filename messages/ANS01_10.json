@@ -1,0 +1,274 @@
+[
+ {
+  "id": "ANS01_10:11",
+  "box": "speech",
+  "speaker": "ベルボーイ",
+  "by": "ベルボーイ",
+  "jp": "「いらっしゃいませ！ / とうホテルへ　ようこそ！",
+  "en": "Welcome! We're delighted to have you at our hotel!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_10:11-9",
+   "ANS02_07:17-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:23",
+  "box": "speech",
+  "speaker": "イヤミなおんな",
+  "by": "イヤミなおんな",
+  "jp": "「あら　このホテルは　そりゃもう / こうきゅうなんざますよ！",
+  "en": "Oh my! This hotel, I'll have you know, is terribly high-class!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_10:23-21",
+   "ANS03_10:10-8",
+   "ANS02_07:29-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:27",
+  "box": "text",
+  "speaker": "",
+  "by": "イヤミなおんな",
+  "jp": "どうみても / びんぼうそうな　あなたたちに / とまれるんざぁますか",
+  "en": "Can people as poor as you so plainly are really afford to stay here, I ask you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_10:27-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:30",
+  "box": "text",
+  "speaker": "",
+  "by": "イヤミなおんな",
+  "jp": "ああ　わかったざます！ / けんがくなんざますね！",
+  "en": "Ah, but of course! You're only here to have a look around, aren't you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_10:30-29",
+   "ANS03_10:17-16",
+   "ANS02_07:36-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:42",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ウワサのアネスカホークも / みてみたいけど・・・",
+  "en": "I'd like to see that Anesca Hawk everyone's talking about, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_10:42-40",
+   "ANS03_10:29-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:45",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ほかにも　みたいものが / おおすぎて・・・どうしよう？",
+  "en": "There are too many other things I want to see... What'll I do?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_10:45-44",
+   "ANS03_10:32-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:58",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「な　なによ！ / わたし　バスタオルなんて / カバンにいれてません！",
+  "en": "W-What!? I have not put any bath towels in my bag!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_10:58-55",
+   "ANS03_10:45-42",
+   "ANS02_07:81-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:70",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「わたしのカレは / パイロットなの！",
+  "en": "My boyfriend is a pilot!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_10:70-68",
+   "ANS03_10:57-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:74",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "いまウワサの / アネスカホークって / ひこうきにのってるわ！",
+  "en": "He flies the plane everybody's talking about, the Anesca Hawk!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_10:74-72",
+   "ANS03_10:61-59"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:100",
+  "box": "speech",
+  "speaker": "フロント",
+  "by": "フロント",
+  "jp": "「いらっしゃいませ！！",
+  "en": "Welcome!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_10:100-99",
+   "ANS03_10:91-90",
+   "ANS02_07:125-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:104",
+  "box": "text",
+  "speaker": "",
+  "by": "フロント",
+  "jp": "しゅくはくりょうきんは / １ぱく　￥{var:01075601}になりますが / よろしいですか？",
+  "en": "Our rate is ￥{var:01075601} for one night. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS01_10:104-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:111",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ありがとうございます",
+  "en": "Thank you very much.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_10:111-111",
+   "ANS03_10:102-102",
+   "ANS02_07:136-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:114",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "では　おきゃくさま / ごゆっくり　おくつろぎください",
+  "en": "Please make yourselves at home, and enjoy your stay.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_10:114-113",
+   "ANS03_10:105-104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:132",
+  "box": "speech",
+  "speaker": "フロント",
+  "by": "フロント",
+  "jp": "「おはようございます / またの　ごりようを / おまちいたしております",
+  "en": "Good morning! We look forward to your next visit.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_10:132-129",
+   "ANS03_10:123-120",
+   "ANS02_07:158-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:137",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうですか・・・ / あまり　おからだの　むりを / なさらないよう・・・",
+  "en": "I see... Please take care not to overexert yourself...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_10:137-135",
+   "ANS03_10:128-126",
+   "ANS02_07:163-161"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:149",
+  "box": "speech",
+  "speaker": "フロント",
+  "by": "フロント",
+  "jp": "「いらっしゃいませ",
+  "en": "Welcome!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_10:149-148"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:153",
+  "box": "text",
+  "speaker": "",
+  "by": "フロント",
+  "jp": "パルさま　ですね？ / おつれさまは　おへやのほうで / おまちです",
+  "en": "Pal-sama, is it? Your companions are waiting for you in your room.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_10:153-151"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_10:155",
+  "box": "text",
+  "speaker": "",
+  "by": "フロント",
+  "jp": "ごゆっくりどうぞ",
+  "en": "Please enjoy your stay.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_10:155-155"
+  ],
+  "status": "done"
+ }
+]

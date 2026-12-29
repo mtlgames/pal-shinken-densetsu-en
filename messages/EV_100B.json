@@ -1,0 +1,44 @@
+[
+ {
+  "id": "EV_100B:1",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「おっと　また　あったな",
+  "en": "Oho, we meet again.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_100B:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_100B:4",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "ほんとうに　ここのめしは / うまいわ",
+  "en": "The food here really is delicious, I must say.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_100B:4-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_100B:8",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "おっと　またいいにおいが・・・ / すまんが / これで　しつれいするぞ",
+  "en": "Oho, there's another good smell... I'm sorry, but you'll have to excuse me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_100B:8-6"
+  ],
+  "status": "done"
+ }
+]

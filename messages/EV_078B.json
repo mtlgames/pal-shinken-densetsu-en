@@ -1,0 +1,44 @@
+[
+ {
+  "id": "EV_078B:1",
+  "box": "speech",
+  "speaker": "アルキメデスほうし",
+  "by": "アルキメデスほうし",
+  "jp": "「なに　もう　きちゃったの？",
+  "en": "What, you're here already?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_078B:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_078B:4",
+  "box": "text",
+  "speaker": "",
+  "by": "アルキメデスほうし",
+  "jp": "まぁ　いいや / おフロにも　はいれたし・・・",
+  "en": "Oh, well. At least I got to have my bath...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_078B:4-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_078B:7",
+  "box": "text",
+  "speaker": "",
+  "by": "アルキメデスほうし",
+  "jp": "ちのいけじごくだろうと / かんけいないや！",
+  "en": "Now even a dip in the Blood Pond of Hell wouldn't bother me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_078B:7-6"
+  ],
+  "status": "done"
+ }
+]

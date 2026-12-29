@@ -1,0 +1,142 @@
+[
+ {
+  "id": "KKU01_06:21",
+  "box": "speech",
+  "speaker": "おにがみ",
+  "by": "おにがみ",
+  "jp": "「オレのちからを　かりたいのか？ / じゃあ　くもがみを / なかまに　してくるんだな",
+  "en": "Want to borrow my power? Then go and get Kumogami to join you first.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_06:21-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_06:25",
+  "box": "text",
+  "speaker": "",
+  "by": "おにがみ",
+  "jp": "あいつを　おいていくと / あとで　グチをこぼされて / しまうからな",
+  "en": "Leave him behind, and I'll never hear the end of it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_06:25-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_06:31",
+  "box": "speech",
+  "speaker": "おにがみ",
+  "by": "おにがみ",
+  "jp": "「ちゃんと　くもがみがいるな / よし　オレも　いっしょに / ついてってやるか",
+  "en": "Good, you've got Kumogami. All right. I'll come along too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_06:31-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_06:34",
+  "box": "text",
+  "speaker": "",
+  "by": "おにがみ",
+  "jp": "パル　オレがいれば / まさに　おににかなぼうだぜ",
+  "en": "With me along, Pal, you're an ogre with an iron club. Unstoppable.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_06:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_06:36",
+  "box": "text",
+  "speaker": "",
+  "by": "おにがみ",
+  "jp": "びんぼうがみとは・・・",
+  "en": "As for Binbogami...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_06:36-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_06:41",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　また　なにか / やらかしたのかい！ / んとにもう！",
+  "en": "You! Have you gone and done something again!? Honestly!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_06:41-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_06:44",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・・・",
+  "en": ".....",
+  "pre": "{callback:0768}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_06:44-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_06:47",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おにがみが / なかまになった！",
+  "en": "Onigami joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_06:47-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_06:104",
+  "box": "speech",
+  "speaker": "おにがみ",
+  "by": "おにがみ",
+  "jp": "「なに？　うしろがみは / どこにいるかって？",
+  "en": "What? Where's Ushirogami, you ask?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_06:104-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_06:120",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おにがみの　カナぼう！ / いっそう　おそろしい / すがたになって / てきが　にげだすぞ！",
+  "en": "Onigami's iron club! It makes you look even more terrifying, and enemies will run away!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_06:120-117"
+  ],
+  "status": "done"
+ }
+]

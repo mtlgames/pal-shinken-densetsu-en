@@ -1,0 +1,86 @@
+[
+ {
+  "id": "PLD01_02:10",
+  "box": "speech",
+  "speaker": "めがみさま",
+  "by": "めがみさま",
+  "jp": "「あら　にんげんじゃない！ / でも　ちょっとちがうみたいね",
+  "en": "Oh, a human! But you seem a little different, somehow.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "PLD01_02:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_02:14",
+  "box": "text",
+  "speaker": "",
+  "by": "めがみさま",
+  "jp": "インバにまよいこんで / ここピロランドに / おちてきたのね・・・",
+  "en": "You wandered into Inba and fell down here to Piro Land, didn't you...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "PLD01_02:14-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_02:17",
+  "box": "text",
+  "speaker": "",
+  "by": "めがみさま",
+  "jp": "もとの　せかいに / もどりたいのなら",
+  "en": "If you want to return to your own world...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "PLD01_02:17-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_02:21",
+  "box": "text",
+  "speaker": "",
+  "by": "めがみさま",
+  "jp": "この　あんないじょの / うえにある　あなにはいれば / にんげんのせかいにもどれますよ",
+  "en": "...enter the hole above this information desk. It will take you back to the human world.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_02:21-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_02:34",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「なんだ！　おまえもおちたのか / じつは　わしもじゃ / これで　たしか・・・",
+  "en": "What! You fell in too? As a matter of fact, so did I. Let me see, that makes it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "PLD01_02:34-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_02:37",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "１００００００００００００００ / かいぐらいじゃな",
+  "en": "...about 100000000000000 times now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_02:37-36"
+  ],
+  "status": "done"
+ }
+]

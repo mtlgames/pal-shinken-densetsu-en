@@ -1,0 +1,101 @@
+[
+ {
+  "id": "EV_039:583",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ハシゴがなくなってる！",
+  "en": "The ladder's gone!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_039:583-582"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_039:586",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あっ　もうダメだ！",
+  "en": "Oh no, it's all over!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_039:586-585"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_039:589",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「まだ　まだ！",
+  "en": "Not yet, it isn't!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_039:589-588"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_039:592",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「えっ？",
+  "en": "Huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_039:592-591",
+   "EV_082:157-156"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_039:596",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「さぁ　ピシッと / いちれつに　ならんで！",
+  "en": "Come on, line up! One row, nice and straight!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_039:596-594"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_039:598",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "はやく　いうことききなさい！",
+  "en": "Do as you're told, and be quick about it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_039:598-598"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_039:600",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "みんな　かくごはいいね！",
+  "en": "Everybody ready? Then brace yourselves!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_039:600-600"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "KMS07_14:11",
+  "box": "speech",
+  "speaker": "しゅふ",
+  "by": "しゅふ",
+  "jp": "「ノストラダムスいいんかいなんて / やっぱり　ヘンなひとたちの / あつまりだったわね",
+  "en": "That Nostradamus Committee was just a bunch of weirdos after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_14:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_14:13",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "なくなって　せいせいするわ",
+  "en": "It's gone, and good riddance.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_14:13-13"
+  ],
+  "status": "done"
+ }
+]

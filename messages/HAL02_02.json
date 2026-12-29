@@ -1,0 +1,93 @@
+[
+ {
+  "id": "HAL02_02:40",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「はらがへっては　いくさはできぬ / さぁ　ソバでも　くってくれ",
+  "en": "You can't fight on an empty stomach! Here, have some soba!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_02:40-38",
+   "HAL02_03:323-321",
+   "HAL02_04:428-426",
+   "HAL02_04:461-459"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_02:44",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "パルたちは / スズキのとくせいかけソバを / たべた",
+  "en": "Pal and the others ate Suzuki's special soba in hot broth.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_02:44-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_02:60",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「オレには　こんなことぐらいしか / できねぇが　がんばってくれ！",
+  "en": "This is about all I can do for you, but you go give it your best!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_02:60-58",
+   "HAL02_03:343-341",
+   "HAL02_04:448-446",
+   "HAL02_04:481-479",
+   "HAL02_07:290-288"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_02:79",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ガードロボは　こなごなにしたぜ！",
+  "en": "We smashed those guard robots to smithereens!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_02:79-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_02:90",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「かつ！　かつ！　かつ！",
+  "en": "Win! Win! Win!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_02:90-89"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_02:103",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「くそぉ！ / やられたなかまのぶんまで / やるぜ！",
+  "en": "Dammit! I'll fight for all our people who went down, too!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_02:103-100"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,254 @@
+[
+ {
+  "id": "KKO01_07:18",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「よくきた　パルよ / わしが　しちふくじんのひとり / びしゃもんてん",
+  "en": "Good of you to come, Pal. I am Bishamonten, one of the Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:18-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:22",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "これからの　しゅぎょうで / おまえの　けっしんを / ためさせてもらう",
+  "en": "In the training ahead, I will put your resolve to the test.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:26",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "いきつくまもないほどの / しれんが　つぎつぎと / おまえを　おそってくるだろう",
+  "en": "Trials will come at you one after another, and leave you no time to draw breath.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:29",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "しかし　それにくじけることなく / みごと　きりぬけてみせよ！",
+  "en": "But do not lose heart. Show me that you can fight your way through!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_07:29-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:36",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「あんしんするのは / まだ　はやい！ / つぎは　てごわいぞ！",
+  "en": "It is too soon to relax! The next one is tough!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_07:36-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:43",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「なにを　きをぬいておる！ / さらに　てごわいしれんが / まちうけておるぞ！",
+  "en": "Do not drop your guard! An even tougher trial awaits you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_07:43-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:50",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「やすむまなどないぞ / おまえに　これが / たえられるかな",
+  "en": "There is no time to rest! Can you withstand this, I wonder?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_07:50-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:71",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「パルよ / ときには　ぜんりょくで / たたかわねば　ならぬもの",
+  "en": "Pal. There are times when you must fight with all your might.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:71-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:75",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "そうしなければ / あいするものを / うしなうときも　ある",
+  "en": "If you do not, you may lose the one you love.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:75-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:77",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "さあ　もういちどだ！",
+  "en": "Now, again!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_07:77-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:122",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「よくやった！",
+  "en": "Well done!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:122-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:125",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "きびしい　しゅぎょうだったが / みごと　やりとげたな　パルよ",
+  "en": "The training was harsh, but you came through it splendidly, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:125-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:129",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "うむ！ / たくましくなった　ように / みえんでもない",
+  "en": "Yes! I might almost say you look tougher.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:129-127"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:132",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "よいか　パルよ / よくきくがよい！",
+  "en": "Now, Pal, listen, and listen well!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:132-131"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:136",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "おまえの　だいすきな / あのしょうじょが / めのまえで　さらわれたとき",
+  "en": "When that girl you love so dearly was carried off before your eyes...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:136-134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:140",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "おまえに / もっと　ちからが　あれば / あるいは　たすかったかもしれぬ",
+  "en": "Had you been stronger, she might perhaps have been saved.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:140-138"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:144",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "あらそいを　このまぬものでも / ときには　ぜんりょくで / たたかわねば　ならぬときがある",
+  "en": "Even those who have no love of conflict must sometimes fight with all their might.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:144-142"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_07:147",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "そのことを　わすれるな / さあ　いけ！　パル！",
+  "en": "Do not forget that. Now go, Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_07:147-146"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "SCM02_02:220",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「グゥ　グゥ　グウゥ",
+  "en": "Zzz... Zzz... Zzzzz...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_02:220-219"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_02:228",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「グゥ　グゥ　グウゥ / ・・・はっ　たったまま / ねちまったでやんす・・・",
+  "en": "Zzz... Zzz... Zzzzz... ...Huh!? I went and fell asleep standing up, aye...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_02:228-225"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_02:232",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "パルさん　せんちょうには / ないしょに　しておいて / おくれやんすね",
+  "en": "Pal-san, you'll keep this a secret from the Captain, won't you, aye?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_02:232-230"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_02:240",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「パルさん　せんちょうには / ないしょに　しておいて / おくれやんすね",
+  "en": "Pal-san, you'll keep this a secret from the Captain, won't you, aye?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_02:240-237"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_02:260",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・ / ・・・グゥ",
+  "en": "... ...Zzz.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_02:260-258"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_02:312",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / からいこなを / てにいれた！",
+  "en": "Pal got some Spicy Powder!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_02:312-310"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_02:318",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / からいこなを / みつけた",
+  "en": "Pal found some Spicy Powder.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_02:318-316"
+  ],
+  "status": "done"
+ }
+]

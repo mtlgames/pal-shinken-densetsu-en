@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_054:1",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「まってくれ　パルくん",
+  "en": "Hold on, Pal-kun.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_054:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_054:27",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「おれもいっしょに / いきたいところだが・・・",
+  "en": "I'd like to come along with you, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_054:27-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_054:30",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "あのひとを　ひとりには / しておけない",
+  "en": "I can't leave her all on her own.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_054:30-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_054:33",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "ふねの　れんちゅうにいって / てだすけして　もらってくれ",
+  "en": "Go to my crew and get them to lend you a hand.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_054:33-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_054:36",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "なぁに　あいつらは　あいつらで / なかなか　たよりになるんだぜ",
+  "en": "Don't you worry. In their own way, those lads are pretty dependable.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_054:36-35"
+  ],
+  "status": "done"
+ }
+]

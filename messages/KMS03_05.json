@@ -1,0 +1,35 @@
+[
+ {
+  "id": "KMS03_05:134",
+  "box": "speech",
+  "speaker": "えきいん",
+  "by": "えきいん",
+  "jp": "「ただいま　うんこうを / みあわせております",
+  "en": "Train service is currently suspended.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_05:134-132",
+   "KMS04_05:134-132",
+   "KMS05_05:132-130",
+   "KMS07_05:132-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_05:148",
+  "box": "speech",
+  "speaker": "えきいん",
+  "by": "えきいん",
+  "jp": "「すみません / いまは　はいれないんですよ / ふっきゅうが　おくれてまして",
+  "en": "I'm sorry, you can't come in right now. The repairs are behind schedule.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_05:148-145",
+   "KMS04_05:148-145",
+   "KMS07_05:146-143"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "id": "EV_EX04:448",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「おい　けいはんざいほう / いはんだぞ！",
+  "en": "You there! You are in violation of the Minor Offenses Act!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX04:448-446"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:457",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「おっと　いけねぇ / なんにします？",
+  "en": "Whoops, my mistake! What'll it be?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX04:457-455"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:466",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「そうだな　きょうは / つきみに　しようかな",
+  "en": "Let me see. Today I believe I'll have the moon-viewing soba.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX04:466-464"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:475",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「こんな　おそくまで / たいへんスねぇ",
+  "en": "Working this late? That's rough.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:475-473"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:479",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「いや　れいのおいはぎじけんでな / ぜんいんパトロールだ",
+  "en": "Well, it's those muggings, you know. The entire force is out on patrol.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:479-477"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:483",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「しかし　おいはぎなんてする / ヤツは　わかってないね",
+  "en": "You know, anybody who'd go around mugging folks just doesn't get it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:483-481"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:486",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "けっきょく　たいせつなのは / カネじゃないってのに",
+  "en": "When you come right down to it, money isn't what counts.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:486-485"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:490",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「・・・ほぉ　きょうは / やけに　かたるね",
+  "en": "...Oh? You are awfully talkative today.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX04:490-488"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:499",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「オレには　ソバやのポリシーが / ありましてね",
+  "en": "A soba man's got his policy, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:499-497"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:502",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "かぞくや　ともだちや / にょうぼうに　こいびと・・・",
+  "en": "Families and friends, wives and sweethearts...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:502-501"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:505",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "みんな　いっしょに　ソバに / いられるようにって",
+  "en": "May they all stay close together, like soba in a bowl.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:505-504"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:508",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "そういのりながら　ソバを / ゆでてるんでさ",
+  "en": "That's the prayer I say while I'm boiling my noodles.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:508-507"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:512",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「いいはなしだね / おいはぎに　きかせてやりたいよ",
+  "en": "That is a fine story. I'd like those muggers to hear it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:512-510"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:516",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「・・・なぁに　これは / ともだちからのうけうりでね",
+  "en": "...Aw, I just got it secondhand from a friend of mine.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:516-514"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:521",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「それにしても　いつからかね / それが　こうふくベストテンから / すべりおちたのは・・・",
+  "en": "Even so, I wonder when it was that such things slipped out of the top ten joys in life...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:521-518"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:525",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「オレのソバをくえば　おいはぎも / おもいだしますよ",
+  "en": "One bowl of my soba, and even a mugger will remember.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:525-523"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:527",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "へい　つきみ　おまち！",
+  "en": "Here you go! One moon-viewing soba!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX04:527-527"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:535",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「おやじ　かんじょう！",
+  "en": "Hey, boss! The check!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX04:535-534"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:540",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「へい　まいど！ / ちょうど　￥３５０に / なります",
+  "en": "Coming right up! That'll be ￥350 even.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX04:540-537"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX04:549",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「おやじ / ソバ　うまかったよ",
+  "en": "Boss, that was some good soba.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX04:549-547"
+  ],
+  "status": "done"
+ }
+]

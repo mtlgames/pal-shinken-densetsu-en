@@ -1,0 +1,102 @@
+[
+ {
+  "id": "KTT01_01:175",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクらの　しらないところで / こんなものが　できてたなんて / おどろきだよね！",
+  "en": "To think that something like this was built without us ever knowing... It's amazing!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KTT01_01:175-172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KTT01_01:181",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「みずが　あふれてこないかねぇ / ほんと　げかいにすむひとたちの / かんがえって　わからないね",
+  "en": "I hope the water doesn't come pouring in. Honestly, the ideas folks have in the world below!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KTT01_01:181-178"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KTT01_01:191",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだあ！？　だれも / みずぎを　きてないじゃないか！",
+  "en": "What the!? Nobody's wearing a swimsuit!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KTT01_01:191-189",
+   "SIR01_01:1533-1531",
+   "SIR01_02:96-94",
+   "SIR01_03:91-89",
+   "SIR01_04:195-193",
+   "SIR01_05:179-177",
+   "SIR01_06:239-237",
+   "SIR01_07:240-238",
+   "SIR01_12:268-266"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KTT01_01:194",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "う～ん / なんか　イメージと　ちがうぞ",
+  "en": "Hmm... This ain't quite how I pictured it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KTT01_01:194-193",
+   "SIR01_01:1536-1535",
+   "SIR01_02:99-98",
+   "SIR01_03:94-93",
+   "SIR01_04:198-197",
+   "SIR01_05:182-181",
+   "SIR01_06:242-241",
+   "SIR01_07:243-242",
+   "SIR01_12:271-270"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KTT01_01:199",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「みんな　みずのなかに / すんでるってことは・・・",
+  "en": "Hold on. If they all live underwater, then that means...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KTT01_01:199-197"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KTT01_01:203",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おんなのこは・・・うふっ！ / みーんな　みずぎかなぁ / た　たのしみだな～！",
+  "en": "The girls'll be... heheh! Every last one of 'em in a swimsuit! Oh boy, I c-can't wait!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KTT01_01:203-201"
+  ],
+  "status": "done"
+ }
+]

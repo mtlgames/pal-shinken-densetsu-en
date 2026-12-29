@@ -1,0 +1,171 @@
+[
+ {
+  "id": "EV_OP01:52",
+  "box": "speech",
+  "speaker": "でんれいへい",
+  "by": "でんれいへい",
+  "jp": "「ノストラダムスさま！",
+  "en": "Nostradamus-sama!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP01:52-51",
+   "EV_OP01:394-393"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:397",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「どうした？",
+  "en": "What is it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP01:397-396"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:402",
+  "box": "speech",
+  "speaker": "でんれいへい",
+  "by": "でんれいへい",
+  "jp": "「ついに　みつかりました！ / じんるいの　みらいをうたう / うんめいのしょうじょが！",
+  "en": "At last, we have found her! The Girl of Destiny, who sings of humankind's future!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP01:402-399"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:406",
+  "box": "text",
+  "speaker": "",
+  "by": "でんれいへい",
+  "jp": "ノストラダムスさまの / よげんどおり　カミシマにて / はっけんいたしました！",
+  "en": "Just as you prophesied, Nostradamus-sama, she was discovered in Kamishima!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP01:406-404"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:418",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「やっと　あらわれたか・・・",
+  "en": "So she has appeared at last...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP01:418-417"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:422",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "このよの　ゆくすえ / じんるいのうんめいを　になう / うんめいのしょうじょ",
+  "en": "The Girl of Destiny, upon whose shoulders rest the future of this world and the fate of humankind.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP01:422-420"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:432",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「なんねん・・・ / いや　なんびゃくねん / まったことか",
+  "en": "How many years... No, how many centuries have I waited?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP01:432-429"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:435",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "そのしょうじょを / てにいれさえすれば・・・",
+  "en": "If I can only get that girl into my hands...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP01:435-434"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:452",
+  "box": "speech",
+  "speaker": "かいじん",
+  "by": "かいじん",
+  "jp": "「そのしょうじょの / なまえは？",
+  "en": "What is the girl's name?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP01:452-450"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:472",
+  "box": "speech",
+  "speaker": "でんれいへい",
+  "by": "でんれいへい",
+  "jp": "「は！ / そのなは・・・",
+  "en": "Sir! Her name is...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_OP01:472-470"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:474",
+  "box": "text",
+  "speaker": "",
+  "by": "でんれいへい",
+  "jp": "カオル！！",
+  "en": "Kaoru!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP01:474-474"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_OP01:491",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「カオル・・・",
+  "en": "Kaoru...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_OP01:491-490"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_TEST:2",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "キョウコ / たぶん　カオルは / このへんにいるはずだ",
+  "en": "Kyoko{nl}Kaoru should be somewhere around here, I think.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_TEST:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_TEST:77",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "キョウコ / あんまり　うろちょろ / するんじゃないよ",
+  "en": "Kyoko{nl}Don't go wandering around so much.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_TEST:77-75"
+  ],
+  "status": "done"
+ }
+]

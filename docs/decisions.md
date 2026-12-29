@@ -17,3 +17,16 @@ this game. D6-D8 come from this run's instructions.
 | D6 | 2026-12-30 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking |
 | D7 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex |
 | D8 | 2026-12-30 | Publishing | - | Push to main; never `gh release create`, never change the repo's visibility. The run ends at a verified release zip |
+
+## Decided by the phase 6 agent (unattended run, D6). The owner can overrule any of them
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D9 | 2026-12-30 | Names with no official spelling | Hepburn; readings that keep the joke | Real people by their usual English names (Nostradamus, Curie, Da Vinci). Invented names in Hepburn, or as the English word they borrow (Apple, Hotter). Gods keep Japanese names (Binbogami, Yamanokami); the meaning is told once, in EV_022. `glossary.md` lists all |
+| D10 | 2026-12-30 | Opening 「 of every speech | "..." around each speech; drop | Dropped: the speaker's name already stands above the box, and an unclosed quote looks like an error in English |
+| D11 | 2026-12-30 | What a translator sees | one string per line; one whole box | One box (`messages/`): the game stores each line as its own operand, and lines translated alone read badly. The build wraps the English again |
+| D12 | 2026-12-30 | Item names too wide for the menu | abbreviate; narrower letters | A proportional menu font (`tools/menufont.py`), so names stay whole (D4) |
+| D13 | 2026-12-30 | ￥ | "yen" after the number; ￥ in front | ￥300. It takes the byte of the backslash, which the English never uses |
+| D14 | 2026-12-30 | Single-kanji icons (commands, tabs, elements) | keep the kanji; initials; whole words | Whole words, 32x8: an initial is an abbreviation (D4), a kanji is Japanese left in (D5) |
+| D15 | 2026-12-30 | 東映 inside Toei's triangle | redraw; keep | Kept: it is the company's registered mark. The company names beside it are English |
+| D16 | 2026-12-30 | Staff names in the credits | keep kanji; common readings | Common Hepburn readings. No source gives the staff's own spelling. **Uncertain:** Kazutoshi Fujiwatari 藤渡和聡, Yuri Hagiwara 萩原由理 (a database has Ogiwara), Hironobu Ito 伊藤央叙, Saiu Yanagi 柳済宇, Hiroshi Nakamitsu 中光洋, Joji Asahi 朝日城児 |

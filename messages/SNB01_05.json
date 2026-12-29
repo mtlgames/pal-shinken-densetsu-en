@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SNB01_05:388",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「あら？　あなた　このへんでは / みかけないカオねぇ",
+  "en": "Oh? I don't believe I've seen your face around here before.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_05:388-386"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_05:391",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "もしかして　アイテムを / あつめているの？",
+  "en": "Could it be that you're collecting items?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_05:391-390"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_05:395",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "あのねぇ・・・ / アイテムを　ぜ～んぶ / あつめるとぉ",
+  "en": "Well, you know... if you collect every siiingle one of them...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_05:395-393"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_05:398",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "すご～く　いいことが / あるんだって",
+  "en": "...they say something reeeally good happens!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_05:398-397"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_05:410",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「きょうは　マンガを / たちよみして　かえるとするか！",
+  "en": "Think I'll read some comics off the rack today and then head on home!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_05:410-408"
+  ],
+  "status": "done"
+ }
+]

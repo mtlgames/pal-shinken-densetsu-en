@@ -1,0 +1,436 @@
+[
+ {
+  "id": "KKO01_06:24",
+  "box": "speech",
+  "speaker": "ふくろくじゅ",
+  "by": "ふくろくじゅ",
+  "jp": "「よくぞ　まいった！ / わしは　しちふくじんのひとり / ふくろくじゅ　じゃ",
+  "en": "Welcome, welcome! I am Fukurokuju, one of the Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:24-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:27",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "ところで　まわりを　みて / なにか　きづかぬか？",
+  "en": "Now, take a look around you. Do you notice anything?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:27-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:30",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "そうじゃ！ / イヌが　おるじゃろう",
+  "en": "That's right! There are dogs here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:30-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:34",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "げかいで　りっぱなくらしを / おくり　とくを　つんだイヌたち / つまり・・・",
+  "en": "These are dogs who led admirable lives in the world below and built up virtue. That is to say...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:34-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:37",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "つまり　イヌのなかの　イヌ / えらばれし　イヌたちなのじゃ！",
+  "en": "That is to say, they are the dogs among dogs, the chosen dogs!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:37-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:41",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "そして　ここでの　しゅぎょうを / おえた　イヌたちが / どうなるか？",
+  "en": "And what do you suppose becomes of the dogs who finish their training here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:41-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:45",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "カミのイヌ　となって / わしらや　カミのクニの / しごとを　てつだっておるのじゃ",
+  "en": "They become dogs of the gods, and help with our work and the work of the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:48",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "もう　すでに　しっておると / おもうが",
+  "en": "I expect you know this already, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:48-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:52",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "かれらは　わしらにはない / とくべつな　ちからを / もっておってのぉ",
+  "en": "They have a special power, you see, one that we ourselves do not have.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:52-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:56",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "おまえたちの　しゅぎょうの / すすみぐあいや / せいちょうの　どあいを　みぬき",
+  "en": "They can see just how far along you two are in your training, and how much you have grown...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:56-54"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:59",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "それは　それは　しっかりと / おぼえていてくれるのじゃ",
+  "en": "And they remember it all for you, ever so faithfully.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:59-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:63",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "まあ　ひらたくいえば / セーブいぬ・・・というわけだ / ホーホッホッホ！",
+  "en": "Well, in plain words, each of them is a Save Dog... and there you have it. Hohoho!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:63-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:68",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "おまえに　やってもらう / しゅぎょう　なんじゃが・・・",
+  "en": "Now, as to the training I have in store for you...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:68-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:71",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "ここにいる　イヌたちに / たべものを　やってほしいのじゃ",
+  "en": "I would like you to give food to the dogs in this room.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:71-70"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:75",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "やりかたは　カンタンじゃ / たべものを　けっていで / くちに　くわえてゆき・・・",
+  "en": "It is easily done. Use the Confirm button to pick up some food in your mouth...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:75-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:79",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "イヌたちのまえで　もういちど / けっていを　おせば / いいのじゃ！",
+  "en": "Then press the Confirm button again in front of a dog, and that is all there is to it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:79-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:83",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "ただし！ / いちどに　くわえられる / たべものは　１つだけじゃ",
+  "en": "However! You can only carry one piece of food in your mouth at a time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:83-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:86",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "それから　ここのへやは / ちょーっと　かわっていての",
+  "en": "And another thing. This room is juuust a little peculiar.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:86-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:90",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "いちど　うごいてしまうと / もとの　ばしょには / もどれなくなるのじゃ",
+  "en": "Once you have moved, you cannot go back to the spot where you were.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:90-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:97",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "これこれ　ひとのはなしは / しっかり　きいとらんと / いかんぞ！",
+  "en": "Come, come! When someone is speaking to you, you must listen properly!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:97-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:100",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しかたない / もういちど　おしえてやろう",
+  "en": "There is no help for it. I will teach you once more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:100-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:104",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "では / はじめるのじゃ！",
+  "en": "Now, begin!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_06:104-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:114",
+  "box": "speech",
+  "speaker": "ふくろくじゅ",
+  "by": "ふくろくじゅ",
+  "jp": "「うむ　よくやった",
+  "en": "Yes, well done.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:114-113"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:117",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "すこしは　みどころが / あるようじゃな",
+  "en": "It seems you do show a little promise.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:117-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:121",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "いまの　しゅぎょうで / おまえが　めんどうをみた / イヌたちじゃが・・・",
+  "en": "Now, about those dogs you just looked after...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:121-119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:125",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "このさき / あの　しょうじょを　さがす / さきざきにおいて",
+  "en": "From here on, wherever you may go in your search for that girl...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:125-123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:128",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "いろいろと　てだすけと / なるであろう",
+  "en": "They will surely be of help to you, in all sorts of ways.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:128-127"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:131",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "ほかの　しゅぎょうも / みごと　やりとげてみせるのじゃ",
+  "en": "Now go and see the rest of your training through just as splendidly!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:131-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:142",
+  "box": "speech",
+  "speaker": "ふくろくじゅ",
+  "by": "ふくろくじゅ",
+  "jp": "「そこまでじゃ",
+  "en": "That will do.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:142-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:145",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "しゅぎょう　というものは / やりとげてこその　しゅぎょう",
+  "en": "Training is only training if you see it through to the end.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:145-144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_06:149",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "ゆっくりと / かんがえて　みるんじゃな / ホッホッホッ",
+  "en": "Take your time and think it over. Hohoho!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_06:149-147"
+  ],
+  "status": "done"
+ }
+]

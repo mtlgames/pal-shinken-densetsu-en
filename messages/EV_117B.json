@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_117B:1",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ここが　パルのへやだよ",
+  "en": "This is your room, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_117B:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_117B:5",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ほぉ　けっこう / いいへやじゃねぇか",
+  "en": "Oho. Pretty swell room you got yourself here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_117B:5-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_117B:9",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「あしたは　ねぼうしても / いいから　ゆっくり　やすみな",
+  "en": "You can sleep in tomorrow, so have yourself a good long rest.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_117B:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_117B:12",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おう　ねぼうだ　ねぼう",
+  "en": "Yeah, sleep in! Sleep in!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_117B:12-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_117B:15",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「じゃあね　おやすみ",
+  "en": "Good night, then. Sleep tight.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_117B:15-14"
+  ],
+  "status": "done"
+ }
+]

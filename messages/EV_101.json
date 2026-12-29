@@ -1,0 +1,198 @@
+[
+ {
+  "id": "EV_101:2",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「そうです / いかにも　わたしが　ホッター",
+  "en": "Yes, that is correct. I am indeed Hotter.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:5",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "えんとつそうじにんの / ホッターです",
+  "en": "Hotter, the chimney sweep.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:8",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "なにか　こうりつのいいぶきは / ないものかとおもいまして・・・",
+  "en": "I came to see if they had some nice, efficient weapon for me...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:8-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:11",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "どうも　ダンジョンやが / こうりゃく　できないんですよ",
+  "en": "You see, I just can't seem to clear the Dungeon Shop.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:11-10"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:15",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "こうりゃく　できるまでは / しごとなんて　まったく・・・ / するきに　ならないんです",
+  "en": "And until I do clear it, I simply can't... get in the mood for work at all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:19",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "カジさんからは　えんとつを / そうじしてくれってたのまれては / いるんですけど・・・",
+  "en": "I know Kaji-san has been asking me to clean his chimney, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:23",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "やっぱ　ダンジョンやを / こうりゃく　しておかないと / えんとつなんて　とても　とても",
+  "en": "...I really must clear the Dungeon Shop first. Chimneys are quite out of the question.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:28",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうだ　パル / このひとと　いっしょに / ダンジョンへ　いってみたら？",
+  "en": "I know, Pal! Why don't you try going into the dungeon with him?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:28-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:33",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「このひとに　えんとつを / そうじして　もらわないと / さきに　すすめないんだからさ",
+  "en": "We can't get any farther until he's cleaned that chimney, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:33-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:37",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「まぁ　パルが　ついていけば / だいじょうぶだろ？",
+  "en": "Eh, as long as Pal's along, it'll be fine, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:41",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「あなたが　ついていてくれれば / こころづよい",
+  "en": "I would feel so much safer with you at my side.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:41-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:45",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "これで / ねんがんの　ダンジョンやを / クリアできそうです",
+  "en": "Now I can finally clear the Dungeon Shop, just as I've always dreamed!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:49",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "じゃあ　わたしは　じゅんびして / ひとあしさきに　ダンジョンやに / いってます",
+  "en": "Well then, I'll get ready and go on ahead to the Dungeon Shop.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_101:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_101:52",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "まってますから　ぜったい / きてくださいよ",
+  "en": "I'll be waiting, so you absolutely must come!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_101:52-51"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "KMS02_07:10",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なんですか　キミたちは！？ / でていって　ください！",
+  "en": "Who are you people!? Please leave!",
+  "pre": "{callback:0617}",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_07:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_07:114",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / スニーカーを / てにいれた！",
+  "en": "Pal got some Sneakers!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_07:114-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_07:122",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / スニーカーを / みつけた",
+  "en": "Pal found some Sneakers.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_07:122-120"
+  ],
+  "status": "done"
+ }
+]

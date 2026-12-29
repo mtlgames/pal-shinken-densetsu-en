@@ -1,0 +1,170 @@
+[
+ {
+  "id": "EV_084:31",
+  "box": "speech",
+  "speaker": "アップル",
+  "by": "アップル",
+  "jp": "「おまえが　パルだな / ごしゅじんさまの　めいれいで / おまえたちを　みはっていた",
+  "en": "So you are Pal. On my mistress's orders, I have been watching you all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:31-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:34",
+  "box": "text",
+  "speaker": "",
+  "by": "アップル",
+  "jp": "おまえが　なぜ　たびを / しているのかしっている",
+  "en": "I know why you are on this journey.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:37",
+  "box": "text",
+  "speaker": "",
+  "by": "アップル",
+  "jp": "おれも　いちどはすてられ / ひろわれたみだからな",
+  "en": "For I, too, was once abandoned, and then taken in.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:37-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:41",
+  "box": "text",
+  "speaker": "",
+  "by": "アップル",
+  "jp": "だから　おれは・・・ / おれは　ごしゅじんさまを / あいしている",
+  "en": "That is why I... I love my mistress.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:41-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:44",
+  "box": "text",
+  "speaker": "",
+  "by": "アップル",
+  "jp": "その　ごしゅじんさまの / めいれいとあれば・・・",
+  "en": "And if my mistress orders it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:44-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:46",
+  "box": "text",
+  "speaker": "",
+  "by": "アップル",
+  "jp": "おまえとでも　たたかう！",
+  "en": "Then I will fight, even against you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_084:46-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:92",
+  "box": "speech",
+  "speaker": "ニュートンふじん",
+  "by": "ニュートンふじん",
+  "jp": "「ごくろうだったね　おまえたち！",
+  "en": "You have my thanks for all your trouble!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:97",
+  "box": "text",
+  "speaker": "",
+  "by": "ニュートンふじん",
+  "jp": "このふしぎなまちの　どこかに / カミのクニへの　いりぐちが / あるのだろうけど　おまえたちは / もう　ようなしさ！",
+  "en": "The entrance to the Land of the Gods must be somewhere in this peculiar town. But I've no further use for the likes of you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:97-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:101",
+  "box": "text",
+  "speaker": "",
+  "by": "ニュートンふじん",
+  "jp": "カミのクニへの　いりぐちは / おまえたちを　かたづけたあとで / ゆっくり　さがすとするよ！",
+  "en": "I'll take my time finding the way into the Land of the Gods once I've tidied you all away!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:101-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:106",
+  "box": "text",
+  "speaker": "",
+  "by": "ニュートンふじん",
+  "jp": "あんないしてくれた　おれいに / くるしいおもいをさせず / あのよに　おくってやるから / あんしんをし！",
+  "en": "To thank you for showing me the way, I'll send you to the next world without letting you suffer. So put your minds at rest!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:106-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:110",
+  "box": "text",
+  "speaker": "",
+  "by": "ニュートンふじん",
+  "jp": "ノストラダムスいいんかいで / もっとも　じゅうりょくを / ふりきった　おんな！",
+  "en": "The Nostradamus Committee's most gravity-defying woman!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_084:110-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_084:114",
+  "box": "text",
+  "speaker": "",
+  "by": "ニュートンふじん",
+  "jp": "この　ニュートンふじんが / おまえたちを　つるしあげて / おくれだよ！！",
+  "en": "I, Lady Newton, shall string you up by your heels! Up you go!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_084:114-112"
+  ],
+  "status": "done"
+ }
+]

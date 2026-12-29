@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_030:84",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なにか　じゃあくなけはいが / キカイからたちのぼり　きえた",
+  "en": "Something with an evil air about it rose from the machine and vanished.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_030:84-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_030:92",
+  "box": "speech",
+  "speaker": "コペルニクスさんとうへい",
+  "by": "コペルニクスさんとうへい",
+  "jp": "「な　なぜだ！ / このかんぺきな　わたしが / なぜ　まけるのだ！",
+  "en": "Wh-why!? I'm perfect! So why did I lose!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_030:92-89"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_030:96",
+  "box": "text",
+  "speaker": "",
+  "by": "コペルニクスさんとうへい",
+  "jp": "さらに　なぜ　せいきのはつめい / かんじょうマシーンまでが / まけるのだ！",
+  "en": "And what's more, why did even the invention of the century, my Emotion Machine, lose!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_030:96-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_030:98",
+  "box": "text",
+  "speaker": "",
+  "by": "コペルニクスさんとうへい",
+  "jp": "く　くやしい・・・",
+  "en": "Th-this is so frustrating...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_030:98-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_030:102",
+  "box": "text",
+  "speaker": "",
+  "by": "コペルニクスさんとうへい",
+  "jp": "このじっけんが　パーフェクトに / おわれば　わたしはにとうへいに / しょうしん　できたろうに・・・",
+  "en": "If this experiment had gone perfectly to the end, I could have been promoted to Private Second Class...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_030:102-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_030:104",
+  "box": "text",
+  "speaker": "",
+  "by": "コペルニクスさんとうへい",
+  "jp": "お　おぼえてやがれ！",
+  "en": "Y-you haven't heard the last of me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_030:104-104"
+  ],
+  "status": "done"
+ }
+]

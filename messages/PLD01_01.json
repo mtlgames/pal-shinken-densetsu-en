@@ -1,0 +1,150 @@
+[
+ {
+  "id": "PLD01_01:185",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ほほう　ここにいるということは / にんげんには　みえぬインバに / はいりこんだということか",
+  "en": "Oho. If you're here, you must have got into Inba, the town humans can't see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "PLD01_01:185-182"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_01:189",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "ここをでたあと　あまりインバの / ことを　にんげんたちに / はなすなよ",
+  "en": "Once you leave, don't go telling humans too much about Inba, now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_01:189-187"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_01:202",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「もとのせかいに　もどりたければ / ちじょうにつうじるあなに / はいれば　もどれるぞ",
+  "en": "If you want to go back to your own world, just enter the hole that leads to the surface.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_01:202-199"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_01:215",
+  "box": "speech",
+  "speaker": "めがみさま",
+  "by": "めがみさま",
+  "jp": "「めざわりな　いやしき / にんげんよ！ / はやく　そこのあなからでてゆけ",
+  "en": "You are an eyesore, you lowly human! Get out through that hole, and be quick about it!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_01:215-212"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_01:227",
+  "box": "speech",
+  "speaker": "めがみさま",
+  "by": "めがみさま",
+  "jp": "「あら？　あらあら / にんげんよ　にんげん！",
+  "en": "Oh? Oh my, oh my! A human! It's a human!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "PLD01_01:227-225"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_01:230",
+  "box": "text",
+  "speaker": "",
+  "by": "めがみさま",
+  "jp": "ピロランドにくるなんて / めずらしいわねぇ",
+  "en": "We don't often see your kind here in Piro Land!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_01:230-229"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_01:467",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「こんなに　ふしぎなところを / たてつづけに　みたんじゃ / みが　もたないよ",
+  "en": "One strange place after another like this... I don't think I can take much more.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_01:467-464",
+   "PLD01_02:70-67",
+   "PLD01_03:87-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_01:473",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「こんどは / パルたちと　ここで / のんびりしたいもんだわ！",
+  "en": "Next time I'd like to come here with Pal and the rest of you and just take it easy!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_01:473-470",
+   "PLD01_02:76-73",
+   "PLD01_03:93-90"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_01:478",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「フン！　かかあのやつ / はしゃぎすぎだ！",
+  "en": "Hmph! Ma's having way too much fun!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "PLD01_01:478-476",
+   "PLD01_02:81-79",
+   "PLD01_03:98-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "PLD01_01:482",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "カオルにあえない / パルのきもちも / ちょっとは　かんがえろってんだ",
+  "en": "She oughta spare a thought for how Pal feels, not being able to see Kaoru.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "PLD01_01:482-480",
+   "PLD01_02:85-83",
+   "PLD01_03:102-100"
+  ],
+  "status": "done"
+ }
+]

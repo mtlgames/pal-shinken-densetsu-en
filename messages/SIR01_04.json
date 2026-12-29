@@ -1,0 +1,309 @@
+[
+ {
+  "id": "SIR01_04:9",
+  "box": "speech",
+  "speaker": "がんそセーブいぬ",
+  "by": "がんそセーブいぬ",
+  "jp": "「セーブしてやるワン！",
+  "en": "I'll save your game, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_04:9-8",
+   "SIR02_04:9-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:21",
+  "box": "speech",
+  "speaker": "がんそセーブいぬ",
+  "by": "がんそセーブいぬ",
+  "jp": "「セーブが　おわったワン！",
+  "en": "Game saved, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_04:21-20",
+   "SIR02_04:21-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:28",
+  "box": "speech",
+  "speaker": "がんそセーブいぬ",
+  "by": "がんそセーブいぬ",
+  "jp": "「セーブを　しなかったワン！",
+  "en": "Game not saved, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_04:28-27",
+   "SIR02_04:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:47",
+  "box": "speech",
+  "speaker": "スカウトマン",
+  "by": "スカウトマン",
+  "jp": "「アネスカは / ミナトとはんたいの　でぐちを / いけば　すぐだから",
+  "en": "Anesca's just past the exit on the opposite side from Minato.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:47-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:51",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "シイラまでつれてきちゃったのも / あながち　とおまわりじゃ / なかったってことだね",
+  "en": "So bringing you all the way to Shiira wasn't such a detour after all, was it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_04:51-49",
+   "SIR01_04:93-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:57",
+  "box": "speech",
+  "speaker": "スカウトマン",
+  "by": "スカウトマン",
+  "jp": "「きみたちが　ゆうしゃだと / おもったけど　ちがったな / ほんとに　ざんねん",
+  "en": "I really thought you were heroes, but I was wrong. Such a shame.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:57-54",
+   "SIR02_04:42-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:61",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "・・・はぁ～あ / また　いちから　ゆうしゃを / さがさないと　いけないなぁ",
+  "en": "...Haaah. Now I have to start looking for a hero all over again.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:61-59"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:65",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "それはそうと　たしか / きみらは　おんなのこを / さがしてるとか　いってたな",
+  "en": "Speaking of which, didn't you say you were looking for some girl?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:65-63"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:69",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "オレのなかまが　それっぽい / おんなのこを　アネスカのまちで / みかけたらしいぞ",
+  "en": "A colleague of mine seems to have spotted a girl like that in the city of Anesca.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:69-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:73",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "ちなみに　アネスカは / ミナトとはんたいの　でぐちを / いけば　すぐだから",
+  "en": "By the way, Anesca's just past the exit on the opposite side from Minato.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:82",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "シイラまでつれてきちゃったのも / あながち　とおまわりじゃ / なかったってことだね",
+  "en": "So bringing you all the way to Shiira wasn't such a detour after all, was it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:86",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・アネスカ / パル！　アネスカへいこう！",
+  "en": "...Anesca... Pal! Let's go to Anesca!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_04:86-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:103",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "よろいをまとったぞうがある",
+  "en": "There is a statue clad in armor.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:103-103",
+   "SIR02_04:69-69",
+   "SIR02_04:82-82"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:113",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「へえ～～～！ / むかしのゆうしゃってのは / こんな　カッコウをしてたんだね",
+  "en": "Wooow! So this is how a hero used to dress in the old days.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:113-110",
+   "SIR02_04:87-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:116",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ダセぇふくだよなあ　かあちゃん",
+  "en": "Pretty tacky getup, ain't it, Ma?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:116-115",
+   "SIR02_04:90-89"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:120",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうねえ　アタイのほうが / ひゃくばいも　キレイ・・・",
+  "en": "It certainly is. Why, I'm a hundred times more beautiful...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:120-118",
+   "SIR02_04:94-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:123",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「はあ？",
+  "en": "Huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:123-122",
+   "SIR02_04:97-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:128",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「と　とにかく！ / これが　むかしの / ゆうしゃなんでしょ！",
+  "en": "A-anyway! This is supposed to be the hero from the old days, isn't it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:128-125",
+   "SIR02_04:102-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:132",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ど　どうした？ / きゅうに　おおごえをだして",
+  "en": "Wh-what's got into you? Shouting all of a sudden like that...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_04:132-130",
+   "SIR02_04:106-104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:137",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「むかしのゆうしゃも / みんなで　たびを / したのかな・・・",
+  "en": "I wonder if the hero in the old days went on a journey with friends, too...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_04:137-134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_04:143",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「こんな　ひとのように / わたしも / ゆうしゃになれたらなぁ",
+  "en": "If only I could become a hero like this one...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_04:143-140"
+  ],
+  "status": "done"
+ }
+]

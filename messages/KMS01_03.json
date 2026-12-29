@@ -1,0 +1,128 @@
+[
+ {
+  "id": "KMS01_03:11",
+  "box": "speech",
+  "speaker": "せいと",
+  "by": "せいと",
+  "jp": "「クラブで　おそくなっちゃったよ / せんせいに　しかられるまえに / かえんなきゃ",
+  "en": "My club ran late! I'd better get home before a teacher yells at me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_03:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_03:23",
+  "box": "speech",
+  "speaker": "ふりょう",
+  "by": "ふりょう",
+  "jp": "「おい　イヌコロがいるぜ / だれんだ？",
+  "en": "Hey, there's a mutt here. Whose is it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_03:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_03:36",
+  "box": "speech",
+  "speaker": "ふりょう",
+  "by": "ふりょう",
+  "jp": "「このイヌ・・・あらって / キョウコに　プレゼントしたら / アイツ　ふりむいてくれっかなあ",
+  "en": "This dog... If I washed it and gave it to Kyoko as a present, would she finally look my way?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_03:36-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_03:53",
+  "box": "speech",
+  "speaker": "ふりょう",
+  "by": "ふりょう",
+  "jp": "「なにみてんだ！ / にて　くっちまうぞ　コラ！",
+  "en": "What're you looking at!? I'll stew you and eat you, you hear me!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_03:53-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_03:67",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「イテテ・・・ / だいじょうぶか？ / パル・・・　プッ",
+  "en": "Ow ow ow... You okay? Pal... Pfft!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_03:67-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_03:69",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "なんだ　そのかお？",
+  "en": "What's with that face?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_03:69-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_03:72",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "パルは　かおに / らくがきを　されてしまった！",
+  "en": "Somebody scribbled all over Pal's face!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_03:72-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_03:77",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「ウププッ　と　とにかく / はやく　カオルをさがして / けしてもらおうぜ",
+  "en": "Pfffft! A-anyway, let's hurry up and find Kaoru so she can get that off you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_03:77-74"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_03:86",
+  "box": "speech",
+  "speaker": "ふりょう",
+  "by": "ふりょう",
+  "jp": "「ひゃひゃひゃ　マヌケなかお！ / こりゃ　ケッサクだぜ！",
+  "en": "Hyahaha! What a dopey face! Now that's a masterpiece!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_03:86-84"
+  ],
+  "status": "done"
+ }
+]

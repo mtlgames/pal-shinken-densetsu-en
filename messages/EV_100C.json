@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_100C:2",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「また　おまえらか / ほんとうに　よく　あうのお",
+  "en": "You lot again? We really do keep running into each other, don't we?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_100C:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_100C:6",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "おまえらも　わしとおなじように / シイラのたべものを / たんのうしてる　ようじゃの",
+  "en": "You're enjoying Shiira's food to the full, I see. Just like me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_100C:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_100C:9",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "・・・う　うっ / いかん　また　おなかが・・・",
+  "en": "...Ooh, oooh! This is bad. My stomach, again...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_100C:9-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_100C:12",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "おまえらも / うまいからと　いって・・・",
+  "en": "It may be delicious, but you lot...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_100C:12-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_100C:16",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "く　くいすぎに / ちゅうい　しろよ / す　すまんが　しつれいするぞ",
+  "en": "T-take care you don't overeat! I-I'm sorry, but you'll have to excuse me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_100C:16-14"
+  ],
+  "status": "done"
+ }
+]

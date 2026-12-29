@@ -1,0 +1,309 @@
+[
+ {
+  "id": "KMS02_19:22",
+  "box": "speech",
+  "speaker": "しゅにん",
+  "by": "しゅにん",
+  "jp": "「おつかれさま！ / バイトだいは　てんちょうから / もらえるよ",
+  "en": "Good work! You can get your pay from the manager.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_19:22-19",
+   "KMS02_20:22-19",
+   "KMS02_21:22-19",
+   "KMS02_24:17-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:28",
+  "box": "speech",
+  "speaker": "しゅにん",
+  "by": "しゅにん",
+  "jp": "「よーし！ / ウエイターの　しごとを / せつめいするぞ",
+  "en": "All right! Let me explain the waiter job.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:28-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:32",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "ビヤホールの　カウンターで / やってきた　おきゃくさんたちに / ビールをくばるのが　しごとだ",
+  "en": "Your job is to serve beer to the customers who come to the counter of the beer hall.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:36",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "ビヤだるのまえで / けっていをおして / ビールをつぐ",
+  "en": "Stand in front of the beer barrel and press the confirm button to pour a beer.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:36-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:40",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "さゆうで　カウンターの / おきゃくのいるばしょをねらい / けっていで　ビールをだす",
+  "en": "Press left and right to line up with a customer at the counter, then press the confirm button to serve the beer.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:40-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:43",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "うりあげが　ひくすぎるようなら / バイトだいは　だせないからな",
+  "en": "If your sales are too low, I can't give you any pay, got it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:43-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:49",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "よし！　じゃあ　がんばって / バイトだいを　かせげよ！",
+  "en": "Good! Then do your best and earn that pay!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_19:49-48",
+   "KMS02_20:63-62",
+   "KMS02_21:73-72",
+   "KMS02_24:68-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:58",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しょうがないなぁ・・・ / じゃあ　もういっかい / おしえてやろう！",
+  "en": "Oh, all right... I'll explain it one more time!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:58-56",
+   "KMS02_20:72-70",
+   "KMS02_21:82-80",
+   "KMS02_24:77-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:63",
+  "box": "speech",
+  "speaker": "しゅにん",
+  "by": "しゅにん",
+  "jp": "「なんだ　また　せつめいを / ききたいのか？",
+  "en": "What, you want to hear the explanation again?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KMS02_19:63-61",
+   "KMS02_20:77-75",
+   "KMS02_21:87-85",
+   "KMS02_24:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:118",
+  "box": "speech",
+  "speaker": "しゅにん",
+  "by": "しゅにん",
+  "jp": "「おまえは　なかなか / スジがいいぞ！",
+  "en": "You've got a real knack for this!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:118-116",
+   "KMS02_20:129-127",
+   "KMS02_21:139-137",
+   "KMS02_24:141-139"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:122",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "どうだい？ / もしよかったら　おれのところで / はたらいてみないか？",
+  "en": "What do you say? If you like, why not come and work for me?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:122-120",
+   "KMS02_20:133-131",
+   "KMS02_21:143-141",
+   "KMS02_24:145-143"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:124",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "なーんてな！　じょうだんだよ！",
+  "en": "Just kidding! It's a joke!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:124-124",
+   "KMS02_20:135-135",
+   "KMS02_21:145-145",
+   "KMS02_24:147-147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:127",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "ワケありなんだろ？ / だったら　はやくいきなよ",
+  "en": "You've got your reasons, right? Then hurry up and get going.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:127-126",
+   "KMS02_20:138-137",
+   "KMS02_21:148-147",
+   "KMS02_24:150-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:131",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "あっ　そうそう！ / バイトだいは / てんちょうの　ところだからな",
+  "en": "Oh, that's right! The manager has your pay.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:131-129",
+   "KMS02_20:142-140",
+   "KMS02_21:152-150",
+   "KMS02_24:154-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:135",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "なんてったって / グレイトな　うでだったからよ / ボーナスを　つけておいたぜ！",
+  "en": "After all, you did such a great job that I added a bonus!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_19:135-133",
+   "KMS02_20:146-144",
+   "KMS02_21:156-154",
+   "KMS02_24:158-156"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:143",
+  "box": "speech",
+  "speaker": "しゅにん",
+  "by": "しゅにん",
+  "jp": "「うむ！　なんとか / ごうかくてんだな",
+  "en": "Mm-hm! You just about made a passing grade.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:143-141",
+   "KMS02_20:154-152",
+   "KMS02_21:164-162",
+   "KMS02_24:166-164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:147",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "ごくろうさん！ / バイトだいは / てんちょうから　もらってくれ",
+  "en": "Thanks for your hard work! Get your pay from the manager.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_19:147-145",
+   "KMS02_20:158-156",
+   "KMS02_21:168-166",
+   "KMS02_24:170-168"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:166",
+  "box": "speech",
+  "speaker": "しゅにん",
+  "by": "しゅにん",
+  "jp": "「ダメだ！　ダメだ！ / こんなんじゃ　バイトだいは / だせないよ！",
+  "en": "No good! No good! I can't give you any pay for work like this!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_19:166-163",
+   "KMS02_20:177-174",
+   "KMS02_21:187-184",
+   "KMS02_24:185-182"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_19:171",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "もういちど　チャレンジしても / いいけど　じぶんに　あわないと / おもうなら　てんちょうに / そうだんしてみたほうがいいぞ！",
+  "en": "You're welcome to try again, but if you think the job doesn't suit you, you'd better talk to the manager!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_19:171-168",
+   "KMS02_20:182-179",
+   "KMS02_21:192-189"
+  ],
+  "status": "done"
+ }
+]

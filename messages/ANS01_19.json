@@ -1,0 +1,36 @@
+[
+ {
+  "id": "ANS01_19:25",
+  "box": "speech",
+  "speaker": "かかりいん",
+  "by": "かかりいん",
+  "jp": "「おきゃくさま　チケットを / はいけんします",
+  "en": "May I see your ticket, please?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_19:25-23",
+   "ANS03_19:40-38",
+   "HKD02_10:36-34",
+   "ANS02_12:36-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_19:28",
+  "box": "text",
+  "speaker": "",
+  "by": "かかりいん",
+  "jp": "チケットを　おもちでないかたは / ごとうじょうできません",
+  "en": "Passengers without a ticket may not board.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_19:28-27",
+   "ANS03_19:61-60",
+   "HKD02_10:91-90",
+   "ANS02_12:91-90"
+  ],
+  "status": "done"
+ }
+]

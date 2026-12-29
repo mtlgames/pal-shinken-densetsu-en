@@ -1,0 +1,744 @@
+[
+ {
+  "id": "HAL03_01:484",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「こわくて　からだが / ふるえて・・・ / ・・・なにも　できなかった",
+  "en": "I was so scared, I couldn't stop shaking... ...I couldn't do anything.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:484-481"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:490",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「・・・・・・・",
+  "en": ".......",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:490-489"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:495",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「パルさん / ・・・がんばってください",
+  "en": "Pal-san... ...Please do your best.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:495-493"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:518",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いいたいことは　わかってる / でも　これは　もう / ボクのできることじゃない！",
+  "en": "I know what you want to say. But this isn't something I can do anymore!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:518-515"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:523",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクは　たかが　ニンゲンだ / しかも　ちゅうがくせい・・・ / そんな　ボクが / やくにたつわけない！",
+  "en": "I'm only a human. And I'm only in middle school... There's no way I could be of any use!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:523-520"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:525",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "カミとのたたかいになんて・・・",
+  "en": "Not in a fight against the gods...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:525-525"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:533",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カミとのたたかいなんて / ぜったいムリだ！ / カミとなんて・・・",
+  "en": "We can't fight the gods! It's impossible! Not the gods...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:533-530"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:538",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル　ボクは　キミを　ずっと / まってるから・・・",
+  "en": "Pal, I'll be waiting for you. The whole time...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:538-536"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:559",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・ごめんよ　パル",
+  "en": "...I'm sorry, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:559-558"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:563",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "こんどばかりは / アタイの　かいりきも / つうようしないんだよ",
+  "en": "This time, even all my strength won't do any good.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:563-561"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:582",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「スゴいよ　パル！ / あつめられるアイテムは / ぜんぶ　もってるね",
+  "en": "That's amazing, Pal! You've got every item there is to collect.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:582-579"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:590",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「パル　アタイらには / じゅんびを　しっかりと / としか　いえないんだよ",
+  "en": "Pal, all we can tell you is to get yourself good and ready.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:590-587"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:593",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "だから・・・ゆっくり / このせかいをみといで",
+  "en": "So... take your time, and have a look around this world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:593-592"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:596",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "そして　じゅんびができたら / ここへ　もどっといで",
+  "en": "And when you're ready, come back here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:596-595"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:601",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「じゅんびは　ばんぜんの / ようだね",
+  "en": "You look as ready as can be.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:601-599"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:603",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "きをつけていくんだよ",
+  "en": "Take care of yourself, now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:603-603"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:626",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「とにかく　ゼウスさまのちからは / ぜったいなんだ！ / ・・・てやんでぇ！",
+  "en": "Look, Zeus-sama's power is absolute! ...Damn it all!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:626-623"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:630",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル　けっしんは　ついたか？",
+  "en": "Pal, have you made up your mind?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HAL03_01:630-629"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:635",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうか　まだか / けっしんが　ついたら / オレのところに　もどってこい！",
+  "en": "Not yet, huh? Come back to me when you have!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:635-633"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:638",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ほんとに　いくんだな？",
+  "en": "You're really going?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HAL03_01:638-638"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:642",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうか　けっしんが / ゆらいだか・・・",
+  "en": "I see. Not so sure now, huh...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:642-641"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:646",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・しょうがあるめぇな / けっしんが　つくまで　せかいを / みまわってみるが　いいぜ！",
+  "en": "...Can't be helped. Go take a look around the world until your mind's made up!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:646-644"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:649",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうか・・・",
+  "en": "I see...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:649-649"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:690",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「じつはな・・・",
+  "en": "The truth is...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:690-689"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:700",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おまえを　カミのクニへ / おくるためには・・・",
+  "en": "To send you to the Land of the Gods...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:700-698"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:703",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "オレと　かあちゃんのちからを / みんな　つかっちまうんだ",
+  "en": "It'll take all the power me and Ma have got.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:703-702"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:706",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "オレと　かあちゃんは / ニンゲンになる・・・",
+  "en": "Me and Ma will become humans...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:706-705"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:710",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「パル　アタイたちは　こっちで / おうえんしてるからね",
+  "en": "Pal, we'll be here, cheering you on.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:710-708"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:714",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "アタイはね　アンタのことを / じぶんのこどものように / おもっていた",
+  "en": "You know, I've thought of you as if you were my own child.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:714-712"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:718",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「オレたちは　カミだから / こどもなんて　つくれないんだ",
+  "en": "We're gods, so we can't have children.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:718-716"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:721",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "でも　オレも　なんか・・・ / むすこを　もてたようなきがする",
+  "en": "But somehow... I feel like I got to have a son.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:721-720"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:726",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「とても　つよくて・・・ / ・・・とても　やさしくて / とても　いいこで・・・",
+  "en": "So strong... ...and so kind. Such a good boy...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:726-723"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:729",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "この　たびのあいだは / ほんとに　たのしかった",
+  "en": "All through this journey, I was truly happy.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:729-728"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:732",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・おわかれだ　パル",
+  "en": "...This is goodbye, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:732-731"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:819",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル　ちょっと　こっちへこい！",
+  "en": "Pal, come here a second!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:819-818"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:822",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ちょっとおいで　パル！",
+  "en": "Come over here a moment, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:822-821"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:866",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そんなに　カオルを / たすけたいか？",
+  "en": "You want to save Kaoru that much?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:866-864"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:868",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "たとえ　あいてが　カミでもか？",
+  "en": "Even if it's the gods you're up against?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:868-868"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:871",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "いきては　もどって / これねぇかもしれねぇんだ",
+  "en": "You might not come back alive.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:871-870"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:874",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "それでも　カミのクニへ / いきたいか！？",
+  "en": "You still want to go to the Land of the Gods!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:874-873"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:876",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "・・・・・・・・・・・",
+  "en": "...........",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:876-876"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:878",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "・・・そうだよな・・・",
+  "en": "...Yeah. Of course you do...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:878-878"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:882",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ひとつだけ　カミのクニへいく / ほうほうがあるんだよ",
+  "en": "There's just one way to get to the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:882-880"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:886",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "とっておき　なんだけどね / でも　もどってこれる / ほしょうは　どこにもない",
+  "en": "We've been saving it for the last. But nobody can promise that you'll make it back.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:886-884"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:889",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・なぁ　パル！",
+  "en": "...Hey, Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:889-888"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:893",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "カミのクニに　いくまえに / もういちど　このせかいを / みといたほうが　いいぜ！",
+  "en": "Before you go to the Land of the Gods, you'd better see this world one more time!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:893-891"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:897",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ぶじ　もどってこれるとは / かぎらないんだ",
+  "en": "You may not come back safe, you know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:897-895"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:901",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "アイテムは　もてるだけ / もっていきなよ / とりのこしの　ないようにね",
+  "en": "Take all the items you can carry. Mind you don't leave any behind.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:901-899"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:905",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「けっしんが　ついたら / ここに　もどってこい！",
+  "en": "When your mind's made up, come back here!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL03_01:905-903"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:908",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "オレたちは　ずっと　ここで / まってるぞ！",
+  "en": "We'll be right here waiting for you, the whole time!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:908-907"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:937",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "このたてものへの / たちいりを　きんじます / れんぽうせいふ",
+  "en": "Entry to this building is prohibited.{nl}Federal Government",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:937-935"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:977",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「パル　さいごだからって / きをぬくんじゃないよ！",
+  "en": "Pal, don't you go letting your guard down just because it's the end!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:977-975"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL03_01:983",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「やっとここまで　きたな！ / あと　もうすこしだ / がんばろうぜ　パル！",
+  "en": "We made it this far at last! Just a little bit more! Let's give it all we got, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL03_01:983-980"
+  ],
+  "status": "done"
+ }
+]

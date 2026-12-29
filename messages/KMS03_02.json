@@ -1,0 +1,202 @@
+[
+ {
+  "id": "KMS03_02:10",
+  "box": "speech",
+  "speaker": "けいさつしょちょう",
+  "by": "けいさつしょちょう",
+  "jp": "「このまえは　どうもありがとう / おかげで　たすかったよ",
+  "en": "Thank you very much for the other day. You were a tremendous help.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_02:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:14",
+  "box": "text",
+  "speaker": "",
+  "by": "けいさつしょちょう",
+  "jp": "だけど　カミシマも　あれから / ちあんが　わるくなるいっぽうだ / もう　けいさつのてには　おえん",
+  "en": "However, public order in Kamishima has only gone downhill since then. It is more than the police can handle.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_02:14-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:29",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "はりがみがある",
+  "en": "There is a notice on it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_02:29-29",
+   "KMS04_02:21-21",
+   "KMS07_02:23-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:33",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "かんけいしゃいがい / にゅうしつきんし / カミシマけいさつ",
+  "en": "Staff Only{nl}Kamishima Police",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_02:33-31",
+   "KMS04_02:25-23",
+   "KMS07_02:27-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:47",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とびらは　ガッチリしまっていて / あきそうにない",
+  "en": "The door is shut tight. It doesn't look like it will open.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_02:47-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:52",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「せっかくねてるんだから / わざわざ / おこすようなことするなよ",
+  "en": "They're sleeping nice and sound. Don't go waking 'em up for nothing.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_02:52-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:56",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ま　ボクが　うでによりをかけて / つくった　とくせいスープだから",
+  "en": "Well, that was my special soup. I put everything I had into it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_02:56-54"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:59",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ちょっとやそっとでは / おきないだろうけどね",
+  "en": "...so I don't think they'll wake up all that easily.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_02:59-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:64",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なかからねいきがきこえる",
+  "en": "Someone can be heard sleeping inside.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_02:64-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:67",
+  "box": "speech",
+  "speaker": "なかのおと",
+  "by": "なかのおと",
+  "jp": "「すーすーぐぅ　くぐぅ　すー",
+  "en": "Zzz, zzz, snrrk... Snnnrk, zzz...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_02:67-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:72",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「いくよ　パル / いつまでも　こんなとこ / いてもしょうがないよ",
+  "en": "Come on, Pal. There's no point hanging around in here forever.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_02:72-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:80",
+  "box": "speech",
+  "speaker": "なかのこえ",
+  "by": "なかのこえ",
+  "jp": "「ん　むにゃ　むにゃ　んぐ / このボルシチうまいねぇ / ぐぅ～　むにゃむにゃ　すー",
+  "en": "Mmm... mumble... nngh... This borscht is delicious... Snnnrk... mumble, mumble... zzz...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_02:80-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:83",
+  "box": "text",
+  "speaker": "",
+  "by": "なかのこえ",
+  "jp": "どうやら　たべもののユメを / みているらしい",
+  "en": "It sounds like a dream about food.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_02:83-82"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_02:86",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おいてっちゃうぞ　パル",
+  "en": "We're gonna leave you behind, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_02:86-85"
+  ],
+  "status": "done"
+ }
+]

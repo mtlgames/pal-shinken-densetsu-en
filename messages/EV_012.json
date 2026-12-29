@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_012:2",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「おや？ / さっきのチビじゃないか",
+  "en": "Huh? Aren't you that shorty from before?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012:6",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "・・・さっきは　ごめんな・・・ / しんゆうと　ケンカしちまって / ちょっと　アツくなってたんだ",
+  "en": "...Sorry about earlier... I'd just had a fight with my best friend, and I was kinda worked up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012:10",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "・・・あれ / もしかして　おまえ / カオルのかってた　パルかい？",
+  "en": "...Wait a sec. You wouldn't be Pal, would you? The dog Kaoru was keeping?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012:14",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "カオルを　さがしてたんだね？ / アハハ / りこうなイヌだねぇ",
+  "en": "You've been looking for Kaoru, huh? Ahaha! What a smart dog.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012:14-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012:18",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "でもね　カオルは　おまえと / ユキトのやろうの　ことで / けっこう　めげてるんだぞ",
+  "en": "But y'know, Kaoru's pretty down right now, over you and that jerk Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012:22",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "かいぬしを　かなしませやがって！ / ・・・って　べつに / おまえのせいじゃ　ないよな・・・",
+  "en": "How dare you make your owner sad!? ...I mean, it's not like it's your fault, though...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012:25",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "カオルなら　きっと / まだ　おくじょうに　いるよ",
+  "en": "If you want Kaoru, I bet she's still up on the roof.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012:25-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012:29",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "さっきの　おわびに / アタイが　つれてってやるよ / そいつで　カンベンな　パル！",
+  "en": "I'll take you there myself, to make up for earlier. Then we're even, okay, Pal?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_012:29-27"
+  ],
+  "status": "done"
+ }
+]

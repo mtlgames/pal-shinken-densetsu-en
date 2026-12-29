@@ -1,0 +1,240 @@
+[
+ {
+  "id": "KMS05_01:983",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ピタゴラスきょうだんの / もとほんぶって　いぬをかってる / わけでもないのに",
+  "en": "You know the Pythagoras Cult's old headquarters? It's not like they keep a dog there...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS05_01:983-980"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:997",
+  "box": "speech",
+  "speaker": "けいさつかん",
+  "by": "けいさつかん",
+  "jp": "「はい　こちらけいじか",
+  "en": "Yes, this is the Criminal Affairs Division.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS05_01:997-996"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1001",
+  "box": "text",
+  "speaker": "",
+  "by": "けいさつかん",
+  "jp": "ききこみなどの / はんざいそうさに / ごきょうりょくを",
+  "en": "We ask for your cooperation with door-to-door inquiries and other criminal investigations.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS05_01:1001-999"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1017",
+  "box": "text",
+  "speaker": "",
+  "by": "ようむいんのおじさん",
+  "jp": "あんな　ワルガキどもあいてでも / あえないと　さみしいもんじゃ",
+  "en": "Even with little brats like those, a man gets lonely when he can't see them.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS05_01:1017-1016",
+   "KMS07_01:734-733"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1082",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:017D5601}ですね？",
+  "en": "{var:017D5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS05_01:1082-1081",
+   "KMS05_01:1165-1164",
+   "KMS05_01:1258-1257"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1086",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:017E5601}こで / ￥{var:017F5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:017E5601} for ￥{var:017F5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KMS05_01:1086-1084",
+   "KMS05_01:1169-1167",
+   "KMS05_01:1262-1260"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1313",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "かぎが　かかっていて　あかない",
+  "en": "It's locked and won't open.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS05_01:1313-1313"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1319",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ちっくしょう！ / あの　ロボットに / してやられたよ！",
+  "en": "Darn it! That robot really got the better of us!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS05_01:1319-1316",
+   "KMS05_02:56-53",
+   "KMS05_03:65-62",
+   "KMS05_04:52-49",
+   "KMS05_05:154-151",
+   "KMS05_06:555-552",
+   "KMS05_10:100-97",
+   "KMS05_11:142-139",
+   "KMS05_12:98-95",
+   "KMS05_13:36-33",
+   "KMS05_14:39-36",
+   "KMS05_15:50-47",
+   "KMS05_16:48-45",
+   "HAL01_02:280-277"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1321",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "こんどは　ただじゃおかないぞ！",
+  "en": "Next time, it won't get off so easily!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS05_01:1321-1321",
+   "KMS05_02:58-58",
+   "KMS05_03:67-67",
+   "KMS05_04:54-54",
+   "KMS05_05:156-156",
+   "KMS05_06:557-557",
+   "KMS05_10:102-102",
+   "KMS05_11:144-144",
+   "KMS05_12:100-100",
+   "KMS05_13:38-38",
+   "KMS05_14:41-41",
+   "KMS05_15:52-52",
+   "KMS05_16:50-50",
+   "HAL01_02:282-282"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1326",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「あのロボット　ぜったいに / スクラップにしてやるんだから！",
+  "en": "I'm going to turn that robot into scrap, you just see if I don't!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS05_01:1326-1324",
+   "KMS05_02:63-61",
+   "KMS05_03:72-70",
+   "KMS05_04:59-57",
+   "KMS05_05:161-159",
+   "KMS05_06:562-560",
+   "KMS05_10:107-105",
+   "KMS05_11:149-147",
+   "KMS05_12:105-103",
+   "KMS05_13:43-41",
+   "KMS05_14:46-44",
+   "KMS05_15:57-55",
+   "KMS05_16:55-53",
+   "HAL01_02:287-285"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1329",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "このアタイを / うみに　おとしたんだからね！",
+  "en": "After all, it went and dropped ME into the sea!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS05_01:1329-1328",
+   "KMS05_02:66-65",
+   "KMS05_03:75-74",
+   "KMS05_04:62-61",
+   "KMS05_05:164-163",
+   "KMS05_06:565-564",
+   "KMS05_10:110-109",
+   "KMS05_11:152-151",
+   "KMS05_12:108-107",
+   "KMS05_13:46-45",
+   "KMS05_14:49-48",
+   "KMS05_15:60-59",
+   "KMS05_16:58-57",
+   "HAL01_02:290-289"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_01:1335",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あのロボットに　まず / おれの　じゅつを　くらわせて / やりたいぜ！",
+  "en": "First thing I wanna do is give that robot a taste of my arts!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS05_01:1335-1332",
+   "KMS05_02:72-69",
+   "KMS05_03:81-78",
+   "KMS05_04:68-65",
+   "KMS05_05:170-167",
+   "KMS05_06:571-568",
+   "KMS05_10:116-113",
+   "KMS05_11:158-155",
+   "KMS05_12:114-111",
+   "KMS05_13:52-49",
+   "KMS05_14:55-52",
+   "KMS05_15:66-63",
+   "KMS05_16:64-61",
+   "HAL01_02:296-293"
+  ],
+  "status": "done"
+ }
+]

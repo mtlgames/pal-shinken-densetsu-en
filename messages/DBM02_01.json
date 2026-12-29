@@ -1,0 +1,496 @@
+[
+ {
+  "id": "DBM02_01:856",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは　かいふくした",
+  "en": "Pal recovered.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:856-856"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:966",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "いわのしたじきに / なっていたきが / りっぱにそだっている",
+  "en": "The tree that was pinned under the boulder has grown up tall and strong.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:966-964"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1050",
+  "box": "speech",
+  "speaker": "モグラ",
+  "by": "モグラ",
+  "jp": "「ザッショさばくまで　ごいっしょ / するっす！",
+  "en": "Righto, I'll come along with you as far as the Zassho Desert!",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "DBM02_01:1050-1048"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1107",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ガラクタを{var:01855601}こ　じんこつを{var:01835601}こ / そのほかの　アイテムを{var:01845601}こ / ￥{var:01865601}を　てにいれた",
+  "en": "Pal got Junk x{var:01855601}, Human Bone x{var:01835601}, other items x{var:01845601} and ￥{var:01865601}.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1107-1104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1113",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルたちは / ガラクタを{var:01855601}こ　じんこつを{var:01835601}こ / そのほかの　アイテムを{var:01845601}こ / ￥{var:01865601}を　てにいれた",
+  "en": "Pal and the others got Junk x{var:01855601}, Human Bone x{var:01835601}, other items x{var:01845601} and ￥{var:01865601}.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1113-1110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1123",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "また　いっしょに / モグラのあなほりどうくつで / あそぼうっす",
+  "en": "Come and play in the Mole's Digging Tunnel with me again, mate.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1123-1121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1156",
+  "box": "speech",
+  "speaker": "ゾウ",
+  "by": "ゾウ",
+  "jp": "「ちゃんと　そうじしたゾウ",
+  "en": "We cleaned up good and proper, toot!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1156-1155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1188",
+  "box": "speech",
+  "speaker": "キリン",
+  "by": "キリン",
+  "jp": "「これでへいわになったのね！",
+  "en": "So now everything's peaceful again!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1188-1187"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1209",
+  "box": "speech",
+  "speaker": "トリ",
+  "by": "トリ",
+  "jp": "「うれしくて　とびまわりたいよ",
+  "en": "I'm so happy I could fly around in circles!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1209-1208"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1237",
+  "box": "speech",
+  "speaker": "ネズミ",
+  "by": "ネズミ",
+  "jp": "「やったでチュー！ / かならず　やっつけてくれると / おもってたでチュー",
+  "en": "You did it! I just knew you'd beat them for us, squeak!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1237-1234"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1242",
+  "box": "speech",
+  "speaker": "ネズミ",
+  "by": "ネズミ",
+  "jp": "「がんばるでチュー / おうえん　してるでチュー",
+  "en": "Do your best! We're all rooting for you, squeak!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1242-1240"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1258",
+  "box": "speech",
+  "speaker": "ウシ",
+  "by": "ウシ",
+  "jp": "「モウ　へいわ？",
+  "en": "So there's no moo-re trouble?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1258-1257"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1260",
+  "box": "text",
+  "speaker": "",
+  "by": "ウシ",
+  "jp": "モウあんしんだね！",
+  "en": "Then there's no moo-re need to worry!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1260-1260"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1282",
+  "box": "speech",
+  "speaker": "トラ",
+  "by": "トラ",
+  "jp": "「なんだか　ガーッと / やったな！",
+  "en": "You just went and GRRABBED that win, didn't you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1282-1280"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1284",
+  "box": "text",
+  "speaker": "",
+  "by": "トラ",
+  "jp": "ガーッと　おいわいでもするか！",
+  "en": "What say we GRRAB some grub and celebrate!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1284-1284"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1305",
+  "box": "speech",
+  "speaker": "ウサギ",
+  "by": "ウサギ",
+  "jp": "「ぶじでよかったピョン！",
+  "en": "I'm so glad you're safe, hop!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1305-1304"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1308",
+  "box": "text",
+  "speaker": "",
+  "by": "ウサギ",
+  "jp": "ところで / みんなは　どこだピョン？",
+  "en": "By the way, where did everybody hop off to?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1308-1307"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1331",
+  "box": "speech",
+  "speaker": "ヘビ",
+  "by": "ヘビ",
+  "jp": "「かなりヘビーだったようだね / でも　よかったな",
+  "en": "Sounds like it was quite a ssserious fight. But I'm glad it all worked out.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1331-1329"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1366",
+  "box": "speech",
+  "speaker": "ウマ",
+  "by": "ウマ",
+  "jp": "「ぼくたちは　ここで　ヒンよく / おうえんしてたよ",
+  "en": "We've been right here, cheering you on with class, neigh!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1366-1364"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1390",
+  "box": "speech",
+  "speaker": "ヒツジ",
+  "by": "ヒツジ",
+  "jp": "「よかったわ",
+  "en": "Oh, I'm so glad.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1390-1389"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1393",
+  "box": "text",
+  "speaker": "",
+  "by": "ヒツジ",
+  "jp": "もうメェわくな　ひとたちが / いなくなって",
+  "en": "Those people were such a baa-ther, and now they're gone.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1393-1392"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1429",
+  "box": "speech",
+  "speaker": "サル",
+  "by": "サル",
+  "jp": "「ウッキー！　すごくうれしい！！",
+  "en": "Ook! I'm so happy!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1429-1428"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1433",
+  "box": "text",
+  "speaker": "",
+  "by": "サル",
+  "jp": "きみたちが　ぶじで / そのうえ / ノストラダムスをやっつけた",
+  "en": "You're all safe, and on top of that, you beat Nostradamus!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1433-1431"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1459",
+  "box": "speech",
+  "speaker": "ニワトリ",
+  "by": "ニワトリ",
+  "jp": "「ケッコー　ケッコー！ / がんばったわね！",
+  "en": "Cluck, cluck! Splendid, just splendid! You did so well!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1459-1457"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1468",
+  "box": "text",
+  "speaker": "",
+  "by": "ニワトリ",
+  "jp": "いま　みんなで　パルさんたちを / おうえんすることが　きまったの / まけないでね！",
+  "en": "We've all just voted to cheer for you and your friends, Pal-san. Don't you lose, now!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1468-1466"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1489",
+  "box": "speech",
+  "speaker": "イヌ",
+  "by": "イヌ",
+  "jp": "「めいわくな　ひとたちが / いなくなって　よかったワン！",
+  "en": "I'm glad those awful people are gone, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1489-1487"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1513",
+  "box": "speech",
+  "speaker": "イノシシ",
+  "by": "イノシシ",
+  "jp": "「よくやったよ！",
+  "en": "You did great!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1513-1512"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1515",
+  "box": "text",
+  "speaker": "",
+  "by": "イノシシ",
+  "jp": "ウリウリよろこんでいるよ！",
+  "en": "Snort, snort, I'm so happy!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1515-1515"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1520",
+  "box": "speech",
+  "speaker": "イノシシ",
+  "by": "イノシシ",
+  "jp": "「がんばってくれ / ウリウリおうえんするよ！",
+  "en": "Give it your best! Snort, snort, I'm cheering for you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1520-1518"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1543",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「やりましたね！",
+  "en": "You did it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1543-1542"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1547",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "これで / どうぶつも　にんげんも / なかよく　できますね！",
+  "en": "Now animals and humans can all live together as friends!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1547-1545"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1553",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「どうぶつと　にんげんが / なかよくなれるのも / パルさんたちしだいです",
+  "en": "Whether animals and humans can become friends is up to you, Pal-san, and to your companions.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1553-1550"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1555",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "どうか　がんばってください",
+  "en": "Please do your very best.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM02_01:1555-1555"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1609",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:019E5601}ですね？",
+  "en": "{var:019E5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM02_01:1609-1608",
+   "DBM02_01:1691-1690",
+   "DBM02_01:1773-1772"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM02_01:1613",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01825601}こで / ￥{var:01865601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01825601} for ￥{var:01865601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "DBM02_01:1613-1611",
+   "DBM02_01:1695-1693",
+   "DBM02_01:1777-1775"
+  ],
+  "status": "done"
+ }
+]

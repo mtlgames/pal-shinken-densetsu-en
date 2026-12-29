@@ -1,0 +1,128 @@
+[
+ {
+  "id": "EV_009B:5",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「バカッ！　イヌなんて / かえるわけ　ないじゃないか！",
+  "en": "Don't be stupid! You know there's no way I can keep a dog!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_009B:5-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009B:10",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・ごめん / けど　こんなことたのめるのは / ユキトくんしかいないの",
+  "en": "...I'm sorry. But you're the only one I can ask, Yukito-kun.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009B:10-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009B:14",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「まったく　こんなときばっかり / ボクのことを　あてにして",
+  "en": "Honestly, it's only at times like this that you ever count on me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009B:14-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009B:18",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "・・・そりゃ / ボクは　イヌは / すきだけど・・・",
+  "en": "...I mean, of course I like dogs, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009B:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009B:21",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "いまは　べんきょうで / まいにち　いそがしいし・・・",
+  "en": "Right now I'm busy studying every single day...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009B:21-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009B:25",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "カオルには　わるいけど / とても　イヌのめんどうなんか / みてるよゆうはないよ",
+  "en": "I'm sorry, Kaoru, but I really don't have the time to go looking after a dog.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_009B:25-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009B:28",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・わかったわ",
+  "en": "...I understand.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009B:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009B:31",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "べんきょうで　いそがしいのに / ジャマしちゃって　ゴメンね",
+  "en": "I'm sorry I got in your way when you're so busy studying.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_009B:31-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_009B:33",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "・・・じゃあ　さよなら",
+  "en": "...Well, goodbye.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_009B:33-33"
+  ],
+  "status": "done"
+ }
+]

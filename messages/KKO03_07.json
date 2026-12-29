@@ -1,0 +1,30 @@
+[
+ {
+  "id": "KKO03_07:22",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / せんぷうきを / てにいれた！",
+  "en": "Pal got an Electric Fan!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO03_07:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO03_07:30",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / せんぷうきを / みつけた",
+  "en": "Pal found an Electric Fan.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO03_07:30-28"
+  ],
+  "status": "done"
+ }
+]

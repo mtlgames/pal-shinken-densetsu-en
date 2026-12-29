@@ -1,0 +1,212 @@
+[
+ {
+  "id": "EV_140I:2",
+  "box": "speech",
+  "speaker": "ネズミ",
+  "by": "ネズミ",
+  "jp": "「いま　だいじな　かいぎチューだ / はなしかけないでほしい",
+  "en": "We are in the middle of an important meeting, squeak. Kindly do not speak to us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:6",
+  "box": "speech",
+  "speaker": "ウシ",
+  "by": "ウシ",
+  "jp": "「モウ　はなしは　いいから / さっさと　きめよう",
+  "en": "No moo-re talk. Let's just hurry up and decide.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:10",
+  "box": "speech",
+  "speaker": "トラ",
+  "by": "トラ",
+  "jp": "「ガーッと　ステーキにして / くっちまえば　いいんだよ",
+  "en": "Just GRRILL 'em up as steaks and gobble 'em down, I say!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:15",
+  "box": "speech",
+  "speaker": "ウサギ",
+  "by": "ウサギ",
+  "jp": "「あたしは　ベジタリアンだから / べつに　にんげんなんて / たべなくてもいいピョン",
+  "en": "I'm a vegetarian, so I don't really need to eat any humans, hop.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:15-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:19",
+  "box": "speech",
+  "speaker": "ヘビ",
+  "by": "ヘビ",
+  "jp": "「たべられるほうには / けっこうヘビーな　もんだいだね",
+  "en": "For the ones getting eaten, it's a pretty ssserious problem.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:23",
+  "box": "speech",
+  "speaker": "ウマ",
+  "by": "ウマ",
+  "jp": "「でも　たべるんだったら / ヒンよく　たべなきゃなぁ",
+  "en": "Neigh, but if we do eat them, we must do it with class.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:28",
+  "box": "speech",
+  "speaker": "ヒツジ",
+  "by": "ヒツジ",
+  "jp": "「それはそうと　メェうえの / タツさんは　いったい / どこにいって　いらっしゃるの？",
+  "en": "That aside, wherever has our baa-tter, Dragon-san, gone?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:28-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:32",
+  "box": "speech",
+  "speaker": "サル",
+  "by": "サル",
+  "jp": "「キーッ　まどろっこしい / はやく　おわらせよう",
+  "en": "Eek! This is so slow! Let's get it over with!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:36",
+  "box": "speech",
+  "speaker": "ニワトリ",
+  "by": "ニワトリ",
+  "jp": "「そうそう　かいぎは / もう　ケッコー",
+  "en": "That's right. Enough of this meeting, cluck!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:36-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:39",
+  "box": "speech",
+  "speaker": "イヌ",
+  "by": "イヌ",
+  "jp": "「タツのことなんか　ほっとけワン",
+  "en": "Forget about Dragon, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:39-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:43",
+  "box": "speech",
+  "speaker": "イノシシ",
+  "by": "イノシシ",
+  "jp": "「ウリウリ　ぎちょう / はやく　きめようよ",
+  "en": "Snort, snort! Mr. Chairman, let's hurry up and decide!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:43-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:48",
+  "box": "speech",
+  "speaker": "ネズミ",
+  "by": "ネズミ",
+  "jp": "「それでは　けつをとる / にんげんたちを　たべてしまう / これに　さんせいのもの",
+  "en": "Then we shall take a vote. The motion is that we eat the humans. All in favor?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:48-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:51",
+  "box": "text",
+  "speaker": "",
+  "by": "ネズミ",
+  "jp": "・・・ぜんいん　さんせいか / ・・・いや　ひとりたりない",
+  "en": "...Is that everyone in favor? ...No, we are one short.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:51-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:54",
+  "box": "text",
+  "speaker": "",
+  "by": "ネズミ",
+  "jp": "やはり / タツがいなければ　きめられない",
+  "en": "As I thought, we cannot decide this without Dragon, squeak.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:54-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140I:57",
+  "box": "text",
+  "speaker": "",
+  "by": "ネズミ",
+  "jp": "こまった　こまった / タツは　どこにいったんだ？",
+  "en": "Dear, oh dear. Where has Dragon gone?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140I:57-56"
+  ],
+  "status": "done"
+ }
+]

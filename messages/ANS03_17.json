@@ -1,0 +1,128 @@
+[
+ {
+  "id": "ANS03_17:22",
+  "box": "speech",
+  "speaker": "りょこうしゃ",
+  "by": "りょこうしゃ",
+  "jp": "「なに？　おちないから / あんしんしろじゃと？",
+  "en": "What's that? It won't fall, so I should relax, you say?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_17:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_17:25",
+  "box": "text",
+  "speaker": "",
+  "by": "りょこうしゃ",
+  "jp": "あんしんなんぞ　できるか！？ / てつのかたまりがとぶんじゃぞ！",
+  "en": "How can I relax!? That's a lump of iron flying up there!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_17:25-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_17:48",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「チェッ！　スッチーがいないから / もう　かえろうかなぁ・・・",
+  "en": "Tch! No stewardesses here. Maybe I'll just go home...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_17:48-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_17:149",
+  "box": "speech",
+  "speaker": "はんばいいん",
+  "by": "はんばいいん",
+  "jp": "「プレミアチケットですか？ / ただいま　うりきれております",
+  "en": "A Premium Ticket? I'm afraid they are sold out at the moment.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_17:149-147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_17:169",
+  "box": "speech",
+  "speaker": "アナウンス",
+  "by": "アナウンス",
+  "jp": "「アテンションプリーズ！ / おきゃくさまに　もうしあげます",
+  "en": "Attention, please! This is an announcement for all passengers.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_17:169-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_17:173",
+  "box": "text",
+  "speaker": "",
+  "by": "アナウンス",
+  "jp": "ただいまから　ちょうおんそく / ひこうき　アネスカホークが / しゅっぱつ　いたします",
+  "en": "The supersonic airplane Anesca Hawk will be departing shortly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_17:173-171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_17:178",
+  "box": "text",
+  "speaker": "",
+  "by": "アナウンス",
+  "jp": "とうじょうされる / おきゃくさまは / とうじょうゲートに / おいそぎください",
+  "en": "All passengers who are boarding, please proceed quickly to the boarding gate.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_17:178-175"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_17:252",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01165601}ですね？",
+  "en": "{var:01165601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_17:252-251"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_17:256",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01175601}こで / ￥{var:01185601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01175601} for ￥{var:01185601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS03_17:256-254"
+  ],
+  "status": "done"
+ }
+]

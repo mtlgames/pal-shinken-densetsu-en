@@ -1,0 +1,198 @@
+[
+ {
+  "id": "EV_032:81",
+  "box": "speech",
+  "speaker": "コペルニクスさんとうへい",
+  "by": "コペルニクスさんとうへい",
+  "jp": "「ふふふ / じつは　わたしは / いきていたのだ！",
+  "en": "Heh heh heh. The truth is, I was alive all along!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:81-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:83",
+  "box": "text",
+  "speaker": "",
+  "by": "コペルニクスさんとうへい",
+  "jp": "おどろいたか？",
+  "en": "Surprised?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_032:83-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:86",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しょうじきなヤツだ",
+  "en": "You're an honest one.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:86-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:89",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ううむ　たいしたヤツだ",
+  "en": "Hmm. You really are something.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:89-89"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:92",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そのほうびに　いいことを / おしえてやろう",
+  "en": "As your reward, I'm going to let you in on something good.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:96",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わたしは　まちを / いちぼうにできる / このばしょが　すきだ・・・",
+  "en": "I love this spot. You can take in the whole town at a glance...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:96-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:101",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ここから　まちをながめながら / よく　おもったものだよ / いつか　このまちを　わたしの / おもいどおりにしてやると！",
+  "en": "I'd stand here gazing out over the town, and I'd often think: one day, I'll have this town doing exactly as I please!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:101-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:106",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "フハハハ！ / みよ！　このまちを！ / みずからのかんじょうをもって / うごいている！！",
+  "en": "Bwahahaha! Look! Look at this town! It's moving, with emotions of its very own!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:106-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:109",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "もうこのまちは / だれにもとめられん！",
+  "en": "There's nobody who can stop this town now!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:109-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:111",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "どうだ！　おどろいたか！？",
+  "en": "Well!? Surprised!?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_032:111-111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:114",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おどろいたか・・・",
+  "en": "So you were surprised...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:114-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:118",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "これで・・・もう・・・ / おもいのこすことは・・・ / ・・・な・・い・・・",
+  "en": "Then now... I have... nothing left... to... re...gret...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_032:118-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:121",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おどろかなかったか・・・",
+  "en": "So you weren't surprised...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_032:121-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_032:124",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・ううむ / む　むねん・・・",
+  "en": "...Urgh. Wh-what a... pity...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_032:124-123"
+  ],
+  "status": "done"
+ }
+]

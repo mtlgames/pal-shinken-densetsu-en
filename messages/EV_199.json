@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_199:9",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「・・・しちふくじんたちは / しゅぎょうじょうに / むかったはずだ・・・",
+  "en": "...The Seven Lucky Gods should be on their way to the training ground...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_199:9-6"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_199:13",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "おぼえているか？ / おれたちが　しゅぎょうした / あのばしょだ",
+  "en": "Remember? That's where we trained.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_199:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_199:18",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "ゼウスのところへ　カオルを / つれていくためには / やつら　たからぶねを / つかうはず・・・",
+  "en": "To take Kaoru to Zeus, they'll need to use the treasure ship...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_199:18-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_199:22",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "まだ　まにあうはずだ・・・ / いそげ！　パル！！ / カオルを・・・たのんだぞ・・・",
+  "en": "You can still make it... Hurry, Pal!! Take care of... Kaoru...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_199:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_199:26",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・パル / なぁ　あのときのタイヤキ / あのタイヤキ　うまかったな",
+  "en": "...Pal. Hey, that taiyaki, back then... That taiyaki sure was good.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_199:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_199:63",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / パレのこころを / うけとった！",
+  "en": "Pal received Palle's heart!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_199:63-61"
+  ],
+  "status": "done"
+ }
+]

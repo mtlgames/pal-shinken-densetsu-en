@@ -1,0 +1,241 @@
+[
+ {
+  "id": "EV_041:526",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・ああ　おどろいたぜぇ / こんなとこまで　とばされてよぉ",
+  "en": "...Phew, what a scare! Blown all the way out here, of all places...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:526-524"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:529",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "そういやあ　うちのかあちゃんは / どこだ？",
+  "en": "Come to think of it, where's Ma got to?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:529-528"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:531",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "はっ　まさか・・・",
+  "en": "Hah! Don't tell me...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:531-531"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:534",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "あのヤロ～　オレを　おいて / いっちまいやがって",
+  "en": "Why, that no-good... She's gone and left me behind!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:534-533"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:538",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "あのこのことや　あのこのことも / いっぱい　あやまらなきゃ / いけねぇのに・・・",
+  "en": "And I still had so much to say sorry for... That business with that one girl, and that other girl...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_041:538-536"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:569",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「かあちゃん！",
+  "en": "Ma!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:569-568",
+   "EV_041:612-611"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:572",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ！",
+  "en": "Dear!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_041:572-571"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:589",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「はなしは　きこえてたよ",
+  "en": "I heard every word.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:589-588"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:593",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "なんか　アタイに / いいたいことが / あるんだって・・・",
+  "en": "So there's something you want to say to me, is there...?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:593-591"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:598",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・いやぁ　このいわ / かあちゃんみたいに / まんまるだなぁって・・・",
+  "en": "...Uh, I was just saying, this rock's nice and round, just like you, Ma...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:598-595"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:602",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なに　ごまかしてるの！ / アンタ！",
+  "en": "Don't you try to wriggle out of it, you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:602-600"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:605",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「はい！",
+  "en": "Yes, dear!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:605-604"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:609",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・まぁ　アンタのびょうきは / いまにはじまったわけじゃなし・・・",
+  "en": "...Oh, well. It's not as if this sickness of yours is anything new...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:609-607"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:615",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ま　ゆるして　あげるよ",
+  "en": "All right, I'll forgive you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:615-614"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:619",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「さすが　かあちゃん！ / ふとっぱら！",
+  "en": "That's my Ma! Big heart, big belly, big everything!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:619-617"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:622",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ちょうしに　のりすぎだよ！",
+  "en": "Don't push your luck!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_041:622-621"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_041:625",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・はい",
+  "en": "...Yes, dear.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_041:625-624"
+  ],
+  "status": "done"
+ }
+]

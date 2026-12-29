@@ -1,0 +1,142 @@
+[
+ {
+  "id": "EV_126:35",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「パルさん！",
+  "en": "Pal-san!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_126:35-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_126:38",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "ここに　いたんですか / さがしていたのですよ",
+  "en": "So this is where you were. I've been looking for you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_126:38-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_126:41",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「え　どうしてだ？",
+  "en": "Huh? What for?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_126:41-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_126:45",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「あたしたち　やっぱり　きちんと / たのしんでもらおうとおもって",
+  "en": "We decided that we really do want people to have a proper good time, so",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_126:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_126:48",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "みんなで　かんがえて / サーカスをはじめたんです",
+  "en": "we all put our heads together, and we've started a circus.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_126:48-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_126:52",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「それもいいけど / カオルをおわないと・・・",
+  "en": "That's nice, but we have to go after Kaoru...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_126:52-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_126:57",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そうするには / プレミアチケットが / いるんだろ・・・",
+  "en": "And for that we need a Premium Ticket, don't we...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_126:57-54"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_126:62",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「えっ　プレミアチケット？ / じゃあ　サーカスのこうえんで / それを　プレゼントします",
+  "en": "Oh, a Premium Ticket? Then we'll give you those as a present at our circus show.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_126:62-59"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_126:65",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "すぐに　はじまりますから / みにきてください",
+  "en": "It's starting very soon, so please come and see it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_126:65-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_126:71",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "パルはピーコから / サーカスチケットをもらった！",
+  "en": "Pal got a Circus Ticket from Piko!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_126:71-70"
+  ],
+  "status": "done"
+ }
+]

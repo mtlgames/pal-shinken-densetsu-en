@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_102:3",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「おまちしてましたよ / にゅうじょうりょうは　はらって / おきました",
+  "en": "I've been waiting for you. I have already paid our admission.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_102:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_102:7",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「パル　アタイたちは / ここで　まっとくよ",
+  "en": "Pal, we'll be waiting for you right here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_102:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_102:10",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「さっさと　かたづけて　くれや",
+  "en": "Make it quick and get it over with, will ya?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_102:10-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_102:13",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「さぁ　まいりましょう",
+  "en": "Now, let us be off!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_102:13-12"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "EV_115:15",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いや　こんなに　かんたんに / あえちゃって　いいのかなぁ",
+  "en": "I don't know... Is it really all right for us to find her this easily?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_115:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_115:18",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "また　ワナなんじゃないかって / おもってたんだ",
+  "en": "I've been thinking it might be another trap.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_115:18-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_115:21",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "でも　もし　パルだったら / それでも　へやに　はいるだろ",
+  "en": "But if it were you, Pal, you'd go into that room anyway, wouldn't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_115:21-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_115:24",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "けっしんしたよ / ボクに　かぎを　あけさせてくれ",
+  "en": "I've made up my mind. Please, let me be the one to unlock the door.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_115:24-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_115:51",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「もし　カオルが　いたら / このたびも　ここで　おわりだな",
+  "en": "If Kaoru's in there, then this trip of ours ends right here, huh.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_115:51-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_115:55",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なによ　アンタ！ / うれしいこと　じゃないの",
+  "en": "Oh, honestly, you! That's something to be happy about!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_115:55-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_115:58",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "パルが　カオルに / あえるんだからさ",
+  "en": "Pal gets to see Kaoru, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_115:58-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_115:63",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そうだな / パル　はやく　カオルに / あってこいよ",
+  "en": "Yeah, you got a point. Go on, Pal. Hurry up and see Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_115:63-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_115:67",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだよ　はやく　へやに / はいりなって",
+  "en": "That's right. Now, into that room with you, quickly.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_115:67-65"
+  ],
+  "status": "done"
+ }
+]

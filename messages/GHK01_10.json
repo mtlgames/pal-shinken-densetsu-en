@@ -1,0 +1,86 @@
+[
+ {
+  "id": "GHK01_10:2",
+  "box": "speech",
+  "speaker": "ゲルニカおとこ",
+  "by": "ゲルニカおとこ",
+  "jp": "「・・・う～ん　や・ら・れ・た / せ～んそう　ハンタ～イッ！",
+  "en": "...Urrrgh, y-o-u g-o-t m-e... Down with waaar!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "GHK01_10:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_10:13",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　おい / あいつ　なにか　おとして / いったみたいだぜ！",
+  "en": "Hey, hey! Looks like that guy dropped something on his way out!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "GHK01_10:13-10"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_10:23",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "パルたちは / ほんぶのカギを / てにいれた！",
+  "en": "Pal and his friends got the Base Key!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "GHK01_10:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_10:45",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「よく　つくるよなぁ / かんじょうマシーンってヤツを",
+  "en": "They sure do keep cranking out them Emotion Machines, huh.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "GHK01_10:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_10:49",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「でも　こうなってしまえば / ただの　そだいゴミねぇ",
+  "en": "But once it ends up like this, it's just a big heap of trash.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "GHK01_10:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_10:54",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「う～ん　こわれるまえに / なかが　どうなっていたかを / みてみたかったなぁ",
+  "en": "Hmm... I would have liked to see what it was like inside before it got broken.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "GHK01_10:54-51"
+  ],
+  "status": "done"
+ }
+]

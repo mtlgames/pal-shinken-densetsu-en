@@ -1,0 +1,145 @@
+[
+ {
+  "id": "KMS02_03:17",
+  "box": "speech",
+  "speaker": "たいいくきょうし",
+  "by": "たいいくきょうし",
+  "jp": "「ノストラダムスいいんかいは / れんぽうせいふが　そしきした / あたらしい　せいじきかんだ",
+  "en": "The Nostradamus Committee is a new political body organized by the Federal Government!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_03:17-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_03:22",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "そのだいひょうである / ノストラダムスというかたは / とくに　ゆうしゅうなひとだと / きいている",
+  "en": "Its representative, a gentleman by the name of Nostradamus, is said to be a particularly brilliant man.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_03:22-19",
+   "KMS02_03:84-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_03:26",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "おまえたちに　かれの / つめのあかでも　せんじて / のませてやりたいものだ",
+  "en": "If only a speck of his greatness would rub off on you lot!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_03:26-24",
+   "KMS02_03:88-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_03:32",
+  "box": "speech",
+  "speaker": "たいいくきょうし",
+  "by": "たいいくきょうし",
+  "jp": "「む？　なんだおまえたち / そのかっこうは！？ / こうそくいはんだぞ！！",
+  "en": "Hm? You there! What are those outfits!? That's against school rules!!",
+  "pre": "{callback:0102}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_03:32-29",
+   "KMS02_03:47-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_03:57",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "そんなことで / りっぱなおとなに　なれるとでも / おもっているのか！？",
+  "en": "Do you think you'll grow up to be respectable adults like that!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_03:57-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_03:61",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "すこしは　はんせいして / ノストラダムスいいんかいの / ひとたちを　みならわんか！",
+  "en": "Reflect on your conduct, and follow the example of the people of the Nostradamus Committee!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_03:61-59"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_03:66",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "なに？ / ノストラダムスいいんかいを / しらんのか？ / よし　おしえてやろう！！",
+  "en": "What? You don't know the Nostradamus Committee? Very well, I shall teach you!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_03:66-63"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_03:70",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "ノストラダムスいいんかいは / れんぽうせいふが　そしきした / あたらしい　せいじきかんだ",
+  "en": "The Nostradamus Committee is a new political body organized by the Federal Government!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_03:70-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_03:75",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "いま　このくににある / さまざまなもんだいを / かいけつするため　かくかいの / エリートたちを　あつめ・・・",
+  "en": "In order to solve the many problems our country now faces, it gathers the elite of every field...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_03:75-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_03:79",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "その　かいけつさくを / とうぎする　とてもとても / じゅうような　きかんなのだ",
+  "en": "...to debate the solutions. It is a very, very important body indeed!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_03:79-77"
+  ],
+  "status": "done"
+ }
+]

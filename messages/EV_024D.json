@@ -1,0 +1,310 @@
+[
+ {
+  "id": "EV_024D:3",
+  "box": "speech",
+  "speaker": "てんちょう",
+  "by": "てんちょう",
+  "jp": "「ベリーグッド！ / ちょうど　やるきのある / スタッフが　ほしかったんだ！",
+  "en": "Very good! I was just wishing for some staff with a bit of drive!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:7",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "よろしい！　さっそくだが / いま　ぼしゅうしている / アルバイトは　４つだ",
+  "en": "Excellent! Now, to business. We have four part-time jobs open at the moment.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:10",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "せつめいするから / すきなのを　えらんでくれたまえ",
+  "en": "I shall explain them, so do choose whichever you like.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:10-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:13",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "１のとびらは　ビヤホールで / ウエイターをする　しごとだ",
+  "en": "Door 1 is a job waiting tables in the beer hall.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:13-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:16",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "すばやい　うごきが / ひつようになる",
+  "en": "You will need to be quick on your feet.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:16-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:19",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "２のとびらは　うらぐちで / けいびをする　しごとだ",
+  "en": "Door 2 is a job guarding the back entrance.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:19-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:23",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "あやしいじんぶつを / しゅんじにみぬく / ちゅういりょくが　ひつようだな",
+  "en": "You will need sharp eyes that can spot a suspicious character in an instant.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:27",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "３のとびらは　こわれている / はいかんを　しゅうりする / しごとだ",
+  "en": "Door 3 is a job repairing the broken pipes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:27-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:30",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "こうりつよく　かんがえられる / あたまが　ひつようになる",
+  "en": "You will need a head for working things out efficiently.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:30-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:33",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "４のとびらは　スーパーのまえで / ふうせんをくばる　しごとだ",
+  "en": "Door 4 is a job handing out balloons in front of the supermarket.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:33-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:37",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "てきどに　ふうせんを / ふくらませる　きようさが / ひつようだ",
+  "en": "You will need deft hands to blow the balloons up just the right amount.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:41",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "せつめいは　これぐらいだ / ばんごうのついた　とびらを / はいって　すすんでくれ",
+  "en": "And that is about all there is to explain. Go on in through the door with the number you want.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:41-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:44",
+  "box": "text",
+  "speaker": "",
+  "by": "てんちょう",
+  "jp": "くわしくは　おくにいる / しゅにんに　きいてくれ",
+  "en": "For the details, ask the supervisor inside.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_024D:44-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:75",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「さてと・・・ / だれがどのアルバイトを / するのかきめないと",
+  "en": "Now then... We need to decide who does which job.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:75-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:78",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おれは　らくなのがいいぜ",
+  "en": "Gimme an easy one.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:78-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:82",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "・・・そうだな / ウエイターっていう / やつがらくそうだな",
+  "en": "...Let's see. That waiter thing sounds like easy money.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:84",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "じゃ　さきにいくぜ",
+  "en": "Right, I'm off, then.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_024D:84-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:115",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ウエイターって / けっこうきついと / おもうんだけどなぁ・・・",
+  "en": "I think being a waiter is actually pretty hard work, though...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:115-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:117",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "やまのかみさんはどれがいい？",
+  "en": "Which one would you like, Yamanokami-san?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:117-117"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:121",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだね　しゅうりするとかいう / やつでいいよ",
+  "en": "Let me see. That repair job, or whatever it is, will do me fine.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:121-119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:126",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「じゃあ / ボクはけいびいんがいいや / パルはのこったアルバイトの",
+  "en": "Then I think I'll be the guard. Pal, could you take the job that's left...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024D:126-123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024D:129",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ふうせんくばりをたのむよ / じゃあ　おたがいがんばろう",
+  "en": "...and hand out the balloons? Okay, let's all do our best.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_024D:129-128"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_046:25",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「むこうに　のろしが　みえる",
+  "en": "Smoke signal. Over there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_046:25-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_046:28",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「どこで　やんすか？",
+  "en": "Where, aye?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_046:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_046:32",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「サメのしま・・・ / ひとかげも　みえる",
+  "en": "Shark island... Somebody's on it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_046:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_046:37",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「あのしまか？ / パルくん　ぼうえんきょうを / のぞいて　みてくれ！",
+  "en": "That island, is it? Pal-kun, take a look through the telescope!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_046:37-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_046:42",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "ぼうえんきょうは / けっていで / さらに　とおくまで / みることが　できるから",
+  "en": "Press the Confirm button and the telescope'll show you things even farther off.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_046:42-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_046:45",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "なにか　みえたら　ちゃんと / オレに　ほうこくしてくれよ",
+  "en": "If you spot something, be sure and report it to me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_046:45-44"
+  ],
+  "status": "done"
+ }
+]

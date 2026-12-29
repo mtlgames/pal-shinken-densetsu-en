@@ -1,0 +1,72 @@
+[
+ {
+  "id": "ANS02_09:11",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「こんな　ながいみち / いったいだれが / せっけいしたんだよ　もう！",
+  "en": "Who on earth designed a walkway this long!? Give me a break!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_09:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_09:14",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "もう　ダメ！ / あるけない～！",
+  "en": "That's it! I can't walk another steeep!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_09:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_09:32",
+  "box": "speech",
+  "speaker": "じゅうぎょういん",
+  "by": "じゅうぎょういん",
+  "jp": "「なんですか　きみは？ / ここは　たちいりきんしです",
+  "en": "And who might you be? This area is off limits.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_09:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_09:127",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ただいま　アネスカホークが / ついらくしたため　ひこうきは / うんこうしておりません",
+  "en": "Due to the crash of the Anesca Hawk, no planes are flying at present.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_09:127-125"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_09:131",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "このじこにより　とうくうこうは / へいさちゅうです / アネスカくうこう",
+  "en": "Because of the accident, this airport is currently closed.{nl}Anesca Airport",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_09:131-129"
+  ],
+  "status": "done"
+ }
+]

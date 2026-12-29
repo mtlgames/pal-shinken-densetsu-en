@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_091:3",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクのパパとママには　ちゃんと / はなしてあるから　ボクのうちに / いってみよう",
+  "en": "I've explained everything to my dad and mom, so let's go to my house.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_091:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_091:7",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あまり　ウロチョロしても / けいさつに　つかまるだけだしな",
+  "en": "Yeah, wandering around out here's only gonna get us nabbed by the cops.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_091:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_091:10",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "さっさと　ユキトのいえに / いこうぜ！",
+  "en": "Let's get ourselves over to Yukito's place, pronto!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_091:10-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_091:13",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "あったかい　くいもん / たべたいしな",
+  "en": "I could go for some nice hot grub, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_091:13-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_091:17",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「うん　ボクが　うでによりを / かけて　つくってあげるよ！",
+  "en": "Sure! I'll cook you something, and I'll give it everything I've got!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_091:17-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_091:20",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「えっ　それだけは・・・",
+  "en": "Uh... Anything but that...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_091:20-19"
+  ],
+  "status": "done"
+ }
+]

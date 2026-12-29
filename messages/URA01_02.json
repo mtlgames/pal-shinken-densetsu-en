@@ -1,0 +1,188 @@
+[
+ {
+  "id": "URA01_02:13",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "てんいん / いらっしゃいませ！！",
+  "en": "Shop Clerk{nl}Welcome!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "URA01_02:13-12",
+   "URA01_02:112-111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:15",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なにを　おもとめですか？",
+  "en": "What are you looking for?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "URA01_02:15-15",
+   "URA01_02:114-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:58",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "また　どうぞ！",
+  "en": "Come again!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "URA01_02:58-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:64",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "{var:01095601}ですね？",
+  "en": "{var:01095601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "URA01_02:64-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:68",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "{var:010A5601}こで / ￥{var:010B5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:010A5601} for ￥{var:010B5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "URA01_02:68-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:83",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ありがとうございました！",
+  "en": "Thank you very much!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "URA01_02:83-83",
+   "URA01_02:163-163"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:87",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おきゃくさま　ちょっと￥が / たりないようですね",
+  "en": "I'm sorry, but you seem to be a little short of money.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "URA01_02:87-86",
+   "URA01_02:173-172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:91",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おきゃくさま　ちょっと / もちきれないようですね",
+  "en": "I'm sorry, but you don't seem to have room to carry that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "URA01_02:91-90"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:97",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "てんいん / ああ～ん　こわかった～ / こんな　しょくば / アタシ　もう　やだ～！",
+  "en": "Shop Clerk{nl}Aaah, that was so scary! I can't take this job anymore!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "URA01_02:97-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:142",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "またのおこしを！",
+  "en": "Please come again!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "URA01_02:142-142"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:148",
+  "box": "voice",
+  "speaker": "",
+  "by": "",
+  "jp": "「{var:011A5601}ですね？",
+  "en": "{var:011A5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "URA01_02:148-148"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:152",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "{var:010A5601}にんまえで / ￥{var:010B5601}に / なりますが　よろしいですか？",
+  "en": "An order for {var:010A5601} will be ￥{var:010B5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "URA01_02:152-150"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "URA01_02:179",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「ああ～ん　こわかった～ / こんな　しょくば / アタシ　もう　やだ～！",
+  "en": "Aaah, that was so scary! I can't take this job anymore!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "URA01_02:179-176"
+  ],
+  "status": "done"
+ }
+]

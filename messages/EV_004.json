@@ -1,0 +1,170 @@
+[
+ {
+  "id": "EV_004:26",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「オッス　パル！ / げんきか！？",
+  "en": "Hey, Pal! How's it going!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:28",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "おっ　うまそうじゃねぇか！",
+  "en": "Ooh, now that looks tasty!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004:28-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:31",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "ん？ / あれっ　どうしたんだ　パル！？",
+  "en": "Hm? Whoa, what's up with you, Pal!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004:31-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:35",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "いっつも　よろこんでたべる / カオルのおみやげを / のこしたりしてさぁ",
+  "en": "You always love the souvenirs Kaoru brings you, and here you are leaving one...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004:35-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:37",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "ちょいと　たべてもいいかい？",
+  "en": "You gonna eat that? Mind if I have a little?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_004:37-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:41",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ヘヘヘッ / わりぃな",
+  "en": "Heh heh heh! Thanks, buddy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_004:41-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:98",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "まぁ　そういうなよ / どうせくわねぇんだろ",
+  "en": "Aw, don't be like that. You're not gonna eat it anyway, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004:98-97"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:100",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なっ　いいだろ？",
+  "en": "C'mon, it's okay, isn't it?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_004:100-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:104",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "もうちょっと / たべてもいいかい？",
+  "en": "Can I have just a little more?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_004:104-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:159",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「・・・おまえ / ほんとに　いいヤツだな",
+  "en": "...You know, you're a really good guy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_004:159-157"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:164",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そんなこというなよ / きのうから　なにも / くってねぇんだ",
+  "en": "C'mon, don't say that. I haven't had a bite to eat since yesterday.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_004:164-162"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_004:167",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "だから　もうちょっとだけ / たべてもいいだろ？",
+  "en": "So I can have just a little bit more, can't I?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_004:167-166"
+  ],
+  "status": "done"
+ }
+]

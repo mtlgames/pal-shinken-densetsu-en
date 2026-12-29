@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_096K:7",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「あっ　えきまえにはってある / ポスターのひとたちだ！",
+  "en": "Ah! It's the people from the poster in front of the station!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096K:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096K:11",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "でもどうして / こんなところを / ウロウロ　してるの？",
+  "en": "But how come you're just walking around in a place like this?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096K:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096K:14",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "ゆうかいって / つかまったら　しけいだよ",
+  "en": "You get the death penalty if they catch you kidnapping, you know.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096K:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096K:19",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「おにいちゃん　ゆうかいはんじゃ / なかったんだね",
+  "en": "So you weren't a kidnapper after all, mister.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096K:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096K:24",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "でも　どこでもいいから / ぼくをさらってくんない？ / テストのないところだったら / どこでもいいよ・・・",
+  "en": "But couldn't you kidnap me anyway? Anywhere's fine, as long as they don't have tests there...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096K:24-21"
+  ],
+  "status": "done"
+ }
+]

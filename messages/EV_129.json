@@ -1,0 +1,118 @@
+[
+ {
+  "id": "EV_129:2",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「おきゃくさまの　おせきは / こちらに　なります",
+  "en": "Your seats are right this way.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_129:2-0",
+   "COH01_04:343-341"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_129:6",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "まもなく　りりくいたしますので / おせきに　おかけになって / おまちください",
+  "en": "We will be taking off shortly, so please be seated and wait for departure.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_129:6-4",
+   "COH01_04:347-345"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_129:283",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「これから　りりくいたします",
+  "en": "We will now be taking off.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_129:283-282"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_129:288",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "ぜんぽうの　ランプが / みどりにかわるまで / せきを　おたちになりませぬよう / おねがいいたします",
+  "en": "Please do not leave your seats until the lamp at the front turns green.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_129:288-285",
+   "COH01_04:656-653",
+   "COH01_04:751-748"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_129:335",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「ただいま　あんていひこうに / なりました / ごゆっくり　おくつろぎください",
+  "en": "We have now reached a stable cruising altitude. Please sit back and relax.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_129:335-332"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_129:358",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「しつれいですが　おきゃくさまは / パルさまで　いらっしゃいますね",
+  "en": "Excuse me, but would you be Pal-sama?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_129:358-356"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_129:362",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "もうしわけありませんが / しょうしょう　おじかんを / いただきたいのですが・・・",
+  "en": "I am terribly sorry, but might we have a moment of your time...?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_129:362-360"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_129:365",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "こちらに　いらして / ください",
+  "en": "Please come this way.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_129:365-364"
+  ],
+  "status": "done"
+ }
+]

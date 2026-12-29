@@ -1,0 +1,148 @@
+[
+ {
+  "id": "SIR01_03:10",
+  "box": "speech",
+  "speaker": "ちょうろう",
+  "by": "ちょうろう",
+  "jp": "「そのむかし　このまち　シイラに / しんのゆうしゃが　すんでおった",
+  "en": "Long, long ago, a true hero lived here in the city of Shiira.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_03:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_03:13",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "そのなまえは　でんせつに / のこっておらん",
+  "en": "The legend does not tell us the hero's name.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_03:13-12",
+   "TYOURO:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_03:17",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "ただ　そのものは　しんのゆうきと / しんのちからにより / しんのしめいを　はたそうとした",
+  "en": "It says only that this hero, with true courage and true strength, set out to fulfill a true mission.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_03:17-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_03:20",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "てきは　あまりにも　きょうだいで / そのものは　やぶれて　しまった",
+  "en": "But the enemy was far too mighty, and the hero was defeated.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_03:20-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_03:23",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "しかし　でんせつには / こうかかれておる・・・",
+  "en": "And yet, in the legend, these words are written...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_03:23-22",
+   "TYOURO:17-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_03:27",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "このせかいが　ききに / ひんしたとき　しんのゆうしゃ / ふたたび　あらわれんとな",
+  "en": "When this world stands in peril, the true hero shall appear once more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_03:27-25",
+   "TYOURO:21-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_03:30",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "だから　われわれは　ゆうしゃを / さがしはじめたのじゃ",
+  "en": "That is why we began our search for the hero.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_03:30-29",
+   "TYOURO:24-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_03:34",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "そして　おまえたちが / そうであろうと・・・ / きたいしたが　ちがった",
+  "en": "And we had hoped that you might be the one... But it was not so.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_03:34-32",
+   "TYOURO:28-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_03:37",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "このせかいのどこかに / しんのゆうしゃが　おるはずだ",
+  "en": "Somewhere in this world, there must be a true hero.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_03:37-36",
+   "TYOURO:31-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_03:41",
+  "box": "text",
+  "speaker": "",
+  "by": "ちょうろう",
+  "jp": "このせかいが　ほろぶまえに / しんのゆうしゃを　さがさなければ / ならんのじゃ",
+  "en": "We must find that true hero before this world comes to ruin.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_03:41-39"
+  ],
+  "status": "done"
+ }
+]

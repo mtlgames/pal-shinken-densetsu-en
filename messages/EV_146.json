@@ -1,0 +1,103 @@
+[
+ {
+  "id": "EV_146:25",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ここが　げいひんかんか",
+  "en": "So this is the State Guest House, huh.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_146:25-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_146:28",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おい！ / バルコニーに　だれかいるぞ！",
+  "en": "Hey! There's somebody on the balcony!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_146:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_146:31",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あれは・・・！",
+  "en": "That's...!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_146:31-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_146:105",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「アマネク　テンニ　アフレデタ / アマタノイキモノタチヨリ",
+  "en": "FROM THE COUNTLESS LIVING THINGS THAT FILLED THE HEAVENS FAR AND WIDE,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_146:105-103",
+   "EV_172:793-791"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_146:109",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "コノヨノコトワリ　ミダス / ２ツアシノモノタチ　アラワレ / カミノシンピ　オカストキ",
+  "en": "THERE SHALL RISE THE TWO-LEGGED ONES, WHO UPSET THE ORDER OF THIS WORLD. AND WHEN THEY TRESPASS ON THE MYSTERY OF THE GODS,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_146:109-107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_146:112",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "キョウフノダイオウ　ソラヨリ / イカリトトモニ　アラワレ",
+  "en": "THE GREAT KING OF TERROR SHALL COME DOWN FROM THE SKY IN WRATH,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_146:112-111",
+   "EV_172:800-799",
+   "EV_172:814-813"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_146:116",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "ソノホシニスマウ　イキモノタチ / ホシトトモニ　ウチクダカレ / ヤガテ　ムニキサン・・・",
+  "en": "AND ALL THAT LIVES UPON THAT STAR SHALL BE SHATTERED WITH IT, AND AT LAST RETURN TO NOTHING...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_146:116-114"
+  ],
+  "status": "done"
+ }
+]

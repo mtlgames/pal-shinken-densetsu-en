@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_103:35",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「ああ　なんという　かんげき！ / ああ　なんという　しあわせ！",
+  "en": "Ah, what a thrill! Ah, what bliss!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_103:35-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_103:38",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "いつものくらいそらも / ちがって　みえるようです！",
+  "en": "Even the same old dark sky looks different to me now!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_103:38-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_103:42",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "パルさん　ありがとう！ / あなたの　きょうりょくの / おかげです！",
+  "en": "Thank you, Pal-san! It's all because you helped me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_103:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_103:46",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "さぁ　それじゃ　さっそく / しごとに　とりかかると / しましょう",
+  "en": "Well then, I shall get down to work right away.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_103:46-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_103:50",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "さきに　カジさんのところへ / いって　すませて　おきますから / あとから　きてください",
+  "en": "I'll go on ahead to Kaji-san's and have it done before you arrive. Please follow me later.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_103:50-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_103:53",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "えんとつの　そうじなんて / ちょちょいのちょいですよ",
+  "en": "Sweeping a chimney? A flick of the wrist and it's finished.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_103:53-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_103:57",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "あなたがたがつくころには / おわらせて　おきますよ！ / それじゃあ",
+  "en": "By the time you get there, I'll have it all wrapped up! See you later, then.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_103:57-55"
+  ],
+  "status": "done"
+ }
+]

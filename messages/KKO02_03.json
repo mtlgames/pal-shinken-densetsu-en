@@ -1,0 +1,30 @@
+[
+ {
+  "id": "KKO02_03:10",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「カミのクニには / ウラと　オモテがあるのじゃ",
+  "en": "The Land of the Gods has a back side and a front side.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_03:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_03:13",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "こちらは　カミのクニの / オモテがわじゃよ",
+  "en": "This here is the front side of the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_03:13-12"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_053:32",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「びんぼうがみさんは / ああみえても / きょうさいか・・・",
+  "en": "He may not look it, but Binbogami-san is a very henpecked...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_053:32-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_053:35",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "いや　あいさいかだと / おもうんだ",
+  "en": "I mean, a very devoted husband, I think.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_053:35-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_053:38",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "かんたんに　こころがわり / するなんて　なにかおかしいよ",
+  "en": "For him to have a change of heart just like that... Something's not right.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_053:38-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_053:41",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "どうも　あのおんなのひとが / きになるな・・・",
+  "en": "There's something about that woman that bothers me...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_053:41-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_053:44",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボク　ちょっと　ようすを / さぐってくるよ",
+  "en": "I'll go and do a little scouting.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_053:44-43"
+  ],
+  "status": "done"
+ }
+]

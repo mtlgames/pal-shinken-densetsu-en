@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_031:62",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「な　なんだぁ？",
+  "en": "Wh-what the heck!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_031:62-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_031:65",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「じ　じしんだぁ！",
+  "en": "I-it's an earthquake!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_031:65-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_031:122",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「すごく　おおきな / じしん　だったね",
+  "en": "That was a really big earthquake, wasn't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_031:122-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_031:126",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・オレは / チビりそうに　なったぜ！",
+  "en": "...I just about wet my pants!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_031:126-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_031:130",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「もう　アンタは / いつも　ゲヒンなんだから",
+  "en": "Honestly! Must you always be so crude?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_031:130-128"
+  ],
+  "status": "done"
+ }
+]

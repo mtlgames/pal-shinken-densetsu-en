@@ -1,0 +1,142 @@
+[
+ {
+  "id": "EV_063:115",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ア　アンタ！",
+  "en": "D-Dear!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_063:115-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_063:230",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・なんでぇ　オメぇ / どうしたんだ　なみだ　なんか / うかべやがって",
+  "en": "...Huh? Ma, what's the matter? What're you getting all teary-eyed for?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_063:230-227"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_063:233",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "そういや　なんか　すこし / きおくがねぇな　オレ",
+  "en": "Come to think of it, I've got a bit of a hole in my memory.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_063:233-232"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_063:237",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ / アンタは　やっぱり・・・",
+  "en": "Dear... You really are my...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_063:237-235"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_063:241",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　こら　やめろ / こうしゅうのめんぜんで・・・",
+  "en": "Hey! C'mon, cut it out! Not in front of everybody...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_063:241-239"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_063:245",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "いたい　いたい　ほねがおれる！ / ちからいれるなって！ / ・・・ったく　しょうがねぇな",
+  "en": "Ow, ow, you'll break my bones! Don't squeeze so hard! ...Jeez, what am I gonna do with you?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_063:245-243"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_063:273",
+  "box": "speech",
+  "speaker": "ワットじょし",
+  "by": "ワットじょし",
+  "jp": "「・・・ごめんなさ・・・いっ・・ / わたしは　ただ・・・うっ　うっ / アイが　アイがほしかった・・・",
+  "en": "...I'm so sorr... *hic*... I only... *sob*... I wanted love... Love...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_063:273-270"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_063:276",
+  "box": "text",
+  "speaker": "",
+  "by": "ワットじょし",
+  "jp": "ただ　アイがほしかったの・・・ / アイがほしかったの　おっ　おっ",
+  "en": "All I wanted was love... I wanted love... *boo-hoo*...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_063:276-275"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_063:278",
+  "box": "text",
+  "speaker": "",
+  "by": "ワットじょし",
+  "jp": "ゆるしてぇ・・・えっ　えっ・・",
+  "en": "Forgive meee... *sob, sob*...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_063:278-278"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_063:280",
+  "box": "text",
+  "speaker": "",
+  "by": "ワットじょし",
+  "jp": "・・・ゆるして　えっ・・・ぇぇ",
+  "en": "...Forgive me... *sob*... *sniff*...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_063:280-280"
+  ],
+  "status": "done"
+ }
+]

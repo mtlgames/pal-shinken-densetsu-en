@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_158:45",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やっぱり　きみか・・・ / きみと　ボクらとは / かんけいないんだ",
+  "en": "So it was you... Look, you've got nothing to do with us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_158:45-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_158:48",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "これいじょう　ついてこないで / ほしいんだ！",
+  "en": "I don't want you following us any further!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_158:48-47"
+  ],
+  "status": "done"
+ }
+]

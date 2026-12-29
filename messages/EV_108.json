@@ -1,0 +1,492 @@
+[
+ {
+  "id": "EV_108:4",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ゲッ！",
+  "en": "Gack!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_108:4-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:27",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ち　ちかづくな！",
+  "en": "S-Stay away from me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_108:27-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:50",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「うわわわわわっ！",
+  "en": "Waaaaaah!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_108:50-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:102",
+  "box": "speech",
+  "speaker": "カワイイゆうれい",
+  "by": "カワイイゆうれい",
+  "jp": "「もう　みんな　すぐに / にげちゃうんだから・・・ / おくびょうったら　ありゃしない",
+  "en": "Oh, they always run away in no time... What a bunch of scaredy-cats!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:102-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:106",
+  "box": "text",
+  "speaker": "",
+  "by": "カワイイゆうれい",
+  "jp": "それにしても　ゆうれいをみても / おどろかないなんて / あなた　すこし　かわってるわ",
+  "en": "Still, you see a ghost and you aren't even startled? You're a little odd, you know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:106-104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:110",
+  "box": "text",
+  "speaker": "",
+  "by": "カワイイゆうれい",
+  "jp": "でも・・・わたしたちも　すきで / にんげんを　こわがらせてる / わけじゃないの",
+  "en": "But... it's not as if we frighten humans because we like it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:110-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:113",
+  "box": "text",
+  "speaker": "",
+  "by": "カワイイゆうれい",
+  "jp": "ガリレオたいさの　めいれいで / むりやり　やらされてるの・・・",
+  "en": "Colonel Galileo gives the orders, and we're forced to do it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:113-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:117",
+  "box": "text",
+  "speaker": "",
+  "by": "カワイイゆうれい",
+  "jp": "ほんとうは　こんなこと / したくない・・・でも・・・ / わたしたちの　ちからじゃ・・・",
+  "en": "We don't really want to do this... But... we aren't strong enough to...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:117-115"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:121",
+  "box": "text",
+  "speaker": "",
+  "by": "カワイイゆうれい",
+  "jp": "おねがい！ / あなたたちの　ちからで / わたしたちを　たすけて！",
+  "en": "Please! Use your strength to help us!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:121-119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:126",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「やい　ゆうれい！ / ひとを　おどろかしといて / たすけてくれだ？",
+  "en": "Hey, ghost! First you scare the pants off folks, and now you want help?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:126-123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:129",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "そいつぁ　ムシが / よすぎるってもんだぜ",
+  "en": "If that ain't asking a bit much, I don't know what is.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:129-128"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:134",
+  "box": "speech",
+  "speaker": "カワイイゆうれい",
+  "by": "カワイイゆうれい",
+  "jp": "「しつれいね　おじさん！ / わたしには　ピーコってなまえが / ちゃんとあるんだから！",
+  "en": "How rude, mister! I'll have you know I have a proper name, and it's Piko!",
+  "pre": "{callback:060C}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:134-131"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:137",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お　おじさん！？",
+  "en": "M-Mister!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:137-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:140",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「プッ！",
+  "en": "Pfft!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:140-139"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:144",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「て　てめぇ！ / おじさんは　ねぇだろ",
+  "en": "W-Why, you! What do you mean, \"mister\"?",
+  "pre": "{callback:0668}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:144-142"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:148",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "べらんめえ　オレはまだ / にんげんねんれいで　いうと / １さいなんだからな",
+  "en": "Aw, nuts! In human years, I'm still only one year old, I'll have you know!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:148-146"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:152",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「だって　カオが　おじさん / なんだもん",
+  "en": "But you've got the face of a middle-aged mister.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:152-150"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:155",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「て　テメェ！",
+  "en": "Y-You little...!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:155-154"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:160",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　やめなさいな！ / おっさんがおは　ほんとう / なんだから　しょうがないでしょ",
+  "en": "Now, stop that, you! You do have a middle-aged face, so there's no use fussing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:160-157"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:163",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「か　かあちゃんまで・・・",
+  "en": "E-Even you, Ma...",
+  "pre": "{callback:0868}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:163-162"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:168",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「それで？ / アタイたちの　ちからをかして / ほしいって？",
+  "en": "So? You'd like us to lend you a hand, is that it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:168-165"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:171",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「はい・・・",
+  "en": "Yes...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:171-170"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:176",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「つまり　ガリレオたいさって / いうやつに　めいれいされて / にんげんを　こわがらせたり",
+  "en": "In other words, somebody called Colonel Galileo has been ordering you to frighten humans",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:176-173"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:179",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクたちを　おそったり / したんだね？",
+  "en": "and to attack us. Is that right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:179-178"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:182",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「はい　そうなんです",
+  "en": "Yes, that's exactly it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:182-181"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:185",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「どうも　ワナくせぇな",
+  "en": "Smells like a trap to me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:185-184"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:188",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「どうする？　パル",
+  "en": "What shall we do, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:188-187"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:192",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「ゆうれいの　いうことなんか / しんじてもらえませんか？",
+  "en": "Won't you believe what a ghost tells you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:192-190"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:196",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ま　そんなわるいヤツらにも / みえねぇし",
+  "en": "Well, they don't look like such a bad bunch.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:196-194"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:199",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "カオルのことで　なにか / わかるかもしれねぇ",
+  "en": "And we might find out something about Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:199-198"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:203",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ここは　いっちょう / てを　かしてやろうぜ / な！　パル！",
+  "en": "What do you say we give them a hand here? Eh, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:203-201"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:206",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「ほ　ほんとですか？",
+  "en": "R-Really?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:206-205"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:210",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうだね　こまってるゆうれいを / みすごせやしないよね",
+  "en": "You're right. We can't just ignore a ghost in trouble.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:210-208"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:215",
+  "box": "speech",
+  "speaker": "ピーコ",
+  "by": "ピーコ",
+  "jp": "「ありがとうございます / それじゃ　なかまのところへ / あんないしますから",
+  "en": "Thank you very much. Then I'll take you to where my friends are.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_108:215-212"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_108:218",
+  "box": "text",
+  "speaker": "",
+  "by": "ピーコ",
+  "jp": "わたしのあとに / ついてきてください",
+  "en": "Please follow me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_108:218-217"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "EV_003:1",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・ただいま",
+  "en": "...I'm home.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_003:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_003:5",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "・・・・・・・・・・・・・・ / ・・・・・・・・・・・・・・ / ・・・・・・・・・・・・・・",
+  "en": "..............{nl}..............{nl}..............",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_003:5-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_003:9",
+  "box": "speech",
+  "speaker": "カオルのおばさん",
+  "by": "カオルのおばさん",
+  "jp": "「また　あなたは / そんなこといって！",
+  "en": "There you go again, saying things like that!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_003:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_003:11",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "ダメなものは　ダメなの！",
+  "en": "I said no and I mean no!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_003:11-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_003:15",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "だいたい　あなたを / やしなうのだって / せいいっぱいなのよ",
+  "en": "It's all I can do just to keep you fed as it is!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_003:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_003:19",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "おまけに　イヌぎらいのわたしが / １かげつも / ガマンしたんだからね",
+  "en": "And I can't stand dogs, yet I've put up with this one for a whole month!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_003:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_003:22",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "あなたは　わたしと / やくそくしたでしょ",
+  "en": "You made me a promise, didn't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_003:22-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_003:26",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "やくそくどおり / きょうじゅうに　どこかへ / すててくるのよ！",
+  "en": "So keep it! Take that dog somewhere and get rid of it before the day is out!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_003:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_003:28",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "わかった！？",
+  "en": "Is that clear!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_003:28-28"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "id": "SCM01_02:22",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / にがいこなを / てにいれた！",
+  "en": "Pal got some Bitter Powder!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_02:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_02:30",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / にがいこなを / みつけた",
+  "en": "Pal found some Bitter Powder.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_02:30-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_02:56",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ばくちくを / てにいれた！",
+  "en": "Pal got some Firecrackers!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_02:56-54",
+   "SCM02_02:344-342"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_02:64",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ばくちくを / みつけた",
+  "en": "Pal found some Firecrackers.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_02:64-62",
+   "SCM02_02:350-348"
+  ],
+  "status": "done"
+ }
+]

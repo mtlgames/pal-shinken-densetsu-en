@@ -1,0 +1,142 @@
+[
+ {
+  "id": "KMS01_06:61",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「！？　パル！　パレ！",
+  "en": "!? Pal! Palle!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_06:61-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_06:70",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "パル？ / そのかお　どうしたの？ / だれかに　いたずらされたのね？",
+  "en": "Pal? What happened to your face? Somebody played a mean trick on you, didn't they?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_06:70-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_06:73",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "まって　いま / きれいに　おとしてあげる",
+  "en": "Hold still. I'll get it all off for you right now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_06:73-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_06:114",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「はい　きれいになったわよ！",
+  "en": "There, all clean!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_06:114-113"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_06:117",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "ごめんね / わたし　つい　うとうとしちゃって",
+  "en": "I'm sorry. I just sort of dozed off...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_06:117-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_06:121",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "でも　ほら / こんなに　きもちいいベッドが / できたわよ",
+  "en": "But look! I made you such a comfy bed.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_06:121-119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_06:124",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "パルも　パレも / ねてごらん",
+  "en": "Pal, Palle, come and lie down.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_06:124-123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_06:161",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「きもちいいベッドができたわよ / ためしに　ねてごらんなさい",
+  "en": "I made you a comfy bed. Come on, lie down and try it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_06:161-159"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_06:201",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ちょっと　うとうとした",
+  "en": "Pal dozed off for a little while.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_06:201-201"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_06:244",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「おいおい　せっかく / カオルに　あえたってのに / どこにいくんだよ！",
+  "en": "Hey, hey! We finally found Kaoru, and now you're going where!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_06:244-241"
+  ],
+  "status": "done"
+ }
+]

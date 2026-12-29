@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ANS03_08:21",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「どうぞ　あなたたちは / むりょうで　かまいません",
+  "en": "Please, go on in. For you, there's no charge.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_08:21-19",
+   "ANS03_08:168-166"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:25",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "もうすぐ　ゆうれいサーカスが / はじまりますので / ホールのほうへ　どうぞ",
+  "en": "The ghost circus is about to begin, so please make your way to the hall.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_08:25-23",
+   "ANS03_08:172-170",
+   "ANS02_05:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:37",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「こんかいの　ゆうれいサーカスは / たいへん　こうひょうです",
+  "en": "Our current ghost circus is enjoying a wonderful reception.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_08:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:56",
+  "box": "speech",
+  "speaker": "しはいにん",
+  "by": "しはいにん",
+  "jp": "「ゆうれいたちの　ねついにまけて / ためしに　やってみたら / だいこうひょうです",
+  "en": "The ghosts begged until I gave in and let them have a try, and it's a smash hit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_08:56-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:59",
+  "box": "text",
+  "speaker": "",
+  "by": "しはいにん",
+  "jp": "これからは　レギュラーで / おねがいしないと　いけないな",
+  "en": "I'll have to ask them to be regulars from now on.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_08:59-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:85",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「さいきんの　とくさつぎじゅつは / ほんとに　スゴイよね / まるで　ほんものみたい！",
+  "en": "Special effects these days are really amazing. They look just like the real thing!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_08:85-82"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:97",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「ゆうれいって　ほんとにいるのね / わたし　はじめてみちゃった！",
+  "en": "So ghosts really do exist! That's the first time I've ever seen one!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_08:97-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:110",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「たのしんでいただけましたか？ / みんなで　よるおそくまで / れんしゅうしたんです",
+  "en": "Did you enjoy the show? We all practiced until late at night.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_08:110-107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:151",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ほんとうに　どうも / ありがとう",
+  "en": "Thank you, really and truly.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_08:151-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:178",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「おきゃくさんも　まばらで / ひまだったら　ありゃしない",
+  "en": "Hardly any customers, and I'm bored out of my mind.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_08:178-176"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:233",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:011D5601}ですね？",
+  "en": "{var:011D5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_08:233-232"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_08:237",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:011E5601}こで / ￥{var:011F5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:011E5601} for ￥{var:011F5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS03_08:237-235"
+  ],
+  "status": "done"
+ }
+]

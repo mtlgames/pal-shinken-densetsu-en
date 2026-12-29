@@ -1,0 +1,632 @@
+[
+ {
+  "id": "DBM01_05:19",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「ダーウィンせんにんのアジトは / ゾウのはかばのしたです",
+  "en": "Hermit Darwin's hideout is under the elephants' graveyard.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:22",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "ホネのやまを　しらべれば / いりぐちが　みつかるはずです",
+  "en": "If you search the mountain of bones, you should find the entrance.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:22-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:24",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "よろしく　おねがいします",
+  "en": "I am counting on you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_05:24-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:29",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「うん？ / みなさん　どうしたんですか？",
+  "en": "Hm? What brings you all here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:29-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:34",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "みなさん　にんげんのようですが / こんなところに　いては / あぶないですよ / はやく　おかえりなさい",
+  "en": "You appear to be humans. It is dangerous for you to be in a place like this. Please go home, quickly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:34-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:38",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "このまちに　すんでいる / あらゆる　どうぶつが / すべて　おかしくなっています",
+  "en": "Every last animal living in this town has gone strange.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:38-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:42",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "にんげんとみると / みさかいなく　つかまえて / おりに　ほうりこんでいるんです",
+  "en": "Whenever they see a human, they catch them, no matter who it is, and throw them in a cage.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:46",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "それというのも　このまちに / ダーウィンと　なのるおとこが / あらわれてからなんです",
+  "en": "And it all began when a man calling himself Darwin appeared in this town.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:46-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:50",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "せんにんとか　いいながら / そのおとこは　へんなきかいを / もちこんで　うごかしたんです",
+  "en": "He claims to be a hermit, but he brought in a peculiar machine and set it running.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:50-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:53",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「へんなきかい？",
+  "en": "A peculiar machine?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:53-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:57",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「もしかして　そいつは / かんじょうマシーンじゃねぇのか",
+  "en": "You don't suppose that thing's an Emotion Machine?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:57-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:62",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「・・・あのきかいは / ・・・かんじょうマシーンと / いうのですか？",
+  "en": "...That machine... is called an... Emotion Machine?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:62-59"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:66",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "そういうのかは　しりませんが / きかいがうごいてから　すぐに / どうぶつが　しゃべりだし",
+  "en": "I do not know its name, but as soon as the machine started up, the animals began to talk.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:66-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:70",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "そして　あるひ　とつぜん / にんげんを　にくむように / なってしまったというわけです",
+  "en": "And then one day, all of a sudden, they came to hate humans. That is how it happened.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:70-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:74",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「どうやら　ほんとうに / かんじょうマシーンみたいだね",
+  "en": "It sounds like it really is an Emotion Machine.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:74-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:77",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「そうなんですか？",
+  "en": "Is that so?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:77-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:81",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "とにかく　わたしは / しゃべれるように　なったことが / なにより　ふしぎで",
+  "en": "In any case, what amazed me more than anything was that I had learned to talk.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:81-79"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:85",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "１２ひきの　だいひょうに / えらばれて　すこし　とくいに / なっていたんですが",
+  "en": "I was chosen as one of the twelve representatives, and I was even a little proud of it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:85-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:89",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "みんなが　だんだん　にんげんに / たいして　かげきなかんがえを / もつようになって　こわくなり",
+  "en": "But the others' ideas about humans grew more and more extreme, and I became frightened.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:89-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:92",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "ここに　こもって　かいぎへは / でないように　していたんです",
+  "en": "So I shut myself in here and have been staying away from the meetings.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:96",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "みんなで　きめているのが / にんげんを　どうやって / まっさつするのかですからね",
+  "en": "After all, what they are all deciding is how to wipe out the humans.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:96-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:101",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "みんなには / わるいとおもいますが / わたしが　かいぎにでないと / きめられませんからね",
+  "en": "I do feel bad for the others, but unless I attend the meeting, they cannot decide.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:101-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:104",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "だから　ずっと　このなかで / かくれていたんです",
+  "en": "That is why I have been hiding in here all this time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:104-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:108",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "わたしは　みんなが / だんだん　かわってゆくのが / とても　こわいのです",
+  "en": "It frightens me terribly to see everyone changing, little by little.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:108-106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:112",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "あのヘンテコリンなきかいと / ダーウィンせんにんを / なんとか　できればいいのですが",
+  "en": "If only something could be done about that weird machine and Hermit Darwin.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:112-110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:116",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "そうすれば　みんなも / もとにもどって　つかまってる / ひとたちも　たすかるのですが",
+  "en": "Then the others would go back to normal, and the people they have caught would be saved.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:116-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:119",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "わたしには　どうしようも / ありませんから・・・",
+  "en": "But there is nothing I can do...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:119-118"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:124",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ねぇ　タツさん / そのダーウィンせんにんは / どこにいるんだね？",
+  "en": "Tell me, Dragon-san, where is this Hermit Darwin?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:124-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:127",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「えっ？",
+  "en": "Huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:127-126"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:132",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「オレたちが　ダーウィンって / やつを　なんとかしてやろうって / いってんだよ",
+  "en": "What we're saying is, we'll take care of this Darwin fella for you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:132-129"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:135",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「ホントですか？",
+  "en": "Do you mean it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:135-134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:139",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ああ　ほんとうさ / アタイたちを　しんようしとくれ",
+  "en": "Yes, we mean it. You can trust us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:139-137"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:143",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「それに　へんなきかいが / かんじょうマシーンだとすると",
+  "en": "Besides, if that peculiar machine is an Emotion Machine,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:143-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:147",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクたちが　さがしている / おんなのこと / かんけいがあるんだ",
+  "en": "it has something to do with the girl we're looking for.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:147-145"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:151",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "だから / ついでに　きみのなかまも / もとに　もどしてあげるよ",
+  "en": "So while we're at it, we'll turn your friends back to normal, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:151-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:155",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「ありがとうございます / よろしく　おねがいします",
+  "en": "Thank you very much. I am counting on you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:155-153"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:159",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "ダーウィンせんにんは / ゾウのはかばのしたを / アジトに　しています",
+  "en": "Hermit Darwin has his hideout under the elephants' graveyard.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:159-157"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:163",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "ゾウのはかばで　ホネのやまを / しらべれば　いりぐちが / みつかるはずです",
+  "en": "If you search the mountain of bones in the elephants' graveyard, you should find the entrance.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:163-161"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:166",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「わかった　まかしときな",
+  "en": "Got it. Leave it to us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:166-165"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:169",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタのたのみ　ひきうけたよ",
+  "en": "We'll do as you ask. You have our word.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:169-168"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:172",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「よろしく　おねがいします",
+  "en": "I am counting on you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_05:172-171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:198",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / エアコンを / てにいれた！",
+  "en": "Pal got an Air Conditioner!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_05:198-196"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:206",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / エアコンを / みつけた",
+  "en": "Pal found an Air Conditioner.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:206-204"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:232",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / あやしいざっしを / てにいれた！",
+  "en": "Pal got a Shady Magazine!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_05:232-230"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_05:240",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / あやしいざっしを / みつけた",
+  "en": "Pal found a Shady Magazine.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_05:240-238"
+  ],
+  "status": "done"
+ }
+]

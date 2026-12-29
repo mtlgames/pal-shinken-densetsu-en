@@ -1,0 +1,128 @@
+[
+ {
+  "id": "EV_198:128",
+  "box": "speech",
+  "speaker": "おおねこがみ",
+  "by": "おおねこがみ",
+  "jp": "「・・・パル / もう　わかるだろう / オレ　オレだよ",
+  "en": "...Pal. You know by now, don't you? It's me. Me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_198:128-125"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_198:130",
+  "box": "text",
+  "speaker": "",
+  "by": "おおねこがみ",
+  "jp": "オレだよ　パレだよ",
+  "en": "It's me, Palle.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_198:130-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_198:133",
+  "box": "text",
+  "speaker": "",
+  "by": "おおねこがみ",
+  "jp": "・・・こんなミジメな　すがたに / されちまった",
+  "en": "...Look what they turned me into. Pathetic.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_198:133-132"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_198:136",
+  "box": "text",
+  "speaker": "",
+  "by": "おおねこがみ",
+  "jp": "パル　たのむ / とどめを　さしてくれ",
+  "en": "Please, Pal. Finish me off.",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_198:136-135"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_198:140",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "オレが　おまえのもうふを / ぬすんだとき・・・",
+  "en": "When I stole your blanket...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_198:140-139"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_198:144",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "オレは・・・ / おまえなんか　しんだって / いいとおもった・・・",
+  "en": "I... I thought it'd be fine if you died...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_198:144-142"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_198:147",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "オレは　カオルを　ひとりじめ / したかった！",
+  "en": "I wanted Kaoru all to myself!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_198:147-146"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_198:150",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「パル　ひとおもいに　やれ！",
+  "en": "Do it, Pal! Make it quick!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_198:150-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_198:153",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・ほのおのじゅつで / オレを　もやしてくれ！",
+  "en": "...Use the Art of Fire! Burn me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_198:153-152"
+  ],
+  "status": "done"
+ }
+]

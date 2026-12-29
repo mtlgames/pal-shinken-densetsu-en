@@ -31,3 +31,6 @@ evidence/private/
 !docs/release/
 !tools/asm/
 !tools/emu-config/
+
+# Redraws still hold the original art around the English: tools/gfx.py export + tools/gfx_draw.py remake them
+gfx/en/*.png

@@ -1,0 +1,103 @@
+[
+ {
+  "id": "SKR01_07:10",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「おまえさんたち / つかれておるようじゃのう",
+  "en": "You folks look quite worn out, I must say.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_07:10-8",
+   "SKR02_07:10-8",
+   "SKR03_07:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_07:13",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "せまいいえじゃが / ねていくかね？",
+  "en": "It's a cramped little house, but won't you stay and sleep a while?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SKR01_07:13-12",
+   "SKR02_07:13-12",
+   "SKR03_07:13-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_07:18",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうじゃ　そうじゃ / ゆっくりしていきなされ / ふぉっ　ふぉっ　ふぉっ",
+  "en": "That's right, that's right. Make yourselves at home, now. Ho, ho, ho!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_07:18-16",
+   "SKR02_07:18-16",
+   "SKR03_07:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_07:41",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「おはようさん / よくねむれたかのう",
+  "en": "Good morning! Did you sleep well?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_07:41-39",
+   "SKR02_07:41-39",
+   "SKR03_07:41-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_07:45",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "せまいところじゃが / また　よってくだされ / ふぉっ　ふぉっ　ふぉっ",
+  "en": "It's a cramped little place, but do drop by again. Ho, ho, ho!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_07:45-43",
+   "SKR02_07:45-43",
+   "SKR03_07:45-43",
+   "HKD01_04:55-53",
+   "HKD02_04:50-48",
+   "HKD02_04:106-104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_07:50",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうか・・・ / そいつは　さみしいのう / ふぉっ　ふぉっ　ふぉっ",
+  "en": "I see... Well, I shall miss the company. Ho, ho, ho!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_07:50-48",
+   "SKR02_07:50-48",
+   "SKR03_07:50-48",
+   "HKD01_04:60-58",
+   "HKD02_04:111-109"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "KMS02_20:27",
+  "box": "speech",
+  "speaker": "しゅにん",
+  "by": "しゅにん",
+  "jp": "「それじゃ　けいびいんの / しごとを　せつめいするぞ",
+  "en": "All right, let me explain the security guard job.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_20:27-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_20:32",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "このおくにある　けいびしつで / うらぐちから　どろぼうが / はいりこまないように / みはってもらうのが　しごとだ",
+  "en": "Your job is to keep watch in the guard room in the back, so that no burglars get in through the back entrance.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_20:32-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_20:36",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "けいびしてもらうじかんは / よるの１２じ　から / あさの６じ　までだ",
+  "en": "You'll be on guard from midnight until 6 in the morning.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_20:36-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_20:41",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "どろぼうを　みつけたら / さゆうで / ドロボウようの　スペシャルな / ハンマーを　うごかして",
+  "en": "When you spot a burglar, press left and right to move the special anti-burglar hammer...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_20:41-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_20:45",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "けっていで / ハンマーを　ふりおろせば / いっちょアガリって　わけだ",
+  "en": "...then press the confirm button to bring the hammer down, and that's one burglar dealt with!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_20:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_20:48",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "ただ　ひとつだけ / きをつけて　ほしいことがある！",
+  "en": "There's just one thing I want you to be careful about!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_20:48-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_20:52",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "うらぐちは　じゅうぎょういんも / りようしているから　まちがって / じゅうぎょういんを　なぐったり",
+  "en": "Our employees use the back entrance too. If you hit employees by mistake...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_20:52-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_20:57",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "なにもせずに　ドロボウを / みすごしたりするようなことが / おおいと　バイトだいは / だせないからな！",
+  "en": "...or let burglars slip past without doing anything, and it happens too often, I can't give you any pay!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_20:57-54"
+  ],
+  "status": "done"
+ }
+]

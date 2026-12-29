@@ -1,0 +1,170 @@
+[
+ {
+  "id": "EV_098:30",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「うわあっ　びっくりした！ / ・・・ううむ　そのちからは / まさしく　ゆうしゃのちから",
+  "en": "Whoa! You startled me! ...Hmm, but that power is the power of a hero, no mistake.",
+  "pre": "{callback:0141}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:30-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:34",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "ひとは　がいけんだけでは / はんだんできないものだ / それは　そうと・・・",
+  "en": "It just goes to show, you can't judge people by looks alone. But now, to business...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:34-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:37",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "わたしは　かいていとしシイラの / じゅうにん！",
+  "en": "I am a resident of Shiira, the city on the sea floor!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:37-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:39",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "ゆうしゃのスカウトマン！",
+  "en": "A talent scout for heroes!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:39-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:43",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "あなたたちのような　ゆうしゃを / さがして　にしに　ひがしに / かけまわって　いるんです",
+  "en": "East and west, I've been running all over in search of heroes just like you people.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:43-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:47",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "おそらく　しんのゆうしゃを / さがしあてたのは　わたしが / さいしょでしょう",
+  "en": "And I dare say I'm the very first scout to track down the real thing!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:47-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:51",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "さぁ　シイラに　いきましょう / みな　よろこぶはずです / それでは　どうぞ　こちらへ",
+  "en": "Now, let's be off to Shiira. They'll all be thrilled, trust me. Right this way, please.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_098:51-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:85",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだか　うさんくせえなぁ",
+  "en": "Something smells fishy about this guy.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:85-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:89",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「まあ　いまのところ / たったひとつの　てがかりだし",
+  "en": "Well, he's the only lead we've got right now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:89-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:92",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "わなかもしれないけど / いってみる　かちはあるよねぇ",
+  "en": "It could be a trap, but it's worth going to see, isn't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:97",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「でも　ボク・・・ / げすいになんて / もぐりたくないよ・・・",
+  "en": "But I... um... I really don't want to climb down into a sewer...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098:97-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098:102",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「え～い / ここは　はらをくくろうぜ / なぁ　パル",
+  "en": "Aw, let's just grit our teeth and do it. Right, Pal?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_098:102-99"
+  ],
+  "status": "done"
+ }
+]

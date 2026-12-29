@@ -1,0 +1,128 @@
+[
+ {
+  "id": "FLD02_01:310",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "せきばんに / まえには　なかったもじが / かかれている",
+  "en": "There is writing on the stone slab that wasn't there before.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FLD02_01:310-308"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FLD02_01:313",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「えっと・・・なになに",
+  "en": "Let's see... What's it say here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FLD02_01:313-312"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FLD02_01:317",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「インバに　にんげんのはいる / おそれあり",
+  "en": "\"There is a danger of humans entering Inba.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FLD02_01:317-315"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FLD02_01:320",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "よって　しばらくのあいだ / ここを　ふうさす",
+  "en": "This place is therefore sealed off for the time being.\"",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FLD02_01:320-319"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FLD02_01:323",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "びんぼうがみ / {callback:0768}「・・・",
+  "en": "Binbogami{nl}{callback:0768}...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FLD02_01:323-322"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FLD02_01:326",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "つまり　インバには / いけないってこったな",
+  "en": "So, in other words, we ain't getting into Inba.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FLD02_01:326-325"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FLD02_01:739",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カオル・・・いまごろ / なにしてるだろうな・・・ / ないてなんかいないよな・・・",
+  "en": "Kaoru... I wonder what she's doing right now... I hope she isn't crying...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FLD02_01:739-736"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FLD02_01:745",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アタイは　やっぱり / あるいたほうが　いいね / なにわらってるんだい　パル！",
+  "en": "Walking really is the best thing for me. And just what are you laughing at, Pal?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FLD02_01:745-742"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FLD02_01:751",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「かーっ！　あるくのって / かったりーよな / あーやだやだ！",
+  "en": "Aw, nuts! Walking's such a drag! I hate it, I hate it!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FLD02_01:751-748"
+  ],
+  "status": "done"
+ }
+]

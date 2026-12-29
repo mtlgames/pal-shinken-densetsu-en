@@ -1,0 +1,438 @@
+[
+ {
+  "id": "SKR02_01:1322",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おい　みたかよ！ / なんか　ヘンなところと / りくつづきに　なっちゃったよ！",
+  "en": "Hey, did you see that!? We've gone and gotten joined on to some weird place!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1322-1319",
+   "SKR03_01:1409-1406"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1334",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「いきてりゃ　めずらしいものが / みられることも　あるのぉ・・・",
+  "en": "Live long enough and you do get to see some rare sights...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1334-1332"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1347",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「あんた！　フジのやまをみたかい？ / なんだって　あのやまは / あんなに　でかいんだ！？",
+  "en": "Hey, you! Have you seen Mount Fuji? How come that mountain's so darn big!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1347-1344"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1360",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「フジのむらには　いいおとこが / いるかしら？",
+  "en": "I wonder if there are any good men in Fuji Village.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1360-1358",
+   "SKR03_01:1455-1453"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1373",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「てんぺんちいじゃーーー！ / このよのおわりじゃーー！！",
+  "en": "It's a cataclysmmm! It's the end of the worrrld!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR02_01:1373-1371",
+   "SKR03_01:1468-1466"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1378",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "てんぺんちいと　いえば / だれかが　ちかいうちに / フジのやまが　ふんかすると / いっておったな",
+  "en": "Speaking of cataclysms, somebody was saying Mount Fuji will erupt before long.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR02_01:1378-1375"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1381",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "たしか・・・ / ノストラダムスとかいったかの？",
+  "en": "Now, who was it... Nostradamus, or some such name?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1381-1380"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1394",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「わーーーい！ / なんだか　しらないけど / わーーい　わーーい！",
+  "en": "Yaaay! I don't know what's going on, but yaaay! Yaaay!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1394-1391",
+   "SKR03_01:1486-1483"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1406",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「まちがうごいて　べつのばしょに / ついたっていうの？",
+  "en": "You're telling me the town moved and ended up in a different place?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR02_01:1406-1404",
+   "SKR03_01:1498-1496"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1410",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのこ",
+  "jp": "フン！ / わたしが　こどもだからって / あんまり　からかわないでよね！",
+  "en": "Hmph! Don't you go making fun of me just because I'm a kid!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1410-1408",
+   "SKR03_01:1502-1500"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1424",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「まちが　うごいてるって / きいたときは　しょうじきいって / ビックリしたわ！",
+  "en": "When I heard that the town was moving, I have to be honest, I was shocked!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR02_01:1424-1421",
+   "SKR03_01:1516-1513"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1429",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "でも　おかげで / なかなか　あえなかった / フジのむらの　おともだちとも / すぐに　あえるようになったわ！",
+  "en": "But thanks to that, I can pop over and see my friends in Fuji Village, and I hardly ever got to before!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1429-1426",
+   "SKR03_01:1521-1518"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1472",
+  "box": "speech",
+  "speaker": "しゃしょう",
+  "by": "しゃしょう",
+  "jp": "「ふっきゅうには　まだ / だいぶ　かかりそうです",
+  "en": "It looks like it will still be quite some time before service resumes.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1472-1470",
+   "SKR03_01:1564-1562"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1522",
+  "box": "speech",
+  "speaker": "うりこ",
+  "by": "うりこ",
+  "jp": "「れっしゃの　うりこなんて / もうこりごり！",
+  "en": "I've had more than enough of being a vendor on a train!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR02_01:1522-1520",
+   "SKR03_01:1614-1612"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1525",
+  "box": "text",
+  "speaker": "",
+  "by": "うりこ",
+  "jp": "あたらしい　しごとを / さがさなくっちゃ！",
+  "en": "I'd better go find myself a new job!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1525-1524",
+   "SKR03_01:1617-1616"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1538",
+  "box": "speech",
+  "speaker": "うんてんしゅ",
+  "by": "うんてんしゅ",
+  "jp": "「どうだい？ / ウララごうは / かっこいいだろ？",
+  "en": "What do you think? The Urara Express is pretty cool, huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR02_01:1538-1535",
+   "SKR03_01:1630-1627"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1541",
+  "box": "text",
+  "speaker": "",
+  "by": "うんてんしゅ",
+  "jp": "これで　はしれれば / もっと　かっこいいんだけどね",
+  "en": "Of course, it'd be even cooler if it could run.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1541-1540",
+   "SKR03_01:1633-1632"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1553",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ながいじんせい　たまにゃ / こんなことも　あるよね",
+  "en": "Life's long. I guess things like this are bound to happen once in a while.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1553-1551",
+   "SKR03_01:1645-1643"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1565",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここが　ウララごうの / じこげんばさ",
+  "en": "This right here is the scene of the Urara Express accident.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR02_01:1565-1563",
+   "SKR03_01:1657-1655"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1569",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "このまま　おいといてくれれば / まちのめいぶつスポット / まちがいなし！",
+  "en": "If they just leave it lying here, it's sure to become the town's star attraction!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1569-1567",
+   "SKR03_01:1661-1659"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1581",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここは / サクランってまちだよ",
+  "en": "This is a town called Sakuran.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1581-1579",
+   "SKR03_01:1673-1671"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1592",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "いいんかいのもんしょうが / カベについている",
+  "en": "The Committee's crest is on the wall.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1592-1591",
+   "SKR03_01:1684-1683"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1675",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「みんな　じぶんを / とりもどせた　みたいだね",
+  "en": "It looks like everyone is back to being themselves again.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR02_01:1675-1673",
+   "SKR02_02:43-41",
+   "SKR02_03:64-62",
+   "SKR02_04:203-201",
+   "SKR02_05:27-25",
+   "SKR02_06:400-398",
+   "SKR02_07:72-70",
+   "SKR02_08:86-84",
+   "SKR02_09:125-123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1678",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクらも　はやくカオルを / さがしだそう！",
+  "en": "Now we have to hurry up and find Kaoru!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1678-1677",
+   "SKR02_02:46-45",
+   "SKR02_03:67-66",
+   "SKR02_04:206-205",
+   "SKR02_05:30-29",
+   "SKR02_06:403-402",
+   "SKR02_07:75-74",
+   "SKR02_08:89-88",
+   "SKR02_09:128-127"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1683",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「もう　じしんは / おきないだろうね",
+  "en": "I should hope that's the last of the earthquakes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR02_01:1683-1681",
+   "SKR02_02:51-49",
+   "SKR02_03:72-70",
+   "SKR02_04:211-209",
+   "SKR02_05:35-33",
+   "SKR02_06:408-406",
+   "SKR02_07:80-78",
+   "SKR02_08:94-92",
+   "SKR02_09:133-131"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1686",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "アタイ　じしんてえのは / あんまり　すきになれないよ",
+  "en": "I can't say I'll ever be very fond of earthquakes.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1686-1685",
+   "SKR02_02:54-53",
+   "SKR02_03:75-74",
+   "SKR02_04:214-213",
+   "SKR02_05:38-37",
+   "SKR02_06:411-410",
+   "SKR02_07:83-82",
+   "SKR02_08:97-96",
+   "SKR02_09:136-135"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR02_01:1692",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだか　みんな　しょうきに / もどった　みたいだな / よかった　よかった",
+  "en": "Looks like everybody's come back to their senses. Well, ain't that a relief.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR02_01:1692-1689",
+   "SKR02_02:60-57",
+   "SKR02_03:81-78",
+   "SKR02_04:220-217",
+   "SKR02_05:44-41",
+   "SKR02_06:417-414",
+   "SKR02_07:89-86",
+   "SKR02_08:103-100",
+   "SKR02_09:142-139"
+  ],
+  "status": "done"
+ }
+]

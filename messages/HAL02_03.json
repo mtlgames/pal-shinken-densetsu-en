@@ -1,0 +1,352 @@
+[
+ {
+  "id": "HAL02_03:25",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「あれほど　しんちょうにって / いったのに",
+  "en": "After I told you so many times to be careful!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:25-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:30",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おちちまったものは / しょうがねぇ / こんどは　きをつけてな　パル",
+  "en": "We fell, and that's that. Just watch your step next time, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:30-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:36",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだぁ　ここは？ / あなだらけじゃあねぇか",
+  "en": "What the heck is this place? It's full of holes!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:36-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:39",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "もしかしてまだ / こうじちゅう　じゃねぇのか？",
+  "en": "You think maybe they ain't done building it yet?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:39-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:44",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「てすりとかに / ペンキぬりたて　とか / かいてあったりして",
+  "en": "Maybe there'll be a \"Wet Paint\" sign on the handrail or something...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:44-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:49",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「しんちょうに　いこう / おちたら　しゃれに / ならないからね",
+  "en": "Let's go carefully. It won't be any laughing matter if we fall.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:49-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:69",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "びんぼうがみ / {callback:0168}「うわっ！　ゆかがぬけたっ！",
+  "en": "Binbogami{nl}{callback:0168}Whoa! The floor gave way!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:69-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:74",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "びんぼうがみ / {callback:0168}「あちゃー！ / また　ふんじまった！",
+  "en": "Binbogami{nl}{callback:0168}Yikes! I stepped on another one!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:74-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:109",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ユキト / {callback:0166}「しまった！　おとしあなだっ！",
+  "en": "Yukito{nl}{callback:0166}Oh no! A pitfall!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:109-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:113",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ユキト / {callback:0166}「しまった～！",
+  "en": "Yukito{nl}{callback:0166}Oh nooo!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:113-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:147",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "やまのかみ / {callback:0167}「あらっ！　まあ～～！",
+  "en": "Yamanokami{nl}{callback:0167}Oh! Oh my goooodness!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:147-146"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:151",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "やまのかみ / {callback:0167}「あらっ！　あらあらっ？",
+  "en": "Yamanokami{nl}{callback:0167}Oh! Oh my, oh my?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:151-150"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:186",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "びんぼうがみ / {callback:0168}「ちきしょー！　ついてねえ！",
+  "en": "Binbogami{nl}{callback:0168}Dang it! Just my luck!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:186-185"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:190",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "びんぼうがみ / {callback:0168}「う～　おとしあなめ！",
+  "en": "Binbogami{nl}{callback:0168}Grrr, stupid pitfall!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:190-189"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:233",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「むむむむむ / わがはいの　せっけいした / この　いいんかいほんぶが",
+  "en": "Grrrrr! That intruders should so easily penetrate...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:233-230"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:237",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "こうもたやすく　ぞくの / しんにゅうを / ゆるしたとあっては",
+  "en": "...this, the Committee headquarters, which I myself designed...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:237-235"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:240",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "ノストラダムスさまに / もうしわけが　たたぬ！",
+  "en": "...is a disgrace for which I can never apologize enough to Nostradamus-sama!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:240-239"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:245",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "しからば！ / わがはい　みずから / きさまらを / ほうむりさってくれるわ！",
+  "en": "Very well, then! I shall see you to your graves with my own two hands!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:245-242"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:249",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "ノストラダムスいいんかいで / もっとも　ねじまがった / けんちくか！",
+  "en": "The Nostradamus Committee's most twisted architect!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:249-247"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:252",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "この　ガウディぎしが / おまえたちを　ねじまげてやる！",
+  "en": "I, Engineer Gaudi, shall bend you out of shape!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_03:252-251"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:255",
+  "box": "speech",
+  "speaker": "ガウディぎし",
+  "by": "ガウディぎし",
+  "jp": "「いくぞ！！",
+  "en": "Have at you!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:255-254"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:327",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "パルたちは / スズキのとくせいてんぷらソバを / たべた",
+  "en": "Pal and the others ate Suzuki's special tempura soba.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:327-325"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:363",
+  "box": "speech",
+  "speaker": "たいいくきょうし",
+  "by": "たいいくきょうし",
+  "jp": "「いいんかいのヤツは　こてんぱんに / してやったぜ！",
+  "en": "I gave those Committee fellows a sound thrashing!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:363-361"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:376",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「よし！　よし！ / ノストラダムス　よわい / ぜったい　かつ！",
+  "en": "All right! All right! Nostradamus is weak! We win for sure!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:376-373"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_03:389",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「タバコやのばばぁが / やられちまったんだ / ・・・くそぉ！",
+  "en": "They got the old lady from the tobacco shop... Damn it!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_03:389-386"
+  ],
+  "status": "done"
+ }
+]

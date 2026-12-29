@@ -1,0 +1,739 @@
+[
+ {
+  "id": "SIR02_01:334",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「おや！　また　りくのひとが / つれてこられたのか・・・",
+  "en": "Oh! Another land person got dragged down here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:334-332"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:339",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "しかし　さきほどのトンネルでの / ばくはつさわぎで / このシイラが / うみのうえに　ういてしまい",
+  "en": "Ah, but that explosion in the tunnel just now sent our Shiira floating up to the surface of the sea...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:339-336"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:342",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "われわれも　りくのひとと / なってしまったのだ",
+  "en": "...so now we've become land people, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:342-341"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:353",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「あら　おにいさん　いいおとこねぇ",
+  "en": "Ooh, hello, handsome.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:353-352"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:366",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「おや　こんにちは　りくのひと / ここは / うみのそこに　あったまちシイラ",
+  "en": "Oh, hello there, land person. This is Shiira, the city that used to be on the sea floor.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:366-363"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:369",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "りくにあっても　ゆうがさが / あるまちだ",
+  "en": "Even on land, it is a city of elegance.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:369-368"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:381",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「おにいちゃん / ここってりくだよね？",
+  "en": "Hey, mister, this is the land, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:381-379"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:385",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "りくって / おもしろいって　きいてたけど / あんまり　おもしろくないね",
+  "en": "I heard the land was fun, but it's not much fun at all.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:385-383"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:397",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「わたしがあんまり / かわいいから　こえをかけたのね！",
+  "en": "You only came to talk to me because I'm so cute!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:397-395"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:439",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「このいけに / こおりがはっていて",
+  "en": "There was ice all over this pond...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:439-437"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:442",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "えんとつを / ふさいでいたんですよ",
+  "en": "...and that is what was blocking the chimney, you see.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:442-441"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:455",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「せっかく　えんとつが / なおったのに　こんどは / いえがこわれたよ",
+  "en": "The chimney finally gets fixed, and now my house is wrecked.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:455-452"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:457",
+  "box": "text",
+  "speaker": "",
+  "by": "カジ",
+  "jp": "トホホ・・・",
+  "en": "Just my luck...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:457-457"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:485",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "みたことが / あるようないけがある・・・",
+  "en": "There is a pond here that looks somehow familiar...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:485-484"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:490",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル！　このいけは / つりをしている　おやじがいた / しまのいけじゃねぇか？",
+  "en": "Pal! Ain't this the pond on that island, the one with the old guy fishing?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:490-487"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:495",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ねえ　このいけって / ひょっとして・・・",
+  "en": "Say, this pond... Could it be...?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:495-493"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:500",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おお！　あの / つりをしている　おやじがいた / しまのいけか！",
+  "en": "Oh yeah! It's the pond on that island, the one with the old guy fishing!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:500-497"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:504",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "でも　まわりのけしきが / ずいぶんちがうし / おやじも　いないぞ",
+  "en": "But everything around it looks real different, and the old guy ain't here, either.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:504-502"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:509",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「うん　でも / おなじ　みずのにおいが / するよ",
+  "en": "Yes, but the water smells just the same.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:509-506"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:513",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "きっと / シイラがふじょうした　ときに / ちけいが　かわったんだよ",
+  "en": "The lay of the land must have changed when Shiira came up to the surface.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:513-511"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:516",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "りくちと　つながったから / あのひとも　かえったんだろうね",
+  "en": "It's joined to the mainland now, so I expect that fellow went home, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:516-515"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:547",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルはいけのみずをのんだ",
+  "en": "Pal drank some water from the pond.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:547-547"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:568",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルの / つかれが　とれた！",
+  "en": "Pal is no longer tired!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:568-567"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:583",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ちょっと　ここのみずでも / のんで　ひといきつこうぜ",
+  "en": "Let's have a drink of this water and take a little breather.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:583-581"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:776",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「これは　いらっしゃいませ！ / と　いいたいとこなのですが",
+  "en": "Well, well! Welcome! ...is what I would like to say, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:776-774"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:780",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "な　な　なんと！ / ダンジョンやが / なくなっちゃったんですよ！",
+  "en": "C-c-can you believe it!? The Dungeon Shop is gone!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:780-778"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:784",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "これから　どうしてゆけば / よいのでしょう？ / とほほほ",
+  "en": "Whatever am I to do from now on? Boo-hoo-hoo...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:784-782"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:802",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "Ｂセットなどは / いかがでしょうか？",
+  "en": "May I interest you in Set B, for example?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:802-801"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:807",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "といっても　ちかくの / ダンジョンやが / なくなっちゃいました / とほほ・・・",
+  "en": "Not that it matters, now that the Dungeon Shop nearby is gone. Boo-hoo...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:807-804"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:881",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01565601}ですね？",
+  "en": "{var:01565601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:881-880",
+   "SIR02_01:991-990"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:885",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01575601}こで / ￥{var:01585601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01575601} for ￥{var:01585601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SIR02_01:885-883",
+   "SIR02_01:995-993"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:921",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「うーーん　このウォーターガンの / かがやきといったら　たまらない！",
+  "en": "Oooh, just look at the gleam on this water gun! It's too much!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:921-919"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:926",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "ピュッとでる　みずのでかたも / もうしぶんない！ / あいかわらず / いいしごと　してますなぁ！",
+  "en": "And the way the water squirts out? Flawless! That's what I call craftsmanship, same as ever!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:926-923"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:1036",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "わたしもよ / りくにあがったおかげで / サクラを　やるひつようが / なくなったのよ",
+  "en": "Me, too. Now that we've come up on land, there's no more need for me to be a shill.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:1036-1033"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:1047",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カオルを　おってきたら / こんなにも　ながく / たびをしたんだね",
+  "en": "We've come such a long way on this journey, just following after Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:1047-1044",
+   "SIR02_02:69-66",
+   "SIR02_03:39-36",
+   "SIR02_04:140-137",
+   "HKD01_08:106-103",
+   "HKD02_01:1546-1543",
+   "HKD02_02:68-65",
+   "HKD02_03:54-51",
+   "HKD02_04:144-141",
+   "HKD02_05:517-514",
+   "HKD02_06:395-392",
+   "HKD02_07:462-459",
+   "HKD02_08:96-93",
+   "HKD02_09:788-785",
+   "HKD02_10:442-439",
+   "COH01_04:1145-1142",
+   "DBM02_01:1812-1809",
+   "DBM02_04:91-88",
+   "DBM02_05:32-29",
+   "DBM02_06:62-59",
+   "DBM02_07:56-53",
+   "DBM02_08:203-200",
+   "DBM02_09:104-101",
+   "DBM02_11:30-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:1051",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ほんとのたびだったら / まちのあちこちを　ゆっくりと / みてまわってみたいのに",
+  "en": "If this were a real trip, I'd want to take my time and look around all the towns.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:1051-1049",
+   "SIR02_02:73-71",
+   "SIR02_03:43-41",
+   "SIR02_04:144-142",
+   "HKD01_08:110-108",
+   "HKD02_01:1550-1548",
+   "HKD02_02:72-70",
+   "HKD02_03:58-56",
+   "HKD02_04:148-146",
+   "HKD02_05:521-519",
+   "HKD02_06:399-397",
+   "HKD02_07:466-464",
+   "HKD02_08:100-98",
+   "HKD02_09:792-790",
+   "HKD02_10:446-444",
+   "COH01_04:1149-1147",
+   "DBM02_01:1816-1814",
+   "DBM02_04:95-93",
+   "DBM02_05:36-34",
+   "DBM02_06:66-64",
+   "DBM02_07:60-58",
+   "DBM02_08:207-205",
+   "DBM02_09:108-106",
+   "DBM02_11:34-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:1057",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「はやく　ザッショへゆこう / なにか　だいじなものが / あるみたいだからさ",
+  "en": "Let's hurry on to Zassho. It sounds like there's something important there.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:1057-1054",
+   "SIR02_02:79-76",
+   "SIR02_03:49-46",
+   "SIR02_04:150-147",
+   "HKD01_08:116-113",
+   "HKD02_01:1556-1553",
+   "HKD02_02:78-75",
+   "HKD02_03:64-61",
+   "HKD02_04:154-151",
+   "HKD02_05:527-524",
+   "HKD02_06:405-402",
+   "HKD02_07:472-469",
+   "HKD02_08:106-103",
+   "HKD02_09:798-795",
+   "HKD02_10:452-449",
+   "COH01_04:1155-1152",
+   "DBM02_01:1822-1819",
+   "DBM02_04:101-98",
+   "DBM02_05:42-39",
+   "DBM02_06:72-69",
+   "DBM02_07:66-63",
+   "DBM02_08:213-210",
+   "DBM02_09:114-111",
+   "DBM02_11:40-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:1076",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なにを　ボーッとしてんだい / ザッショへ　いそぐよ　パル",
+  "en": "What are you daydreaming for? Hurry along to Zassho, Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:1076-1074",
+   "SIR02_02:98-96",
+   "SIR02_03:68-66",
+   "SIR02_04:169-167",
+   "HKD01_08:135-133",
+   "HKD02_01:1575-1573",
+   "HKD02_02:97-95",
+   "HKD02_03:83-81",
+   "HKD02_04:173-171",
+   "HKD02_05:546-544",
+   "HKD02_06:424-422",
+   "HKD02_07:491-489",
+   "HKD02_08:125-123",
+   "HKD02_09:817-815",
+   "HKD02_10:471-469",
+   "COH01_04:1174-1172",
+   "DBM02_01:1841-1839",
+   "DBM02_04:120-118",
+   "DBM02_05:61-59",
+   "DBM02_06:91-89",
+   "DBM02_07:85-83",
+   "DBM02_08:232-230",
+   "DBM02_09:133-131",
+   "DBM02_11:59-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:1079",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "せっかく　みんなが / てをかしてくれるんだからさ",
+  "en": "Everybody's gone to the trouble of lending us a hand, after all.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:1079-1078",
+   "SIR02_02:101-100",
+   "SIR02_03:71-70",
+   "SIR02_04:172-171",
+   "HKD01_08:138-137",
+   "HKD02_01:1578-1577",
+   "HKD02_02:100-99",
+   "HKD02_03:86-85",
+   "HKD02_04:176-175",
+   "HKD02_05:549-548",
+   "HKD02_06:427-426",
+   "HKD02_07:494-493",
+   "HKD02_08:128-127",
+   "HKD02_09:820-819",
+   "HKD02_10:474-473",
+   "COH01_04:1177-1176",
+   "DBM02_01:1844-1843",
+   "DBM02_04:123-122",
+   "DBM02_05:64-63",
+   "DBM02_06:94-93",
+   "DBM02_07:88-87",
+   "DBM02_08:235-234",
+   "DBM02_09:136-135",
+   "DBM02_11:62-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:1102",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ザッショにゆくんだったら / うしろがみでもつかって / パーッと・・・",
+  "en": "If we're going to Zassho, let's just use Ushirogami and whoosh...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_01:1102-1099",
+   "SIR02_02:124-121",
+   "SIR02_03:94-91",
+   "SIR02_04:195-192",
+   "HKD01_08:161-158",
+   "HKD02_01:1601-1598",
+   "HKD02_02:123-120",
+   "HKD02_03:109-106",
+   "HKD02_04:199-196",
+   "HKD02_05:572-569",
+   "HKD02_06:450-447",
+   "HKD02_07:517-514",
+   "HKD02_08:151-148",
+   "HKD02_09:843-840",
+   "HKD02_10:497-494",
+   "COH01_04:1200-1197",
+   "DBM02_01:1867-1864",
+   "DBM02_04:146-143",
+   "DBM02_05:87-84",
+   "DBM02_06:117-114",
+   "DBM02_07:111-108",
+   "DBM02_08:258-255",
+   "DBM02_09:159-156",
+   "DBM02_11:85-82"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_01:1105",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "いけないんだったっけ / あさぢえだった　スマン",
+  "en": "...Oh, right. We can't do that, can we? Didn't think that one through. Sorry.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_01:1105-1104",
+   "SIR02_02:127-126",
+   "SIR02_03:97-96",
+   "SIR02_04:198-197",
+   "HKD01_08:164-163",
+   "HKD02_01:1604-1603",
+   "HKD02_02:126-125",
+   "HKD02_03:112-111",
+   "HKD02_04:202-201",
+   "HKD02_05:575-574",
+   "HKD02_06:453-452",
+   "HKD02_07:520-519",
+   "HKD02_08:154-153",
+   "HKD02_09:846-845",
+   "HKD02_10:500-499",
+   "COH01_04:1203-1202",
+   "DBM02_01:1870-1869",
+   "DBM02_04:149-148",
+   "DBM02_05:90-89",
+   "DBM02_06:120-119",
+   "DBM02_07:114-113",
+   "DBM02_08:261-260",
+   "DBM02_09:162-161",
+   "DBM02_11:88-87"
+  ],
+  "status": "done"
+ }
+]

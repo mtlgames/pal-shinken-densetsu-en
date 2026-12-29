@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_183B:24",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「おい！　パル！",
+  "en": "Hey! Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_183B:24-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183B:132",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「パル！ / のこるは　ノストラダムスだけだ！",
+  "en": "Pal! Only Nostradamus is left now!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_183B:132-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183B:211",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「あとは　まかしておけ！ / カオルちゃんは　オレらが / しっかり　まもってやる！",
+  "en": "Leave the rest to us! We'll keep Kaoru-chan good and safe!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_183B:211-208"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_183B:213",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "さぁ　いけ　パル！",
+  "en": "Now get going, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_183B:213-213"
+  ],
+  "status": "done"
+ }
+]

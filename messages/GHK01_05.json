@@ -1,0 +1,100 @@
+[
+ {
+  "id": "GHK01_05:16",
+  "box": "speech",
+  "speaker": "せいじか",
+  "by": "せいじか",
+  "jp": "「もっとおいしい / アイスはないのかな / わたしはアイスが　すきなのだよ",
+  "en": "Is there no tastier ice cream to be had? I am very fond of ice cream, you know.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "GHK01_05:16-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_05:22",
+  "box": "speech",
+  "speaker": "せいじか",
+  "by": "せいじか",
+  "jp": "「きみたち　アイス　たべた～？ / あたまのなかが　とろけるように / おいしいんだよ！",
+  "en": "Have you folks had some ice creeeam? It's so good, it makes your brain melt!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "GHK01_05:22-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_05:38",
+  "box": "speech",
+  "speaker": "せいじか",
+  "by": "せいじか",
+  "jp": "「まいにちアイスをたべれるだって",
+  "en": "Ice cream every single day, you say?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "GHK01_05:38-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_05:42",
+  "box": "text",
+  "speaker": "",
+  "by": "せいじか",
+  "jp": "じょうだんじゃない！ / そんなことになると / ふとりすぎてしまう",
+  "en": "You must be joking! If I did that, I'd get far too fat!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "GHK01_05:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_05:47",
+  "box": "speech",
+  "speaker": "せいじか",
+  "by": "せいじか",
+  "jp": "「あ～　あ～あ～ / ゴホンッ！",
+  "en": "Ah, ahh, ahhh... AHEM!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "GHK01_05:47-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_05:51",
+  "box": "text",
+  "speaker": "",
+  "by": "せいじか",
+  "jp": "え～　わたくしが～ / と～せんした / あかつきには～",
+  "en": "Errr, when I am e-leeected to office...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "GHK01_05:51-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_05:56",
+  "box": "text",
+  "speaker": "",
+  "by": "せいじか",
+  "jp": "う～ / まいにちアイスを / たべられるように　することを / ちかいマ～ス！",
+  "en": "Errr... I hereby pledge that we shall all be able to eat ice cream every daaay!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "GHK01_05:56-53"
+  ],
+  "status": "done"
+ }
+]

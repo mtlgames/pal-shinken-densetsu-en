@@ -1,0 +1,72 @@
+[
+ {
+  "id": "HKD02_08:16",
+  "box": "speech",
+  "speaker": "やくにん",
+  "by": "やくにん",
+  "jp": "「いいんかい？　オレには / かんけいないね / きゅうりょうさえもらえれば",
+  "en": "The Committee? No concern of mine. Just so long as I get my pay.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_08:16-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_08:29",
+  "box": "text",
+  "speaker": "",
+  "by": "やくにん",
+  "jp": "たしか　ひがしのはしを / わたったところだったと / おもったんだけど・・・",
+  "en": "I think it was somewhere across the bridge to the east, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_08:29-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_08:49",
+  "box": "speech",
+  "speaker": "やくにん",
+  "by": "やくにん",
+  "jp": "「そ　そうか　いいんかいは / なくなっちまったのか・・・",
+  "en": "Th-that so. The Committee's gone, is it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_08:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_08:54",
+  "box": "text",
+  "speaker": "",
+  "by": "やくにん",
+  "jp": "また　しごとを / さがさないとなぁ / かあちゃんに / なんていおうか・・・",
+  "en": "I'll have to look for work again. What am I going to tell the wife...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_08:54-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_08:60",
+  "box": "speech",
+  "speaker": "やくにん",
+  "by": "やくにん",
+  "jp": "「このまちの　ひがしのはしは / つうこうしょうが　なければ / とおしてもらえんぞ",
+  "en": "They won't let you across the bridge to the east of this town without a pass.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_08:60-57"
+  ],
+  "status": "done"
+ }
+]

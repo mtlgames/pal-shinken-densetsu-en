@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_141C:2",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「パルさん　ふしぎなこえが / きこえなくなりました",
+  "en": "Pal-san, I can no longer hear that strange voice.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_141C:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_141C:5",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "そのせいか　みんなも　すっかり / もとに　もどったみたいです",
+  "en": "Perhaps that is why everyone seems to be completely back to normal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_141C:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_141C:9",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "にんげんを　まっさつするという / ぎだいも　ぜんいんいっちで / なくなりました",
+  "en": "The motion to wipe out the humans has been dropped as well, by unanimous vote.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_141C:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_141C:13",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "おせわになった　おれいに / みなさんを　まちまで / あんないしてあげます",
+  "en": "To thank you for all you have done, we will show you the way to the town.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_141C:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_141C:16",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "パルさんが　そだてた / きのところへ　きてください",
+  "en": "Please come to the tree that you grew, Pal-san.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_141C:16-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_141C:18",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "みんな　まっていますから・・・",
+  "en": "Everyone will be waiting for you...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_141C:18-18"
+  ],
+  "status": "done"
+ }
+]

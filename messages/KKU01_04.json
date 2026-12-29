@@ -1,0 +1,142 @@
+[
+ {
+  "id": "KKU01_04:20",
+  "box": "speech",
+  "speaker": "めがみ",
+  "by": "めがみ",
+  "jp": "「オタクたちが　ボクのちからを / かりたいって？",
+  "en": "So, you people wish to borrow my power?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_04:20-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_04:24",
+  "box": "text",
+  "speaker": "",
+  "by": "めがみ",
+  "jp": "ボクが　あこがれている / はやてがみを　なかまにしたら / いっしょに　いってあげよう",
+  "en": "If you get Hayategami, whom I, um, rather look up to, to join you, then I'll come along.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_04:24-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_04:29",
+  "box": "speech",
+  "speaker": "めがみ",
+  "by": "めがみ",
+  "jp": "「はやてがみが　いるんだったら / ボクも　いっしょに　いくよ",
+  "en": "Well, if Hayategami is with you, I'll come along too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_04:29-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_04:33",
+  "box": "text",
+  "speaker": "",
+  "by": "めがみ",
+  "jp": "う～ん　そうだな / びんぼうがみさんが　いちばん / めざとそうだからぁ",
+  "en": "Hmm, let me see. Binbogami-san looks like the one with the most roving eye, sooo...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_04:33-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_04:36",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おいおい・・・",
+  "en": "Hey, hey now...",
+  "pre": "{callback:0868}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_04:36-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_04:41",
+  "box": "speech",
+  "speaker": "めがみ",
+  "by": "めがみ",
+  "jp": "「ボクのちからがあれば / めざとさ　のうりょくアップ / まちがいなしだしね",
+  "en": "With my power, your Sharp Eye ability goes up. That's guaranteed, you know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_04:41-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_04:44",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・",
+  "en": "...",
+  "pre": "{callback:0768}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_04:44-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_04:47",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "めがみが / なかまになった！",
+  "en": "Megami joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_04:47-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_04:104",
+  "box": "speech",
+  "speaker": "めがみ",
+  "by": "めがみ",
+  "jp": "「え？　うしろがみは / どこにいるかって？",
+  "en": "Huh? Where's Ushirogami, you ask?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_04:104-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_04:121",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "めがみの　ぼうえんきょう / みつけにくい　たからものも / みつけられる",
+  "en": "Megami's telescope. It can find even treasures that are hard to spot.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_04:121-119"
+  ],
+  "status": "done"
+ }
+]

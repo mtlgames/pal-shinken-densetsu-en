@@ -1,0 +1,436 @@
+[
+ {
+  "id": "EV_140D:2",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お　おい！ / ありゃあ　どうしたんだ？",
+  "en": "H-Hey! What's going on over there?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:6",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ひとが　つかまってるよ / ちょっと　まってて",
+  "en": "There are people locked up in there. Wait here a moment.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:9",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　おどろいたよ",
+  "en": "Dear, you won't believe this.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:9-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:12",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「どうした？",
+  "en": "What is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:12-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:15",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「どうしたの？",
+  "en": "What's the matter?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:15-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:19",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「それが　ここに　すんでる / どうぶつたちは・・・",
+  "en": "Well, it's the animals who live here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:22",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "にんげんのことを / すごく　にくんでるらしんだよ",
+  "en": "It seems they really hate humans.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:22-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:26",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "それで　たまに　まよってくる / にんげんたちをさ　ああやって / つかまえては・・・",
+  "en": "And when some humans lose their way and wander in now and then, they catch them, like that, and...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:31",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お　おい　かあちゃん！ / つ　つかまえて / ど　どうしてるってぇ",
+  "en": "H-Hey, Ma! They c-catch them and... a-and do what?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:31-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:34",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・ゴクッ",
+  "en": "...Gulp.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:39",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そのあとは　ニヤッとわらってさ / おしえて　くれなかったんだよ / ライオンがさ・・・",
+  "en": "After that he just grinned and wouldn't tell me the rest. The lion, I mean...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:39-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:43",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・か　かあちゃん / それって　スゲェこわいぞ！",
+  "en": "...M-Ma, that's real scary!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:43-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:46",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「それって　もしかして・・・",
+  "en": "You don't think that means...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:46-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:51",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ユキト　やめろ！ / それいじょう　かんがえても / くちにだすんじゃねぇ！",
+  "en": "Yukito, stop! Think it if you gotta, but don't you say it out loud!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:51-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:56",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・でも　ボクらだって / いつか　つかまって / その・・・",
+  "en": "...But one of these days they might catch us too, and... you know...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:56-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:61",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「それは　たぶん　だいじょうぶさ / アタイらは　じんつうりきで / まもられてるからね",
+  "en": "I don't think there's any fear of that. We're protected by our divine power, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:61-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:66",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そういうこと！ / だから　みためが　にんげんでも / もんだいは　ねぇってことさ",
+  "en": "There you go! So we may look human, but it ain't a problem.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:66-63"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:70",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「えっ？ / ボクは　にんげんだよ",
+  "en": "What? But I am human.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:70-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:74",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「だから　ユキトは　あまり / はなれて　あるかないようにね",
+  "en": "That's why you mustn't stray too far from us, Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:74-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:78",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「だけど　あのひとたちを / なんとかしてあげないと",
+  "en": "But we have to do something for those people.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:78-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:82",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "おなじ　にんげんとして / このまま　みすごすことなんて / そんなのできない！",
+  "en": "I'm a human being just like them. I can't simply look the other way!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:85",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ねぇ　ボクたちは　おそわれる / しんぱいが　ないんだよね",
+  "en": "Listen, we don't have to worry about being attacked, do we?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:85-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:90",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "だったら　ボクらで / どうぶつのまちのだいひょうに / かけあってみようよ / ね　パル？",
+  "en": "Then let's go and talk to the Animal Town's representatives ourselves. Right, Pal?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_140D:90-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:94",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルッ！ / キミも　にんげんなんだろ？",
+  "en": "Pal! You're human too, aren't you!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:94-93"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:98",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おなじ　にんげんが　めのまえで / えさになるのを　だまって / みてるなんてできないはずだ！",
+  "en": "You can't just stand by and watch while other humans get eaten right in front of you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:98-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:100",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうだよね　パル？",
+  "en": "Isn't that right, Pal?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_140D:100-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:105",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "よかった　じゃあ　みんなで / だいひょうを　さがして / おねがいに　いこうよ",
+  "en": "Thank goodness. Then let's all look for the representatives and go and ask them.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:105-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:108",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「わかったよ　ユキト",
+  "en": "All right, Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:108-107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:111",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「まぁ　つきあってやるか",
+  "en": "Eh, guess I'll tag along.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:111-110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:116",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「でも　きをつけなよ / ことばを　しゃべるとはいっても / もうじゅうも　いるんだからね",
+  "en": "But be careful. They may be able to talk, but some of them are fierce beasts, remember.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140D:116-113"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140D:119",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「わかってるって！",
+  "en": "I know, I know!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140D:119-118"
+  ],
+  "status": "done"
+ }
+]

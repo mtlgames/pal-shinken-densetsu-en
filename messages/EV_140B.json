@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_140B:29",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「きんきゅうじたいです / せきに　おもどりください",
+  "en": "This is an emergency. Please return to your seats.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140B:29-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140B:169",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「みなさん　あわてずに / はなしを　きいてください",
+  "en": "Everyone, please stay calm and listen to me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140B:169-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140B:173",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "とうきは　ただいま / げんいんふめいのこしょうで / こうどが　さがっております",
+  "en": "Due to a malfunction of unknown cause, this aircraft is now losing altitude.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140B:173-171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140B:177",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "そのため　ただいまより / ふじちゃくのたいせいに / はいります",
+  "en": "We will therefore begin preparing for a crash landing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140B:177-175"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140B:180",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "すこし　ゆれますが / ごしんぱい　ありません",
+  "en": "There will be some shaking, but there is no need for concern.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140B:180-179"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140B:184",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "ベルトを　しめて / そのままのたいせいで / たいきしてください",
+  "en": "Please fasten your seat belts and remain in that position.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140B:184-182"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140B:345",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「ただいま　とうきは / ザッショさばくこうえんないに / ふじちゃく　いたしました",
+  "en": "This aircraft has now crash-landed inside the Zassho Desert Park.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_140B:345-342"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_140B:348",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "しばらく　そのまま　おせきに / ついていてください",
+  "en": "Please remain in your seats for a little while longer.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_140B:348-347"
+  ],
+  "status": "done"
+ }
+]

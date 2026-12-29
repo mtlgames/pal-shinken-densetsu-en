@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_002:17",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルッ！",
+  "en": "Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_002:17-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_002:22",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「パル　パルッ！ / もう　パルったら　ぐっすり / ねているんだから・・・",
+  "en": "Pal, Pal! Oh, Pal, you sleepyhead, you're out like a light...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_002:22-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_002:29",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "おきた？ / ただいま　パル / さみしくなかった？",
+  "en": "Are you awake? I'm home, Pal. Were you lonely?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_002:29-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_002:32",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "はい　これ / いつものおみやげよ",
+  "en": "Here, this is for you. It's your usual souvenir.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_002:32-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_002:36",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "・・・どうしたの？ / たべないの？ / ほら　たべなさい",
+  "en": "...What's wrong? Aren't you going to eat it? Go on, eat up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_002:36-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_002:39",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "おまえは　なにも　しんぱい / しなくていいのよ",
+  "en": "You don't have to worry about a thing, silly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_002:39-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_002:43",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "だいじょうぶ　おまえのことは / いまから　おばさんに / ちゃんと　はなすからね",
+  "en": "It'll be all right. I'm going to go and have a proper talk with my aunt about you right now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_002:43-41"
+  ],
+  "status": "done"
+ }
+]

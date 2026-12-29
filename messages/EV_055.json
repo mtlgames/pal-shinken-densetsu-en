@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_055:2",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「ええっ！？ / あっしが　いくんでやんすか？",
+  "en": "Whaaat!? You want ME to go, aye?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_055:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_055:5",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "せんちょう　そんなこと / いってましたか・・・",
+  "en": "So that's what the Captain said, is it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_055:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_055:9",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "なんか　すっかり　あのヒトに / いれこんじまって・・・ / ひとづま　だってのにねぇ・・・",
+  "en": "He's gone completely soft on her, he has... And her a married woman, too...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_055:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_055:13",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "あっしは　りょうりしか / のうのない　おとこで / やんすからね",
+  "en": "Me, I'm a man with no talent for anything but cooking, aye.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_055:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_055:16",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "もうひとり / うでっぷしのつよいのを・・・",
+  "en": "We'll want one more, somebody with a strong pair of arms...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_055:16-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_055:18",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "おーい！",
+  "en": "Heeey!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_055:18-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_055:39",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「むくちなやろうですが / ちからだけは　まけやせんぜ / さあ　まいりやしょう",
+  "en": "He's a quiet one, but nobody's got him beat for muscle. Right, let's be off, aye!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_055:39-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_055:43",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "ふくちょうと / せんいんが / なかまになった！",
+  "en": "The First Mate and the Sailor joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_055:43-41"
+  ],
+  "status": "done"
+ }
+]

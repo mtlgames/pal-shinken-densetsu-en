@@ -1,0 +1,44 @@
+[
+ {
+  "id": "EV_184:254",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ユキト！",
+  "en": "Yukito!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_184:254-253"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_184:257",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ノストラダムスは　このなかか？",
+  "en": "Is Nostradamus in here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_184:257-256"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_184:260",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "あのヤロウ　こいつをつかって / にげるつもりだな！",
+  "en": "That crook! He's planning to use this thing to get away!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_184:260-259"
+  ],
+  "status": "done"
+ }
+]

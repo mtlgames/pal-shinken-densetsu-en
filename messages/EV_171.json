@@ -1,0 +1,44 @@
+[
+ {
+  "id": "EV_171:41",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「おう　きづいたかい / うんよく　パトロールしてた / なかまが　みつけたんだ",
+  "en": "Hey, you're awake! You got lucky. Some of our people were out on patrol, and they found you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_171:41-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_171:46",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "まったく / たった　４にんで / むかってくなんて / ムチャすぎるぜ",
+  "en": "Honestly, taking that lot on with just the four of you! That's way too reckless!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_171:46-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_171:50",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "ま　きょうは　やすんでいきな / みせは　しめてあるから / ゆっくりしてくれや",
+  "en": "Anyway, you stay here and rest today. I've closed up shop, so take it nice and easy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_171:50-48"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,492 @@
+[
+ {
+  "id": "EV_112:1",
+  "box": "speech",
+  "speaker": "こえ",
+  "by": "こえ",
+  "jp": "「まちたまえ！",
+  "en": "Wait right there!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:63",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「・・・おまえが　ここに / もどってきた　ということは / キュリーはしくじったか・・・",
+  "en": "...If you have come back here, then Curie must have failed...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:63-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:67",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "おちょうしものだったが / キュリーを　たおした / その　ちから・・・",
+  "en": "Curie was a frivolous fellow, but the strength it took to defeat him...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:67-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:70",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "すなおに / みとめようではないか！",
+  "en": "I admit it, freely and frankly!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:70-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:87",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「パルよ　じつのところ　わたしは / おまえのような　おとこが / だいすきなのだ",
+  "en": "To tell you the truth, Pal, I am extremely fond of men like you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:87-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:103",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「もくてきに　むかい　ひたすら / つきすすむ　てつのような　いし / そして・・・",
+  "en": "An iron will that drives straight on toward its goal. And...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:103-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:119",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「はがねのように　きたえられた / そのからだ　ひさびさに / ほねのあるヤツに　であえた",
+  "en": "A body tempered like steel. It has been a long time since I met a man with such backbone.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:119-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:135",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「そんなヤツと　やりあえる / そうおもうと　うれしくて / しかたがないのだ",
+  "en": "To cross swords with such a man! When I think of it, I cannot contain my joy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:135-132"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:151",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「そこでだ！ / そんなおまえに　ささやかな / プレゼントを　よういした",
+  "en": "And so! For a man like you, I have prepared a modest present.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:151-148"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:167",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「わたしとのたたかいで / もし　おまえが　かてば / プレゼントを　やろう",
+  "en": "If you win your battle with me, the present is yours.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:167-164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:183",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「おまえのいちばんほしいもの / カオルを　かえしてやろう",
+  "en": "The thing you want most in the world. I shall give Kaoru back to you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:183-181"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:186",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なんだって！！",
+  "en": "What did you say!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:186-185"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:190",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「カオルを　かえすって！ / カオルは　ここに　いるんだね",
+  "en": "Give Kaoru back! Then Kaoru is here, is she?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:190-188"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:195",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「ふふん　われわれは / ノストラダムスさま　じきじきの / ごめいれいで",
+  "en": "Heh. On the direct orders of Nostradamus-sama himself,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:195-192"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:199",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "カオルを　ノストラダムスさまの / もとまで　ごそうする / とちゅうだったのだ！",
+  "en": "we were in the middle of escorting Kaoru to Nostradamus-sama!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:199-197"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:204",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "しかし / がっこうから　アネスカまでの / ごそうという　あまりにも / かんたんな　にんむに",
+  "en": "However, escorting her from the school to Anesca proved to be far too simple a mission.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:204-201"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:207",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "つねに　ぜんりょくで / しめいをはたす　わたしも",
+  "en": "Even I, who always carry out my duty with all my might,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:207-206"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:210",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "ここにきて　すこし / きが　ゆるんできていた・・・",
+  "en": "had begun to let my guard down a little by the time we came here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:210-209"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:214",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "そこへ　ようやく / おまえが　あらわれたと / いうわけだ",
+  "en": "And then, at long last, you appeared.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:214-212"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:216",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "ついでに　おしえてやろう",
+  "en": "Let me tell you one thing more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:216-216"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:219",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "カオルを / つれさる　さくせん",
+  "en": "The operation to abduct Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:219-218"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:222",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "あれは　このわたしが / じきじきに　おこなったものだ",
+  "en": "I was the one who carried it out, in person.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:222-221"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:226",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "あのときの　イヌとネコには / かわいそうなことをしたがな / ・・・・・・",
+  "en": "I did feel sorry for that dog and cat back then. ......",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:226-224"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:231",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "どんな　ささいな / じゃまものも / わたしは　ぜんりょくで / はいじょする！！",
+  "en": "However trivial the obstacle, I eliminate it with all my might!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:231-228"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:235",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「まったく / よく　くちがまわるやろうだな",
+  "en": "Sheesh. This guy sure does love to hear himself talk.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:235-233"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:238",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「ザコは　だまっていろ！！",
+  "en": "Small fry will keep silent!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:238-237"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:240",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "さぁ　パルよ・・・",
+  "en": "Now, Pal...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:240-240"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:245",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "これで　おまえも / ほんきで　わたしを / たおすきに / なったことだろう",
+  "en": "By this time, you too must be determined to defeat me in earnest.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:245-242"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:249",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "さぁ　われわれのたたかいに / ふさわしい　ぶたいは / よういされた！",
+  "en": "Come, a stage worthy of our battle has been set!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:249-247"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:252",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "あとは　ぜんりょくで / ぶつかりあうのみ！！",
+  "en": "All that remains is to clash with all our might!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:252-251"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:255",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "ノストラダムスいいんかいで / もっとも　まるい　おとこ！",
+  "en": "The Nostradamus Committee's most well-rounded man!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:255-254"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:259",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "この　ガリレオたいさが / おまえたちを / まるめこんでやる！！",
+  "en": "I, Colonel Galileo, will run rings around you all!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:259-257"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:263",
+  "box": "text",
+  "speaker": "",
+  "by": "ガリレオたいさ",
+  "jp": "いでよ！ / わが　せいえいぶたい！ / ガリレオしてんのう！！",
+  "en": "Come forth, my elite unit! The Galileo Four!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:263-261"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:420",
+  "box": "speech",
+  "speaker": "ガリレオしてんのう",
+  "by": "ガリレオしてんのう",
+  "jp": "「ガリレオン・メカ　はっしん！",
+  "en": "Galileon Mecha, launch!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_112:420-419"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_112:424",
+  "box": "speech",
+  "speaker": "ガリレオたいさ",
+  "by": "ガリレオたいさ",
+  "jp": "「パル・・・ザコども / かかってこい！！",
+  "en": "Pal... and you small fry! Come at me!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_112:424-422"
+  ],
+  "status": "done"
+ }
+]

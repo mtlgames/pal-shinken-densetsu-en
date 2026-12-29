@@ -1,0 +1,397 @@
+[
+ {
+  "id": "MNT03_01:745",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「みんなに　あったら / よろしくつたえてくれよな",
+  "en": "If you see the others, tell 'em I said hi, all right?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:745-743"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:750",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「おや　パルじゃないか！ / どうしたんだ　ひとりで",
+  "en": "Hey, if it isn't Pal! What're you doing here all by yourself?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:750-748"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:754",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "ふ～ん　せかいを / ひとりでまわっているのか / まあ　がんばんなよ",
+  "en": "Huh. So you're going around the world on your own. Well, hang in there, kid.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:754-752"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:759",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "アタイかい？　いいんかいの / さわぎで　とうぶん / がっこうは　やすみらしいから / しばらくは　のんびりしてるよ",
+  "en": "Me? Looks like there's no school for a good while, with all this Committee fuss. So I'm just taking it easy for now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:759-756"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:762",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "みんなに　あったら / よろしくつたえてくれよな",
+  "en": "If you see the others, tell 'em I said hi, all right?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:762-761"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:769",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「おや　またあったね / カオルはカミシマにいただろ？",
+  "en": "Hey, we meet again! Kaoru was in Kamishima, right?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:769-767"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:788",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「いいんかいさわぎの　おかげで / とうぶん　シラクサは / なおらないんだろうな・・・",
+  "en": "Thanks to all this Committee fuss, I guess Syracuse won't get fixed for a good long while...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:788-785"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:790",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "は～あ・・・",
+  "en": "Haaah...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:790-790"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:821",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「シラクサにあった / へんなきかいは　いいんかいの / ものだったらしいわ",
+  "en": "I hear that weird machine they had in Syracuse belonged to the Committee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:821-818"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:824",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "まったく　とんでもない / そしきだったわね！",
+  "en": "Honestly, what an outrageous organization!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:824-823"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:854",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「モリをもった　よろいすがたは / いいんかいの　れんちゅうかと / おもっておったが",
+  "en": "Those figures in armor, carrying harpoons... I'd always taken them for the Committee's lot.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:854-851"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:858",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "どうやら　ちがうらしい / やつらはいったい / なにものなんじゃろうな？",
+  "en": "But it seems I was wrong. What in the world can they be, I wonder?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:858-856"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:893",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「ぼく　みたんだよ！ / ウソじゃないって！",
+  "en": "I saw it! I'm not making it up!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:893-891"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:897",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "マンホールの　なかから / へんなひとが　でてきたんだよ！ / ほんとだよ！",
+  "en": "A strange person came out of the manhole! Honest!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:897-895"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:978",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01655601}ですね？",
+  "en": "{var:01655601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:978-977"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:982",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01665601}こで / ￥{var:01675601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01665601} for ￥{var:01675601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "MNT03_01:982-980"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:1016",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「う～む　ボクは / りくがふじょうするという",
+  "en": "Hmmm... The land rose up out of the sea...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:1016-1014",
+   "MNT03_02:31-29",
+   "MNT03_03:559-557",
+   "MNT03_04:134-132",
+   "MNT03_06:167-165",
+   "MNT03_07:118-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:1020",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "せいきのだいじけんを / まのあたりに / してしまったんだ・・・ゴクリ",
+  "en": "...and I saw it happen, right before my very eyes. The event of the century... (gulp)",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:1020-1018",
+   "MNT03_02:35-33",
+   "MNT03_03:563-561",
+   "MNT03_04:138-136",
+   "MNT03_06:171-169",
+   "MNT03_07:122-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:1026",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ザッショかあ / でも　チョットほうこうが / ちがうんでないかい　パル",
+  "en": "Zassho, huh? But, um, aren't we going in slightly the wrong direction, Pal?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:1026-1023",
+   "MNT03_02:41-38",
+   "MNT03_03:569-566",
+   "MNT03_04:144-141",
+   "MNT03_06:177-174",
+   "MNT03_07:128-125"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:1036",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ん～ん　けっこう / とおくまできたね",
+  "en": "Mmm, we've come quite a long way, haven't we?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:1036-1034",
+   "MNT03_02:51-49",
+   "MNT03_03:579-577",
+   "MNT03_04:154-152",
+   "MNT03_06:187-185",
+   "MNT03_07:138-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:1042",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ザッショにいくよりも / じゅうようなことが / あったのかい",
+  "en": "Was there something more important than going to Zassho?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:1042-1039",
+   "MNT03_02:57-54",
+   "MNT03_03:585-582",
+   "MNT03_04:160-157",
+   "MNT03_06:193-190",
+   "MNT03_07:144-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:1045",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "そうじゃないなら　いそいで / ザッショへむかわなきゃね",
+  "en": "If not, we'd better hurry along to Zassho!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:1045-1044",
+   "MNT03_02:60-59",
+   "MNT03_03:588-587",
+   "MNT03_04:163-162",
+   "MNT03_06:196-195",
+   "MNT03_07:147-146"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:1055",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なあ　こんなところまできて / どうするんだ",
+  "en": "Hey, what're we gonna do all the way out here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT03_01:1055-1053",
+   "MNT03_02:70-68",
+   "MNT03_03:598-596",
+   "MNT03_04:173-171",
+   "MNT03_06:206-204",
+   "MNT03_07:157-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:1059",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ま　パルがワザワザきたんだから / なんか　わすれものでも / あったんだろうけどさ",
+  "en": "Well, you came all this way on purpose, Pal, so I figure you must've forgot something.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:1059-1057",
+   "MNT03_02:74-72",
+   "MNT03_03:602-600",
+   "MNT03_04:177-175",
+   "MNT03_06:210-208",
+   "MNT03_07:161-159"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT03_01:1064",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お～い　パル / ザッショに　いくんじゃねえのか",
+  "en": "Heeey, Pal! Ain't we going to Zassho?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT03_01:1064-1062",
+   "MNT03_02:79-77",
+   "MNT03_03:607-605",
+   "MNT03_04:182-180",
+   "MNT03_06:215-213",
+   "MNT03_07:166-164"
+  ],
+  "status": "done"
+ }
+]

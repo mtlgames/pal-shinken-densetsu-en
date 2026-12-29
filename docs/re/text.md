@@ -122,6 +122,16 @@ Note: `SLPS_003.46` also uses standard `sprintf` `%s` / `%d` placeholders in a h
   - `0x8008E0E4` (8 × 17), `0x8008E2D0` (13 × 17), `0x8008E3B0` (3 × 16) hold equipment and status fields including numeric templates.
 - **ASCII/halfwidth-to-SJIS conversion data** at `0x80088410..0x800885C3` is excluded (used by `0x800194AC`).
 
+## Where the English lives (phase 6)
+
+- **Scenario:** `messages/<scene>.json`, one entry per dialogue box, made by `tools/units.py` (its docstring describes the fields). `script/SN` stays the
+  record of the original operands. A box is a run of consecutive `10` operands pushed last line first; identical boxes in all scenes share one entry, and
+  `refs` names every occurrence as SCENE:first-last operand. The build puts `pre` and `post` back around the text, wraps the English with `tools/fit.py`
+  (36 cells, 4 rows, 3 under a speaker's name) and spreads the lines over the operands; more pages than the original go in one operand with `{wait}{reset}`.
+- **Speaker names:** `messages/_speakers.json`, once per name; exceptions by scene in `messages/speaker_scenes.tsv` (ふくちょう is Co-Pilot on the plane).
+- **Everything else:** the `en` fields of `script/SLPS/SLPS.json` and `script/BATTLE/*.json`.
+- `tools/batches.py lint` checks all of it: every line translated, control codes, widths, byte limits of fixed fields, glossary, encoding.
+
 ## Phase 4 extraction and checks
 
 Run `python -X utf8 tools/extract.py --check` from the repository root. It checks both dump hashes, unpacks to a temporary directory, decodes and re-encodes each field and compares the Japanese and source metadata against `script/`. It ignores translations, notes and translation progress but checks the data flags. Without `--check` it generates the script and refuses to overwrite existing files unless explicitly forced. `--lang` selects the translation field (default `en`).

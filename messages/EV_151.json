@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_151:2",
+  "box": "speech",
+  "speaker": "ガードロボット",
+  "by": "ガードロボット",
+  "jp": "「シンニュウシャ　ハッケン！ / タダチニ　ハイジョスル！",
+  "en": "INTRUDER DETECTED! WILL REMOVE IMMEDIATELY!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_151:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_151:9",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おいおい！　うごくじゃないか！",
+  "en": "Whoa, whoa! It's moving!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_151:9-8"
+  ],
+  "status": "done"
+ }
+]

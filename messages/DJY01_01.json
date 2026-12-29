@@ -1,0 +1,333 @@
+[
+ {
+  "id": "DJY01_01:296",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「なんといっても / どうくつの　ぼうけんは / おとこのロマンだよな",
+  "en": "Say what you like, exploring caves is every man's dream!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:296-293"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:299",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "よーし！ / もういっかい　チャレンジだ",
+  "en": "All right! I'm giving it one more try!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:299-298"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:343",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「ちっ！ / てごわい　てきがおおいぜ！",
+  "en": "Tch! There are so many tough enemies in here!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:343-341"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:357",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「このダンジョンやには / いろいろな　アイテムが / おちているらしいの",
+  "en": "They say there are all sorts of items lying around in this Dungeon Shop.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:357-354"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:369",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "ねぇ・・・あたしのために / アイテムを / とってきてくれるのよね / ダーリン{heart}",
+  "en": "Sooo... you'll go and get some items just for me, won't you, darling?{heart}",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:369-366"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:379",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「う　うん！　がんばるよ！",
+  "en": "Y-yeah! I'll do my best!",
+  "pre": "{callback:0304}",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:379-378"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:402",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ぶんこぼんを / てにいれた！",
+  "en": "Pal got a Paperback!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:402-400"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:411",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ぶんこぼんを / みつけた",
+  "en": "Pal found a Paperback.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:411-409"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:436",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / フルフェイスを / てにいれた！",
+  "en": "Pal got a Full-Face Helmet!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:436-434"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:445",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / フルフェイスを / みつけた",
+  "en": "Pal found a Full-Face Helmet.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:445-443"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:470",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ジーパンを / てにいれた！",
+  "en": "Pal got some Jeans!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:470-468"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:479",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ジーパンを / みつけた",
+  "en": "Pal found some Jeans.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:479-477"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:504",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / コンパクトを / てにいれた！",
+  "en": "Pal got a Compact!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:504-502"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:513",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / コンパクトを / みつけた",
+  "en": "Pal found a Compact.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:513-511"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:575",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なんだか / テレビゲーム　みたいだね",
+  "en": "It feels a bit like being in a video game.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:575-573",
+   "DJY01_02:429-427"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:578",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "こんなのが　カミシマにあったら / いいのになぁ",
+  "en": "I wish we had something like this back in Kamishima.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:578-577",
+   "DJY01_02:432-431"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:583",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「う～ん / このしめった　におい！",
+  "en": "Mmm! That damp smell!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:583-581",
+   "DJY01_02:437-435"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:586",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "やっぱし　ダンジョンやの / なかは　いいかんじですなぁ",
+  "en": "Ah, there is just nothing like the inside of a Dungeon Shop.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:586-585",
+   "DJY01_02:440-439"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:591",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なんだい　パル / いさましいかおしちゃって",
+  "en": "What's this, Pal? Look at that brave face of yours!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:591-589",
+   "DJY01_02:445-443"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:595",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ひょっとして・・・ / ダンジョンやにきて / そのきに　なっちゃったのかい？",
+  "en": "Don't tell me... Has coming to the Dungeon Shop got you all fired up?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:595-593",
+   "DJY01_02:449-447"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:600",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おう！　けっこう / おもしろいじゃないか！",
+  "en": "Hey! This is actually pretty fun!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:600-598",
+   "DJY01_02:454-452"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:603",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ほかの　カミにも / おしえてやろう",
+  "en": "I gotta tell the other gods about it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_01:603-602",
+   "DJY01_02:457-456"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_01:607",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "げかいのやつらも / おもしろいもん / かんがえるじゃねぇか！",
+  "en": "Those folks in the world below sure know how to cook up a good time!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_01:607-605",
+   "DJY01_02:461-459"
+  ],
+  "status": "done"
+ }
+]

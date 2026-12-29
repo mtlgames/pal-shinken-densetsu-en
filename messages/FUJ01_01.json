@@ -1,0 +1,737 @@
+[
+ {
+  "id": "FUJ01_01:548",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「うわさには　きいていたけど / こんなに　くうきも　けしきも / すばらしいとは！",
+  "en": "I'd heard the stories, but I never imagined the air and the scenery would be this magnificent!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:548-545"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:552",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "えっ！？　うた？ / おれのうたが　ききたいの？ / ちがう？　あ　そう・・・",
+  "en": "Huh!? A song? You want to hear me sing? No? Oh. I see...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:552-550"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:560",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「うわさには　きいていたけど / こんなに　くうきも　けしきも / すばらしいとは！",
+  "en": "I'd heard the stories, but I never imagined the air and the scenery would be this magnificent!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:560-557"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:578",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「やまにのぼると　いいおんなに / みえるってきいたから / ここに　きてはみたけれど・・・",
+  "en": "They say a mountain climb makes any woman look beautiful, so I came all the way here, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:578-575"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:582",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "もう　３かも　たつっていうのに / だーれも　こえをかけて / くれないじゃないの！",
+  "en": "It's been three whole days, and not one single person has tried to chat me up!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:582-580"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:589",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「もう！　こえをかけられたら / コドモだったなんて・・・",
+  "en": "Oh, come on! Somebody finally talks to me, and it turns out to be a kid...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:589-587"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:591",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "いっしょうのふかくだわ",
+  "en": "This is the lowest moment of my life.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:591-591"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:640",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「いやあ　ここはほんとうに / いいところですなぁ！",
+  "en": "My, my, this truly is a lovely place!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:640-638",
+   "FUJ02_01:605-603"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:645",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「フン！　さっきまでいいおなごが / ぜんぜん　おらんと　わめいて / おったのは　ドコのだれじゃ！",
+  "en": "Hmph! And who was it just now, howling that there wasn't one pretty girl to be seen!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:645-642"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:649",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "わかいもんを　みると / すぐに　こうこうや / ぶるんじゃから",
+  "en": "The minute he sees young people, he starts playing the sweet old gentleman.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:649-647",
+   "FUJ02_01:614-612"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:661",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「いいとこだって　おやにいわれて / つれてこられたら",
+  "en": "My parents told me this was a great place and dragged me along, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:661-659"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:665",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "ゲーセンはないし / コンビニもない・・・ / おとなに　また　だまされた！",
+  "en": "There's no arcade, and no convenience store either... Grown-ups tricked me again!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:665-663"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:693",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「フジのやまを　のぼるには / ちょっとした　コツが / あるズラよ",
+  "en": "Climbing Mount Fuji? There's a bit of a knack to it, yep.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:693-690"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:696",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "だども　よそもんには / おしえてやれねぇズラ",
+  "en": "Can't go telling outsiders, though. Nope.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:696-695"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:704",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「よそもんには / フジのやまを　のぼるコツは / おしえられねぇズラ",
+  "en": "Can't tell outsiders the knack of climbing Mount Fuji. Nope.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:704-701"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:712",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「もう　しつこいズラね / しょうがない / おしえてやるズラ",
+  "en": "Stubborn, aren't you? Oh, all right. Reckon I'll tell you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:712-709"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:716",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "うえにすすむだけじゃ　だめズラ / みぎか　ひだりに　あしばが / みえたら　よこにすすむズラ",
+  "en": "Just going up won't do. See a foothold on your right or left? Go sideways, I reckon.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:716-714"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:720",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "あしばは　すべらんズラ / あとは　そのくりかえしで / ちょっとずつ　うえにすすむズラ",
+  "en": "Won't slip on a foothold, nope. Then just do it over and over, and go up bit by bit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:720-718"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:723",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "いつのまにか　ちょうじょうズラ / まぁ　せいぜい　きをつけるズラ",
+  "en": "Before you know it, you're at the top, yep. Well, mind you take care up there.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:723-722"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:729",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「まぁ　せいぜい　がんばるズラ",
+  "en": "Well, give it your best, I reckon.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:729-728"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:747",
+  "box": "speech",
+  "speaker": "ろうば",
+  "by": "ろうば",
+  "jp": "「えっ？ / ・・・なに？ / なんだってっ！",
+  "en": "Eh? ...What? What did you say!?",
+  "pre": "{callback:0108}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:747-744"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:750",
+  "box": "text",
+  "speaker": "",
+  "by": "ろうば",
+  "jp": "さいきん　みみが　とおくてな / よく　きこえんのだよ",
+  "en": "My ears have been going lately. I can't hear too well, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:750-749"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:754",
+  "box": "text",
+  "speaker": "",
+  "by": "ろうば",
+  "jp": "えっ？ / ・・・うた？ / なんだってぇ！",
+  "en": "Eh? ...Song? What did you say!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:754-752"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:757",
+  "box": "text",
+  "speaker": "",
+  "by": "ろうば",
+  "jp": "さいきん　みみが　とおくてな / よく　きこえんのだ",
+  "en": "My ears have been going lately. I can't hear too well.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:757-756"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:761",
+  "box": "text",
+  "speaker": "",
+  "by": "ろうば",
+  "jp": "ああっ？ / ・・・このうた？ / なんだってっ！",
+  "en": "Ehh? ...This song? What did you say!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:761-759"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:765",
+  "box": "text",
+  "speaker": "",
+  "by": "ろうば",
+  "jp": "あぁ　あぁ　そのうたな / たしかに　そのうたは　さいきん / やまのほうで　よくきくな",
+  "en": "Ah, yes, yes, that song. I certainly do hear that one a lot lately, over by the mountain.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:765-763"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:769",
+  "box": "text",
+  "speaker": "",
+  "by": "ろうば",
+  "jp": "えっ？ / ・・・どこで？ / なんだってぇ！",
+  "en": "Eh? ...Where? What did you say!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:769-767"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:773",
+  "box": "text",
+  "speaker": "",
+  "by": "ろうば",
+  "jp": "あぁ　あぁ　そのうたを / きくとこな　そりゃ　もちろん / フジのやまに　きまっとろうが",
+  "en": "Ah, yes, yes, where you can hear that song. Why, on Mount Fuji, of course. Where else?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:773-771"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:777",
+  "box": "text",
+  "speaker": "",
+  "by": "ろうば",
+  "jp": "はれたひ　なんぞは / フジのやまの　ちょうじょうから / よ～く　ひびいてくるわな",
+  "en": "On a sunny day, it comes ringing down from the summit of Mount Fuji, clear as can be.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:777-775"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:785",
+  "box": "speech",
+  "speaker": "ろうば",
+  "by": "ろうば",
+  "jp": "「うん　まちがいない　そのうたは / フジのやまの　ちょうじょうから / きこえてくる　うただな",
+  "en": "Yes, there's no mistake. That's the song you hear coming from the summit of Mount Fuji.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:785-782"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:798",
+  "box": "speech",
+  "speaker": "えきいん",
+  "by": "えきいん",
+  "jp": "「ウララごうは　じこのため / ただいま　うんてんを / みあわせて　おります",
+  "en": "Due to an accident, the Urara Express is currently not in service.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:798-795",
+   "FUJ02_01:651-648"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:817",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここは　フジのむらです / このむらから　フジのやまに / のぼることができますよ",
+  "en": "This is Fuji Village. You can climb Mount Fuji from here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:817-814"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:821",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "えっ！？ / サクランから　あるいてきた！？ / またまた　ごじょうだんを・・・",
+  "en": "What!? You walked here from Sakuran!? Oh, go on, you're pulling my leg...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:821-819"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:827",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここは　フジのむらです",
+  "en": "This is Fuji Village.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:827-826"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:845",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「まあ！　このフジのやまこそ / わたくしに　ピッタリの / はいけいですわ",
+  "en": "My! Mount Fuji is the only backdrop truly worthy of me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:845-842"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:849",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "これでこそ　わたくしの / うつくしさが　さいげんなく / ひきたつでしょう",
+  "en": "Now my beauty shall be shown off to its fullest, without limit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:849-847"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:851",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "オーッホッホッホッホ",
+  "en": "Ohhh, ho ho ho ho!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:851-851"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:857",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「オーッホッホッホッホ・・・",
+  "en": "Ohhh, ho ho ho ho...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:857-856"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:859",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "まだわらっている",
+  "en": "She is still laughing.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:859-859"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:872",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「フジのやまが　ふんかするなんて / ノストラダムスさんが / よげんしたそうズラけど・・・",
+  "en": "They say that Nostradamus-san prophesied Mount Fuji's gonna erupt, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:872-869"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:875",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "でも　そんなけはいは / まったくないズラよ",
+  "en": "Not a sign of it, I reckon.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:875-874"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:879",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "むらのみんなも / そんな　よげんは / しんようしてないズラ",
+  "en": "Nobody in the village believes that prophecy, anyhow. Nope.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:879-877"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:944",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01635601}ですね？",
+  "en": "{var:01635601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:944-943",
+   "FUJ01_01:1032-1031"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:948",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01645601}こで / ￥{var:01655601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01645601} for ￥{var:01655601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "FUJ01_01:948-946",
+   "FUJ01_01:1036-1034"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:1065",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あのおばあさんは / フジのやまで　カオルの",
+  "en": "She heard Kaoru's song on Mount Fuji.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:1065-1063",
+   "FUJ01_02:151-149",
+   "FUJ01_03:94-92",
+   "FUJ01_04:350-348",
+   "FUJ01_05:69-67",
+   "FUJ01_07:123-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:1068",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "うたをきいたって / いってたけど・・・",
+  "en": "That's what the old woman told us, but...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:1068-1067",
+   "FUJ01_02:154-153",
+   "FUJ01_03:97-96",
+   "FUJ01_04:353-352",
+   "FUJ01_05:72-71",
+   "FUJ01_07:126-125"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:1074",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「フジのやまって / とおくからみると　やさしそうで / キレイなやまって　かんじだけど",
+  "en": "From far away, Mount Fuji looks such a gentle, pretty mountain,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:1074-1071",
+   "FUJ01_02:160-157",
+   "FUJ01_03:103-100",
+   "FUJ01_04:359-356",
+   "FUJ01_05:78-75",
+   "FUJ01_07:132-129"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:1078",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ちかくでみると　これがまた / すごく　きびしそうで / べつの　やまみたいだよ",
+  "en": "but up close, my, does it look harsh! You'd think it was a different mountain.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "FUJ01_01:1078-1076",
+   "FUJ01_02:164-162",
+   "FUJ01_03:107-105",
+   "FUJ01_04:363-361",
+   "FUJ01_05:82-80",
+   "FUJ01_07:136-134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:1080",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "なんか　ふしぎだねぇ",
+  "en": "Funny old thing, isn't it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:1080-1080",
+   "FUJ01_02:166-166",
+   "FUJ01_03:109-109",
+   "FUJ01_04:365-365",
+   "FUJ01_05:84-84",
+   "FUJ01_07:138-138"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "FUJ01_01:1086",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おお　これがウワサにきく / フジのやまか！ / キレイなもんだなぁ！",
+  "en": "Ooh, so this is the Mount Fuji I've heard so much about! Ain't she a beauty!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "FUJ01_01:1086-1083",
+   "FUJ01_02:172-169",
+   "FUJ01_03:115-112",
+   "FUJ01_04:371-368",
+   "FUJ01_05:90-87",
+   "FUJ01_07:144-141"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_128:1",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「おかげさまで　だいせいこうです",
+  "en": "Thanks to you, it's a huge success.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_128:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_128:4",
+  "box": "text",
+  "speaker": "",
+  "by": "ゆうれい",
+  "jp": "これで　わたしたちも　なんとか / やっていけそうな　きがします",
+  "en": "Now I feel that we'll be able to get by somehow, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_128:4-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_128:7",
+  "box": "text",
+  "speaker": "",
+  "by": "ゆうれい",
+  "jp": "これは　わたしたちのおくりもの / こころからのおくりものです",
+  "en": "This is a gift from us. A gift from the bottom of our hearts.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_128:7-6"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_128:10",
+  "box": "text",
+  "speaker": "",
+  "by": "ゆうれい",
+  "jp": "どうか / おやくに　たててください",
+  "en": "Please, put it to good use.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_128:10-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_128:17",
+  "box": "text",
+  "speaker": "",
+  "by": "ゆうれい",
+  "jp": "パルたちは / プレミアチケットを / てにいれた！",
+  "en": "Pal and his friends got the Premium Tickets!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_128:17-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_128:21",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「にんずうぶん　ありますので / みなさん　よいたびを",
+  "en": "There's one for each of you. Have a good journey, everyone.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_128:21-19"
+  ],
+  "status": "done"
+ }
+]

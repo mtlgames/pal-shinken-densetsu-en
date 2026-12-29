@@ -1,0 +1,615 @@
+[
+ {
+  "id": "ALM02_01:476",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・はやくいこう",
+  "en": "...Let's go. Now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:476-475"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:489",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「さぁ / もうすぐ　しゅっぱつでやんす",
+  "en": "Right! We'll be setting off any minute now, aye.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:489-487"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:571",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "せいみつきかいなので / とりあつかいちゅうい / せんいんより",
+  "en": "Precision instrument.{nl}Handle with care.{nl}-- The Sailor",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:571-569"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:754",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「ここ　アルマニアンのむら / シャネリアンもいるむら",
+  "en": "This is the village of the Armanians. Chanelians live here, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:754-752",
+   "ALM03_01:667-665"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:773",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「ルク　シャネリアン / いけにえ　いる / もう　シャネリアン　いない",
+  "en": "The Roc needs a Chanelian for a sacrifice. There are no more Chanelians.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:773-770"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:777",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアン",
+  "jp": "こんかい　たまたま / いけにえ　みつかった / つぎ　たいへん",
+  "en": "This time, by luck, we found a sacrifice. Next time is trouble.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:777-775"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:782",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「しあわせ / もどった　もどった！",
+  "en": "Happiness is back! It is back!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:782-780"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:794",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「このしまのにんげん　みんな / おしゃれ！",
+  "en": "Everyone on this island is stylish!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:794-792",
+   "ALM03_01:679-677"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:798",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアン",
+  "jp": "おとこ　アルマニアン　いう / おんな　シャネリアン　いう / みろ　おれ　おしゃれおしゃれ！",
+  "en": "The men are called Armanians. The women are called Chanelians. Look at me! So stylish!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:798-796",
+   "ALM03_01:683-681"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:816",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「おれの　こいびと / とっても　びじん・・・ / でも　もういない・・・",
+  "en": "My girlfriend is a great beauty... But she is gone now...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:816-813"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:819",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアン",
+  "jp": "きょねん　いけにえ　えらばれた / ルク　もってった・・・",
+  "en": "Last year, she was chosen as the sacrifice. The Roc took her away...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:819-818"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:825",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「ありがとう！ / シャネリアンもどった！ / でも・・・",
+  "en": "Thank you! The Chanelians are back! But...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:825-822"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:829",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアン",
+  "jp": "おれ　こいびと　もういない / だから　いままでと　かわらない / くぅぅぅぅ・・・",
+  "en": "My girlfriend is gone. So for me, nothing has changed. *Sniiiff*...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:829-827"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:834",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「だいじょうぶ　いいおんな / きっと　みつかる！ / あれ？",
+  "en": "No problem! A good woman will come! I am sure! ...Huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:834-831"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:836",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ことばが　うつったかな？",
+  "en": "Is the way they talk catching?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:836-836"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:859",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「かあちゃん　でていった / おれ　たすけにいけなかった / でも　かあちゃん　まってた",
+  "en": "My wife left me. I could not go and save her. But she was waiting for me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:859-856"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:863",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアン",
+  "jp": "おれ　ひとり　ダメ・・・ / いきてゆけない / どうしたらいい？",
+  "en": "Alone, I am no good... I cannot live. What should I do?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:863-861"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:867",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いまから　すぐ / あやまりにいきなよ",
+  "en": "Go and apologize to her, right now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:867-865"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:871",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "だいじょうぶ / ゆるしてくれるさ！ / なあ　パル？",
+  "en": "Don't worry, she'll forgive you! Right, Pal?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ALM02_01:871-869"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:879",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「ほんとか？ / {callback:0109}　ゆるして　くれるか！ / おれいく　いますぐ　いく！",
+  "en": "Is it true? {callback:0109}She will forgive me! I will go. Right now, I will go!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:879-876"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:885",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「そうか　やっぱり　ダメか・・ / ・・・・・・・・・・・・・・・ / ・・・・・・・・・・・・・・・",
+  "en": "I see. So it is no good after all...{nl}...............{nl}...............",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:885-882"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:889",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアン",
+  "jp": "でも　やっぱり　おとこらしく / あやまりにいってくる！ / おれ　かあちゃん　あいしてる！",
+  "en": "But I will still go and apologize, like a man! I love my wife!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:889-887"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:895",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「おとこらしく / あやまりにいってくる！ / おれ　かあちゃん　あいしてる！",
+  "en": "I will go and apologize, like a man! I love my wife!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:895-892"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:899",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「かあちゃん　でていった",
+  "en": "My wife left me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:899-898"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:912",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「ルク　たいじ　かんしゃ！ / わかいやつ　みんな / けっこんできる",
+  "en": "You beat the Roc. Many thanks! Now all the young ones can marry!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:912-909"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:914",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアン",
+  "jp": "すごく　かんしゃ！",
+  "en": "So many thanks!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:914-914"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:926",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「おれ　うれしくて　うれしくて / これいじょうの　ことばいえない",
+  "en": "I am so happy, so happy, I have no more words.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:926-924"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:930",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアン",
+  "jp": "ありがとう！ / おまえたち　いっしょう / わすれない！",
+  "en": "Thank you! All our lives, we will not forget you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:930-928"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:944",
+  "box": "speech",
+  "speaker": "シャネリアン",
+  "by": "シャネリアン",
+  "jp": "「また　いきてもどれる / おもわなかった！ / ありがとう！",
+  "en": "I did not think I would come back alive! Thank you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:944-941"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:957",
+  "box": "speech",
+  "speaker": "シャネリアン",
+  "by": "シャネリアン",
+  "jp": "「なんだ？　なんかようか？ / また　こうきゅうひん / かいにいくところ！",
+  "en": "What is it? You need something? I am off to buy more luxury goods!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:957-954"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:970",
+  "box": "speech",
+  "speaker": "シャネリアン",
+  "by": "シャネリアン",
+  "jp": "「おまえたちには　かんしゃ！ / また　こんど　こい！",
+  "en": "To you, many thanks! Come again soon!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:970-968"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:973",
+  "box": "text",
+  "speaker": "",
+  "by": "シャネリアン",
+  "jp": "それまでに　すてきな / おとこ　みつけて　おく！",
+  "en": "By then, I will have a gorgeous man!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:973-972"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:979",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やまのかみさんが / オロオロするところなんて / あのとき　はじめてみたよ",
+  "en": "That was the first time I ever saw Yamanokami-san so lost and upset.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:979-976",
+   "ALM02_02:21-18",
+   "ALM02_03:92-89",
+   "ALM02_04:63-60",
+   "ALM02_06:321-318",
+   "ALM02_07:174-171",
+   "ALM02_08:265-262",
+   "ALM02_09:118-115",
+   "ALM02_11:123-120",
+   "ALM02_13:130-127",
+   "ALM02_14:504-501",
+   "ALM02_15:395-392",
+   "ALM02_16:289-286",
+   "ALM02_17:44-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:989",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・てつだうよ / みんなで　がんばろ・・・",
+  "en": "...I'll help. All together, now...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:989-987",
+   "ALM02_02:31-29",
+   "ALM02_03:102-100",
+   "ALM02_04:73-71",
+   "ALM02_06:331-329",
+   "ALM02_07:184-182",
+   "ALM02_08:275-273",
+   "ALM02_09:128-126",
+   "ALM02_11:133-131",
+   "ALM02_13:140-138",
+   "ALM02_14:514-512",
+   "ALM02_15:405-403",
+   "ALM02_16:299-297",
+   "ALM02_17:54-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:995",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アタイは　がんばるよ！ / メソメソしてたって / なにも　はじまらないからさ",
+  "en": "I'll do my best, you'll see! Moping about won't get us anywhere.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_01:995-992",
+   "ALM02_02:37-34",
+   "ALM02_03:108-105",
+   "ALM02_04:79-76",
+   "ALM02_06:337-334",
+   "ALM02_07:190-187",
+   "ALM02_08:281-278",
+   "ALM02_09:134-131",
+   "ALM02_11:139-136",
+   "ALM02_13:146-143",
+   "ALM02_14:520-517",
+   "ALM02_15:411-408",
+   "ALM02_16:305-302",
+   "ALM02_17:60-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:998",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "おんなは　こんじょう！ / さあ　いくよ！",
+  "en": "A woman needs grit! Now, come on!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:998-997",
+   "ALM02_02:40-39",
+   "ALM02_03:111-110",
+   "ALM02_04:82-81",
+   "ALM02_06:340-339",
+   "ALM02_07:193-192",
+   "ALM02_08:284-283",
+   "ALM02_09:137-136",
+   "ALM02_11:142-141",
+   "ALM02_13:149-148",
+   "ALM02_14:523-522",
+   "ALM02_15:414-413",
+   "ALM02_16:308-307",
+   "ALM02_17:63-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:1009",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「あっしたちも　がんばるでやんす / だから　めげないで / ほしいでやんす",
+  "en": "We'll do our best, too, aye! So don't you go losing heart.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:1009-1006",
+   "ALM02_02:51-48",
+   "ALM02_03:122-119",
+   "ALM02_04:93-90",
+   "ALM02_06:351-348",
+   "ALM02_07:204-201",
+   "ALM02_08:295-292",
+   "ALM02_09:148-145",
+   "ALM02_11:153-150",
+   "ALM02_13:160-157",
+   "ALM02_14:534-531",
+   "ALM02_15:425-422",
+   "ALM02_16:319-316",
+   "ALM02_17:74-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_01:1015",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「テヘヘヘ・・・すまねぇ！ / しんぱいかけたな　パル / ほんっと　めんぼくない！",
+  "en": "Heh heh heh... Sorry! Had you worried, didn't I, Pal? I'm so ashamed I could crawl in a hole!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_01:1015-1012",
+   "ALM02_02:57-54",
+   "ALM02_03:128-125",
+   "ALM02_04:99-96",
+   "ALM02_06:357-354",
+   "ALM02_07:210-207",
+   "ALM02_08:301-298",
+   "ALM02_09:154-151",
+   "ALM02_11:159-156",
+   "ALM02_13:166-163",
+   "ALM02_14:540-537",
+   "ALM02_15:431-428",
+   "ALM02_16:325-322",
+   "ALM02_17:80-77"
+  ],
+  "status": "done"
+ }
+]

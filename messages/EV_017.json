@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_017:18",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「・・・どうやら　ここが / しゅぎょうばしょ　らしいな",
+  "en": "...Looks like this is the place where we train.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_017:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_017:21",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "パル　おまえは　どうするんだ？ / もちろん　いくんだろ？",
+  "en": "So what're you gonna do, Pal? You're going in, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_017:21-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_017:25",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・パル / おれは　いくぜ！ / カオルを　たすけるためにな",
+  "en": "...Pal, I'm going! I'm gonna save Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_017:25-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_017:29",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "カオルは　すてられていた / おれを　ひろってくれた / いのちのおんじんだからな",
+  "en": "I was a stray, and Kaoru took me in. I owe her my life.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_017:29-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_017:31",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "おまえだって　そうだろ　パル？",
+  "en": "Same goes for you, right, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_017:31-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_017:35",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "おれは　カオルのためなら / どんな　きびしい / しゅぎょうでも・・・",
+  "en": "For Kaoru, I'll take any training they've got, no matter how tough...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_017:35-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_017:37",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・やりとげて　みせるぜ！",
+  "en": "...and I'll see it through. Just watch me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_017:37-37"
+  ],
+  "status": "done"
+ }
+]

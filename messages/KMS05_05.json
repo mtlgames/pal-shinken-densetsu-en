@@ -1,0 +1,30 @@
+[
+ {
+  "id": "KMS05_05:145",
+  "box": "speech",
+  "speaker": "えきいん",
+  "by": "えきいん",
+  "jp": "「ちょっと　おきゃくさん！ / いまは　はいれないよ",
+  "en": "Hold on there, passenger! You can't go in right now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS05_05:145-143"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_05:148",
+  "box": "text",
+  "speaker": "",
+  "by": "えきいん",
+  "jp": "でんしゃが / うごいていないからね",
+  "en": "The trains aren't running, you see.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS05_05:148-147"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,255 @@
+[
+ {
+  "id": "EV_EX03:265",
+  "box": "speech",
+  "speaker": "ネズミ",
+  "by": "ネズミ",
+  "jp": "「つぎのぎだいは　イヌたちが / でんチューに　オシッコするのを / きんしするか　どうか",
+  "en": "Next on the agenda, squeak: should dogs be banned from peeing on telephone poles, or not?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:265-262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:275",
+  "box": "speech",
+  "speaker": "イヌ",
+  "by": "イヌ",
+  "jp": "「でんちゅうに　オシッコを / するのは　イヌたちのほこりだ / やめるわけには　いかないワン！",
+  "en": "Peeing on telephone poles is the pride of all dogs! We can't just give it up, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:275-272"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:284",
+  "box": "speech",
+  "speaker": "ウサギ",
+  "by": "ウサギ",
+  "jp": "「みちばたで　オシッコなんて / ゲヒンよ！",
+  "en": "Peeing by the side of the road? How vulgar, hop!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:284-282"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:292",
+  "box": "speech",
+  "speaker": "サル",
+  "by": "サル",
+  "jp": "「そうだ　そうだ！",
+  "en": "Ook! That's right, that's right!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:292-291",
+   "EV_EX03:338-337"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:302",
+  "box": "speech",
+  "speaker": "イヌ",
+  "by": "イヌ",
+  "jp": "「でんちゅうを　みると / もよおさずには / いられないワン！",
+  "en": "When we see a telephone pole, we just can't help needing to go, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:302-299"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:311",
+  "box": "speech",
+  "speaker": "イノシシ",
+  "by": "イノシシ",
+  "jp": "「だいたい　でんちゅうなんて / あるのが　わるい！",
+  "en": "Snort, snort! It's the telephone poles' fault for being there in the first place!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:311-309"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:320",
+  "box": "speech",
+  "speaker": "トリ",
+  "by": "トリ",
+  "jp": "「そ～　そ～　とびにくいったら / ありゃしない",
+  "en": "Riiight, cluck! They make it impossible to fly around!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:320-318"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:330",
+  "box": "speech",
+  "speaker": "ウマ",
+  "by": "ウマ",
+  "jp": "「ニンゲンは　ほんとにヒンがない / みちを　じぶんたちだけのものと / おもっている",
+  "en": "Neigh, humans really have no class. They think the roads belong to them and nobody else.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:330-327"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:347",
+  "box": "speech",
+  "speaker": "トラ",
+  "by": "トラ",
+  "jp": "「いっそ　ニンゲンなんか / いなくなれば　いいんだ",
+  "en": "Grrr! It'd be better if the humans just disappeared altogether.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:347-345"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:356",
+  "box": "speech",
+  "speaker": "ウシ",
+  "by": "ウシ",
+  "jp": "「ちからは　ぼくらのほうが / つよいけど・・・",
+  "en": "We do have moo-re muscle than they do, but...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:356-354"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:365",
+  "box": "speech",
+  "speaker": "ヘビ",
+  "by": "ヘビ",
+  "jp": "「オレたちが　だんけつすれば / イチコロだぜ！",
+  "en": "If we all ssstick together, we can finish them off in one bite!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:365-363"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:375",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「ちょっと　まって！ / そんなことをすると / ほうりついはんだ！",
+  "en": "Please, wait a moment! Doing a thing like that would be against the law!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX03:375-372"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:378",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "みんな　おなじ / いきものなんだから",
+  "en": "We are all living creatures, every one of us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX03:378-377"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:381",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "たすけあって　いきようって / おしえられたろ？",
+  "en": "Weren't we taught to help each other and live together?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:381-380"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:391",
+  "box": "speech",
+  "speaker": "ネズミ",
+  "by": "ネズミ",
+  "jp": "「それでは　けつを　とります / ニンゲンを　ほろぼすのに / さんせいのかた！",
+  "en": "Then we will put it to a vote, squeak. All those in favor of destroying the humans!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX03:391-388"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:394",
+  "box": "speech",
+  "speaker": "ぜんいん",
+  "by": "ぜんいん",
+  "jp": "「・・・・・・・・・",
+  "en": ".........",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX03:394-393"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:399",
+  "box": "speech",
+  "speaker": "ネズミ",
+  "by": "ネズミ",
+  "jp": "「・・・では　けってい！ / ニンゲンたちは / おそわないことにします！",
+  "en": "...Then it is decided! We will not attack the humans, squeak!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:399-396"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX03:409",
+  "box": "speech",
+  "speaker": "ヒツジ",
+  "by": "ヒツジ",
+  "jp": "「・・・ねぇ / これって / いちど　きめなかった？",
+  "en": "...Say, didn't we settle this once baa-fore?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX03:409-406"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,511 @@
+[
+ {
+  "id": "KKO01_05:23",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「ふむ　なんか　たよりなさげだな / まあ　せいぜいがんばることだ",
+  "en": "Hm, you look rather unreliable to me. Well, do the best you can.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:27",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "さて　わしのなは / えびす / しちふくじんの　ひとりだ",
+  "en": "Now then, my name is Ebisu. I am one of the Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:27-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:31",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "わしの　もっている / このつりざおは / とてもだいじな　ものなのだ",
+  "en": "This Fishing Rod I have here is a very precious thing to me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:31-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:34",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "かたときも　てばなしたことが / ないほどな",
+  "en": "So precious that I have never let go of it, not even for a moment.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:38",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "しかし　これから　ようじで / でかけるばしょへは / つりざおは　もっていけんのだ",
+  "en": "However, I have an errand to run, and I cannot take the Fishing Rod where I am going.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:38-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:41",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "かといって　そこらに / ほうりだすわけにも　いかん",
+  "en": "That said, I can hardly leave it lying about just anywhere.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:41-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:43",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "そこでだ　パル",
+  "en": "And that, Pal, is where you come in.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:43-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:46",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "おまえにこの　つりざおを / あずかっていて　ほしいのだ",
+  "en": "I would like you to look after this Fishing Rod for me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:46-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:50",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "まあ　あずかるといっても / てで　もてないことは / もちろん　わかっておる",
+  "en": "Well, I say \"look after\". I am perfectly aware that you cannot hold it in your hands.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:50-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:53",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "だから　とくべつにくちで / くわえることをゆるそう",
+  "en": "I shall therefore make an exception, and allow you to hold it in your mouth.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:53-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:56",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "けっていを　おせば / さおを　くわえることができる",
+  "en": "Press the Confirm button to take the rod in your mouth.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:56-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:60",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "ただし！　ここがかんじんだぞ！ / すこしでも　ボタンを　はなすと / さおは　おちてしまう",
+  "en": "However! This is the crucial part! Let go of the button for even an instant, and the rod will fall.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:60-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:63",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "わしが　もどるまでの　あいだ / さおを　おとさぬようにな",
+  "en": "See that you do not drop the rod until I come back.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:63-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:67",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "なにが　おきても　ぜったいに / おとすでないぞ！ / しっかりな",
+  "en": "Whatever happens, you absolutely must not drop it! Hold on tight, now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:67-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:69",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "わかったかな？",
+  "en": "Do you follow me?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KKO01_05:69-69",
+   "KKO01_06:92-92",
+   "KMS02_19:45-45",
+   "KMS02_20:59-59",
+   "KMS02_21:69-69",
+   "KMS02_24:64-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:78",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ん？　かんたんなことじゃ / もういちど　きかしてしんぜよう",
+  "en": "Hm? It is quite simple. Allow me to go over it once more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:78-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:85",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わ　わからんのか？ / まさか　いねむりしていたんじゃ / ないだろうな？",
+  "en": "Y-you did not follow? Surely you were not nodding off, were you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:85-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:89",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しょうがない　もういっかいだけ / おしえてやろう / こんどは　よくきいておけよ",
+  "en": "Oh, very well, I shall tell you just once more. Listen carefully this time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:89-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:98",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "これも　しゅぎょうの　うち / しっかり　やりとげるのだぞ",
+  "en": "This, too, is part of your training. See that you carry it through properly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:98-97"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:101",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうか　わかってくれたか！",
+  "en": "Ah, you do follow. Good!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:101-101"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:105",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なんで　こんなかんたんなことが / いっかいきいて　わからんのか / ふしぎに　かんじるが・・・",
+  "en": "Why anyone should fail to follow something this simple the first time does puzzle me...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:105-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:107",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "まあ　よしと　しよう！",
+  "en": "Oh, well! Let us leave it at that!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:107-107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:111",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "では　パルよ / こちらへ　きなされ / さおを　わたすぞ",
+  "en": "Now then, Pal, come over here. I shall hand you the rod.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_05:111-109"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:115",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「では　はじめるがよい！",
+  "en": "Now then, you may begin!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_05:115-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:128",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「・・・ふむ / まじめに　やりとげたようだな",
+  "en": "...Hm. It seems you took your duty seriously and saw it through.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:128-126"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:131",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "いわれたことを　しっかりまもる / これが　りちぎということだ",
+  "en": "To do faithfully as you have been asked: that is what it means to keep your word.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:131-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:134",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "たにんのしんらいを　えるために / いちばん　ひつようなこと",
+  "en": "Nothing is more necessary if you wish to win the trust of others.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:134-133"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:136",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "わすれるなよ　パル",
+  "en": "See that you do not forget it, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:136-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:139",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "では　わしの　しゅぎょうは / これにて　おわりとなる",
+  "en": "With that, my training comes to an end.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:139-138"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:143",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "ほかの　しゅぎょうも / りちぎに　やりとげるのだぞ / わかったな",
+  "en": "See that you keep your word in the rest of your training, too. Is that clear?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:143-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:147",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "さて　わしはこれから / つりにでも　いくとしよう / こればっかりは　やめられんでな",
+  "en": "Now then, I believe I shall go and do a spot of fishing. It is the one thing I cannot give up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:147-145"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:151",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "りっぱになった　おまえに / さいかい　できることを / たのしみにしているぞ",
+  "en": "I look forward to the day we meet again, when you have become a fine fellow.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:151-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:162",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「パルよ",
+  "en": "Now then, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:162-161"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:165",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "いいつけは　きっちりと / まもらねばならん",
+  "en": "When you are told to do something, you must do it to the letter.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:165-164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:169",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "もういちど　いうが / わしが　かえるまで / しっかりと　くわえていてくれ",
+  "en": "I shall say it once more. Hold it firmly in your mouth until I return.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_05:169-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_05:172",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "なにが　おこってもじゃ！ / わかったな",
+  "en": "No matter what happens! Is that clear?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_05:172-171"
+  ],
+  "status": "done"
+ }
+]

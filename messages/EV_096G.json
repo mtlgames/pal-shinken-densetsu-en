@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_096G:7",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「ほんっっとに　ゆうかいはんて / ひきょうよね！",
+  "en": "Kidnappers are sooo low, I swear!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096G:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096G:11",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "こどもをゆうかいして　おやから / ￥をせびるなんて！！ / あら？　そういえば・・・",
+  "en": "Kidnapping a child to squeeze money out of the parents! Oh? Come to think of it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096G:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096G:14",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "あなた　ポスターにのってる / ゆうかいはんに　にてるわね",
+  "en": "You look a lot like the kidnapper on that poster.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096G:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096G:19",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「あら　ゆうかいはんのおにいさん！ / よかったわね　うたがいがはれて",
+  "en": "Oh, it's the handsome kidnapper! I'm so glad they cleared your name.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096G:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096G:22",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "こんど　わたしのことを / どこかに　さらってくれない？",
+  "en": "Won't you carry me off somewhere next time?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096G:22-21"
+  ],
+  "status": "done"
+ }
+]

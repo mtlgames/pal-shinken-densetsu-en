@@ -1,0 +1,177 @@
+[
+ {
+  "id": "HAL02_01:520",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「ここは　オレたちがおさえておく / パルたちは　さきへいってくれ！",
+  "en": "We'll hold things down here! Pal, you and your friends go on ahead!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:520-518"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:531",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「まかしとけって！",
+  "en": "You can count on us!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:531-530"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:542",
+  "box": "speech",
+  "speaker": "たいいくきょうし",
+  "by": "たいいくきょうし",
+  "jp": "「なにくそ　ここでまけてたまるか！",
+  "en": "Not yet! I will NOT be beaten here!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:542-541"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:553",
+  "box": "speech",
+  "speaker": "ガードロボ",
+  "by": "ガードロボ",
+  "jp": "「ギギギ　アイム　ビジー！",
+  "en": "BZZT. I'M BUSY!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:553-552"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:564",
+  "box": "speech",
+  "speaker": "ガードロボ",
+  "by": "ガードロボ",
+  "jp": "「アイム　ビジー　ビジー！",
+  "en": "I'M BUSY! BUSY!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:564-563"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:616",
+  "box": "speech",
+  "speaker": "ひとびと",
+  "by": "ひとびと",
+  "jp": "「やったぞ　やったぞ　やったぞ / やったぞ　やったぞ！！",
+  "en": "We did it! We did it! We did it! We did it! We did it!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_01:616-614"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:619",
+  "box": "text",
+  "speaker": "",
+  "by": "ひとびと",
+  "jp": "パルたちは / ゆうきづけられた！！",
+  "en": "Pal and the others were filled with courage!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:619-618"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:651",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おいおい / そっちじゃないぜ！",
+  "en": "Hey, hey! It ain't that way!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:651-649"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:699",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・パル / いや　なんでもない・・・ / いいんだ・・・",
+  "en": "...Pal... No, it's nothing... Never mind...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:699-696",
+   "HAL02_02:187-184",
+   "HAL02_03:481-478",
+   "HAL02_04:832-829",
+   "HAL02_05:425-422",
+   "HAL02_06:140-137",
+   "HAL02_07:380-377",
+   "HAL02_08:398-395"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:704",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「さあ！　けっせんだよ！ / パル！",
+  "en": "Now, then! It's the final battle, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:704-702",
+   "HAL02_02:192-190",
+   "HAL02_03:486-484",
+   "HAL02_04:837-835",
+   "HAL02_05:430-428",
+   "HAL02_06:145-143",
+   "HAL02_07:385-383",
+   "HAL02_08:403-401"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_01:710",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ああ　こういうのを / にんげんは　むしゃぶるいって / いうんだろうな！",
+  "en": "Yeah... I guess this is what humans call \"trembling with excitement\"!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_01:710-707",
+   "HAL02_02:198-195",
+   "HAL02_03:492-489",
+   "HAL02_04:843-840",
+   "HAL02_05:436-433",
+   "HAL02_06:151-148",
+   "HAL02_07:391-388",
+   "HAL02_08:409-406"
+  ],
+  "status": "done"
+ }
+]

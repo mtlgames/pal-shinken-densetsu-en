@@ -1,0 +1,49 @@
+[
+ {
+  "id": "EV_087E:45",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「おお！　こんなところにいたか！ / ゆうかいはんよ！",
+  "en": "Aha! So this is where you were, kidnappers!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_087E:45-43",
+   "EV_092:48-46",
+   "EV_093:51-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087E:48",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "ユキトくんは　ぶじなんだろな？ / それ！　れんこうしろ！！",
+  "en": "Yukito-kun is unharmed, I trust? Now! Take them away!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_087E:48-47",
+   "EV_093:54-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087E:51",
+  "box": "speech",
+  "speaker": "けいさつかん",
+  "by": "けいさつかん",
+  "jp": "「きさまら　たいほする！",
+  "en": "You're all under arrest!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_087E:51-50",
+   "EV_092:55-54",
+   "EV_093:57-56"
+  ],
+  "status": "done"
+ }
+]

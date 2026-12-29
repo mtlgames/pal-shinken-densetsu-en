@@ -1,0 +1,324 @@
+[
+ {
+  "id": "EV_015:387",
+  "box": "speech",
+  "speaker": "なぞのこえ",
+  "by": "なぞのこえ",
+  "jp": "「・・・パル・・・ / ・・・パレ・・・",
+  "en": "...Pal... ...Palle...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:387-385"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:390",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのこえ",
+  "jp": "パルよ　パレよ / めを　さますのだ",
+  "en": "Pal. Palle. Open your eyes.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_015:390-389"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:408",
+  "box": "speech",
+  "speaker": "なぞのこえ",
+  "by": "なぞのこえ",
+  "jp": "「いまのおまえたちのゆうきある / たたかい・・・",
+  "en": "The courage with which you fought just now...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:408-406"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:411",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのこえ",
+  "jp": "しゅじんを　さらわれた / くやしさ・・・",
+  "en": "The bitterness of seeing your mistress carried off...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:411-410"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:414",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのこえ",
+  "jp": "ちからない　おのれに / たいするいらだち・・・",
+  "en": "The anger at yourselves, for having no power...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:414-413"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:417",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのこえ",
+  "jp": "わたしは　すべてを　みていた / そして　かんじた・・・",
+  "en": "I have seen everything. And I have felt it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:417-416"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:420",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのこえ",
+  "jp": "パル　パレよ / ちからが　ほしいか？",
+  "en": "Pal. Palle. Do you want power?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_015:420-419"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:424",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "あのしょうじょを / たすけたいか？",
+  "en": "Do you want to save that girl?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_015:424-423"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:428",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おまえたちのきもち　しかと / うけとめよう",
+  "en": "I shall take your feelings to heart.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:428-427"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:431",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わたしのいる　カミのクニで / しゅぎょうを　するがよい",
+  "en": "Come and train in the Land of the Gods, where I dwell.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:431-430"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:434",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しちふくじんたちのもとで / しゅぎょうするのだ",
+  "en": "You shall train under the Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:434-433"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:436",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わが　なは　ゼウス",
+  "en": "My name is Zeus.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:436-436"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:440",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「つらいときは　わたしのなを / こころに　つぶやけばよい",
+  "en": "When times are hard, whisper my name in your heart.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:440-438"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:443",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "わたしは　すべてを　みている / そして　かんじる・・・",
+  "en": "I see everything. And I feel it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:443-442"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:446",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "さっそく　カミのクニへと / まいれ！",
+  "en": "Come to the Land of the Gods at once!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_015:446-445"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:481",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "あのしょうじょを　たすけるには / ちからが　ひつようだぞ",
+  "en": "You will need power if you are to save that girl.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:481-480"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:484",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "もういちどだけ　きく / ちからが　ほしいか？",
+  "en": "I will ask you only once more. Do you want power?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_015:484-483"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:488",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ほんとうに　あのしょうじょを / たすけなくてよいのか",
+  "en": "Are you truly willing to leave that girl to her fate?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:488-487"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:491",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "あのしょうじょは　おまえたちの / しゅじんでは　ないのか",
+  "en": "Is that girl not your mistress?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:491-490"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:495",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "もういちどだけ　きく / あの　しょうじょを / たすけたいか？",
+  "en": "I will ask you only once more. Do you want to save that girl?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_015:495-493"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:500",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・ふむ / べつに　わたしは / どちらでも　かまわぬ",
+  "en": "...Hm. It makes no difference to me either way.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:500-498"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:504",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おまえたちのきもちは　わかった / きずがいえるまで　やすむがよい / ・・・いつまでもな",
+  "en": "I understand how you feel. Rest until your wounds have healed. ...For as long as you like.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_015:504-502"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_015:507",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "さらばだ / ・・・パル",
+  "en": "Farewell. ...Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_015:507-506"
+  ],
+  "status": "done"
+ }
+]

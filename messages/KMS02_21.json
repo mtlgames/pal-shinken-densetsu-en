@@ -1,0 +1,156 @@
+[
+ {
+  "id": "KMS02_21:28",
+  "box": "speech",
+  "speaker": "しゅにん",
+  "by": "しゅにん",
+  "jp": "「それじゃ / すいどうかんしゅうりの / しごとを　せつめいするぞ",
+  "en": "All right, let me explain the water pipe repair job.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:28-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:32",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "このしごとは　はずれてしまった / すいどうかんを　はめるという / カンタンなしごとだ",
+  "en": "It's a simple job. Some water pipes have come loose, and you fit them back in place.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:36",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "ただし　もうじき　みずが / ながれだすから / それまでに　やってくれよな",
+  "en": "But the water will start flowing soon, so get it done before then.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:36-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:40",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "はずれた　すいどうかんの / まえにたって　けってい！ / これで　もつことができる！",
+  "en": "Stand in front of a loose pipe and press the confirm button! That's how you pick it up!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:40-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:44",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "はめるときは　はめたいばしょの / まえで　けってい！ / これで　はめこむことができる！",
+  "en": "To fit it, stand in front of the spot where you want it and press the confirm button! That's how you put it in!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:44-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:47",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "ぜんぶで　７かしょあるから / テキパキやらないと　ダメだぞ！",
+  "en": "There are 7 spots in all, so you've got to be quick about it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:47-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:51",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "ちゅういしなきゃ　いけないのは / すいどうかんは　あなのあいてる / ほうからは　もてないということ",
+  "en": "What you need to watch out for is that you can't pick a pipe up from the side with the open end.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:51-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:55",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "すいどうかんを　はこんでいる / あいだは　むきはかえられない / ということ",
+  "en": "Also, you can't change a pipe's direction while you're carrying it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:55-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:60",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "むきを　かえたいときは / けっていを　おして / すいどうかんを　はなしてから / もちなおすことが　ひつようだ！",
+  "en": "To change its direction, you need to press the confirm button to put the pipe down, then pick it up again!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:60-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:64",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "また　みずが　すいどうかんから / もれだしたら / しごとは　そこでストップだ",
+  "en": "And if water starts leaking out of the pipes, the job stops right there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_21:67",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "とうぜん　バイトだいは / はらえないよ",
+  "en": "In that case, of course, I can't pay you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_21:67-66"
+  ],
+  "status": "done"
+ }
+]

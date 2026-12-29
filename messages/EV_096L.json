@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_096L:8",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「オレさ　ふなつきばで / へんなヤツを　みかけたぜ / ゆうしゃを　さがしてるんだってさ",
+  "en": "So I saw this weirdo down at the pier, right? Says he's looking for a hero.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096L:8-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096L:19",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「あれ！？　ユキト・・・ / い　いっしょにいるのは / もしかして　ゆうかいはん・・・？",
+  "en": "Huh!? Yukito... Th-that person with you... Is that the kidnapper...?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096L:19-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096L:23",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "け　け　け / けいさつに / ででで　でんわ・・・",
+  "en": "The p-p-p-police! I've gotta c-c-c-call them...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096L:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096L:31",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「け　け　け / けいさつに / ででで　でんわ・・・",
+  "en": "The p-p-p-police! I've gotta c-c-c-call them...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096L:31-28"
+  ],
+  "status": "done"
+ }
+]

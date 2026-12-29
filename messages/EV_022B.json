@@ -1,0 +1,156 @@
+[
+ {
+  "id": "EV_022B:79",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「カオルちゃんのいえに　ようか？ / ひょっとすっと　おめぇら / カオルちゃんと　しりあいか？",
+  "en": "You got business at Kaoru-chan's house? Don't tell me you folks know Kaoru-chan?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:79-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:83",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "いやな　それが　いつも / うちのまえ　とおって / イヌのさんぽしてたのにな",
+  "en": "Well, you see, she always used to go past my shop, out walking her dog.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:83-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:86",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "ここ　なんにちか　ぜんぜん / かおみせねぇんだ",
+  "en": "But these last few days, she hasn't shown her face at all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:86-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:89",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "ちょいと　しんぱいに / なっちまってな",
+  "en": "So I got a bit worried, you know?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:89-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:92",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "いつも　たのまれとる / イヌのえさを　もってきたんだが",
+  "en": "I brought over the dog food she always orders from me...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:95",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "イヌは　いねぇし / カオルちゃんは　ルスみたいでさ",
+  "en": "...but the dog's gone, and it looks like Kaoru-chan's out too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:95-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:98",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "はなしたいこともあるって / いってたんだが・・・",
+  "en": "And she'd told me there was something she wanted to talk about...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:98-97"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:102",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "・・・おっと　いけねぇ / つぎのでまえが　あったんだ / こいつは　てぇへんだ",
+  "en": "...Whoops, blast it! I've got another delivery to make! I'm in hot water now!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:102-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:107",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "まぁ　なんか / カオルちゃんのことで / なにか　わかったら / オレのみせに　よってくれ",
+  "en": "Listen here, if you find out anything about Kaoru-chan, anything at all, drop by my shop.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:107-104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:111",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "スズキソバやってぇ / てぇしたところじゃねぇが / かならず　かおだしてくれ！",
+  "en": "Suzuki Soba, it's called. It's nothing fancy, but be sure and show your faces!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022B:111-109"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022B:115",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "まぁ　ソバくらいは / くわしてやるから / それじゃな",
+  "en": "I'll treat you to some soba, at least. Well, see you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_022B:115-113"
+  ],
+  "status": "done"
+ }
+]

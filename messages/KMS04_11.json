@@ -1,0 +1,329 @@
+[
+ {
+  "id": "KMS04_11:20",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「また　ちかくによったら / かおをみせてくれよ！",
+  "en": "Come by and show your face again when you're in the neighborhood!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:20-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:23",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "こんどこそ / ちからになるぜ！",
+  "en": "Next time I'll be some real help to you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_11:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:29",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「こんかいは　ちからに / なれねぇで　すまなかったな / パル！",
+  "en": "Sorry I couldn't be any help to you this time, Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:29-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:34",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "おわびといっちゃ　なんだが / ここはひとつ　みんなのぶじを / いわって　ソバでカンパイと / しゃれこもうぜ！",
+  "en": "It's not much of an apology, but what do you say we celebrate everybody being safe with a big soba toast!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:34-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:38",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "なあに　オレの　オゴリだ！ / さ！　さめねぇうちに / くってくんな！",
+  "en": "Don't you worry, it's on the house! C'mon, eat up before it gets cold!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:38-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:42",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "パルたちは / スズキのとくせいてんぷらソバを / たべた",
+  "en": "Pal and the others ate Suzuki's special tempura soba.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:46",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "パルたちは / からだじゅうにちからが / みなぎってきた！",
+  "en": "Pal and the others felt strength surging through their whole bodies!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_11:46-44",
+   "HAL02_02:64-62",
+   "HAL02_03:347-345",
+   "HAL02_04:452-450",
+   "HAL02_07:294-292"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:60",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「わるいことは　いわねぇから / カオルちゃんのうちには / ちかよらねぇ　ほうがいいぞ",
+  "en": "Take my advice and don't go anywhere near Kaoru-chan's house.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:60-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:64",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "あそこのババァ　しゅうきょうに / かぶれて　ノストラのいちみ / みたいに　なっちまったからな",
+  "en": "The old hag there's gone nuts over some religion. She's turned into one of Nostra's gang, near enough.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_11:64-62",
+   "KMS04_11:128-126"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:70",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「よくきたな　パル！ / げんき　してたか？ / ほんとうに　ひさしぶりだな",
+  "en": "Good to see you, Pal! You been keeping well? It's been way too long!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:70-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:73",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "おれも　さいきんのカミシマの / ちあんがわるいからよ",
+  "en": "Me, I've been worried about how rough Kamishima's gotten lately...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:73-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:78",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "レジスタンスってやつに / さんかして / まちの　パトロールを / てつだっているんだよ",
+  "en": "...so I joined up with that Resistance. I'm helping them patrol the town.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:78-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:81",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "まあ　きょうは / ゆっくりしてけって",
+  "en": "Anyway, you take it easy here today.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:81-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:85",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "ひさしぶりの　さいかいを / いわって　ソバでえんかいと / しゃれこもうぜ！",
+  "en": "It's been a long time, so let's celebrate getting back together with a big soba party!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:85-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:89",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「えんかいなら / さけじゃないのか？",
+  "en": "If it's a party, shouldn't there be booze?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:89-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:93",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「おう！　おめぇさんには / さけをよういしてやるか！",
+  "en": "Right you are! For you, mister, I'll bring out the booze!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:93-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:96",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お～し！　のむぞぉ～",
+  "en": "All riiight! Let's get drinking!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_11:96-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:118",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「じゃ　きをつけてな・・・",
+  "en": "Well, you take care now...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:118-117"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:120",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "・・・そうだ！",
+  "en": "...Oh, that's right!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:120-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:124",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "わるいことは　いわねぇから / カオルちゃんのうちには / ちかよらねぇ　ほうがいいぞ",
+  "en": "Take my advice and don't go anywhere near Kaoru-chan's house.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:124-122"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:158",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「いらっしゃい！",
+  "en": "Welcome!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_11:158-157"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:208",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「{var:01175601}っすね？",
+  "en": "{var:01175601}, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_11:208-207"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_11:212",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "{var:01185601}にんまえで / ￥{var:01195601}に / なりやすが　かまいやせんか？",
+  "en": "Servings: {var:01185601}. That'll be ￥{var:01195601}. That okay with you?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KMS04_11:212-210"
+  ],
+  "status": "done"
+ }
+]

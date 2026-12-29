@@ -1,0 +1,226 @@
+[
+ {
+  "id": "EV_071C:86",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あ～ぁ　いっちゃった・・・",
+  "en": "Ohhh... She's gone...",
+  "pre": "{callback:0411}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:86-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:90",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・なんだ　ユキト / もう　いっちまったあとかい",
+  "en": "...What, Yukito, the boat already left?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:90-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:94",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ユキト　それで　カオルってこ / ふねに　のってたのかい？",
+  "en": "So, Yukito, was this Kaoru girl on the boat?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:94-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:98",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「よく　みえなかったけど / たしかに　のってた！",
+  "en": "I couldn't see very well, but she was definitely on it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:98-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:101",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "まちがいない / あれは　カオルだった！",
+  "en": "There's no mistake. That was Kaoru!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:101-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:104",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ほんとか！？",
+  "en": "For real!?",
+  "pre": "{callback:0167}{callback:0168}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:104-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:108",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「それじゃ　ほんとに / かえって　きたんだね",
+  "en": "Then she really has come home.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:108-106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:111",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "じゃあ　アタイたちも　さっそく / あとを　おわないと・・・",
+  "en": "Well then, we'd better get right after her...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:111-110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:114",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「それが　ダメなんだ",
+  "en": "That's just it. We can't.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:114-113"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:117",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なぜだい？",
+  "en": "Why ever not?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:117-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:121",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カオルが　のってたふねは / きょうの　さいしゅうびんなんだ",
+  "en": "The boat Kaoru was on was the last one today.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:121-119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:124",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "カミシマへの　ていきびんは / もう　おわっちゃったんだ",
+  "en": "There are no more boats to Kamishima.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:124-123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:129",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・そうか / まぁ　うちにもどってるのは / はっきりしたしな",
+  "en": "...I see. Well, at least we know for sure she's back home.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:129-126"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:133",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "きょうは　ホテルにでもとまって / また　あした　ふねにのれば / いいじゃねぇか",
+  "en": "Let's just grab a hotel or something tonight and catch the boat tomorrow. What's wrong with that?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:133-131"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:136",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだね　そうするかね",
+  "en": "That's true. Let's do that, then.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071C:136-135"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071C:139",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・うん",
+  "en": "...All right.",
+  "pre": "{callback:0711}",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_071C:139-138"
+  ],
+  "status": "done"
+ }
+]

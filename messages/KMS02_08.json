@@ -1,0 +1,38 @@
+[
+ {
+  "id": "KMS02_08:11",
+  "box": "speech",
+  "speaker": "いえのあるじ",
+  "by": "いえのあるじ",
+  "jp": "「けいきは　よくないけど / やっと　ねんがんのわがやを / もてたよ！　でも・・・",
+  "en": "Times are hard, but I finally have the home of my dreams! Only...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_08:11-8",
+   "KMS03_13:11-8",
+   "KMS04_15:11-8",
+   "KMS05_13:11-8",
+   "KMS07_13:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_08:13",
+  "box": "text",
+  "speaker": "",
+  "by": "いえのあるじ",
+  "jp": "おヨメさんがまだなんだ・・・",
+  "en": "I still don't have a wife...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_08:13-13",
+   "KMS03_13:13-13",
+   "KMS04_15:13-13",
+   "KMS05_13:13-13",
+   "KMS07_13:13-13"
+  ],
+  "status": "done"
+ }
+]

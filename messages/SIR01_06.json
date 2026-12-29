@@ -1,0 +1,467 @@
+[
+ {
+  "id": "SIR01_06:15",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「まあ　おれにかかれば / こんなもん　らくしょうだな",
+  "en": "Eh, something like this is a piece of cake for me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:19",
+  "box": "text",
+  "speaker": "",
+  "by": "カジ",
+  "jp": "パル・・・っていったっけ / ホッターを　さがしてきてくれて / ありがとよ",
+  "en": "Pal... That's your name, right? Thanks for going and finding Hotter.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_06:19-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:50",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「シイラから　そとにでたいのか？",
+  "en": "You want to get out of Shiira?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:50-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:54",
+  "box": "text",
+  "speaker": "",
+  "by": "カジ",
+  "jp": "わるいが　じじょうがあって / トンネルを　とおることが / できないんだ・・・",
+  "en": "Sorry, but there's a problem. Nobody can get through the tunnel right now...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:54-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:56",
+  "box": "text",
+  "speaker": "",
+  "by": "カジ",
+  "jp": "おれのはなしを　きいてくれるか？",
+  "en": "Will you hear me out?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SIR01_06:56-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:60",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "みてのとおり　おれのしごとは / もんばんと　かじやなんだ",
+  "en": "As you can see, I've got two jobs. I'm the gatekeeper and the blacksmith.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:60-59"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:64",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ところが　かんじんかなめの / かじやの　しょうばいが / ここんところ　あがったりなんだ",
+  "en": "Thing is, the smithy's what matters most, and lately business there has dried right up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:68",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それも　これも　えんとつが / つまっちまって　けむりが / そとに　にげないせいなんだ",
+  "en": "And all because the chimney's blocked, so the smoke can't get out.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:68-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:71",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "こんなじょうきょうじゃ　ろくに / ひが　つかえやしない",
+  "en": "The way things are, I can hardly even light a fire.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:71-70"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:75",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それで　そこのきかいで / うごかしている / トンネルのとびらも",
+  "en": "On top of that, there's the tunnel door, which runs off that machine there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:75-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:78",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "えんとつのつまりのせいで / あかなくなっちまったんだよ",
+  "en": "With the chimney blocked, that won't open anymore either.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:78-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:82",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "えんとつやの　ホッターに / そうじを　たのんでも / ちっとも　きてくれないしよ",
+  "en": "I keep asking Hotter, the chimney sweep, to clean it, but he never shows up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:86",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なんだか　ダンジョンやに / いりびたって　しごとを / しなくなったらしいんだ",
+  "en": "Seems he spends all his time at the Dungeon Shop and has given up working.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:86-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:89",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "あんたらが　ホッターを / つれてきたら",
+  "en": "If you folks could bring Hotter here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:89-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:92",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とびらもあっさり / うごかせられるよ",
+  "en": "...I'd have that door moving in no time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:94",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "どうだい　やってくれるかい？",
+  "en": "What do you say? Will you do it?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SIR01_06:94-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:98",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "よし　それじゃ / おれは　ここでまってるから",
+  "en": "Good. I'll be waiting right here, then.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:98-97"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:101",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なんとか　ホッターを / つれてきてくれ",
+  "en": "Find some way to get Hotter over here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:101-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:104",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "あいつは　ぶきが / どうのこうのと　いっていたから",
+  "en": "He was going on about weapons, this and that...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:104-103",
+   "SIR01_06:125-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:107",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "もしかしたら　ぶきやあたりに / いるんじゃないのか？",
+  "en": "...so you might find him around the weapon shop.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:107-106",
+   "SIR01_06:128-127"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:110",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とりあえず　つれてきてくれ / たのんだぜ！",
+  "en": "Anyway, just bring him here. I'm counting on you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_06:110-109",
+   "SIR01_06:131-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:117",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "じゃあ　ようはないな / かえった　かえった",
+  "en": "Then we've got nothing to talk about. Go on, off with you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_06:117-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:122",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「なんとか　ホッターを / つれてきてくれ",
+  "en": "Find some way to get Hotter over here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:122-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:137",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「あ！ / ホッターを　つれてきて / くれたのか！",
+  "en": "Ah! You brought Hotter here for me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:137-134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:142",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「いやこれから　このひとと / いっしょに　ダンジョンやへ / いくのですよ",
+  "en": "Well, no. I'm on my way to the Dungeon Shop with this fellow here, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:142-139"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:145",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「{callback:070D}・・・",
+  "en": "{callback:070D}...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:145-144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:149",
+  "box": "text",
+  "speaker": "",
+  "by": "カジ",
+  "jp": "はやく　ホッターを / ダンジョンやへ　つれてって / やってくれ・・・",
+  "en": "Just hurry up and take Hotter to the Dungeon Shop, would you...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_06:149-147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:154",
+  "box": "speech",
+  "speaker": "カジ",
+  "by": "カジ",
+  "jp": "「おれは　いろいろと / いそがしいんだ",
+  "en": "I'm a busy man. Got all sorts to do.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:154-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:156",
+  "box": "text",
+  "speaker": "",
+  "by": "カジ",
+  "jp": "ようがないなら　でてってくれ！",
+  "en": "If you don't need anything, then get out!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_06:156-156"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:169",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「う～む　ダンジョンやは / きゅうぎょうちゅう / だったなあ",
+  "en": "Hmm, that's right, the Dungeon Shop is closed at the moment...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:169-166"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:173",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "こんどは　なにがでるのかな / スライムかな？　ハーピーかな？ / わくわく",
+  "en": "I wonder what we'll meet next time. Slimes? Harpies? I'm so excited!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:173-171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:176",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "パルさん！　かいてんしたら / また　いきましょう！！",
+  "en": "Pal-san! Once it opens again, let's go back in!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_06:176-175"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_06:179",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こりてねーみてぇだな・・・",
+  "en": "Guess he ain't learned his lesson...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_06:179-178"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,240 @@
+[
+ {
+  "id": "EV_EX06:364",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「あ　あの　すいません / こちらは　じゅろうじんさんの / こくべつしきでしょうか？",
+  "en": "Oh, um, excuse me. Is this the memorial service for Jurojin-san?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:364-361"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:367",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「・・・そうですが　おや？",
+  "en": "...Yes, it is, but... Oh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:367-366"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:370",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「えびすさま",
+  "en": "Ebisu-sama.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:370-369"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:374",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「おぉ　べんざいてんか / あいかわらず　わかわかしい",
+  "en": "Well, well, Benzaiten! As youthful as ever, I see.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX06:374-372"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:383",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「おい　くるまは　まだ / きてないか？",
+  "en": "You there! Is the car not here yet?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:383-381"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:386",
+  "box": "speech",
+  "speaker": "だいこく",
+  "by": "だいこく",
+  "jp": "「おう　べんざいてんか・・・",
+  "en": "Ah, Benzaiten, is it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:386-385"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:389",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこく",
+  "jp": "わし　ちょっと　とおりにでて / みてくるわ",
+  "en": "I will just step out to the street and have a look.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX06:389-388"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:397",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「そういえば　ほていさまは？",
+  "en": "Now that I think of it, where is Hotei-sama?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:397-396"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:402",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「あいつもなぁ / ・・・ながいこと　かんぞうを / わずらっとるし・・・",
+  "en": "Ah, him too... His liver has been troubling him for a long time now...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:402-399"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:406",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「ひとり　またひとりと / さびしく　なりますわね",
+  "en": "One leaves us, and then another. It is growing lonely, is it not?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:406-404"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:411",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「・・・そうだのぅ / いよいよ　これで　わしらも / ごふくじんに　なってしもうた",
+  "en": "...It is, it is. Now then, at long last, we've gone and become the Five Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX06:411-408"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:428",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「なかよく　やってるかの？",
+  "en": "Are they getting along well, I wonder?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:428-427"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:431",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「じいさまたちか？",
+  "en": "The old men?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:431-430"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:435",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「いや　ホレ・・・ / あの・・・",
+  "en": "No, no, you know... Those, er...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:435-433"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:438",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「・・・あぁ",
+  "en": "...Ah, yes.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX06:438-437"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:448",
+  "box": "speech",
+  "speaker": "だいこく",
+  "by": "だいこく",
+  "jp": "「・・・くるまは　きてるんだが / みちが　せまくて　はいって / これんらしい",
+  "en": "...The car has come, but it seems the road is too narrow for it to get in.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX06:448-445"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX06:451",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこく",
+  "jp": "・・・ちょっと　みんな / てつだって　くれんか？",
+  "en": "...Would you all come and lend a hand?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX06:451-450"
+  ],
+  "status": "done"
+ }
+]

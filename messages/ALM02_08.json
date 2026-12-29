@@ -1,0 +1,158 @@
+[
+ {
+  "id": "ALM02_08:39",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「アン　もう　こんなやく / ボクは・・・　ちがった / ワタシ　いやよ！",
+  "en": "Oh, honestly! I'm sick of this part! I'm a boy... I mean, a girl simply can't bear it!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_08:39-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:117",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「ちょっとまて　おまえたち",
+  "en": "Wait a moment, you people.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_08:117-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:130",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「ルク　そっちじゃない / おまえ　にげるか？",
+  "en": "The Roc is not that way. Are you running away?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_08:130-128"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:158",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「おまえたち　つよい　わかった / でも　ルク　にげた / ルク　また　やってくる",
+  "en": "You are strong. We see that. But the Roc got away. The Roc will come again.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_08:158-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:161",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "おまえたち　みこんで　たのむ / ルク　たおせ",
+  "en": "We trust in your strength. We ask you: beat the Roc.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_08:161-160"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:165",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "このさきの　どうくつに / ルクのす　ある / だれも　ちかよらない",
+  "en": "In the cave up ahead is the nest of the Roc. Nobody goes near it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_08:165-163"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:168",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "ルク　たおしてくれ / おれたち　たからもの　やる",
+  "en": "Beat the Roc for us. We will give you a treasure.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_08:168-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:179",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「おまえたち　つよい / ルク　たおすまで / ここ　とおせない",
+  "en": "You are strong. Until you beat the Roc, you cannot pass here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_08:179-176",
+   "ALM02_08:191-188"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:183",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "リーダー　ここで　まつだけ / たのんだ　しらせ / いいの　まつだけ",
+  "en": "The Leader only waits here. We count on you. The Leader only waits for good news.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_08:183-181"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:195",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "わるい / だから　おれたち / たからもの　やる",
+  "en": "We are sorry. So we will give you a treasure.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_08:195-193"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_08:207",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "オシャレなカミさまの / えが　かいてある",
+  "en": "There is a picture of a stylish god here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_08:207-206",
+   "ALM03_08:55-54"
+  ],
+  "status": "done"
+ }
+]

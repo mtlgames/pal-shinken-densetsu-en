@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_005:12",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「パルと　パレって　ホントに / なかよしだね",
+  "en": "You and Palle really are good friends, aren't you, Pal?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_005:12-10"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_005:30",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・わたしと　ユキトくんも / パルたち　みたいに / なかよしだったらよかったのに",
+  "en": "...I wish Yukito-kun and I got along as well as you and Palle do.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_005:30-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_005:54",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・ごめんね　パル",
+  "en": "...I'm sorry, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_005:54-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_005:57",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "やっぱり　うちでは　おまえを / かえなくなっちゃった",
+  "en": "It looks like we can't keep you at our house anymore.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_005:57-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_005:61",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "ホントに　ごめんね / しんぱいしなくても　いいなんて / いっておきながら・・・",
+  "en": "I'm really sorry. And after I told you that you didn't have to worry...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_005:61-59"
+  ],
+  "status": "done"
+ }
+]

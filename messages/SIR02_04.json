@@ -1,0 +1,86 @@
+[
+ {
+  "id": "SIR02_04:46",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "・・・はぁ～あ / また　いちから　ゆうしゃを / さがさないと　いけないなぁ",
+  "en": "...Haaah. Now I have to start looking for a hero all over again.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_04:46-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_04:61",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "よろいをまとったぞうがある",
+  "en": "There is a statue clad in armor.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_04:61-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_04:73",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「これが　むかしのゆうしゃ / なんだろ",
+  "en": "So this is that hero from the old days, huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_04:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_04:76",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ま　オレさまのほうが / ひゃくばい　かっこいいね",
+  "en": "Eh, the great Binbogami's a hundred times cooler.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR02_04:76-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_04:79",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・",
+  "en": "...",
+  "pre": "{callback:0467}",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_04:79-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR02_04:110",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「むかしのゆうしゃも　みんなで / たびをしたのかな・・・",
+  "en": "I wonder if the hero in the old days went on a journey with friends, too...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR02_04:110-108"
+  ],
+  "status": "done"
+ }
+]

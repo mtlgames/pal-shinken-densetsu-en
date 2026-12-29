@@ -1,0 +1,72 @@
+[
+ {
+  "id": "GHK01_04:16",
+  "box": "speech",
+  "speaker": "けいびいん",
+  "by": "けいびいん",
+  "jp": "「・・・むにゃ　むにゃ / もう　かんべんしてくれ / なにもくえないし　のめないよ",
+  "en": "...Mumble, mumble... Please, no more. I can't eat or drink another thing...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "GHK01_04:16-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_04:21",
+  "box": "speech",
+  "speaker": "けいびいん",
+  "by": "けいびいん",
+  "jp": "「・・・むにゃ　むにゃ / もう　アイスはくえん！",
+  "en": "...Mumble, mumble... I can't eat any more ice cream!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "GHK01_04:21-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_04:24",
+  "box": "text",
+  "speaker": "",
+  "by": "けいびいん",
+  "jp": "こんどは　あっつ～い　おちゃが / ほしい・・・なぁ・・・",
+  "en": "What I could do with now... is a nice hooot cup of tea...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "GHK01_04:24-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_04:48",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ひこうきふうせんを / てにいれた！",
+  "en": "Pal got a Plane Balloon!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "GHK01_04:48-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "GHK01_04:56",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ひこうきふうせんを / みつけた",
+  "en": "Pal found a Plane Balloon.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "GHK01_04:56-54"
+  ],
+  "status": "done"
+ }
+]

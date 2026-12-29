@@ -1,0 +1,49 @@
+[
+ {
+  "id": "KMS03_06:493",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "ぜんぶで / ￥{var:01155601}に / なります",
+  "en": "That comes to ￥{var:01155601} in all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_06:493-491",
+   "KMS04_06:493-491",
+   "KMS05_06:493-491",
+   "KMS06_06:493-491",
+   "KMS07_06:493-491"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_06:562",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "はりがみが　でている",
+  "en": "A notice has been put up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS03_06:562-562",
+   "KMS04_06:562-562"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS03_06:566",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "かんけいしゃいがい / たちいりきんし / カミシマストア",
+  "en": "Staff Only{nl}Kamishima Store",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS03_06:566-564"
+  ],
+  "status": "done"
+ }
+]

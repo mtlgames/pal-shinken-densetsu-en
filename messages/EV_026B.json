@@ -1,0 +1,90 @@
+[
+ {
+  "id": "EV_026B:3",
+  "box": "speech",
+  "speaker": "しゃしょう",
+  "by": "しゃしょう",
+  "jp": "「おせきですか？ / このせきなら　ここですね / どうぞ　おすわりください",
+  "en": "Looking for your seats? These ones would be right here. Please, sit down.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_026B:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_026B:193",
+  "box": "speech",
+  "speaker": "しゃしょう",
+  "by": "しゃしょう",
+  "jp": "「ゆめの　とっきゅうれっしゃ / ウララごうに　ごじょうしゃ / いただき",
+  "en": "Welcome aboard the Urara Express, the limited express of your dreams.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_026B:193-190",
+   "EV_026C:23-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_026B:195",
+  "box": "text",
+  "speaker": "",
+  "by": "しゃしょう",
+  "jp": "まことにありがとうございます",
+  "en": "Thank you very much for riding with us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_026B:195-195",
+   "EV_026C:25-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_026B:199",
+  "box": "text",
+  "speaker": "",
+  "by": "しゃしょう",
+  "jp": "ウララごうには　ばいてんなどの / しょくどうしゃが　ありますので / どうぞ　ごりよう　ください",
+  "en": "The Urara Express has a dining car, complete with a shop and more. Please feel free to use it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_026B:199-197"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_026B:203",
+  "box": "text",
+  "speaker": "",
+  "by": "しゃしょう",
+  "jp": "それでは / はっしゃまで / しょうしょう　おまちください",
+  "en": "And now, please wait a few moments until we depart.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_026B:203-201",
+   "EV_026C:34-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_026B:223",
+  "box": "speech",
+  "speaker": "アナウンス",
+  "by": "アナウンス",
+  "jp": "「ウララごう　フジゆきが / まもなく　はっしゃいたします",
+  "en": "The Urara Express, bound for Fuji, will be departing shortly.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_026B:223-221",
+   "EV_026C:54-52"
+  ],
+  "status": "done"
+ }
+]

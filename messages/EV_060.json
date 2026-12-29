@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_060:168",
+  "box": "speech",
+  "speaker": "マルコポーロだんしゃく",
+  "by": "マルコポーロだんしゃく",
+  "jp": "「どうした　ルク！？ / おまえのちからは / そんなものでは　ないはずだ！",
+  "en": "What is wrong, Roc!? Your strength is far greater than that!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_060:168-165"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_060:170",
+  "box": "text",
+  "speaker": "",
+  "by": "マルコポーロだんしゃく",
+  "jp": "やれっ！！",
+  "en": "Get them!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_060:170-170"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_060:184",
+  "box": "speech",
+  "speaker": "マルコポーロだんしゃく",
+  "by": "マルコポーロだんしゃく",
+  "jp": "「なにをしておる！ / めのまえのエサを / さっさと　たべんかぁ！",
+  "en": "What are you doing!? Hurry up and eat the food in front of you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_060:184-181"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_060:187",
+  "box": "text",
+  "speaker": "",
+  "by": "マルコポーロだんしゃく",
+  "jp": "はやく　やれ！ / おまえのちからを　みせて・・・",
+  "en": "Get on with it! Show me your strength...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_060:187-186"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_060:207",
+  "box": "speech",
+  "speaker": "マルコポーロだんしゃく",
+  "by": "マルコポーロだんしゃく",
+  "jp": "「うわぁ～！ / はっ　はなさんか～",
+  "en": "Uwaaah! U-Unhand me this instant!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_060:207-205"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_060:210",
+  "box": "text",
+  "speaker": "",
+  "by": "マルコポーロだんしゃく",
+  "jp": "う　うおおっ / ワット～ッ！",
+  "en": "U-Uwo-oooh! Watt!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_060:210-209"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,1869 @@
+[
+ {
+  "id": "KMS02_05:11",
+  "box": "speech",
+  "speaker": "せいと",
+  "by": "せいと",
+  "jp": "「もう　ほうかごで / ほとんどの　せいとは / のこってないよ",
+  "en": "School's already out. There's hardly anyone left here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:23",
+  "box": "speech",
+  "speaker": "せいと",
+  "by": "せいと",
+  "jp": "「きょう　じゅくで / もぎテストなんだ",
+  "en": "I've got a practice test at cram school today.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:26",
+  "box": "text",
+  "speaker": "",
+  "by": "せいと",
+  "jp": "でも / なーーーーんにもしてないんだ",
+  "en": "But I haven't studied one siiiingle thing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:26-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:28",
+  "box": "text",
+  "speaker": "",
+  "by": "せいと",
+  "jp": "どうしよう・・・",
+  "en": "What am I going to do...?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:28-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:65",
+  "box": "speech",
+  "speaker": "イヌ",
+  "by": "イヌ",
+  "jp": "「よく　もどってきたワン！",
+  "en": "You have done well to return, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:65-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:69",
+  "box": "text",
+  "speaker": "",
+  "by": "イヌ",
+  "jp": "ここからさき　おぬしのまえには / おおくの　てきが / あらわれるワン！",
+  "en": "From here on, many enemies shall appear before you, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:69-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:73",
+  "box": "text",
+  "speaker": "",
+  "by": "イヌ",
+  "jp": "もしも　たたかいつかれて / やすみたくなったなら / やどやを　りようするんだワン！",
+  "en": "Should you grow weary of battle and wish to rest, make use of an inn, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:78",
+  "box": "text",
+  "speaker": "",
+  "by": "イヌ",
+  "jp": "にんげんたちのせかいには / やどやの　ほかにも / いろいろな　べんりなものが / あるんだワン！",
+  "en": "Besides inns, the world of humans has all sorts of other handy things, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:78-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:82",
+  "box": "text",
+  "speaker": "",
+  "by": "イヌ",
+  "jp": "それから　わしらのなかまは / せかいじゅうに　いるから / はなしかけてみるといいワン！",
+  "en": "Also, our kind are all over the world, so try talking to them, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:84",
+  "box": "text",
+  "speaker": "",
+  "by": "イヌ",
+  "jp": "きっと　ちからになるんだワン！",
+  "en": "They are sure to be of help to you, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:84-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:88",
+  "box": "text",
+  "speaker": "",
+  "by": "イヌ",
+  "jp": "おっと　さいごになったが / まず　じんじゃへいくのを / わすれちゃだめだワン！",
+  "en": "Oh, one last thing! You must not forget to visit the shrine first of all, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:88-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:93",
+  "box": "text",
+  "speaker": "",
+  "by": "イヌ",
+  "jp": "こまいぬどのと / さいせんばこが / きっと　おぬしのたびを / たすけてくれるんだワン！",
+  "en": "Komainu-dono and the offering box will surely aid you on your journey, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:93-90"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:95",
+  "box": "text",
+  "speaker": "",
+  "by": "イヌ",
+  "jp": "がんばるんだワン！",
+  "en": "Do your best, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:95-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:138",
+  "box": "speech",
+  "speaker": "セーブいぬ",
+  "by": "セーブいぬ",
+  "jp": "「セーブするワン！",
+  "en": "Saving your game, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:138-137",
+   "KMS02_05:567-566",
+   "SKR01_01:1963-1962",
+   "SKR02_01:1441-1440",
+   "FUJ01_01:602-601",
+   "FUJ02_01:567-566",
+   "SKR03_01:1533-1532",
+   "DNT01_01:339-338",
+   "SCM01_01:351-350",
+   "MJT01_01:450-449",
+   "ALM01_01:319-318",
+   "ALM02_01:692-691",
+   "ALM02_01:722-721",
+   "SCM02_01:342-341",
+   "SCM02_02:271-270",
+   "SCM03_01:270-269",
+   "MNT01_01:664-663",
+   "SHC01_01:481-480",
+   "SHC01_03:702-701",
+   "MNT02_01:653-652",
+   "KMS03_01:688-687",
+   "DJY01_01:311-310",
+   "SIR02_01:408-407",
+   "ALM03_01:718-717",
+   "ANS01_01:1772-1771",
+   "ANS01_04:9-8",
+   "ANS03_01:1236-1235",
+   "COH01_01:472-471",
+   "ZAS01_01:408-407",
+   "DBM01_06:9-8",
+   "SNB01_01:1353-1352",
+   "HKD01_01:904-903",
+   "GHK01_05:67-66",
+   "HKD02_01:1157-1156",
+   "KMS04_01:982-981",
+   "KMS05_01:892-891",
+   "MNT03_01:704-703",
+   "ANS02_01:869-868",
+   "DBM02_06:9-8",
+   "ZAS02_01:544-543",
+   "KMS06_01:391-390",
+   "HAL02_01:489-488",
+   "HAL02_02:9-8",
+   "HAL02_03:292-291",
+   "HAL02_04:392-391",
+   "KMS07_01:567-566"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:150",
+  "box": "speech",
+  "speaker": "セーブいぬ",
+  "by": "セーブいぬ",
+  "jp": "「セーブが　おわったワン！",
+  "en": "Game saved, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:150-149",
+   "KMS02_05:579-578",
+   "AAA01_01:1945-1944",
+   "SKR01_01:1975-1974",
+   "SKR02_01:1453-1452",
+   "FUJ01_01:614-613",
+   "FUJ02_01:579-578",
+   "SKR03_01:1545-1544",
+   "DNT01_01:351-350",
+   "SCM01_01:363-362",
+   "MJT01_01:462-461",
+   "ALM01_01:331-330",
+   "ALM02_01:704-703",
+   "ALM02_01:734-733",
+   "SCM02_01:354-353",
+   "SCM02_02:283-282",
+   "SCM03_01:282-281",
+   "MNT01_01:676-675",
+   "SHC01_01:493-492",
+   "SHC01_03:714-713",
+   "MNT02_01:665-664",
+   "KMS03_01:700-699",
+   "DJY01_01:323-322",
+   "SIR02_01:420-419",
+   "ALM03_01:730-729",
+   "ANS01_01:1784-1783",
+   "ANS01_04:21-20",
+   "ANS03_01:1248-1247",
+   "ANS03_04:20-19",
+   "COH01_01:484-483",
+   "ZAS01_01:420-419",
+   "DBM01_06:21-20",
+   "SNB01_01:1365-1364",
+   "HKD01_01:916-915",
+   "GHK01_05:79-78",
+   "HKD02_01:1169-1168",
+   "KMS04_01:994-993",
+   "KMS05_01:904-903",
+   "MNT03_01:716-715",
+   "ANS02_01:881-880",
+   "DBM02_06:21-20",
+   "ZAS02_01:556-555",
+   "KMS06_01:403-402",
+   "HAL02_01:501-500",
+   "HAL02_02:21-20",
+   "HAL02_03:304-303",
+   "HAL02_04:404-403",
+   "KMS07_01:579-578"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:157",
+  "box": "speech",
+  "speaker": "セーブいぬ",
+  "by": "セーブいぬ",
+  "jp": "「セーブを　しなかったワン！",
+  "en": "Game not saved, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:157-156",
+   "KMS02_05:586-585",
+   "SKR01_01:1982-1981",
+   "SKR02_01:1460-1459",
+   "FUJ01_01:621-620",
+   "FUJ02_01:586-585",
+   "SKR03_01:1552-1551",
+   "DNT01_01:358-357",
+   "SCM01_01:370-369",
+   "MJT01_01:469-468",
+   "ALM01_01:338-337",
+   "ALM02_01:711-710",
+   "ALM02_01:741-740",
+   "SCM02_01:361-360",
+   "SCM02_02:288-287",
+   "SCM03_01:289-288",
+   "MNT01_01:683-682",
+   "SHC01_01:500-499",
+   "SHC01_03:721-720",
+   "MNT02_01:672-671",
+   "KMS03_01:707-706",
+   "DJY01_01:330-329",
+   "SIR02_01:427-426",
+   "ALM03_01:737-736",
+   "ANS01_01:1791-1790",
+   "ANS01_04:28-27",
+   "ANS03_01:1255-1254",
+   "ANS03_04:27-26",
+   "COH01_01:491-490",
+   "ZAS01_01:427-426",
+   "DBM01_06:28-27",
+   "SNB01_01:1372-1371",
+   "HKD01_01:923-922",
+   "GHK01_05:86-85",
+   "HKD02_01:1176-1175",
+   "KMS04_01:1001-1000",
+   "KMS05_01:911-910",
+   "MNT03_01:723-722",
+   "ANS02_01:888-887",
+   "DBM02_06:28-27",
+   "ZAS02_01:563-562",
+   "KMS06_01:410-409",
+   "HAL02_01:508-507",
+   "HAL02_02:28-27",
+   "HAL02_03:311-310",
+   "HAL02_04:411-410",
+   "KMS07_01:586-585"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:170",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「いいんかい　だいひょうの / ノストラダムスってやつは / すごいうらないし　なんだって",
+  "en": "That Nostradamus guy who heads the Committee is supposed to be an amazing fortune-teller.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:170-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:182",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「うらないしに　せいじのことが / わかるのかしらね？",
+  "en": "What would a fortune-teller know about politics, I wonder?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:182-180"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:185",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "でも　わたしたちのみらいは / うらなってほしいわ",
+  "en": "Still, I'd love to have him read our future.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:185-184"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:198",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「ノストラダムスいいんかいには / きたいしとるよ",
+  "en": "I've got high hopes for the Nostradamus Committee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:198-196"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:203",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "こうれいかしゃかいに / そなえた　きちんとした / せいさくを　つくってほしい / ものじゃわい",
+  "en": "I'd like to see them come up with some decent policies for our aging society.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:203-200"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:217",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「あたしゃ / ノストラダムスいいんかいには / きたいしておらんよ",
+  "en": "Me, I expect nothing at all from the Nostradamus Committee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:217-214"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:222",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "そもそも　なまえがいいにくい / としよりのことを　ほんきで / かんがえておるのなら / ぶつぶつぶつぶつ・・・・・・",
+  "en": "For a start, the name is hard to say. If they really cared about old folks... mutter, mutter, mutter, mutter...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:222-219"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:226",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "はなしが　ながくなりそうなので / パルたちは　そそくさと / たいさんした",
+  "en": "It sounded like this would take a while, so Pal and the others beat a hasty retreat.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:226-224"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:239",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「ねぇ　ジュースおごってよ！ / かれったら　ケチで / おごってくれないのよ！",
+  "en": "Hey, buy me a juice! My boyfriend's so stingy, he won't treat me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:239-236"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:252",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「いろおとこ / ちからと　かねは / なかりけりってね",
+  "en": "You know what they say: \"A ladies' man has neither muscles nor money.\"",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:252-249"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:254",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこ",
+  "jp": "とほほ・・・",
+  "en": "Sigh...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:254-254"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:267",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「カミシマストアで / りんじのアルバイトを / ぼしゅうするんだってさ",
+  "en": "I hear Kamishima Store is looking for people for temporary part-time jobs.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:267-264"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:271",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "しごとは　しんどいらしいが / バイトりょうは　かなり / いいらしいんだ",
+  "en": "The work's supposed to be tough, but the pay is really good, they say.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:271-269"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:273",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "おれもやってみようかなぁ",
+  "en": "Maybe I'll give it a try too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:273-273"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:296",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「カオルちゃんのことも / しんぱいだが　これから / オレは　どうすりゃいいんでい",
+  "en": "I'm worried about Kaoru-chan too, but what in blazes am I supposed to do now?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:296-293"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:326",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「いまのは・・・　いまのは / いったい　なんだったんだ？",
+  "en": "What was... What in the world was that just now?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:326-324"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:330",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "くそっ　べらんめぇ！ / おれのだいじな　みせを / めちゃくちゃに　しやがって！",
+  "en": "Blast it! They've gone and made a wreck of my precious shop!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:330-328"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:335",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "・・・まてよ　いまのせんしゃは / さいきん　できたっていう / ノストラダムスいいんかいの / マークをつけていたぞ",
+  "en": "...Hang on. That tank just now had the mark of that new outfit on it, the Nostradamus Committee!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:335-332"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:340",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "やつらは　せいじのもんだいを / かいけつするのが　しごとだろ？ / な　なんで　オレのみせが / こんなに　なるんだ？",
+  "en": "Their job's solving political problems, right? Th-then why does my shop end up like this?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:340-337"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:344",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "れんぽうせいふは / やつらに　なにをさせようって / いうんだ？",
+  "en": "Just what does the Federal Government want that bunch to do?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:344-342"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:348",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "しゃ　しゃらくせぃっ！ / いつか　ふくしゅうしてやる！ / おぼえてやがれ！",
+  "en": "T-to blazes with the lot of them! I'll have my revenge one day! Just you wait!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:348-346"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:359",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "わりぃ　わりぃ / みせが　こんなに　なっちまって / きが　どうてんしてたんだ",
+  "en": "Sorry, sorry. With my shop in this state, I wasn't thinking straight.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:359-357"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:369",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "え？　ノストラダムスいいんかい / ってえのは　なにかって？ / いや～　じつはオレも / あまりしらねぇんだ",
+  "en": "Eh? What's this Nostradamus Committee, you ask? Weeell, to be honest, I don't know much about it myself.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:369-366"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:374",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "こないだ　がっこうのせんせいが / うちのみせに　きたとき / おしえてもらったんだけどよ / よく　わかんねぇんだよな",
+  "en": "A teacher from the school told me about it when he came by my shop the other day, but I couldn't make head or tail of it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:374-371"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:378",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "くわしいことが　しりたきゃ / がっこうにいって / せんせいにきいてみなよ",
+  "en": "If you want the details, go to the school and ask the teacher.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:378-376"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:383",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "え～と　なんのはなしを / してたっけ・・・ / そうそう　カオルちゃんの / ことだったな",
+  "en": "Uhh, what were we talking about again? ...Oh, right, right! Kaoru-chan.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:383-380"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:386",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "・・・そうか / カオルちゃんは　いなかったか",
+  "en": "...I see. So Kaoru-chan wasn't there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:386-385"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:390",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "どっか　りょこうにでも / いってんだったら　いいんだけど / ちょいと　しんぱいだな",
+  "en": "If she's just off on a trip somewhere, then fine, but I'm a bit worried.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:390-388"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:395",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "そうだ！　おめぇら / カオルちゃんを　さがしてんなら / ユキトくんちに / いってみるといいさ",
+  "en": "I've got it! Listen here, if you're looking for Kaoru-chan, try going to Yukito-kun's place.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:395-392"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:399",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "ユキトくんは　カオルちゃんと / なかがよかったから　なにか / しってっかも　しれんぞ",
+  "en": "Yukito-kun was close to Kaoru-chan, so he just might know something.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:399-397"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:417",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「わりぃな　みせは / まだ　あけてないんでさぁ",
+  "en": "Sorry, folks. The shop's not open yet.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:417-415"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:430",
+  "box": "speech",
+  "speaker": "けいさつかん",
+  "by": "けいさつかん",
+  "jp": "「ここは / カミシマけいさつしょだよ",
+  "en": "This is the Kamishima Police Station.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:430-428"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:435",
+  "box": "text",
+  "speaker": "",
+  "by": "けいさつかん",
+  "jp": "ノストラダムスいいんかいの / メンバーが　パトロールに / きょうりょくしてくれるので / ぼくたちは　おおだすかりだよ",
+  "en": "The members of the Nostradamus Committee help us out with our patrols, so it's a huge load off our backs.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:435-432"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:448",
+  "box": "speech",
+  "speaker": "けいさつかん",
+  "by": "けいさつかん",
+  "jp": "「コラコラ！ / かってに　はいっちゃいかん！",
+  "en": "Hey, hey! You can't just walk in there!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:448-446",
+   "KMS03_01:1508-1506"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:461",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「おれは　せかいじゅうの / アイテムを　あつめてるんだ",
+  "en": "I'm collecting items from all over the world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:461-459"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:466",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "たいていの　ものは / まちのおみせで　かえるけど / なかには　ほかじゃかえない / アイテムも　あったりするんだよ",
+  "en": "You can buy most things in the shops in town, but there are some items you can't buy anywhere else.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:466-463"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:470",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "そういう　めずらしい / アイテムも　ぜんぶそろえた / おみせを　おれは　やりたいんだ",
+  "en": "I want to run a shop that stocks every last one of those rare items, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:470-468"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:483",
+  "box": "speech",
+  "speaker": "おばちゃん",
+  "by": "おばちゃん",
+  "jp": "「なんだい　あんたはまだこどもだろ / たばこをすうには　はやすぎるよ！",
+  "en": "What's this? You're still a child! You're much too young to be smoking!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:483-481"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:496",
+  "box": "speech",
+  "speaker": "しゅじん",
+  "by": "しゅじん",
+  "jp": "「いいんかいには　まず / この　けいきのわるさを / なんとか　してもらわなくちゃ",
+  "en": "First of all, the Committee has got to do something about this rotten economy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:496-493"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:509",
+  "box": "speech",
+  "speaker": "ろうば",
+  "by": "ろうば",
+  "jp": "「うたのことは / フジのやまにいけば / なにか　わかるかもしれんな",
+  "en": "As for that song, you might learn something if you go to Mount Fuji.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:509-506"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:521",
+  "box": "speech",
+  "speaker": "じゅうぎょういん",
+  "by": "じゅうぎょういん",
+  "jp": "「しごとのあとに　キュッとひえた / １ぱいのビール！",
+  "en": "After work, one ice-cold glass of beer!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:521-519"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:525",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅうぎょういん",
+  "jp": "おれたちは　このためだけに / はたらいてると　いったら / かあちゃんにおこられるな・・・",
+  "en": "If I said that's the only thing we work for, the missus would give me an earful...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:525-523"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:539",
+  "box": "speech",
+  "speaker": "パンやしゅじん",
+  "by": "パンやしゅじん",
+  "jp": "「わしも　じぶんのみせを / かまえるまでには　ずいぶんと / しゅぎょうしたもんだよ",
+  "en": "It took me a good long apprenticeship, too, before I could set up a shop of my own.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:539-536"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:543",
+  "box": "text",
+  "speaker": "",
+  "by": "パンやしゅじん",
+  "jp": "りょうりの　うまくなるひけつは / いろいろなみせのあじを / ぬすむことだね",
+  "en": "The secret to getting good at cooking is to steal the flavors of all sorts of other shops.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:543-541"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:548",
+  "box": "text",
+  "speaker": "",
+  "by": "パンやしゅじん",
+  "jp": "わしなんか　ひに５しょくも / ６しょくも　たべあるいたもんさ / そりゃ　くるしいなんてもんじゃ / なかったよ",
+  "en": "Why, I used to eat my way around town, five or six meals a day. \"Painful\" doesn't even begin to describe it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:548-545"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:553",
+  "box": "text",
+  "speaker": "",
+  "by": "パンやしゅじん",
+  "jp": "おかげで　むかしは / ふとっていたが / みせをはじめたら　いそがしくて / みるみる　やせてしまった",
+  "en": "Thanks to that I used to be fat, but once I opened the shop I was so busy that the weight just fell off me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:553-550"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:556",
+  "box": "text",
+  "speaker": "",
+  "by": "パンやしゅじん",
+  "jp": "ま　りょうりは　うでより / したで　おぼえるって　ことだな",
+  "en": "Well, I guess you learn cooking with your tongue more than with your hands.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:556-555"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:599",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ただいま　こうじちゅう　につき / つうこう　きんし / れんぽうせいふ",
+  "en": "Under Construction{nl}No Thoroughfare{nl}Federal Government",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:599-597",
+   "KMS02_05:622-620"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:768",
+  "box": "speech",
+  "speaker": "おいしゃさん",
+  "by": "おいしゃさん",
+  "jp": "「いしゃが　ひまなのは / よのなかが　へいわな / しょうこだね",
+  "en": "When a doctor has nothing to do, it's proof that the world is at peace.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:768-765"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:785",
+  "box": "speech",
+  "speaker": "やました　まさき",
+  "by": "やました　まさき",
+  "jp": "「なぁに　おれいはいいから / がんばれよ！",
+  "en": "Don't mention it, no thanks needed. Just do your best!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:785-783"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:791",
+  "box": "speech",
+  "speaker": "やました　まさき",
+  "by": "やました　まさき",
+  "jp": "「おれが　ＰＡＬはっぴょうかいの / イベントの　トンカチプライスで / しゅつえんけんを　かいとった",
+  "en": "At the Hammer Price auction at the PAL launch event, I bought the right to appear in this game.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:791-788"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:793",
+  "box": "text",
+  "speaker": "",
+  "by": "やました　まさき",
+  "jp": "やました　まさき　だ！",
+  "en": "The name's Masaki Yamashita!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:793-793"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:836",
+  "box": "text",
+  "speaker": "",
+  "by": "やました　まさき",
+  "jp": "せっかくだから / きみの　ちからに　なるぜ！ / がんばれよ！",
+  "en": "Since I'm here, I'll lend you a hand! Good luck!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:836-834"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:845",
+  "box": "text",
+  "speaker": "",
+  "by": "やました　まさき",
+  "jp": "パルは / いろいろなものを / もらった！",
+  "en": "Pal received all sorts of things!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:845-843"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:850",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / あまいこなを / もらった！",
+  "en": "Pal received some Sweet Powder!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:850-848"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:915",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / おうかんを / てにいれた！",
+  "en": "Pal got a Bottle Cap!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:915-913",
+   "ZAS02_13:216-214"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:930",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しゆうちにつき / たちいりきんし / カミシマけんせつ",
+  "en": "Private Property{nl}Keep Out{nl}Kamishima Construction",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:930-928",
+   "KMS03_01:1046-1044",
+   "KMS04_01:1631-1629",
+   "KMS05_01:600-598",
+   "KMS07_01:849-847"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:941",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しゆうちにつき / たちいりきんし",
+  "en": "Private Property{nl}Keep Out",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:941-940",
+   "KMS03_01:1057-1056",
+   "KMS04_01:1619-1618",
+   "KMS07_01:860-859"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:989",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お！？　ぶようじんだな / まどが　あいてるぜ",
+  "en": "Whoa! That's just asking for trouble. The window's open.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:989-987"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:992",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おい　パル！ / ここから　なかにはいろうぜ",
+  "en": "Hey, Pal! Let's get in through here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:992-991"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:995",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "なんか　いいもんでも / あるかもしんねえしな！",
+  "en": "Who knows, there might be something good inside!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:995-994"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1030",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "だれも　でない・・・",
+  "en": "No one answers...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:1030-1030",
+   "KMS02_05:1304-1304",
+   "KMS03_01:1198-1198",
+   "KMS03_01:1762-1762"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1034",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おっ！　あいてるぜ",
+  "en": "Whoa! It ain't locked.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:1034-1033"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1212",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "カギが　かかっている",
+  "en": "It's locked.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:1212-1212",
+   "ALM03_13:33-33",
+   "ANS01_11:250-250",
+   "ANS03_11:67-67",
+   "ANS02_08:52-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1264",
+  "box": "speech",
+  "speaker": "カオルのおばさん",
+  "by": "カオルのおばさん",
+  "jp": "「・・・カオル？ / カオルは　いないわよ",
+  "en": "...Kaoru? Kaoru isn't here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:1264-1262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1267",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "まったく　どこほっつき / あるいているのかしら",
+  "en": "Honestly! Where is that girl gadding about?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:1267-1266"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1271",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "・・・そういうあなたたちは？ / まったく　へんチクリンな / かっこうをして",
+  "en": "...And who might you be? Really, what ridiculous outfits!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:1271-1269"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1274",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "・・・ハハァ～ん / あらてのセールスマンね",
+  "en": "...Ahaaa. A new breed of salesman, are you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:1274-1273"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1278",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "うちは　なにも　いりません / もう　つまらないことで / じかんを　とらせないで！",
+  "en": "We don't need anything here! Now stop wasting my time with this nonsense!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:1278-1276"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1282",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "ちゃんと　ここに / セールスマンげんきんって / かいてあるでしょ！",
+  "en": "It says so right here, doesn't it? \"No Salesmen\"!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:1282-1280"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1316",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「いらっしゃいませ！！",
+  "en": "Welcome!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:1316-1315",
+   "KMS02_05:1409-1408",
+   "KMS02_05:1492-1491",
+   "KMS02_25:540-539",
+   "URA01_01:1158-1157",
+   "SKR01_01:2198-2197",
+   "SKR01_04:14-13",
+   "SKR02_01:1604-1603",
+   "SKR02_04:14-13",
+   "FUJ01_01:891-890",
+   "FUJ01_01:984-983",
+   "FUJ01_02:9-8",
+   "FUJ02_01:704-703",
+   "FUJ02_01:797-796",
+   "SKR03_01:1696-1695",
+   "SKR03_04:14-13",
+   "MNT01_01:1007-1006",
+   "MNT02_01:825-824",
+   "MNT02_06:16-15",
+   "KMS03_01:1853-1852",
+   "KMS03_01:1946-1945",
+   "KMS03_01:2029-2028",
+   "KMS03_05:16-15",
+   "SIR01_01:1278-1277",
+   "SIR01_01:1397-1396",
+   "SIR01_07:146-145",
+   "SIR02_01:818-817",
+   "SIR02_01:938-937",
+   "ALM03_05:10-9",
+   "ANS01_08:60-59",
+   "ANS01_17:207-206",
+   "ANS01_20:20-19",
+   "ANS03_08:200-199",
+   "ANS03_17:199-198",
+   "ANS03_20:16-15",
+   "ZAS01_01:866-865",
+   "ZAS01_01:944-943",
+   "ZAS01_01:1021-1020",
+   "ZAS01_05:20-19",
+   "DBM01_01:1545-1544",
+   "DBM01_01:1627-1626",
+   "DBM01_01:1709-1708",
+   "SNB01_01:1384-1383",
+   "SNB01_01:1472-1471",
+   "SNB01_01:1555-1554",
+   "SNB01_01:1648-1647",
+   "HKD01_01:1694-1693",
+   "HKD02_01:1464-1463",
+   "HKD02_09:196-195",
+   "KMS04_01:713-712",
+   "KMS04_01:806-805",
+   "KMS04_01:889-888",
+   "KMS04_05:16-15",
+   "KMS05_01:1029-1028",
+   "KMS05_01:1122-1121",
+   "KMS05_01:1205-1204",
+   "KMS05_05:16-15",
+   "MNT03_01:925-924",
+   "MNT03_06:16-15",
+   "ANS02_05:96-95",
+   "ANS02_10:114-113",
+   "ANS02_13:16-15",
+   "DBM02_01:1566-1565",
+   "DBM02_01:1648-1647",
+   "DBM02_01:1730-1729",
+   "ZAS02_01:1271-1270",
+   "ZAS02_01:1349-1348",
+   "ZAS02_01:1426-1425",
+   "ZAS02_05:18-17",
+   "KMS07_01:1196-1195",
+   "KMS07_01:1289-1288",
+   "KMS07_01:1372-1371",
+   "KMS07_05:16-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1365",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「また　どうぞ！",
+  "en": "Come again!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_05:1365-1364",
+   "KMS02_05:1448-1447",
+   "KMS02_05:1541-1540",
+   "KMS02_22:42-41",
+   "KMS02_25:589-588",
+   "URA01_01:1202-1201",
+   "AAA01_01:2127-2126",
+   "SKR01_01:2232-2231",
+   "SKR01_04:53-52",
+   "SKR01_10:57-56",
+   "SKR02_01:1638-1637",
+   "SKR02_04:53-52",
+   "SKR02_09:57-56",
+   "FUJ01_01:940-939",
+   "FUJ01_01:1028-1027",
+   "FUJ01_02:53-52",
+   "FUJ02_01:753-752",
+   "FUJ02_01:841-840",
+   "FUJ02_01:937-936",
+   "SKR03_01:1730-1729",
+   "SKR03_04:53-52",
+   "SKR03_09:57-56",
+   "MNT01_01:1056-1055",
+   "MNT01_06:57-56",
+   "SHC01_01:649-648",
+   "SHC01_01:726-725",
+   "SHC01_03:766-765",
+   "SHC01_03:843-842",
+   "MNT02_01:874-873",
+   "MNT02_06:57-56",
+   "KMS03_01:1902-1901",
+   "KMS03_01:1985-1984",
+   "KMS03_01:2078-2077",
+   "KMS03_05:65-64",
+   "KMS03_10:42-41",
+   "SIR01_01:1337-1336",
+   "SIR01_01:1446-1445",
+   "SIR01_07:177-176",
+   "SIR02_01:877-876",
+   "SIR02_01:987-986",
+   "ALM03_05:59-58",
+   "ANS01_08:89-88",
+   "ANS01_17:256-255",
+   "ANS01_20:69-68",
+   "ANS03_08:229-228",
+   "ANS03_17:248-247",
+   "ANS03_20:65-64",
+   "ZAS01_01:900-899",
+   "ZAS01_01:978-977",
+   "ZAS01_01:1055-1054",
+   "ZAS01_05:69-68",
+   "ZAS01_07:62-61",
+   "ZAS01_08:62-61",
+   "DBM01_01:1584-1583",
+   "DBM01_01:1666-1665",
+   "DBM01_01:1748-1747",
+   "SNB01_01:1428-1427",
+   "SNB01_01:1511-1510",
+   "SNB01_01:1604-1603",
+   "SNB01_01:1687-1686",
+   "SNB01_09:57-56",
+   "HKD01_01:1733-1732",
+   "HKD02_01:1503-1502",
+   "HKD02_09:245-244",
+   "KMS04_01:762-761",
+   "KMS04_01:845-844",
+   "KMS04_01:938-937",
+   "KMS04_05:65-64",
+   "KMS04_10:42-41",
+   "KMS05_01:1078-1077",
+   "KMS05_01:1161-1160",
+   "KMS05_01:1254-1253",
+   "KMS05_05:65-64",
+   "KMS05_10:42-41",
+   "KMS05_11:71-70",
+   "MNT03_01:974-973",
+   "MNT03_06:57-56",
+   "ANS02_05:125-124",
+   "ANS02_10:163-162",
+   "ANS02_13:65-64",
+   "DBM02_01:1605-1604",
+   "DBM02_01:1687-1686",
+   "DBM02_01:1769-1768",
+   "ZAS02_01:1305-1304",
+   "ZAS02_01:1383-1382",
+   "ZAS02_01:1460-1459",
+   "ZAS02_05:67-66",
+   "ZAS02_07:62-61",
+   "ZAS02_08:62-61",
+   "KMS07_01:1245-1244",
+   "KMS07_01:1328-1327",
+   "KMS07_01:1421-1420",
+   "KMS07_05:65-64",
+   "KMS07_10:42-41",
+   "KMS07_11:74-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1369",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01895601}ですね？",
+  "en": "{var:01895601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:1369-1368",
+   "KMS02_05:1452-1451",
+   "KMS02_05:1545-1544",
+   "KMS07_01:1249-1248",
+   "KMS07_01:1332-1331",
+   "KMS07_01:1425-1424"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1373",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:018A5601}こで / ￥{var:018B5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:018A5601} for ￥{var:018B5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KMS02_05:1373-1371",
+   "KMS02_05:1456-1454",
+   "KMS02_05:1549-1547",
+   "KMS07_01:1253-1251",
+   "KMS07_01:1336-1334",
+   "KMS07_01:1429-1427"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1388",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "まいど　どうも！",
+  "en": "Thanks for your business!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:1388-1388",
+   "KMS02_05:1471-1471",
+   "KMS02_05:1564-1564",
+   "KMS02_25:612-612",
+   "AAA01_01:2146-2146",
+   "SKR01_01:2255-2255",
+   "SKR01_04:76-76",
+   "SKR02_01:1661-1661",
+   "SKR02_04:76-76",
+   "FUJ01_01:963-963",
+   "FUJ01_01:1051-1051",
+   "FUJ01_02:76-76",
+   "FUJ02_01:776-776",
+   "FUJ02_01:864-864",
+   "FUJ02_01:960-960",
+   "SKR03_01:1753-1753",
+   "SKR03_04:76-76",
+   "MNT01_01:1079-1079",
+   "MNT01_06:76-76",
+   "SHC01_01:672-672",
+   "SHC01_01:749-749",
+   "SHC01_03:789-789",
+   "SHC01_03:866-866",
+   "MNT02_01:897-897",
+   "MNT02_06:76-76",
+   "KMS03_01:1925-1925",
+   "KMS03_01:2008-2008",
+   "KMS03_01:2101-2101",
+   "KMS03_05:88-88",
+   "SIR01_01:1360-1360",
+   "SIR01_01:1469-1469",
+   "SIR01_07:196-196",
+   "SIR02_01:900-900",
+   "SIR02_01:1010-1010",
+   "ALM03_05:82-82",
+   "ANS01_08:112-112",
+   "ANS01_17:279-279",
+   "ANS01_20:92-92",
+   "ANS03_08:252-252",
+   "ANS03_17:271-271",
+   "ANS03_20:88-88",
+   "ZAS01_01:923-923",
+   "ZAS01_01:1001-1001",
+   "ZAS01_01:1078-1078",
+   "ZAS01_05:92-92",
+   "DBM01_01:1607-1607",
+   "DBM01_01:1689-1689",
+   "DBM01_01:1771-1771",
+   "SNB01_01:1451-1451",
+   "SNB01_01:1534-1534",
+   "SNB01_01:1627-1627",
+   "SNB01_01:1710-1710",
+   "HKD01_01:1756-1756",
+   "HKD02_01:1526-1526",
+   "HKD02_09:268-268",
+   "KMS04_01:785-785",
+   "KMS04_01:868-868",
+   "KMS04_01:961-961",
+   "KMS04_05:88-88",
+   "KMS05_01:1101-1101",
+   "KMS05_01:1184-1184",
+   "KMS05_01:1277-1277",
+   "KMS05_05:88-88",
+   "MNT03_01:997-997",
+   "ANS02_05:149-149",
+   "ANS02_10:187-187",
+   "ANS02_13:88-88",
+   "DBM02_01:1628-1628",
+   "DBM02_01:1710-1710",
+   "DBM02_01:1792-1792",
+   "ZAS02_01:1328-1328",
+   "ZAS02_01:1406-1406",
+   "ZAS02_01:1483-1483",
+   "ZAS02_05:90-90",
+   "KMS07_01:1268-1268",
+   "KMS07_01:1351-1351",
+   "KMS07_01:1444-1444",
+   "KMS07_05:88-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1393",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おきゃくさん / ちょっと￥が / たりないようですね",
+  "en": "I'm afraid you're a little short on ￥.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:1393-1391",
+   "KMS02_05:1476-1474",
+   "KMS02_05:1569-1567",
+   "KMS02_25:617-615",
+   "SKR01_01:2260-2258",
+   "SKR01_04:81-79",
+   "SKR01_10:87-85",
+   "SKR02_01:1666-1664",
+   "SKR02_04:81-79",
+   "SKR02_09:87-85",
+   "FUJ01_01:968-966",
+   "FUJ01_01:1056-1054",
+   "FUJ01_02:81-79",
+   "FUJ02_01:781-779",
+   "FUJ02_01:869-867",
+   "FUJ02_01:965-963",
+   "SKR03_01:1758-1756",
+   "SKR03_04:81-79",
+   "SKR03_09:87-85",
+   "MNT01_01:1084-1082",
+   "MNT01_06:87-85",
+   "SHC01_01:677-675",
+   "SHC01_01:754-752",
+   "SHC01_03:794-792",
+   "SHC01_03:871-869",
+   "MNT02_01:902-900",
+   "MNT02_06:87-85",
+   "KMS03_01:1930-1928",
+   "KMS03_01:2013-2011",
+   "KMS03_01:2106-2104",
+   "KMS03_05:93-91",
+   "SIR01_01:1365-1363",
+   "SIR01_01:1474-1472",
+   "SIR01_07:207-205",
+   "SIR02_01:905-903",
+   "SIR02_01:1015-1013",
+   "ALM03_05:87-85",
+   "ANS01_08:117-115",
+   "ANS01_17:284-282",
+   "ANS01_20:97-95",
+   "ANS03_08:257-255",
+   "ANS03_17:276-274",
+   "ANS03_20:93-91",
+   "ZAS01_01:928-926",
+   "ZAS01_01:1006-1004",
+   "ZAS01_01:1083-1081",
+   "ZAS01_05:97-95",
+   "ZAS01_07:92-90",
+   "ZAS01_08:92-90",
+   "DBM01_01:1694-1692",
+   "DBM01_01:1776-1774",
+   "SNB01_01:1456-1454",
+   "SNB01_01:1539-1537",
+   "SNB01_01:1632-1630",
+   "SNB01_01:1715-1713",
+   "SNB01_09:87-85",
+   "HKD01_01:1761-1759",
+   "HKD02_01:1531-1529",
+   "HKD02_09:273-271",
+   "KMS04_01:790-788",
+   "KMS04_01:873-871",
+   "KMS04_01:966-964",
+   "KMS04_05:93-91",
+   "KMS05_01:1106-1104",
+   "KMS05_01:1189-1187",
+   "KMS05_01:1282-1280",
+   "KMS05_05:93-91",
+   "MNT03_01:1002-1000",
+   "MNT03_06:87-85",
+   "ANS02_05:154-152",
+   "ANS02_10:192-190",
+   "ANS02_13:93-91",
+   "DBM02_01:1715-1713",
+   "DBM02_01:1797-1795",
+   "ZAS02_01:1333-1331",
+   "ZAS02_01:1411-1409",
+   "ZAS02_01:1488-1486",
+   "ZAS02_05:95-93",
+   "ZAS02_07:92-90",
+   "ZAS02_08:92-90",
+   "KMS07_01:1273-1271",
+   "KMS07_01:1356-1354",
+   "KMS07_01:1449-1447",
+   "KMS07_05:93-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_05:1397",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おきゃくさん　ちょっと / もちきれないようですね",
+  "en": "I'm afraid you can't carry any more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_05:1397-1396",
+   "KMS02_05:1480-1479",
+   "KMS02_05:1573-1572",
+   "KMS02_25:621-620",
+   "AAA01_01:2154-2153",
+   "SKR01_01:2264-2263",
+   "SKR01_04:85-84",
+   "SKR02_01:1670-1669",
+   "SKR02_04:85-84",
+   "FUJ01_01:972-971",
+   "FUJ01_01:1060-1059",
+   "FUJ01_02:85-84",
+   "FUJ02_01:785-784",
+   "FUJ02_01:873-872",
+   "FUJ02_01:969-968",
+   "SKR03_01:1762-1761",
+   "SKR03_04:85-84",
+   "MNT01_01:1088-1087",
+   "SHC01_01:681-680",
+   "SHC01_01:758-757",
+   "SHC01_03:798-797",
+   "SHC01_03:875-874",
+   "MNT02_01:906-905",
+   "KMS03_01:1934-1933",
+   "KMS03_01:2017-2016",
+   "KMS03_01:2110-2109",
+   "KMS03_05:97-96",
+   "SIR01_01:1369-1368",
+   "SIR01_01:1478-1477",
+   "SIR02_01:909-908",
+   "SIR02_01:1019-1018",
+   "ALM03_05:91-90",
+   "ANS01_08:121-120",
+   "ANS01_17:288-287",
+   "ANS01_20:101-100",
+   "ANS03_08:261-260",
+   "ANS03_17:280-279",
+   "ANS03_20:97-96",
+   "ZAS01_01:932-931",
+   "ZAS01_01:1010-1009",
+   "ZAS01_01:1087-1086",
+   "ZAS01_05:101-100",
+   "DBM01_01:1616-1615",
+   "DBM01_01:1698-1697",
+   "DBM01_01:1780-1779",
+   "SNB01_01:1460-1459",
+   "SNB01_01:1543-1542",
+   "SNB01_01:1636-1635",
+   "SNB01_01:1719-1718",
+   "HKD01_01:1765-1764",
+   "HKD02_01:1535-1534",
+   "HKD02_09:277-276",
+   "KMS04_01:794-793",
+   "KMS04_01:877-876",
+   "KMS04_01:970-969",
+   "KMS04_05:97-96",
+   "KMS05_01:1110-1109",
+   "KMS05_01:1193-1192",
+   "KMS05_01:1286-1285",
+   "KMS05_05:97-96",
+   "MNT03_01:1006-1005",
+   "ANS02_05:158-157",
+   "ANS02_10:196-195",
+   "ANS02_13:97-96",
+   "DBM02_01:1637-1636",
+   "DBM02_01:1719-1718",
+   "DBM02_01:1801-1800",
+   "ZAS02_01:1337-1336",
+   "ZAS02_01:1415-1414",
+   "ZAS02_01:1492-1491",
+   "ZAS02_05:99-98",
+   "KMS07_01:1277-1276",
+   "KMS07_01:1360-1359",
+   "KMS07_01:1453-1452",
+   "KMS07_05:97-96"
+  ],
+  "status": "done"
+ }
+]

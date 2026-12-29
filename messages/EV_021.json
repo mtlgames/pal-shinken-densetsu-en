@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_021:140",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「いくたのこんなんを　くぐりぬけ / よくぞ　たどりついた",
+  "en": "You have come through many hardships. You have done well to reach this place.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_021:140-138"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_021:145",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "パルよ / めのまえの　たいぼくこそが / うまれかわりを　つかさどる / えんせいじゅだ",
+  "en": "Pal. The great tree before you is the Ensei Tree, which governs rebirth.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_021:145-142"
+  ],
+  "status": "done"
+ }
+]

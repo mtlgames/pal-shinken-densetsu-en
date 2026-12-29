@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_096D:31",
+  "box": "speech",
+  "speaker": "カオルのおばさん",
+  "by": "カオルのおばさん",
+  "jp": "「また　アンタたちかい！？ / いいかげんに　しておくれよ！",
+  "en": "You people again!? I have had just about enough of this!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096D:31-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096D:36",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "カオルなら　また / ノストラダムスいいんかいから / およびだしを　うけてね / しばらく　かえっちゃこないよ！",
+  "en": "If it's Kaoru you want, the Nostradamus Committee sent for her again. She won't be back for quite a while!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096D:36-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096D:41",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "たんまり　おかねももらえるし / なにをしてるんだか / しらないけど　あのコは / おカネのなるきだよ　ホホホ！",
+  "en": "They pay a pretty penny for her, too! What she does there I couldn't tell you, but that girl is a real money tree! Ohoho!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096D:41-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096D:46",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "そういや　ふなつきばにいる / へんたいって / アンタたちのなかまじゃ / ないでしょうね！？",
+  "en": "That reminds me. That pervert down at the pier wouldn't be a friend of yours, would he!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096D:46-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096D:49",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "とにかく　もう　こないでよ！ / ささっ　かえった　かえった！",
+  "en": "Anyway, don't come here again! Now shoo, shoo! Off with you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096D:49-48"
+  ],
+  "status": "done"
+ }
+]

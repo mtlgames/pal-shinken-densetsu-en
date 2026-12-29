@@ -1,0 +1,114 @@
+[
+ {
+  "id": "ANS03_02:24",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「おれ　ピーコから　きいたんだ / とうぶん　たびにでるって",
+  "en": "I heard it from Piko herself. She's going on a journey for a while.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_02:24-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_02:27",
+  "box": "text",
+  "speaker": "",
+  "by": "ゆうれい",
+  "jp": "どこにいくかまでは　おしえて / くれなかったんだ",
+  "en": "She wouldn't tell me where to, though.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_02:27-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_02:57",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「がんばって　にんげんを / よろこばせなきゃ",
+  "en": "We have to do our best and make the humans happy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_02:57-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_02:62",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「あなたたちが　あらわれてから / ピーコのようすが　へんなんです",
+  "en": "Piko has been acting strangely ever since you people showed up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_02:62-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_02:66",
+  "box": "text",
+  "speaker": "",
+  "by": "ゆうれい",
+  "jp": "きゅうに　おしとやかに / なっちゃって・・・ / どうしたんでしょう？",
+  "en": "All of a sudden she's turned so ladylike... What could have come over her?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_02:66-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_02:98",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「みんなで　サーカスを / やることになりました / さぁて　がんばるぞ",
+  "en": "We've all decided to put on a circus. Right, let's do our best.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_02:98-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_02:104",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ピーコがどこかって？ / このごろ　どこにいってるのか / だれもしらないんだ",
+  "en": "Where's Piko? Nobody knows where she's been going lately.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_02:104-101"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_02:128",
+  "box": "speech",
+  "speaker": "ゆうれい",
+  "by": "ゆうれい",
+  "jp": "「ピーコ？ / そういや　どこに / いったんだろうな",
+  "en": "Piko? Now that you mention it, where has she gone?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_02:128-125"
+  ],
+  "status": "done"
+ }
+]

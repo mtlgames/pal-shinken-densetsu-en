@@ -1,0 +1,128 @@
+[
+ {
+  "id": "EV_200:3",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「ほほう　おおねこがみを / たおしたか・・・ / なかなかに　しぶとい・・・",
+  "en": "Well, now. So you have beaten Onekogami... You are a stubborn one...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_200:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_200:7",
+  "box": "speech",
+  "speaker": "じゅろうじん",
+  "by": "じゅろうじん",
+  "jp": "「こうなれば　われらが / てをくだすほか　あるまい・・・",
+  "en": "Then there is nothing for it but to deal with you ourselves...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_200:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_200:10",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "さいごの　さいごまで / わずらわせてくれるものよ・・・",
+  "en": "A nuisance to the very, very end...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_200:10-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_200:13",
+  "box": "speech",
+  "speaker": "ふくろくじゅ",
+  "by": "ふくろくじゅ",
+  "jp": "「のうみそは　イヌのままか？",
+  "en": "Is your brain still that of a dog?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_200:13-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_200:120",
+  "box": "speech",
+  "speaker": "ほてい",
+  "by": "ほてい",
+  "jp": "「はむかう　キバは　あるのか？",
+  "en": "Do you have any fangs to turn on us?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_200:120-119"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_200:227",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「カオルが　ほしいか？",
+  "en": "Do you want Kaoru?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_200:227-226"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_200:334",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「このばで　しねるか？",
+  "en": "Can you die here and now?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_200:334-333"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_200:338",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「ならば　しね！",
+  "en": "Then die!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_200:338-337"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_200:343",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「ざんねんだが / これで　さいごだ！",
+  "en": "A pity, but this is the end!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_200:343-341"
+  ],
+  "status": "done"
+ }
+]

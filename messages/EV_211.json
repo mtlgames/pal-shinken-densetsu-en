@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_211:26",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「！！ / パルッ",
+  "en": "!! Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_211:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_211:32",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「いかりは　ない",
+  "en": "There is no anger.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_211:32-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_211:34",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "にくしみも　ない",
+  "en": "There is no hatred.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_211:34-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_211:38",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "ただ　わたしは　わたしより / つよいものが　いたと / おもうだけだ",
+  "en": "I merely think that there was one stronger than I.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_211:38-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_211:41",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "わたしのちせいは　ふたたび / かたちを　もつ",
+  "en": "My intellect shall take shape once more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_211:41-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_211:44",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "そして　あらたなせいめいを / つくりだす",
+  "en": "And it shall create new life.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_211:44-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_211:48",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "そのほしにも・・・ / また　ヒトと　イヌを / つくってやる",
+  "en": "On that star, too... I shall make humans and dogs again.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_211:48-46"
+  ],
+  "status": "done"
+ }
+]

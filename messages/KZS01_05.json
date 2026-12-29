@@ -1,0 +1,58 @@
+[
+ {
+  "id": "KZS01_05:80",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / すいしょうを / てにいれた！",
+  "en": "Pal got a Crystal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_05:80-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_05:86",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「だれかの　わすれものかなぁ",
+  "en": "I wonder if somebody left it behind.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_05:86-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_05:91",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そうだろうなぁ　こんなの / ほしがるのは　にんげんぐらい / なもんだろ",
+  "en": "Bet they did. Ain't nobody but humans who'd want a thing like this.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_05:91-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_05:96",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / すいしょうを / みつけた",
+  "en": "Pal found a Crystal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_05:96-94"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "EV_087:67",
+  "box": "speech",
+  "speaker": "けいさつかん",
+  "by": "けいさつかん",
+  "jp": "「・・・もしや　きさまらは / しめいてはいちゅうの / パルたちだな",
+  "en": "...Wait a minute. You lot are Pal and his gang, the ones on the wanted list!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_087:67-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087:84",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「まったく　そのとおりだよ / しかも　こどもをゆうかいする / とは・・・",
+  "en": "Quite right. And to think that they would go so far as to kidnap a child...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_087:84-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087:88",
+  "box": "speech",
+  "speaker": "けいさつかん",
+  "by": "けいさつかん",
+  "jp": "「こどもを　ゆうかいなんて / ひどいやつだ！",
+  "en": "Kidnapping a child! What kind of monster does that!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_087:88-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087:96",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パルに　なにしやがる！",
+  "en": "Hey! What're you doing to Pal!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_087:96-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087:100",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ちょっとまってください / ボクのはなしをきいて！",
+  "en": "Please wait a minute! Listen to what I have to say!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_087:100-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087:104",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パ　パル　どうなってんだ！",
+  "en": "P-Pal, what the heck's going on!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_087:104-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087:107",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なにがなんだかわからないよ！",
+  "en": "I have no idea what's happening!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_087:107-106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087:112",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「うるさい！ / ・・・まぁ　じしゅするとは / よい　こころがけだな！",
+  "en": "Silence! ...Well, turning yourselves in does show a commendable attitude!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_087:112-109"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_087:115",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "よし　しっかり　ろうやに / はいって　もらおうか！",
+  "en": "Very well. It is off to a nice secure cell with you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_087:115-114"
+  ],
+  "status": "done"
+ }
+]

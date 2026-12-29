@@ -1,0 +1,324 @@
+[
+ {
+  "id": "DJY01_02:11",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「こんどのてきは　まえよりも / きょうりょくよ / あなたも　きをつけることね",
+  "en": "The enemies from here on are tougher than before. You be careful, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_02:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:22",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「ウワー！　てってきだー！",
+  "en": "Waaagh! An e-enemyyy!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:22-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:24",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "・・・",
+  "en": "...",
+  "pre": "{callback:0707}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:24-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:28",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "なんだ　おどかすなよ！ / しぬほど　ビックリ / したじゃないか！",
+  "en": "Hey, don't scare me like that! I nearly died of fright!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_02:28-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:106",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ドライヤーを / てにいれた！",
+  "en": "Pal got a Hair Dryer!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_02:106-104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:115",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ドライヤーを / みつけた",
+  "en": "Pal found a Hair Dryer.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:115-113"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:216",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ベビーカーを / てにいれた！",
+  "en": "Pal got a Stroller!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_02:216-214"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:225",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ベビーカーを / みつけた",
+  "en": "Pal found a Stroller.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:225-223"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:250",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ミニピラミッドを / てにいれた！",
+  "en": "Pal got a Mini Pyramid!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_02:250-248"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:259",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ミニピラミッドを / みつけた",
+  "en": "Pal found a Mini Pyramid.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:259-257"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:287",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「ここにくると　ボスが・・・",
+  "en": "When you get to this spot, the boss...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_02:287-286"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:316",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「ゴ　ゴーレムゥ？",
+  "en": "A g-golem!?",
+  "pre": "{callback:0768}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:316-315"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:320",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "し　しかし　これで / ねんがんの　ダンジョンが / クリアーできるんだ",
+  "en": "B-but now I'll finally clear the dungeon, just as I've always dreamed!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:320-318"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:322",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "いきましょう！　パルさん！",
+  "en": "Let's go, Pal-san!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:322-322"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:327",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おっ！　なんかあるぜ / もらっちまおう",
+  "en": "Ooh! There's something here. Finders keepers!",
+  "pre": "{callback:0168}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:327-325"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:330",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ちょっとアンタ・・・",
+  "en": "Hold it, you...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_02:330-329"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:367",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ゴ　ゴ　ゴ　ゴーレムぅ？",
+  "en": "A g-g-g-golem!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:367-366"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:370",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ほら　いわんこっちゃない",
+  "en": "There, what did I tell you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:370-369"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:374",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こいつがボスだな？ / ふっ　よわそうなヤツ",
+  "en": "So this guy's the boss? Hah! What a weakling.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:374-372"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:377",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ってことでぇ・・・ / あとは　よろしく",
+  "en": "And that means... he's all yours!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:377-376"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:380",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタも　たたかうんだよ！",
+  "en": "You're fighting, too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:380-379"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:383",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「トホホ・・・",
+  "en": "Aw, man...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DJY01_02:383-382"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DJY01_02:386",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ゴーレムが / あらわれた！",
+  "en": "A Golem appeared!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DJY01_02:386-385"
+  ],
+  "status": "done"
+ }
+]

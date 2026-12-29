@@ -1,0 +1,198 @@
+[
+ {
+  "id": "SKR01_09:71",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「いやぁ　おどろいたよ！ / モグモグモグ・・・",
+  "en": "Man, was I surprised! Munch, munch, munch...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_09:71-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:75",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "すっごく　おなかへって / モグモグモグ・・・ / ふっと　めをさましたら",
+  "en": "I was starving, munch, munch, munch... and then I happened to wake up, and...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_09:75-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:78",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "モグモグモグ・・・ / じこってんだもんな！　ムグ！",
+  "en": "...munch, munch, munch... there'd been an accident! Mmph!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_09:78-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:85",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「まだ　くいたりない・・・ / モグモグモグモグ",
+  "en": "I'm still hungry... Munch, munch, munch, munch.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_09:85-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:89",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "そういえば　ここからきたに / いったところに　まちが / あったとおもうぞ",
+  "en": "Come to think of it, I'm pretty sure there's a town if you go north from here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_09:89-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:91",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "なんか　ねむくなってきたな・・・",
+  "en": "I'm getting kind of sleepy...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_09:91-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:97",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ＺＺＺＺ・・・モ・・グ・・・",
+  "en": "Zzzz... mun...ch...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_09:97-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:100",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "また　ねむったらしい / でも　くちはうごかしている！",
+  "en": "He seems to have fallen asleep again. But his mouth is still moving!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_09:100-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:133",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「このひと　こわいかおして / いきなりここに　くるなり / てあたりしだいにたべてるの・・・",
+  "en": "This man came storming in here with a scary look on his face, and he's been eating everything in reach...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_09:133-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:140",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「もう　１０にんぶん　いえ / ２０にんぶんは　たべてるわ！",
+  "en": "He's already eaten enough for ten... no, for twenty!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_09:140-138"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:146",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「スゴイじこだったね / みんな　ケガがなくて / なによりだよ",
+  "en": "That was an awful accident. I'm just glad nobody was hurt.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_09:146-143"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:151",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ケガはなかったかい　パル？ / しかし　いきなりだったね",
+  "en": "You're not hurt, are you, Pal? My, but that was sudden.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_09:151-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:154",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "にんげんの　のりものは / なんだか　しんようできないねぇ",
+  "en": "Somehow I just can't bring myself to trust these human vehicles.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_09:154-153"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_09:160",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだ　なんだ？ / これが　じこって　やつか？ / しかし　ビックリさせられたぜ",
+  "en": "What, what? So this is what they call an accident? Sure gave me a turn, I'll tell you that.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_09:160-157"
+  ],
+  "status": "done"
+ }
+]

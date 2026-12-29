@@ -1,0 +1,86 @@
+[
+ {
+  "id": "SCM02_03:68",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ＺＺＺ・・・ＺＺＺ・・・ / ワタシの　このかみがた / どう　にあってる？",
+  "en": "Zzz... Zzz... How do you like my hair this way? Does it suit a girl like me?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_03:68-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_03:71",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "や～ねぇ　おどりこには / てをふれないものよ！",
+  "en": "Oh, you! Hands off the dancers!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_03:71-70"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_03:86",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「んむ　むにゅ　むにゅ / ・・・かあちゃん / ・・・オレが　わるかった・・・",
+  "en": "Mmph... mumble, mumble... ...Ma... ...It was all my fault...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_03:86-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_03:98",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・・・・・・・・・・・・・ / ・・・アンタ・・・・・・・・・",
+  "en": "............... ...Dear.........",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_03:98-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_03:310",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / カーネーションを / てにいれた！",
+  "en": "Pal got a Carnation!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_03:310-308"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_03:316",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / カーネーションを / みつけた",
+  "en": "Pal found a Carnation.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_03:316-314"
+  ],
+  "status": "done"
+ }
+]

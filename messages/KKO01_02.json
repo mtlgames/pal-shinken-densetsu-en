@@ -1,0 +1,162 @@
+[
+ {
+  "id": "KKO01_02:37",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「おい　パル / ・・・パル　おきろよ",
+  "en": "Hey, Pal! ...Pal, wake up!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_02:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:170",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「ここは　たからぶねの / のりこみぐち",
+  "en": "This is the boarding place for the treasure ship.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_02:170-168"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:173",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "しちふくじんさまの　おゆるしが / なければ　とおせません",
+  "en": "I cannot let you pass without the leave of the Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_02:173-172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:176",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "わたしのやくめは　あなたを / みまもること",
+  "en": "It is my duty to watch over you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_02:176-175"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:179",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "これまでのじょうほうを / きろくします",
+  "en": "I will record your progress so far.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_02:179-178",
+   "KKO01_02:222-221"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:192",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「たしかに　これまでの / じょうほうを　きろくしました",
+  "en": "Your progress so far has been duly recorded.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_02:192-190",
+   "KKO01_02:235-233"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:196",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "すべてのしゅぎょうを　すませて / はやく　いちにんまえのちからを / てにいれてください",
+  "en": "Please complete all of your training, and soon gain the strength to stand on your own.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_02:196-194",
+   "KKO01_02:207-205"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:203",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「きろくを　しませんでした",
+  "en": "Nothing was recorded.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_02:203-202",
+   "KKO01_02:248-247"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:219",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「わたしのやくめは　あなたたちを / みまもること",
+  "en": "It is my duty to watch over you both.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_02:219-217"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:238",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "しちふくじんさまの　おゆるしが / でています",
+  "en": "The Seven Lucky Gods have granted you leave.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_02:238-237",
+   "KKO01_02:251-250"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_02:241",
+  "box": "text",
+  "speaker": "",
+  "by": "こまいぬ",
+  "jp": "たからぶねを　とおって / おあがりください",
+  "en": "Please pass through the treasure ship and go on up.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_02:241-240",
+   "KKO01_02:254-253"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "id": "MNT02_06:101",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「ここのピザたべないと / いちにちが　おわったきが / しないのよ",
+  "en": "If I don't eat the pizza here, I just don't feel like the day is over.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_06:101-98",
+   "MNT03_06:101-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_06:114",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「あたしんちのママ　ごはんを / つくってくれないの・・・",
+  "en": "My mommy never cooks for me...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_06:114-112",
+   "MNT03_06:114-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_06:117",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "だから　いつもここでピザを / たべてるの・・・",
+  "en": "So I always eat pizza here...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_06:117-116",
+   "MNT03_06:117-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_06:131",
+  "box": "speech",
+  "speaker": "きゃく",
+  "by": "きゃく",
+  "jp": "「おや　またあいましたね！ / わたしですよ！　ウララごうで / たしかおあいしましたよね！",
+  "en": "Well, well, we meet again! It's me! We met on the Urara Express, didn't we?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_06:131-128",
+   "MNT03_06:131-128"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_06:134",
+  "box": "text",
+  "speaker": "",
+  "by": "きゃく",
+  "jp": "いやぁ　ここのピザはおいしい！ / わたしなんか　もう５０まいめ！",
+  "en": "My, the pizza here is delicious! Why, I'm already on my 50th!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_06:134-133",
+   "MNT03_06:134-133"
+  ],
+  "status": "done"
+ }
+]

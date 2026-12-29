@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_047:3",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "せんちょう / {callback:0106}「なんだって！？ / あの　はなれこじまに / いるってのか！？",
+  "en": "Captain{nl}{callback:0106}What!? On that lonely little island, you say!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_047:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_047:7",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "あそこには　さめのすみかが / あって　ふなのりは / ちかよらないんだよ",
+  "en": "There's a shark's den out there. No sailor goes anywhere near it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_047:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_047:11",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "でも　パルくんのともだちが / いるっていうのなら　はなしは / べつだ",
+  "en": "But if it's a friend of yours, Pal-kun, that's another story.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_047:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_047:14",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "よっしゃ！ / やろうども　いそぐぞ！",
+  "en": "All right! Look lively, lads!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_047:14-13"
+  ],
+  "status": "done"
+ }
+]

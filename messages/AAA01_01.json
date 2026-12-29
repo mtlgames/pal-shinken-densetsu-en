@@ -1,0 +1,1456 @@
+[
+ {
+  "id": "AAA01_01:476",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・",
+  "en": "..",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:476-476"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:481",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・",
+  "en": "...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:481-481"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:733",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / おもちを　{var:01555601}コ / てにいれた",
+  "en": "Pal got {var:01555601} of the rice cakes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:733-731"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:736",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おもちのなかには / おかねが　￥{var:01565601}はいっていた",
+  "en": "Inside the rice cakes was ￥{var:01565601}.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:736-735"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1239",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / キバを　てにいれた！",
+  "en": "Pal got a fang!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1239-1238",
+   "SKR01_01:1195-1194",
+   "DNT01_01:637-636",
+   "ALM02_06:98-97",
+   "SHC01_03:430-429",
+   "ANS01_02:444-443",
+   "AAA03_01:275-274",
+   "ZAS02_10:19-18",
+   "EV_188:153-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1242",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "こころに　むかしなつかしい / おもいでが　よみがえってくる",
+  "en": "Fond old memories came flooding back to his heart.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1242-1241"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1245",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / レベルアップした！",
+  "en": "Pal leveled up!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1245-1244"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1425",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「しくしく / しくしく / しくしく",
+  "en": "Sob, sob... Sob, sob... Sob, sob...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1425-1422",
+   "SKR01_01:1424-1421"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1428",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "サクランちょうに　よ　ようこそ / ・・・うぇーーーん！",
+  "en": "W-welcome to Sakuran Town... Waaaaah!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1428-1427",
+   "SKR01_01:1427-1426"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1434",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「なんだ　テメェこのやろ！",
+  "en": "What's your problem, huh!? You wanna go!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1434-1433",
+   "SKR01_01:1433-1432"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1440",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「うへへへへへへへ",
+  "en": "Eheheheheheheh!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1440-1439",
+   "SKR01_01:1439-1438"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1446",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ここは　サクランのまちだよ",
+  "en": "This is the town of Sakuran.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1446-1445",
+   "SKR01_01:1445-1444"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1452",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「びびび　びっくりしたなあ　もう！",
+  "en": "Y-y-you scared the life out of me! Jeez!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1452-1451",
+   "SKR01_01:1451-1450"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1457",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「た　たのむ！ / いま　はなしかけられると・・・",
+  "en": "P-please! Don't talk to me right now, or I'll...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1457-1455",
+   "SKR01_01:1456-1454"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1461",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ウェップ！ / オエッ！ / じしんによっちゃたんだ・・・",
+  "en": "Urp! Blech! That earthquake made me seasick...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1461-1459"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1499",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「なにも　なにもいわずに / あなたのせなかで / なかせてちょうだい",
+  "en": "Don't say a word, not a word. Just let me cry on your shoulder.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1499-1496",
+   "SKR01_01:1498-1495"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1503",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "えーーーーん / えーーーーん / えーーーーん",
+  "en": "Waaaaah! Waaaaah! Waaaaah!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1503-1501",
+   "SKR01_01:1502-1500"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1509",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「フン！",
+  "en": "Hmph!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1509-1508",
+   "SKR01_01:1508-1507"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1515",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「くすくす",
+  "en": "Tee-hee.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1515-1514",
+   "SKR01_01:1514-1513"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1521",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「あら　おにいさん！",
+  "en": "Well, hello there, mister!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1521-1520",
+   "SKR01_01:1520-1519"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1525",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "ちょっとかわったかっこうを / してるけど / かっこいいじゃない　フフフ",
+  "en": "That's a bit of a strange outfit, but don't you look cool in it! Hee hee.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1525-1523",
+   "SKR01_01:1524-1522"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1532",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「なんなのかしら？ / さっきの　じしん・・・",
+  "en": "What do you suppose that was? That earthquake just now...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1532-1530",
+   "SKR01_01:1531-1529"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1535",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "まさか　てんぺんちいの / まえぶれなんじゃ・・・",
+  "en": "Don't tell me it's a sign that some great disaster is coming...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1535-1534",
+   "SKR01_01:1534-1533"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1541",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「もうヤダ！ / あんまりゆれるから　ヒールの / カカトが　とれたじゃない！",
+  "en": "I've had it! It shook so hard, the heel came right off my shoe!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1541-1538",
+   "SKR01_01:1540-1537"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1577",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「しくしく・・・",
+  "en": "Sob, sob...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1577-1576",
+   "SKR01_01:1577-1576"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1584",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「なんじゃ　やるきか！ / わしゃ　まだまだ　まけんぞ！",
+  "en": "What's this, looking for a fight!? I'm not beaten yet, I'll have you know!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1584-1582",
+   "SKR01_01:1584-1582"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1590",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「ほへほへ",
+  "en": "Hoh, hoh, hoh.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1590-1589",
+   "SKR01_01:1590-1589"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1596",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「ようこそ　たびのひと",
+  "en": "Welcome, traveler.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1596-1595",
+   "SKR01_01:1596-1595"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1600",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "かわっては　いるが / そんなに　ここは / わるいまちじゃないぞ",
+  "en": "It may be an odd sort of place, but it's not such a bad town, you know.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1600-1598",
+   "SKR01_01:1600-1598"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1606",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「・・・・・・・・・",
+  "en": ".........",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1606-1605",
+   "SKR01_01:1606-1605"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1608",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "ことばをうしなってるようだ",
+  "en": "He seems to be lost for words.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1608-1608",
+   "SKR01_01:1608-1608"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1612",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「ＺＺＺＺ・・・",
+  "en": "Zzzz...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1612-1611",
+   "SKR01_01:1619-1618"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1614",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "きぜつしたままねむったらしい",
+  "en": "It seems he fainted and then simply slept on.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1614-1614",
+   "SKR01_01:1621-1621"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1651",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「うっ　うっ　うっ　うっ / ひーーーーーん！",
+  "en": "Hic... hic... hic... Waaaaah!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1651-1649",
+   "SKR01_01:1658-1656"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1659",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「なんじゃ　ぶれいなわかものじゃな / そんなことでは　おんなに / もてんぞ！！",
+  "en": "What a rude young fellow! You'll never be popular with the ladies like that!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1659-1656",
+   "SKR01_01:1666-1663"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1665",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「ふ",
+  "en": "Ha.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1665-1664",
+   "SKR01_01:1672-1671"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1667",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "ふふ",
+  "en": "Haha.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1667-1667",
+   "SKR01_01:1674-1674"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1669",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "ふふふ",
+  "en": "Hahaha.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1669-1669",
+   "SKR01_01:1676-1676"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1673",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "ふはははははははははははははは / ははははははははははははははは / ははははははははははははははは",
+  "en": "Bwahahahahahahahahahahahahahaha! Hahahahahahahahahahahahahahahaha! Hahahahahahahahahahahahahaha!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1673-1671",
+   "SKR01_01:1680-1678"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1681",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「へっ / ええ　わたしゃことしで / ９９９９９９さいになります",
+  "en": "Eh? Why, yes, I'll be turning 999,999 this year.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1681-1678",
+   "SKR01_01:1688-1685"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1685",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "えっ　そんなわけはない？ / じょうだんですよ / ジョーーダン！",
+  "en": "Eh? That can't be right? I'm joking, dear. Joooking!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1685-1683",
+   "SKR01_01:1692-1690"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1693",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「あわわわ・・・ / ナンマイダー / ナンマイダー",
+  "en": "Oh dear, oh dear, oh dear... Lord Buddha, save us... Lord Buddha, save us...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1693-1690",
+   "SKR01_01:1700-1697"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1698",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「これは　たたりじゃ！ / ぜったいにそういない！",
+  "en": "It's a curse! It must be, there's no doubt about it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1698-1696"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1702",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "えっ　なんのたたりかじゃと？ / うーーーむ / それは　わしにもわからん・・・",
+  "en": "Eh? A curse for what, you ask? Hmmm. Now that, not even I know...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1702-1700",
+   "SKR01_01:1709-1707"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1740",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「ひっく　せっかく１００てんを / とったのに・・・ / なぜか",
+  "en": "Hic... I finally got a 100 on my test, but... for some reason...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1740-1737",
+   "SKR01_01:1747-1744"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1742",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "なぜか",
+  "en": "...for some reason...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1742-1742",
+   "SKR01_01:1749-1749"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1745",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "なぜか　なけてくるんだ！ / うえーーーん！",
+  "en": "...for some reason I can't stop crying! Waaaaah!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1745-1744",
+   "SKR01_01:1752-1751"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1751",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「むかむかむかっと　きたよ！",
+  "en": "Grrr, now I'm really, really MAD!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1751-1750",
+   "SKR01_01:1758-1757"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1757",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「あはははは！",
+  "en": "Ahahahaha!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1757-1756",
+   "SKR01_01:1764-1763"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1764",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「どこかで　ムネアゲシキを / やってるらしいよ！",
+  "en": "I hear they're having a raising ceremony somewhere!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1764-1762"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1768",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "でも　ムネアゲシキってなんだろ？ / あの　よせてなんたらってしたぎの / ことなのかな・・・・ポッ！",
+  "en": "But a raising ceremony... raising what? Like those bras that push you up and together...? Blush!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1768-1766"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1776",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「あ　あのね・・・ / そのね・・・ / うんとね・・・",
+  "en": "U-um, you know... Well, see... Umm...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1776-1773",
+   "SKR01_01:1779-1776"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1780",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "つまりね・・・ぼく・・・ / ちょっとだけ・・・そう！ / ちょっとだけなんだけどね！",
+  "en": "What I mean is... I... just a little... Yeah! It was only just a little, okay!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1780-1778",
+   "SKR01_01:1783-1781"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1782",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "モラしちゃった・・・",
+  "en": "I wet myself...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1782-1782",
+   "SKR01_01:1785-1785"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1788",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「さっき　まちのそとにいったら / まちの　ふうけいが / まるっきり　かわってたんだ！",
+  "en": "I went outside the town just now, and all the scenery had totally changed!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1788-1785"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1790",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "ほんとうだよ！",
+  "en": "It's true!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1790-1790",
+   "SKR01_01:1793-1793"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1818",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「さいきん　このサクランも / おかしく　なったんだ",
+  "en": "Things have gotten strange here in Sakuran lately.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1818-1816"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1822",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "いままで　ふつうのひとたちが / きゅうに　おこったり / きゅうに　かなしんだりするんだ",
+  "en": "People who were always perfectly normal suddenly get angry, or suddenly get sad.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1822-1820"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1825",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "それも　これも　アイツが / このまちに　こしてからだ",
+  "en": "And it's all been going on ever since that guy moved here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1825-1824"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1829",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "このまちに　につかわしくない / へんなもんしょうのいえを / たてやがってさ",
+  "en": "He went and built a weird house with a crest on it. It doesn't suit this town one bit.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1829-1827",
+   "SKR01_01:1833-1831"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1837",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おまえたちが　アイツを / おいはらって　くれると / たすかるんだけどな",
+  "en": "It'd be a big help if you folks could chase that guy out of here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1837-1834"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1840",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "アイツのめじるしは / もんしょうがついた　いえだ",
+  "en": "Look for the house with the crest on it. That's where he is.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1840-1839"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1846",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ついさっき　へんなおとこが / サクランタワーのほうへ / はしって　いったぜ！",
+  "en": "Just a minute ago, a weird guy went running off toward Sakuran Tower!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1846-1843"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1851",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「さっきから　このまちは / うごいてたんだぜ！",
+  "en": "This town's been moving this whole time, you know!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1851-1849",
+   "SKR01_01:1889-1887"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1854",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "どうやら　フジのやま　まで / きちゃったらしいぜ！",
+  "en": "Looks like we've come all the way to Mount Fuji!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1854-1853"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1872",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「さっきのじしんは　ちょっと / スゴかったよね",
+  "en": "That earthquake just now was kind of amazing, wasn't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1872-1870",
+   "SKR01_01:1910-1908"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1876",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "あのじしんが　おこってから / なんか　まちが　うごいている / かんじがしない？",
+  "en": "Ever since it happened, doesn't it sort of feel like the town is moving?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1876-1874",
+   "SKR01_01:1914-1912"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1881",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「やっぱり　まちは / うごいていたんだわ",
+  "en": "So the town really was moving after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1881-1879",
+   "SKR01_01:1919-1917"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1885",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "だけど　さっきのじしんで / とまったみたいね / どこかに　ついたのかしら？",
+  "en": "But it looks like that last earthquake stopped it. I wonder if we've arrived somewhere.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1885-1883"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1908",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「いまから　むねあげを / やるみたいだよ",
+  "en": "Looks like they're about to hold a roof-raising ceremony.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1908-1906"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1911",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "おもちを　たくさん / とらないとな",
+  "en": "I've got to grab myself plenty of rice cakes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1911-1910"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1915",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "おもちは　おちてくるばしょに / うごけば　とることができるぞ / おたがい　がんばろうや！",
+  "en": "You can catch the rice cakes if you move to where they're coming down. Let's both give it our best!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1915-1913"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1922",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「はぁ　おわった　おわった / きみは　たくさんとれたかい？",
+  "en": "Phew! That's that, all over and done. Did you get a lot?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1922-1920"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1929",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「むねあげしきは　もう / おわりだよ",
+  "en": "The raising ceremony's already over.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1929-1927"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1941",
+  "box": "speech",
+  "speaker": "セーブいぬ",
+  "by": "セーブいぬ",
+  "jp": "「セーブするワン！",
+  "en": "Saving your game, woof!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1941-1940",
+   "ANS03_04:8-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1958",
+  "box": "speech",
+  "speaker": "しゃしょう",
+  "by": "しゃしょう",
+  "jp": "「さっきの　きゅうブレーキは / じどうていしそうちが / はたらいたんです",
+  "en": "That sudden braking earlier was the automatic stopping system kicking in.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1958-1955",
+   "SKR01_01:1995-1992"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1961",
+  "box": "text",
+  "speaker": "",
+  "by": "しゃしょう",
+  "jp": "まさか　せんろが　こんなことに / なってるなんて・・・",
+  "en": "I never dreamed the track would end up like this...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:1961-1960",
+   "SKR01_01:1998-1997"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1965",
+  "box": "text",
+  "speaker": "",
+  "by": "しゃしょう",
+  "jp": "とにかく　ぶじで　なによりです / ・・・これじゃ　ふっきゅうには / ずいぶん　かかりそうですね",
+  "en": "At any rate, I'm just glad everyone is safe. ...From the look of this, it will be quite some time before service resumes.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1965-1963"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1978",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「いやぁ　せんろがなくなっとる！ / てつどうがいしゃにダマされた！ / これは　まだ　つくりかけじゃ！",
+  "en": "Well, I'll be! The track's gone! The railway company swindled us! They haven't finished building it!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1978-1975",
+   "SKR01_01:2014-2011",
+   "SKR02_01:1485-1482",
+   "SKR03_01:1577-1574"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:1991",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「さいきんのしごとは / ほんとに　ずさんになったねぇ / せんろが　まだできてないわ！",
+  "en": "Work has gotten so terribly shoddy these days. They haven't even finished the track!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:1991-1988",
+   "SKR02_01:1498-1495",
+   "SKR03_01:1590-1587"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2004",
+  "box": "speech",
+  "speaker": "うりこ",
+  "by": "うりこ",
+  "jp": "「もういやよ　こんなしょくば！ / へたしたら　しんでるとこじゃない",
+  "en": "I've had it with this job! One wrong move and I'd have been dead!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:2004-2002",
+   "SKR01_01:2064-2062"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2008",
+  "box": "text",
+  "speaker": "",
+  "by": "うりこ",
+  "jp": "まだ　けっこんもしてないし / りこんして　ごっそり / いしゃりょうをもらって",
+  "en": "I haven't even gotten married yet, or gotten divorced and squeezed a fat settlement out of him...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:2008-2006"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2011",
+  "box": "text",
+  "speaker": "",
+  "by": "うりこ",
+  "jp": "ごうゆうするっていうユメが / わたしには　あるのよ！",
+  "en": "...or blown it all on the high life! That's my dream, I'll have you know!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:2011-2010"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2024",
+  "box": "speech",
+  "speaker": "うんてんしゅ",
+  "by": "うんてんしゅ",
+  "jp": "「ああ　ぼくの / たいせつな　たいせつな / ウララちゃんがぁぁぁぁ！",
+  "en": "Aaah! My precious, precious Urara-chaaaaan!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:2024-2021",
+   "SKR01_01:2080-2077"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2036",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「いきてりゃ　いいこともあるし / ツラいこともある",
+  "en": "As long as you're alive, there'll be good times, and there'll be hard times.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:2036-2034",
+   "SKR01_01:2092-2090"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2040",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ひとは　みんな　くらやみのなかの / めいろをてさぐりで　いきてるんだ / ちょっと・・・キザだった？",
+  "en": "We're all living in a maze in the dark, feeling our way along. Was that... a bit too corny?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:2040-2038"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2053",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「こんなこといって　なんだが / キセルしてたんで / じこってよかったよ",
+  "en": "I probably shouldn't say this, but I was dodging the fare, so I'm glad we had an accident.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:2053-2050"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2066",
+  "box": "speech",
+  "speaker": "やじうま",
+  "by": "やじうま",
+  "jp": "「おおきなおとがしたから / とんできてみたら・・・ / いやあ　すごいじこだねぇ！",
+  "en": "I heard this huge crash and came running, and... Wow, that's one heck of an accident!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:2066-2063",
+   "SKR01_01:2170-2167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2070",
+  "box": "text",
+  "speaker": "",
+  "by": "やじうま",
+  "jp": "えっ　どこからきたかって？ / おれは　このさきにある / まちからきたんだ",
+  "en": "Huh? Where did I come from? From the town just up ahead.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:2070-2068"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2074",
+  "box": "text",
+  "speaker": "",
+  "by": "やじうま",
+  "jp": "ああ　サクランってまちだよ / ここから　きたにすこし / いったらみえてくるよ！",
+  "en": "Yeah, it's a town called Sakuran. Go north from here a little way and it'll come into view!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:2074-2072"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2088",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "なにを　おもとめですか？",
+  "en": "What are you looking for?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:2088-2088"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2131",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01905601}ですね？",
+  "en": "{var:01905601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:2131-2130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2135",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01555601}こで / ￥{var:01565601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01555601} for ￥{var:01565601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "AAA01_01:2135-2133"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2150",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おきゃくさん　ちょっとおかねが / たりないようですね",
+  "en": "I'm sorry, but you seem to be a little short of money.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "AAA01_01:2150-2149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2160",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なあ　パル / カオルは　このまちにいると / おもうかい？",
+  "en": "Say, Pal, do you think Kaoru might be in this town?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:2160-2157",
+   "SKR01_01:2395-2392",
+   "SKR01_02:201-198",
+   "SKR01_03:91-88",
+   "SKR01_04:219-216",
+   "SKR01_05:45-42",
+   "SKR01_06:427-424",
+   "SKR01_07:99-96",
+   "SKR01_08:181-178",
+   "SKR01_10:152-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2166",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「どうしたんだい　パル？ / やられそうになったら / すぐに　かいふく　するんだよ！",
+  "en": "What's the matter, Pal? If it looks like they're going to beat you, you heal up right away!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:2166-2163",
+   "SKR01_01:2401-2398",
+   "SKR01_02:207-204",
+   "SKR01_03:97-94",
+   "SKR01_04:225-222",
+   "SKR01_05:51-48",
+   "SKR01_06:433-430",
+   "SKR01_07:105-102",
+   "SKR01_08:187-184",
+   "SKR01_10:158-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "AAA01_01:2172",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「このまちに　カオルが / いたらいいな　パル / がんばって　さがそうぜ！",
+  "en": "Sure would be nice if Kaoru was in this town, huh, Pal? Let's get out there and find her!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "AAA01_01:2172-2169",
+   "SKR01_01:2407-2404",
+   "SKR01_02:213-210",
+   "SKR01_03:103-100",
+   "SKR01_04:231-228",
+   "SKR01_05:57-54",
+   "SKR01_06:439-436",
+   "SKR01_07:111-108",
+   "SKR01_08:193-190",
+   "SKR01_10:164-161"
+  ],
+  "status": "done"
+ }
+]

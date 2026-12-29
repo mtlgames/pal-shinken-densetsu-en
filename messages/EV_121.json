@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_121:33",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「どうやら　くうこうから / カミシマゆきのひこうきが / でてるらしいんだ",
+  "en": "It seems there's a plane to Kamishima leaving from the airport.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_121:33-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_121:37",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "みんなには　わるいけど / ボクと　カオルは　さきに / かえらせてもらうよ",
+  "en": "I'm sorry to do this to you all, but Kaoru and I are going home first.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_121:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_121:41",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お　おい / ユキト　なにいってんだ",
+  "en": "H-Hey! Yukito, what are you talking about?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_121:41-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_121:45",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうよ　みんなで　いったほうが / ぜったい　あんぜんだよ",
+  "en": "That's right, it's got to be much safer if we all go together.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_121:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_121:71",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「さあ　いこう！",
+  "en": "Come on, let's go!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_121:71-70"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_121:118",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「かってだなぁ　ユキトも",
+  "en": "That Yukito sure does as he pleases, huh.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_121:118-117"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_121:122",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　なに / のんきに　しているんだい",
+  "en": "And what are you doing, standing around without a care in the world?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_121:122-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_121:125",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "パル！ / ユキトたちをおいかけるよ！",
+  "en": "Pal! We're going after Yukito and Kaoru!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_121:125-124"
+  ],
+  "status": "done"
+ }
+]

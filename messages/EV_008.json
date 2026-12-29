@@ -1,0 +1,142 @@
+[
+ {
+  "id": "EV_008:31",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ねぇ　パル / ちょっと　まっててね / すぐ　もどるから",
+  "en": "Hey, Pal, wait here a minute, okay? I'll be right back.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_008:31-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_008:64",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・やっぱり　ユキトくん / べんきょうちゅうだよね",
+  "en": "...I knew it. Yukito-kun must be in the middle of studying.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_008:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_008:97",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・ユキトくん / きっと　ひっしに　べんきょう / してるだろうな・・・",
+  "en": "...Yukito-kun must be studying as hard as he can right now...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_008:97-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_008:114",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「いま　いったら　ユキトくん / めいわくじゃないかな / ・・・ジャマじゃないかな",
+  "en": "If I go in now, won't it be a bother to Yukito-kun? ...Won't I be in his way?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_008:114-111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_008:131",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・ユキトくん / ・・・ぜったい　べんきょうの / ジャマに　なるだろうな",
+  "en": "...Yukito-kun... ...I'm bound to get in the way of his studying.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_008:131-128"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_008:147",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・ユキトくん / ・・・おこらないかな",
+  "en": "...Yukito-kun... ...I hope he won't be angry.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_008:147-145"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_008:149",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "・・・ユキトくん",
+  "en": "...Yukito-kun...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_008:149-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_008:152",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "・・・あっ　ごめんね　パル / ・・・ウジウジしちゃって",
+  "en": "...Oh, I'm sorry, Pal. ...I just keep dithering, don't I?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_008:152-151"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_008:156",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "ユキトくん　おこらないよね / だいじょうぶよね / じゃあ　いってくるね",
+  "en": "Yukito-kun won't be angry. It'll be all right, won't it? Okay, I'm going now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_008:156-154"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_008:161",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "ごめんください",
+  "en": "Hello? Is anyone home?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_008:161-161"
+  ],
+  "status": "done"
+ }
+]

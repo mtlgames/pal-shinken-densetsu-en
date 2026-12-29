@@ -1,0 +1,40 @@
+[
+ {
+  "id": "KMS01_01:98",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「ところで　しってるか？",
+  "en": "By the way, did you know?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_01:98-97",
+   "KMS01_02:725-724",
+   "KMS01_03:135-134",
+   "KMS01_04:223-222",
+   "KMS01_05:242-241",
+   "KMS01_06:284-283"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_01:102",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "ときどき　スーパーカミシマに / スンゲェうまい　アジが / おちてるんだぜ",
+  "en": "Sometimes there's insanely tasty horse mackerel just lying around at Super Kamishima!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_01:102-100",
+   "KMS01_02:729-727",
+   "KMS01_03:139-137",
+   "KMS01_04:227-225",
+   "KMS01_05:246-244",
+   "KMS01_06:288-286"
+  ],
+  "status": "done"
+ }
+]

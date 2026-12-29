@@ -1,0 +1,506 @@
+[
+ {
+  "id": "KKO01_09:16",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「よくきました　パル / わたしが　しちふくじんのひとり / べんざいてん",
+  "en": "Welcome, Pal. I am Benzaiten, one of the Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:16-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:20",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "なにも　いわなくとも / おまえのきもちは / よくわかります",
+  "en": "You need not say anything. I understand very well how you feel.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:20-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:23",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "しかし / あせっても　しかたがないこと",
+  "en": "However, nothing is gained by being impatient.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:26",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "わたしの　ところで / しばし　やすみなさい",
+  "en": "Rest here with me for a little while.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:26-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:28",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "さあ・・・",
+  "en": "Come...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:28-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:50",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ゆめのなかに / ふりょうが　あらわれた！",
+  "en": "A delinquent appeared in the dream!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:50-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:53",
+  "box": "speech",
+  "speaker": "ふりょう",
+  "by": "ふりょう",
+  "jp": "「どこに　メェ　つけてんだ！",
+  "en": "Watch where you're going!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:53-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:56",
+  "box": "text",
+  "speaker": "",
+  "by": "ふりょう",
+  "jp": "はぁ？　チョイとツラを / かしてもらうか！",
+  "en": "Huh? How about you and me step outside for a minute!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:56-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:96",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ゆめのなかに / キョウコが　あらわれた！",
+  "en": "Kyoko appeared in the dream!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:96-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:100",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「なんだよ！ / べつに　いいじゃねえかヨ",
+  "en": "What's your problem? I can do what I like, can't I?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:100-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:103",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "アタイの　やることに / ケチを　つけるのかよっ！",
+  "en": "You gonna pick holes in everything I do!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:103-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:106",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "いくら　アンタでも / ゆるさないよっ！",
+  "en": "I won't let that slide! Not even from you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:106-105"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:145",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「キョウコ・・・ / ごめんね / だいじょうぶ？",
+  "en": "Kyoko... I'm sorry. Are you all right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:145-142"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:150",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「あぁ・・・　しっかし / ほんとに　ごしゅじんおもいの / イヌだな　おまえ",
+  "en": "Yeah... Gotta say, though, you really do look out for your owner, huh, shorty?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:150-147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:161",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ゆめのなかに / たいいくきょうしが　あらわれた！",
+  "en": "The Gym Teacher appeared in the dream!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:161-160"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:166",
+  "box": "speech",
+  "speaker": "たいいくきょうし",
+  "by": "たいいくきょうし",
+  "jp": "「おっ？ / こんな　ところに / イヌが・・・",
+  "en": "Hm? What is a dog doing in a place like this...?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:166-163"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:169",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "なに？ / おまえの　イヌか！",
+  "en": "What? This dog is yours!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:169-168"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:173",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "がっこうに / イヌを　もちこむとは / ふとどきせんばん！",
+  "en": "Bringing a dog onto school grounds! Of all the outrageous behavior!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:173-171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:205",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / すこしたくましくなった！",
+  "en": "Pal got a little tougher!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:205-204"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:208",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "がっこうの　おくじょうの / ゆめに　かわった",
+  "en": "The dream changed to the school roof.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:208-207"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:213",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "せんとうきが　あらわれた！",
+  "en": "A fighter plane appeared!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:213-213"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:216",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「たすけて　ユキトくん",
+  "en": "Help me, Yukito-kun!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:216-215"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:243",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・　ユキトくん / ・・・　たすけて・・・ / ユキト～！！",
+  "en": "...Yukito-kun... ...Help me... Yukitooo!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:243-240"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:254",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「・・・ / パルよ",
+  "en": "...Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:254-252"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:257",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "おまえの / あいする　しょうじょは",
+  "en": "The girl you love...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:257-256"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:261",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "おまえではなく / ほかのものを / あいしています",
+  "en": "...does not love you. She loves someone else.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:261-259"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:264",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "おまえにたいする　きもちは / やさしさと　あわれみだけです",
+  "en": "What she feels for you is only kindness and pity.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:264-263"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:267",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "けっして　おまえを / あいしているわけではありません",
+  "en": "It is by no means love.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:267-266"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:271",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "それでも　おまえは / あの　しょうじょを / たすけようとする",
+  "en": "And even so, you are trying to save that girl.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:271-269"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:275",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "みかえりを　きたいしない / あいてを　いつくしみ / あいするこころ",
+  "en": "A heart that loves and cherishes another without expecting anything in return...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:275-273"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:278",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "おまえの　そのきもちは / いつか　つうじることでしょう",
+  "en": "One day, that feeling of yours will surely reach her.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:278-277"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:281",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "そのきもちを　わすれずに / がんばりなさい",
+  "en": "Do not forget that feeling, and do your best.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:281-280"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:283",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "わかりましたね",
+  "en": "You understand, do you not?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:283-283"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:311",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「すごく　あせを　かいていますね / へんな　ゆめでも　みましたか",
+  "en": "You are covered in sweat. Did you have a strange dream?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:311-309"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:314",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "きもちが　あせっている / しょうこです",
+  "en": "That is proof that your heart is impatient.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_09:314-313"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_09:317",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "きにせずに / ゆっくりと　ねむりなさい",
+  "en": "Do not let it trouble you. Sleep, and take your time.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_09:317-316"
+  ],
+  "status": "done"
+ }
+]

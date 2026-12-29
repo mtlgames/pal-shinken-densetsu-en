@@ -1,0 +1,242 @@
+[
+ {
+  "id": "SIR01_05:21",
+  "box": "speech",
+  "speaker": "いんちょう",
+  "by": "いんちょう",
+  "jp": "「よく　いらっしゃいましたね / あなたは　ゆうしゃさまで / いらっしゃいますか？",
+  "en": "I bid you welcome. Might you be a hero, perchance?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SIR01_05:21-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:26",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうですか・・・ / きいてみただけです / ただ　きいてみただけなんだけど",
+  "en": "I see... I was only asking. That's all it was, I was just asking...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_05:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:28",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おこった？",
+  "en": "Are you mad at me?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SIR01_05:28-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:31",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なによ！　おこりんぼ！",
+  "en": "Hmph! What a grouch!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_05:31-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:35",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そんな　すぐおこるひとって / だいっきらい！ / もう　くちきいてあげない！",
+  "en": "I can't stand people who get mad so easily! I'm not talking to you anymore!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_05:35-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:48",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "まぁ　ありがとう！",
+  "en": "Oh my, thank you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_05:48-48",
+   "SIR01_05:69-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:52",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わたし　いちどでいいから / ゆうしゃをみちびく　けんじゃの / やくを　やってみたかったの！",
+  "en": "Just once in my life, I wanted to play the part of the sage who guides the hero!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_05:52-50",
+   "SIR01_05:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:55",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わるいわね　つきあわせちゃって / おれいに　これをあげる！",
+  "en": "Sorry for making you play along. Here, this is to thank you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_05:55-54"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:62",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / サメを / てにいれた！",
+  "en": "Pal got a Shark!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_05:62-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:66",
+  "box": "speech",
+  "speaker": "いんちょう",
+  "by": "いんちょう",
+  "jp": "「なにが　もくてきで　たびを / しているのか　しらないけど",
+  "en": "I don't know what you're traveling for, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_05:66-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:76",
+  "box": "text",
+  "speaker": "",
+  "by": "いんちょう",
+  "jp": "なにが　もくてきで　たびを / しているのか　しらないけど",
+  "en": "I don't know what you're traveling for, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_05:76-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:80",
+  "box": "text",
+  "speaker": "",
+  "by": "いんちょう",
+  "jp": "たびのせいこうと　ぶじを / いのってるわ！ / がんばってね！",
+  "en": "I'll be praying for a safe and successful journey! Good luck!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_05:80-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:89",
+  "box": "speech",
+  "speaker": "いんちょう",
+  "by": "いんちょう",
+  "jp": "「・・・・・・",
+  "en": "......",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_05:89-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:91",
+  "box": "text",
+  "speaker": "",
+  "by": "いんちょう",
+  "jp": "おこってくちをきいてくれない",
+  "en": "The Director is mad at Pal and won't say a word.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_05:91-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:97",
+  "box": "speech",
+  "speaker": "いんちょう",
+  "by": "いんちょう",
+  "jp": "「あら　あなたたち！ / コホン・・・すこし　つかれて / いるようですね",
+  "en": "Oh, it's you people! Ahem... I see that you are somewhat weary.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_05:97-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:99",
+  "box": "text",
+  "speaker": "",
+  "by": "いんちょう",
+  "jp": "つかれを　いやしてあげましょう",
+  "en": "Allow me to soothe your weariness.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_05:99-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_05:115",
+  "box": "speech",
+  "speaker": "いんちょう",
+  "by": "いんちょう",
+  "jp": "「また　いつでもきなさい・・・ / なーーんちゃって！",
+  "en": "You may return whenever you wish... Juuust kidding!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_05:115-113"
+  ],
+  "status": "done"
+ }
+]

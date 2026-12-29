@@ -1,0 +1,1129 @@
+[
+ {
+  "id": "KKO01_01:268",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「パルよ　パレよ / ここが　カミのクニだ",
+  "en": "Pal. Palle. This is the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:268-266"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:271",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "きたへ　すすむと / とうぎじょうがある",
+  "en": "Go north, and you will come to the arena.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:271-270"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:274",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "そこでは　しちふくじんたちが / おまえたちを　まっておる",
+  "en": "The Seven Lucky Gods are waiting for you there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:274-273"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:278",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "しゅぎょうは　つらいだろうが / しゅじんを　たすけるために / ちからを　さずけてもらうがよい！",
+  "en": "The training will be hard. But let them grant you power, so that you may save your mistress!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:278-276"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:407",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「・・・パルよ / おまえを　このまま / みすてるわけには　ゆかぬ",
+  "en": "...Pal. I cannot abandon you like this.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:407-404",
+   "EV_019B:9-6"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:410",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "いまいちど　たたかいのばへ / ふっかつするのだ",
+  "en": "Return to life, and to the field of battle, once more.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:410-409",
+   "EV_019B:12-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:524",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「おくへ　すすむがよい・・・",
+  "en": "You may proceed within...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:524-523"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:607",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "いつか　どこかで / みたようなキだ",
+  "en": "Pal felt as though he'd seen this tree somewhere before.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:607-606"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:625",
+  "box": "speech",
+  "speaker": "ほてい",
+  "by": "ほてい",
+  "jp": "「おまえが　たびをするのに / ひつようなのが　おかね / すなわち　￥じゃ",
+  "en": "What you'll need on your travels is money. That is to say, ￥.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:625-622"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:629",
+  "box": "text",
+  "speaker": "",
+  "by": "ほてい",
+  "jp": "おまえがすむ　せかいでは / なにをするにも　￥が / ひつようじゃ",
+  "en": "In the world where you live, you need ￥ for anything and everything.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:629-627"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:633",
+  "box": "text",
+  "speaker": "",
+  "by": "ほてい",
+  "jp": "￥は　かいぶつたちと / たたかうことで　おまえのなかまが / ￥に　かえてくれる",
+  "en": "When you fight monsters, a companion of yours will turn them into ￥ for you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:633-631"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:637",
+  "box": "text",
+  "speaker": "",
+  "by": "ほてい",
+  "jp": "そのなかまの　のうりょくも / いつしか　おまえが / さずかるだろう",
+  "en": "And one fine day, I should think, that companion's gift will be passed on to you, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:637-635"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:641",
+  "box": "text",
+  "speaker": "",
+  "by": "ほてい",
+  "jp": "それいがいにも / ￥を　てにいれる / ほうほうがある",
+  "en": "There are other ways to get ￥ as well.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:641-639"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:645",
+  "box": "text",
+  "speaker": "",
+  "by": "ほてい",
+  "jp": "それは　おまえがたびを / つづけていけば　いつしか / めぐりあえるだろう",
+  "en": "Keep on with your travels, and you'll run into them sooner or later.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:645-643"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:649",
+  "box": "text",
+  "speaker": "",
+  "by": "ほてい",
+  "jp": "まぁ　とにかく / ￥は　たいせつに / つかうのじゃぞ",
+  "en": "Well, at any rate, be careful how you spend your ￥, now!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:649-647"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:655",
+  "box": "speech",
+  "speaker": "ほてい",
+  "by": "ほてい",
+  "jp": "「おくへ　すすむがよい・・・",
+  "en": "You may proceed within...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:655-654"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:711",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「まだ　ぜんいんのはなしを / きいておらんぞ",
+  "en": "You have not yet heard what everyone has to say.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:711-709"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:713",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "わたしのはなしは　そのあとだ",
+  "en": "I will speak to you after that.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:713-713"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:718",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「おまえにとって / たいせつなことゆえ",
+  "en": "These are matters of importance to you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:718-716"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:721",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "ぜんいんのはなしを / きいてくるがよい",
+  "en": "Go and hear what every one of us has to say.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:721-720"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:727",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「おくへ　すすむがよい・・・",
+  "en": "You may proceed within...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:727-726"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:804",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「おまえたちの　せかいは / ６つの　ようそで / こうせいされておる",
+  "en": "Now then. Your world is made up of six elements.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:804-801"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:809",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "あいはんする　６つのようそ / ひ　と　こおり / いかずち　と　つち / ひかり　と　きん・・・",
+  "en": "Six elements, each opposed to another: Fire and Ice, Thunder and Earth, Light and Metal...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:809-806"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:813",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "ゆえに　すべてのものが / この　いずれかのせいしつを / うまれながらに　もっておる",
+  "en": "All things, therefore, are born with the nature of one of these.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:813-811"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:817",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "この　せいしつこそが / そのものの　じゃくてんであり / ちからのみなもとでもあるのじゃ",
+  "en": "And it is this very nature that is a thing's weak point, and the source of its power as well.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:817-815"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:819",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "ちょっと　むずかしいかのう？",
+  "en": "Is that a little difficult, perhaps?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:819-819"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:824",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "たとえば　ひの　せいしつを / もつものは　ひのこうげきを / とくいとし　こおりのこうげきが / にがてなのじゃ",
+  "en": "Take one with the nature of Fire. It is good at Fire attacks, and it cannot abide Ice attacks.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:824-821"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:828",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "ぎゃくに　こおりの　せいしつを / もつものは　ひのこうげきに / よわい・・・といったぐあいじゃ",
+  "en": "One with the nature of Ice, on the other hand, is weak against Fire attacks... and so on and so forth.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:828-826"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:832",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "６つのせいしつには　それぞれ / とくいふとくいの　あいしょうが / ある　というわけじゃ",
+  "en": "In short, each of the six natures has others it does well against, and others it does badly against.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:832-830"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:835",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "ちなみに　パルよ / おまえは　とくべつじゃ",
+  "en": "Incidentally, Pal, you are a special case.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:835-834"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:839",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "ゆうしゃのしゅぎょうを / おえた　おまえは　すべての / じゃくてんを　こくふくした",
+  "en": "You have finished the training of a hero, and so you have overcome every weakness.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:839-837"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:841",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "じゃが　おぼえておくがよい",
+  "en": "But see that you remember this.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:841-841"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:846",
+  "box": "text",
+  "speaker": "",
+  "by": "えびす",
+  "jp": "てきのせいしつを　みきわめよ！ / さすれば　いかなる / きょうてきも / おそるるに　たらずじゃ",
+  "en": "Learn to recognize your enemy's nature! Do that, and even the mightiest foe is nothing to fear.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:846-843"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:852",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「おくへ　すすむがよい・・・",
+  "en": "You may proceed within...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:852-851"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:870",
+  "box": "speech",
+  "speaker": "ふくろくじゅ",
+  "by": "ふくろくじゅ",
+  "jp": "「このあと　おまえは / われわれから　６つのまきものを / さずけられる",
+  "en": "After this, you will be given six scrolls by the seven of us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:870-867"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:874",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "この６つのまきものは　じゅつ / というかたちで　おまえを / てだすけしてくれるだろう",
+  "en": "These six scrolls will lend you a hand, in the form of what we call arts.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:874-872"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:877",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "このまきものは　いちどに / ２つまでしか　そうびできない",
+  "en": "You can only equip two of these scrolls at a time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:877-876"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:881",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "６つのまきものを　おまえの / なかまたちと　うまくわけて / そうびするがよい",
+  "en": "Divide the six scrolls wisely between yourself and your companions, and be sure to equip them.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:881-879"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:885",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "まきものは　おまえの / せかいでいう　じんじゃ　という / ばしょで　そうびできる",
+  "en": "Scrolls can be equipped at the places known in your world as shrines.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:885-883"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:889",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "さいしょは　このまきものを / そうびしていないと　じゅつを / つかうことができん",
+  "en": "In the beginning, you cannot use an art unless you have its scroll equipped.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:889-887"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:893",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくろくじゅ",
+  "jp": "まちについたら　すぐさま / じんじゃで　まきものを / そうびするのだ",
+  "en": "So when you reach a town, go straight to the shrine and equip your scrolls.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:893-891"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:899",
+  "box": "speech",
+  "speaker": "ふくろくじゅ",
+  "by": "ふくろくじゅ",
+  "jp": "「おくへ　すすむがよい・・・",
+  "en": "You may proceed within...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:899-898"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:917",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「おまえのまえには / さまざまなかいぶつたちが / たちふさがるだろう",
+  "en": "Monsters of every kind will stand in your path.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:917-914"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:921",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "おまえは　かいぶつたちを / たおして　さきに / すすまねばならぬ",
+  "en": "You must strike those monsters down and press on.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:921-919"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:925",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "かいぶつとの　たたかいかたは / たびを　つづけていけば / そのうち　おぼえていくだろう",
+  "en": "How to fight them, you will learn in time, as your journey goes on.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:925-923"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:929",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "かいぶつたちと　ゆうりに / たたかうには　いろいろなことを / してみることだ",
+  "en": "To gain the upper hand against monsters, try everything you can think of.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:929-927"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:933",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "おまえのすむ　せかいには / かわったアイテムが / たくさんある",
+  "en": "The world you live in is full of unusual items.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:933-931"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:936",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "これを　つかわん　ては / ないぞ",
+  "en": "Do not let them go to waste!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:936-935"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:940",
+  "box": "text",
+  "speaker": "",
+  "by": "びしゃもんてん",
+  "jp": "おまえの　たたかいやすい / せんとうパターンを / はやく　みつけることだ",
+  "en": "Find the battle pattern that suits you, and find it soon.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:940-938"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:946",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「おくへ　すすむがよい・・・",
+  "en": "You may proceed within...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:946-945"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:964",
+  "box": "speech",
+  "speaker": "じゅろうじん",
+  "by": "じゅろうじん",
+  "jp": "「おまえのすむ　せかいでは / すべてのものが　それぞれに / こゆうのせいしつをもっておる",
+  "en": "In your world, everything has a nature all its own.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:964-961"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:967",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "くわしくは　えびすが / はなしてくれるじゃろう",
+  "en": "Ebisu will tell you the ins and outs of it, I expect.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:967-966"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:971",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "ゆうしゃのしゅぎょうを　おえた / おまえは　すべての　せいしつを / そのみに　かねそなえておる",
+  "en": "Now you've finished the training of a hero, you have every one of those natures in you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:971-969"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:975",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "じゃが　おまえをたすけるだろう / なかまたちは　そういうわけには / いかん",
+  "en": "But the companions who'll be helping you, well, it won't be so simple for them.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:975-973"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:980",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "やはり　それぞれが / １つのせいしつゆえ　ときには / おおきな　しれんにも / ぶつかるじゃろう",
+  "en": "They've only the one nature apiece, you see, so now and then they'll run into some great trial.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:980-977"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:982",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "そこでじゃ",
+  "en": "And that's where this comes in.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:982-982",
+   "KKO01_06:65-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:987",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "もしもの　ときは / おまえたちのせかいで / じんじゃ　とかいう　ばしょを / おとずれるがよい",
+  "en": "If the worst should happen, pay a visit to one of those places in your world... shrines, or whatever they're called.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:987-984"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:990",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "きっと　おまえの　たびに / やくだとうぞ",
+  "en": "I'm sure they'll be of use to you on your journey.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:990-989"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:993",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "ただし　パルよ / おまえは　とくべつだ",
+  "en": "Mind you, Pal, you're a special case.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:993-992"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:997",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "わしらの　しゅぎょうをおえた / おまえは　レベル１のじゅつを / つかえるように　なっておる",
+  "en": "Now you've finished our training, you're able to use Level 1 arts already.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:997-995"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1002",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅろうじん",
+  "jp": "もっとも / まきものを　そうびせぬと / レベルは　いつまでたっても / １のままじゃからな",
+  "en": "Mind you, unless you equip the scrolls, your arts will stay at Level 1 forever.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:1002-999"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1008",
+  "box": "speech",
+  "speaker": "じゅろうじん",
+  "by": "じゅろうじん",
+  "jp": "「おくへ　すすむがよい・・・",
+  "en": "You may proceed within...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:1008-1007"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1026",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「このあと　おまえは / われわれから　６つのまきものを / さずけられます",
+  "en": "After this, you will be given six scrolls by the seven of us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1026-1023"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1030",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "おまえたちは　まきものを / そうびすることにより / じゅつを　つかうことができます",
+  "en": "By equipping a scroll, you and your companions will be able to use its art.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1030-1028"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1034",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "じゅつには　０～３という / ４だんかいのつよさ / すなわち　レベルがあります",
+  "en": "Each art has four stages of strength, from 0 to 3. These are called levels.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1034-1032"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1039",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "レベルは　まきものを / そうびして　そのじゅつを / つかいつづければ / やがて　あがるでしょう",
+  "en": "If you equip a scroll and keep on using its art, the level will rise in time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1039-1036"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1043",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "レベルが　１いじょうになれば / まきものを　そうびしなくても / じゅつは　つかえますが・・・",
+  "en": "Once an art has reached Level 1 or higher, you can use it even without equipping the scroll. However...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1043-1041"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1047",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "まきものを　そうびしていないと / いくら　じゅつをつかっても / レベルは　あがりません",
+  "en": "Without the scroll equipped, the level will not rise, no matter how often you use the art.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1047-1045"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1051",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "そうびしている　まきものの / じゅつは　できるだけ / つかったほうが　よいでしょう",
+  "en": "It is best to use the arts of the scrolls you have equipped as often as you can.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1051-1049"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1055",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "じゅつは　せんとうのときに / てきにも　じぶんたちにも / かけられます",
+  "en": "In battle, arts can be cast on your enemies, and on your own side as well.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1055-1053"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1059",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "また　せんとうのときいがいでも / つかうことができるのです / よくおぼえておいきなさいね",
+  "en": "You can also use them outside of battle. Please remember this well as you go on your way.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:1059-1057"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1065",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「おくへ　すすみなさい・・・",
+  "en": "Please proceed within...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:1065-1064"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1083",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「どこへ　いくのだ？ / もどってまいれよ",
+  "en": "Where are you going? Come back here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:1083-1081",
+   "KKO01_01:1112-1110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1190",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「これよりさきは　おゆるしのでた / ものだけが　はいることができる / ところである",
+  "en": "Beyond this point, only those who have been granted leave may enter.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1190-1187"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1192",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "とうぎじょうへ　むかうがよい",
+  "en": "You are to go to the arena.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:1192-1192"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1225",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とびらは　かたくとざされている",
+  "en": "The door is shut tight.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:1225-1225",
+   "SKR01_04:206-206"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1231",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「なんだよここは？ / ここが　うわさにきいた / てんごくかな？",
+  "en": "What is this place? Is this that heaven everybody talks about?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO01_01:1231-1228",
+   "KKO01_02:831-828",
+   "KKO01_03:268-265",
+   "KKO01_04:176-173",
+   "KKO01_05:181-178",
+   "KKO01_06:155-152",
+   "KKO01_07:173-170",
+   "KKO01_08:216-213",
+   "KKO01_09:342-339",
+   "KKO01_10:39-36",
+   "KKO01_11:34-31",
+   "KKO01_12:34-31",
+   "KKO01_13:59-56",
+   "KKO01_14:45-42",
+   "KKO01_15:35-32",
+   "KKO01_16:20-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO01_01:1234",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "オレら　ひょっとして / しんじまったのか？",
+  "en": "You think maybe we went and died?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO01_01:1234-1233",
+   "KKO01_02:834-833",
+   "KKO01_03:271-270",
+   "KKO01_04:179-178",
+   "KKO01_05:184-183",
+   "KKO01_06:158-157",
+   "KKO01_07:176-175",
+   "KKO01_08:219-218",
+   "KKO01_09:345-344",
+   "KKO01_10:42-41",
+   "KKO01_11:37-36",
+   "KKO01_12:37-36",
+   "KKO01_13:62-61",
+   "KKO01_14:48-47",
+   "KKO01_15:38-37",
+   "KKO01_16:23-22"
+  ],
+  "status": "done"
+ }
+]

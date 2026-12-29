@@ -1,0 +1,70 @@
+[
+ {
+  "id": "ICE01_01:400",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なんだか　あまいにおいが / そこらじゅうに / じゅうまんしてるよ",
+  "en": "There's a sweet smell filling up the whole place.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ICE01_01:400-397",
+   "ICE01_02:191-188",
+   "ICE01_03:1419-1416",
+   "ICE01_04:347-344"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_01:406",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「こうじょうのなかの　くうきが / あまいから　くちのなかまで / あまくなってこないかい？",
+  "en": "The air in this factory is so sweet, isn't it making your mouth taste sweet too?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ICE01_01:406-403",
+   "ICE01_02:197-194",
+   "ICE01_03:1425-1422",
+   "ICE01_04:353-350"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_01:412",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「クンクン・・・いいにおいだな / これが　アイスクリーム / ってえやつのにおいか？",
+  "en": "Sniff, sniff... Smells good. So this is what that ice cream stuff smells like?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ICE01_01:412-409",
+   "ICE01_02:203-200",
+   "ICE01_03:1431-1428",
+   "ICE01_04:359-356"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_01:416",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "うまそうな　においじゃねぇか！ / あとで　ひとつばかし / しっけいするとしよう！",
+  "en": "Now that's a smell to get your mouth watering! Guess I'll help myself to one or so later on!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ICE01_01:416-414",
+   "ICE01_02:207-205",
+   "ICE01_03:1435-1433",
+   "ICE01_04:363-361"
+  ],
+  "status": "done"
+ }
+]

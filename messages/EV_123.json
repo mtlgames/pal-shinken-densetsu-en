@@ -1,0 +1,170 @@
+[
+ {
+  "id": "EV_123:9",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ユキトくん！",
+  "en": "Yukito-kun!",
+  "pre": "{callback:012D}",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_123:9-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:53",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクは　きみのためを　おもって / こうどうしてるんだ",
+  "en": "I'm only doing this because I'm thinking of you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_123:53-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:56",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "きみも　かってなことは / やめてくれ！",
+  "en": "So please, stop doing whatever you like!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_123:56-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:60",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクは　これが　いちばん / あんぜんな　ほうほうだと / しんじてるんだ",
+  "en": "I believe that this is the safest way there is.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_123:60-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:62",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "じゃましないでくれ！",
+  "en": "Don't get in my way!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_123:62-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:154",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「たいへんだよ　パル！ / ユキトは　だまされてんだ！",
+  "en": "This is terrible, Pal! Yukito's being tricked!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_123:154-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:156",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "まちのひとに　きいたらさ",
+  "en": "I asked the people in town, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_123:156-156"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:160",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "このくうこうから / カミシマへのひこうきなんて / でてないって　いうんだよ！",
+  "en": "And they say there's no such thing as a plane to Kamishima from this airport!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_123:160-158"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:165",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「よく　かんがえてみろ！ / だいいち　カミシマには / くうこうなんて　ねぇだろ！",
+  "en": "Use your noggin! There ain't even an airport in Kamishima to begin with!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_123:165-162"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:168",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "とにかく / ユキトを　おいかけようぜ！",
+  "en": "Anyhow, let's get after Yukito!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_123:168-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:173",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アタイは　ここで　まっているよ / ユキトが　もどってくるかも / しれないからね",
+  "en": "I'll wait right here. Yukito might come back, after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_123:173-170"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_123:178",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そうだな / じゃ　パル　はやく　ユキトを / さがしにいこうぜ！",
+  "en": "Good thinking. All right, Pal, let's hurry up and look for Yukito!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_123:178-175"
+  ],
+  "status": "done"
+ }
+]

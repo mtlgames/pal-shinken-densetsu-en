@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_057:2",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「なわ　はずして　おいた / ぞんぶん　たたかえ",
+  "en": "I untied the ropes. Fight all you like.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_057:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_057:7",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル / ボク　いや　ワタシは / いつでも　たたかえるわよ",
+  "en": "Pal, I'm ready to... I mean, a girl is always ready to fight!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_057:7-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_057:11",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「とり　きた / ルク　きた",
+  "en": "The bird is here. The Roc is here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_057:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_057:144",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「きゃあ～！",
+  "en": "Eeeeek!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_057:144-143"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_057:282",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「きゃあ～　なんていったの / みんなにないしょだよ　パル",
+  "en": "Don't tell anyone that I went \"Eeeeek,\" okay, Pal?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_057:282-280"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_057:300",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いっくぞ～！",
+  "en": "Here I gooo!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_057:300-299"
+  ],
+  "status": "done"
+ }
+]

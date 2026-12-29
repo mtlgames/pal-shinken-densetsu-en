@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_078:1",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「くるな！　くるなー！",
+  "en": "Stay back! Stay baaack!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_078:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_078:94",
+  "box": "speech",
+  "speaker": "なぞのおとこ",
+  "by": "なぞのおとこ",
+  "jp": "「だめだ！ / あたまが　こんらんしている",
+  "en": "It's no use! My head's all in a muddle!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_078:94-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_078:97",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのおとこ",
+  "jp": "おフロだ！ / おフロに　はいらなければ！",
+  "en": "A bath! I must have a bath!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_078:97-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_078:101",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのおとこ",
+  "jp": "おフロに　はいって / リラックスすれば　なにか / いいかんがえが　うかぶハズ！",
+  "en": "If I can just get into a bath and relax, I'm sure to come up with a good idea!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_078:101-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_078:103",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのおとこ",
+  "jp": "よし　おフロに　はいろう！",
+  "en": "Right! I'll take a bath!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_078:103-103"
+  ],
+  "status": "done"
+ }
+]

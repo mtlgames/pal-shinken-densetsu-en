@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_021B:3",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「１００ねんに　いちどしか / みのらない　そのみを / たべるがよい",
+  "en": "It bears fruit only once in a hundred years. Eat that fruit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_021B:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_021B:7",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "そうすれば　おまえは / おまえの　のぞむものに / なることができるのだ",
+  "en": "If you do, you will be able to become whatever you wish to be.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_021B:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_021B:9",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "かくごは　よいか？",
+  "en": "Is your resolve firm?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_021B:9-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_021B:393",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは　やせいのすべてを / すてさった",
+  "en": "Pal cast away all of his wild nature.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_021B:393-392"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_021B:397",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そのかわりに　にんげんの / すがたと　カミのちからを / てにいれた",
+  "en": "In return, he gained the form of a human and the power of the gods.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_021B:397-395"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_021B:408",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そんなことを　いうでない / かくごは　できておるはずだ / かいぬしを　ほうっておくのか",
+  "en": "Do not say such a thing. Your resolve should already be firm. Will you abandon your mistress?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_021B:408-406"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_021B:410",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "かくごは　よいな？",
+  "en": "Your resolve is firm, is it not?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_021B:410-410"
+  ],
+  "status": "done"
+ }
+]

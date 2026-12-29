@@ -1,0 +1,493 @@
+[
+ {
+  "id": "EV_024B:32",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・カオルが / さらわれたって　いうのは / ほんとうだったんだ",
+  "en": "...So it was true. Kaoru really was kidnapped.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:32-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:35",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "キミたちのはなしを　ちゃんと / ききもしないで",
+  "en": "I didn't even listen properly to what you were telling me...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:35-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:38",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "しつれいなことを　しちゃった / ごめんね",
+  "en": "...and I was very rude to you. I'm sorry.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:38-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:42",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボク？ / ボクは　カオルの / ボーイフレンドさ！",
+  "en": "Me? I'm Kaoru's boyfriend!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:46",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "・・・と　いいたいけれど / さいきん　あまり / うまく　いってないんだ",
+  "en": "...Or I'd like to say so, but things haven't been going very well between us lately.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:46-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:50",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "このあいだも　カオルが / かわいがっていた　イヌのことで / ヒドイこと　いっちゃったし",
+  "en": "Just the other day, I said something awful to Kaoru about the dog she was so fond of.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:50-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:53",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "そのことで　なかなおりも / まだ　だったのに・・・",
+  "en": "And we hadn't even made up over it yet...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_024B:53-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:72",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは　ユキトに / ユキトへのてがみを / わたした",
+  "en": "Pal handed Yukito the Letter to Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:72-70"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:75",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・ボクに・・・",
+  "en": "...For me...?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:75-74"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:79",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "・・・そうか　カオルも・・・ / ボクのこと　きらいになった / わけじゃないんだ",
+  "en": "...I see. So Kaoru... So it isn't that she'd stopped liking me...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:79-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:82",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "だけど　カオル・・・ / いったい　どこに　いるんだろう",
+  "en": "But, Kaoru... where on earth are you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:82-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:85",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ハッ！　いまおそってきた / へんなロボットたち・・・",
+  "en": "Oh! Those weird robots that attacked us just now...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:85-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:89",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "そう　そうだ！ / さいきん　このまちにできた / ノストラダムスいいんかい",
+  "en": "Th-that's it! The Nostradamus Committee that set up in this town recently...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:89-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:93",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "あのロボットが　つけてたマーク / いいんかいのマークに / そっくりだ！",
+  "en": "The mark those robots were wearing looks exactly like the Committee's mark!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:93-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:97",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "もしかして　カオルが / いなくなったのは　いいんかいと / かんけい　あるとしたら・・・",
+  "en": "Maybe Kaoru's disappearance has something to do with the Committee. And if it does...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:97-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:101",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "これは　たいへんだ！ / けいさつの　ひとたちも / あてには　できないぞ！",
+  "en": "This is terrible! We can't even rely on the police!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:101-99"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:104",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "キミたちは　カオルを / さがしてるって　いってたね？",
+  "en": "You did say you were looking for Kaoru, didn't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:104-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:108",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクも　いっしょにいく！ / ボクも　キミたちと　いっしょに / つれていって　くれないか？",
+  "en": "I'm going too! Won't you please take me along with you?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_024B:108-106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:112",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ありがとう / ボクのなは　ユキト！",
+  "en": "Thank you! My name is Yukito!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:112-111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:116",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "たたかうのは　ニガテだけど / こうみえても　ボクは / りょうりが　とくいなんだ",
+  "en": "I'm no good at fighting, but I may surprise you: I'm actually a pretty good cook.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:116-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:120",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ボクがつくる　りょうりは / ちょっと　かわってる / みたいなんだ",
+  "en": "It's just that the food I make seems to be a little bit unusual.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:120-118"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:124",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "このまえなんか　うるさいイヌに / うめおにぎりを　たべさせたら / そのままうごかなくなっちゃった",
+  "en": "The other day I gave a Plum Onigiri to a noisy dog, and it stopped moving altogether.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:124-122"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:128",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おなじ　うめおにぎりを / パパに　たべさせたら / すっごく　げんきになったんだ",
+  "en": "Then I gave the very same Plum Onigiri to my dad, and he got incredibly lively.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:128-126"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:131",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とにかく　あしでまといには / ならないから　よろしく！",
+  "en": "Anyway, I promise I won't hold you back. I'm glad to be with you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:131-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:135",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おれは　びんぼうがみ / そんで　こいつは　パル",
+  "en": "Name's Binbogami. And this here's Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:135-133"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:139",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル？ / へぇ　パルっていうんだ",
+  "en": "Pal? Oh, so your name is Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:139-137"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:142",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "さっきいった　カオルのイヌと / おんなじ　なまえなんだ",
+  "en": "That's the same name as Kaoru's dog, the one I just told you about.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:142-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:146",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「それから　こいつが / オレの　にょうぼうの・・・",
+  "en": "And then this one here's my wife, the...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:146-144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:150",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「やまのかみだよ / よろしくね　ユキトちゃん",
+  "en": "Yamanokami's the name. Nice to meet you, Yukito-chan.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:150-148"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:153",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「みなさん　よろしく",
+  "en": "It's nice to meet you all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:153-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:157",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そんじゃ　あらためて / しゅっぱつすると　するかぁ！",
+  "en": "Right, then! What do you say we hit the road all over again?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:157-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:160",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ユキトが / なかまになった！",
+  "en": "Yukito joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_024B:160-159",
+   "MJT01_01:629-628"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:208",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そんなこと　いわないでくれよ！ / さっきのことは　あやまるからさ",
+  "en": "Please don't say that! I'm sorry about what happened before, really.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:208-207"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:212",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "カオルが　いいんかいに / つれさられたとしたら / ボクも　たすけたいんだ！",
+  "en": "If the Committee has taken Kaoru away, then I want to help save her too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_024B:212-210"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_024B:215",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ボクも　いっしょに / つれていって　くれないか？",
+  "en": "Won't you please take me along with you?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_024B:215-214"
+  ],
+  "status": "done"
+ }
+]

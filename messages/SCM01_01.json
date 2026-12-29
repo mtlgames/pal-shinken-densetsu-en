@@ -1,0 +1,264 @@
+[
+ {
+  "id": "SCM01_01:277",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「ふねのものは　なんでも / つかっていいぜ！",
+  "en": "Use anything you like on this boat!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_01:277-275"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:282",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「パルくん　ぼうえんきょうで / みてくれ",
+  "en": "Pal-kun, have a look through the telescope for us.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_01:282-280"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:311",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「ミナトまちへは　かなり / じかんが　かかるでやんす",
+  "en": "It's a good long way to Minato, aye.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_01:311-309"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:314",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "ぼうえんきょうでも　のぞいて / ひまを　つぶすでやんす",
+  "en": "Why not have a peek through the telescope to kill some time?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_01:314-313"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:319",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "さゆうに　うごかせば / まわりを　みわたせるでやんす / あきたら　とりけしで / やめられるでやんす",
+  "en": "Move it left and right and you can see all around, aye. Had enough? The Cancel button gets you out.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_01:319-316"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:323",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "なにか　かわったものがないか / よ～く　ちゅういして / みるでやんすよ",
+  "en": "Keep your eyes wide open for anything out of the ordinary!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_01:323-321"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:329",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「あのしまには　あっしの / にがてな　サメが　うようよ / いるんでやんす",
+  "en": "That island's swarming with sharks, and me, I can't stand sharks, aye.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_01:329-326"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:340",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・・・・",
+  "en": "......",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_01:340-339",
+   "MJT01_01:415-414",
+   "ALM01_01:244-243",
+   "KZS01_03:248-247"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:413",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは　ユキトを / はっけんした",
+  "en": "Pal spotted Yukito!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_01:413-412"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:417",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「パルさん　おともだちを / みつけたで　やんすか！",
+  "en": "Pal-san! You've found your friend, aye?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_01:417-415"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:420",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "と　とにかく　せんちょうに / そうだんしてみることっすよ",
+  "en": "A-Anyway, you'd best go and talk it over with the Captain.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_01:420-419",
+   "SCM01_01:465-464"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:437",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「パルさん　あそこでやんすよ",
+  "en": "Over there, Pal-san, aye!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_01:437-436"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:440",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "あの　のろしの　あがっている / しまでやんすよ",
+  "en": "It's that island with the smoke signal going up.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_01:440-439"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:459",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「あのしまに　パルさんの / おともだちが / いたんでやんすね",
+  "en": "So your friend was on that island, Pal-san, aye.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_01:459-456"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:462",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "たしか　あのしまには / サメがうようよいたような・・・",
+  "en": "If I remember right, that island's swarming with sharks...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_01:462-461"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:511",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やっとたすかったよ / また　パルともあえたしね / ちょっと　こころぼそかったんだ",
+  "en": "Saved at last! And I'm back with you again, Pal. I was a bit lonely out there.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_01:511-508",
+   "SCM01_02:92-89",
+   "SCM01_03:63-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:516",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「パル　ぶじだったんだね！ / よかったよ・・・",
+  "en": "Pal, you're safe! Oh, I'm so glad...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM01_01:516-514",
+   "SCM01_02:97-95",
+   "SCM01_03:68-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM01_01:520",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "もうこれっきり　あえないかと / しんぱいだったんだよ！ / ホントだよ　パル！",
+  "en": "I was worried sick I'd never see you again! I mean it, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM01_01:520-518",
+   "SCM01_02:101-99",
+   "SCM01_03:72-70"
+  ],
+  "status": "done"
+ }
+]

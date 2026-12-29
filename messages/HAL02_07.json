@@ -1,0 +1,72 @@
+[
+ {
+  "id": "HAL02_07:265",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「がんばれよ　パル / カオルちゃんのことは / しんぱいするな！",
+  "en": "Hang in there, Pal! Don't you worry about Kaoru-chan!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_07:265-262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_07:267",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "さてと",
+  "en": "Now then.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_07:267-267"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_07:270",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "はらがへっては　いくさはできぬ / さぁ　ソバでも　くってくれ",
+  "en": "You can't fight on an empty stomach! Here, have some soba!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_07:270-269"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_07:274",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "パルたちは / スペシャルとくせいソバを / たべた",
+  "en": "Pal and the others ate the extra-special soba.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_07:274-272"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_07:312",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「パル　ユキトくんを / たすけてあげてね / わたし　ずっと　まってるから",
+  "en": "Pal, please help Yukito-kun. I'll be waiting here, the whole time.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_07:312-309"
+  ],
+  "status": "done"
+ }
+]

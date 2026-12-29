@@ -1,0 +1,249 @@
+[
+ {
+  "id": "ALM01_01:228",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「しおのながれから　いえば・・・",
+  "en": "Going by the currents...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM01_01:228-227"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:232",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "きみたちの　なかまは / このしまあたりに / ながれついた　はずだ",
+  "en": "your friend should've washed up somewhere around this island.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM01_01:232-230"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:235",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "なにかあったらいけない / おれもいっしょにいこう",
+  "en": "We can't have anything happening to you. I'll come along, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM01_01:235-234"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:238",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "やろうども！ / じょうりくするぞ！",
+  "en": "Lads! We're going ashore!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM01_01:238-237"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:241",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「ハイでやんす！",
+  "en": "Yes, sir, aye!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM01_01:241-240"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:282",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「せんちょう　きをつけてくんさい / あっしじゃ　ふねは / うごかせねぇで　やんすから",
+  "en": "You be careful, Captain. Me, I can't run this boat, aye.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:282-279"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:295",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「やまのかみさんが　なきながら / せんしつに　はいってった / でやんすよ",
+  "en": "Yamanokami-san went into the cabin in tears, aye.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM01_01:295-292"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:297",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "なにか　あったんでやんすか？",
+  "en": "Did something happen?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:297-297"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:308",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・",
+  "en": "...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:308-307"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:386",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「ひとりでどうした？",
+  "en": "Alone? What's up?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:386-385"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:466",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは　ぼうえんきょうを / のぞこうとして / はりがみを　みつけた",
+  "en": "Pal went to look through the telescope and found a note stuck to it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM01_01:466-464",
+   "ALM02_01:567-565"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:469",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "レンズをさわるべからず / せんいんより",
+  "en": "Do not touch the lens!{nl}-- The Sailor",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:469-468"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:524",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なぁ　パル / やまのかみさんが　しんぱいだよ / せんちょうまるに　もどろうよ",
+  "en": "Listen, Pal, I'm worried about Yamanokami-san. Let's go back to the Senchomaru.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:524-521"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:557",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクの　りょうりはどうだい？ / なかなか　いけるだろ？ / そのうち　もっとうまくなるよ！",
+  "en": "How's my cooking? Not bad, is it? I'll get even better before long!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:557-554",
+   "ALM01_02:29-26",
+   "ALM01_03:133-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:562",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「すごく　ショックだったんだ / やまのかみさん",
+  "en": "It must have been a terrible shock for Yamanokami-san.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:562-560",
+   "ALM01_02:34-32",
+   "ALM01_03:138-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:567",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なんとも　あやしいところだね / きを　ひきしめてかかるよ！",
+  "en": "This place looks fishy, if you ask me. Now, stay on your toes, all of you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:567-565",
+   "ALM01_02:39-37",
+   "ALM01_03:143-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_01:573",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「おれたちゃ　うみのおとこよ！ / なにが　おきても / ドーンと　まかせておけ！",
+  "en": "We're men of the sea! Whatever happens, you just leave it to us!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_01:573-570",
+   "ALM01_02:45-42",
+   "ALM01_03:149-146"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,1065 @@
+[
+ {
+  "id": "USI_MENU:62",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "どこへ　いきますか？",
+  "en": "Where would you like to go?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:62-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:68",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "カミシマ",
+  "en": "Kamishima",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:68-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:72",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "カミのクニ",
+  "en": "Land of the Gods",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:72-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:76",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "サクラン",
+  "en": "Sakuran",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:76-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:80",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "フジ",
+  "en": "Fuji Village",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:80-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:84",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "アルマン",
+  "en": "Arman Island",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:84-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:88",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ミナト",
+  "en": "Minato",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:88-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:92",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "シイラ",
+  "en": "Shiira",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:92-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:96",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "アネスカ",
+  "en": "Anesca",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:96-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:105",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "どうぶつのまち",
+  "en": "Animal Town",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:105-105"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:114",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "サンバレ",
+  "en": "Sun Valley",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:114-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:123",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ヒャクダチ",
+  "en": "Hyakudachi",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:123-123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:209",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「エエ～ッ！　カミシマにいくの？ / あそこって　なんか　すご～く / きもちがわるいから　イヤ！",
+  "en": "Whaaat!? You're going to Kamishima? That place feels really creepy somehow, so no!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:209-206"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:212",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "このあいだは　そんなことは / ぜんぜんなかったんだけど・・・",
+  "en": "It wasn't like that at all the other day, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:212-211"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:215",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "でも　いま　いくのはいやよ / ぜーったい　イヤ！",
+  "en": "But I don't want to go there now. Absolutely not!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:215-214"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:217",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "ここでは　つかえない！",
+  "en": "You can't use that here!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "USI_MENU:217-217",
+   "USI_MENU:686-686",
+   "USI_MENU:700-700",
+   "USI_MENU:710-710",
+   "USI_MENU:722-722",
+   "USI_MENU:732-732",
+   "USI_MENU:741-741",
+   "USI_MENU:752-752",
+   "USI_MENU:764-764"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:224",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "カミシマストア",
+  "en": "Kamishima Store",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:224-224"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:228",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "カミシマえき",
+  "en": "Kamishima Station",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:228-228"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:232",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "はなや",
+  "en": "Flower Shop",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:232-232",
+   "USI_MENU:558-558"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:236",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ざっかや",
+  "en": "Variety Store",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:236-236"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:240",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "だがしや",
+  "en": "Candy Shop",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:240-240"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:244",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "スズキソバや",
+  "en": "Suzuki Soba",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:244-244"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:248",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "すしや",
+  "en": "Sushi Shop",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:248-248"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:252",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "さびれたやど",
+  "en": "Run-Down Inn",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:252-252"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:256",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "タナカいいん",
+  "en": "Tanaka Clinic",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:256-256"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:260",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "じんじゃ",
+  "en": "Shrine",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:260-260",
+   "USI_MENU:306-306",
+   "USI_MENU:344-344",
+   "USI_MENU:382-382",
+   "USI_MENU:428-428",
+   "USI_MENU:478-478",
+   "USI_MENU:574-574"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:264",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "セーブいぬ",
+  "en": "Save Dog",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:264-264",
+   "USI_MENU:310-310",
+   "USI_MENU:348-348",
+   "USI_MENU:432-432",
+   "USI_MENU:486-486",
+   "USI_MENU:578-578",
+   "USI_MENU:616-616"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:290",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "コンビニ",
+  "en": "Convenience Store",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:290-290",
+   "USI_MENU:374-374",
+   "USI_MENU:550-550"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:294",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "タワー",
+  "en": "Tower",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:294-294"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:298",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ポカポカべんとう",
+  "en": "Pokapoka Bento",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:298-298"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:302",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "きっさサクラン",
+  "en": "Cafe Sakuran",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:302-302"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:336",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "よろずや",
+  "en": "General Store",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:336-336"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:340",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "りょかん",
+  "en": "Inn",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:340-340"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:378",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ブティック",
+  "en": "Boutique",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:378-378"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:408",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "スーパー",
+  "en": "Supermarket",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:408-408"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:412",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "やっきょく",
+  "en": "Pharmacy",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:412-412"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:416",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "さびれたスナック",
+  "en": "Run-Down Bar",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:416-416"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:420",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ビアホール",
+  "en": "Beer Hall",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:420-420"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:424",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ホテル",
+  "en": "Hotel",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:424-424"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:458",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ふたこしデパート",
+  "en": "Futakoshi Department Store",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:458-458",
+   "USI_MENU:604-604"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:462",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "アリーナ",
+  "en": "Arena",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:462-462"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:466",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "こっとうひんや",
+  "en": "Antique Shop",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:466-466"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:470",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ふるびたホテル",
+  "en": "Shabby Hotel",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:470-470"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:474",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ワジンびょういん",
+  "en": "Wajin Hospital",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:474-474"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:482",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "くうこう",
+  "en": "Airport",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:482-482"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:512",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "マーケット",
+  "en": "Market",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:512-512"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:516",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "みのなるき",
+  "en": "Fruit Tree",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:516-516"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:520",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "セーブいぬのいえ",
+  "en": "Save Dog's House",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:520-520"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:524",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "サルのおんせん",
+  "en": "Monkey Hot Spring",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:524-524"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:554",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ナカザトでんき",
+  "en": "Nakazato Electric",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:554-554"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:562",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ふるほんや",
+  "en": "Used Bookstore",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:562-562"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:566",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "たちぐいソバや",
+  "en": "Stand-Up Soba Shop",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:566-566"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:570",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ドヤ",
+  "en": "Flophouse",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:570-570"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:608",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ほうせきてん",
+  "en": "Jewelry Shop",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:608-608"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:612",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "サナトリウム",
+  "en": "Sanatorium",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:612-612"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:642",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ほくてんもん",
+  "en": "North Heaven Gate",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:642-642"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:646",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "りゅうぐうどう",
+  "en": "Dragon Palace Hall",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:646-646"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:650",
+  "box": "choice",
+  "speaker": "",
+  "by": "",
+  "jp": "ステータスや",
+  "en": "Status Shop",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "USI_MENU:650-650"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:665",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「いよいよ　ノストラダムスの / やろうと　けっせんだな！",
+  "en": "So it's finally time for the showdown with that Nostradamus creep!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:665-663"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:668",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「さぁ　いこうかね！　パル！",
+  "en": "Come on, Pal! Off we go!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "USI_MENU:668-667"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:681",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「なによ　ここ！ / てんじょうが　いわで / ふさがれてるじゃない！",
+  "en": "What is this place!? The ceiling's all blocked up with rock!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:681-678"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:684",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "こんなところじゃ / ワープできないわ！",
+  "en": "I can't warp from a place like this!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:684-683",
+   "USI_MENU:739-738"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:692",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「ここって　なんだか / とうめいの　てんじょうに / かこまれてて",
+  "en": "This place is, you know, sort of closed in by a see-through ceiling...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:692-689"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:695",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "わたしの　じゅつじゃ / とべないみたいなの",
+  "en": "So it looks like we can't fly out with my art.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:695-694"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:698",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "あなでもあいてれば / いいんだけど・・・",
+  "en": "If only there were a hole in it or something...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:698-697"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:706",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「ここまで　きたのは　これから / なんとかって　オヤジを / たおしに　ゆくからなんでしょ？",
+  "en": "You came all this way because you're off to beat some old man, Whatsisname, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:706-703"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:708",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "わたしの　でるまくじゃないわ～",
+  "en": "Then it's not my turn on staaage!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:708-708"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:716",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「おもうんだけどぉ・・・ / かなり　ちょうしわるいって / かんじ！！",
+  "en": "I've been thinking, and... I just feel really, really under the weather!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:716-713",
+   "USI_MENU:758-755"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:720",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "こんなたいちょうじゃ / ワープできないわ / ごめんなさいね～",
+  "en": "I can't warp in this condition. Sorryyy!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:720-718",
+   "USI_MENU:762-760"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:727",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「ねぇ　わたしの　ちゅうこく / おぼえてくれてる？",
+  "en": "Say, do you still remember my little piece of advice?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:727-725"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:730",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "てんじょうが　あると / とべないのよね～",
+  "en": "When there's a ceiling, I can't flyyy.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:730-729"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:736",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「トンネルのなかじゃないのよ～！",
+  "en": "But this is the inside of a tunnelll!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:736-735"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:747",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「ゼウスさまの　けっかいが / あって　わたしの　ちからが / ふうじられちゃってるみたい",
+  "en": "Zeus-sama's barrier is up, and it seems to have sealed away my power.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:747-744"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "USI_MENU:750",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "これじゃ　ワープできないわ / ごめんなさいね～",
+  "en": "I can't warp like this. Sorryyy!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "USI_MENU:750-749"
+  ],
+  "status": "done"
+ }
+]

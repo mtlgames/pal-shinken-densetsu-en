@@ -1,0 +1,858 @@
+[
+ {
+  "id": "KKO02_01:359",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おっしゃ　ついたぜ！ / ここがカミのクニだ",
+  "en": "All right, we made it! This here's the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:359-357"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:362",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ここが・・・カミのクニ",
+  "en": "So this is... the Land of the Gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:362-361"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:366",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「さぁ　しちふくじんさまに / あいにいこうよ",
+  "en": "Come on, let's go and see the Seven Lucky Gods.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:366-364"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:428",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　パル！ / しちふくじんさまが / いるのは　そっちじゃねえぞ！",
+  "en": "Hey, Pal! The Seven Lucky Gods ain't that way!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:428-425"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:683",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「これまでの　たびのけっかを / きろくします",
+  "en": "I shall record your journey so far.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:683-681",
+   "KKO03_01:382-380"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:696",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「たしかに　たびのけっかを / きろくしました",
+  "en": "Your journey has been safely recorded.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:696-694",
+   "KKO03_01:395-393",
+   "SMS01_01:420-418"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:703",
+  "box": "speech",
+  "speaker": "こまいぬ",
+  "by": "こまいぬ",
+  "jp": "「きろくを　しませんでした",
+  "en": "Nothing was recorded.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:703-702",
+   "KKO03_01:402-401"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:715",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ここにある　りゅうぐうどうは / みたものの　つかれをいやす",
+  "en": "The Dragon Palace Hall here soothes the weariness of all who watch there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:715-713"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:718",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "おぬしらも　いちど / いってみたらどうじゃ？",
+  "en": "Why don't you folks go and have a look sometime?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:718-717"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:731",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「しちふくじんさまたちか？ / そういえば　シュミセンに / いったきりだなぁ",
+  "en": "The Seven Lucky Gods? Come to think of it, they went off to Shumisen and never came back.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:731-728"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:744",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ゼウスさまは　とても / おえらいおかただ / ん？　いまはどこかだと？",
+  "en": "Zeus-sama is a very great god indeed. Hm? Where is he now, you ask?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:744-741"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:748",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "そういえば　さいきん / シュミセンにおでかけになられて / それっきりだ・・・",
+  "en": "Now that you mention it, he set out for Shumisen a while ago, and that's the last we saw of him...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:748-746"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:759",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「ウィーーーーッ！　なんだよ！！",
+  "en": "HIIIC! Whaddaya want!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:759-758"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:761",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "おさけのカミのようだ",
+  "en": "It seems to be the god of drink.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:761-761"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:773",
+  "box": "speech",
+  "speaker": "カミさま",
+  "by": "カミさま",
+  "jp": "「おまえは　かんじょうマシーンを / しっているか？",
+  "en": "Have you heard of the Emotion Machine?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:773-771"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:777",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "ぜんのうのカミとはいえ / あれには　カミのちからが / つうようしないのだ！",
+  "en": "We gods may be almighty, but against that thing our divine powers have no effect!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:777-775"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:785",
+  "box": "text",
+  "speaker": "",
+  "by": "カミさま",
+  "jp": "にんげんも　やっかいなものを / つくってくれたものだ・・・",
+  "en": "What a troublesome thing those humans have gone and made...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:785-784"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:789",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "にんげんも　やっかいなものを / つくってくれたものだ・・・",
+  "en": "What a troublesome thing those humans have gone and made...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:789-788"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:793",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カミのちからが / つうようしない？",
+  "en": "The gods' powers have no effect on it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:793-791"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:797",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "かんじょうマシーンって / サクランやシラクサでみた / へんてこなキカイだよね？",
+  "en": "The Emotion Machine... That's the weird contraption we saw in Sakuran and Syracuse, isn't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:797-795"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:802",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "びんぼうがみさんも / やまのかみさんも / カミさまだけど　ちゃんと / たおせたじゃないか",
+  "en": "But Binbogami-san and Yamanokami-san are gods too, and they managed to beat it just fine.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:802-799"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:807",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだねえ / おもいあたるとすれば / やっぱり　アレかねぇ？",
+  "en": "You're right. If I had to guess why, I suppose it'd be *that*, wouldn't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:807-804"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:810",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「だろうなぁ",
+  "en": "Yeah, gotta be.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:810-809"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:813",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「？　アレって？",
+  "en": "Um, what do you mean by \"that\"?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:813-812"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:818",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なさけないはなしだけど / アタイたちは　まだカミとしては / ちゅうとハンパなんだよ",
+  "en": "It's a bit embarrassing, but as gods go, the two of us are still only half-baked.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:818-815"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:821",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ほら　アタイととうちゃん / よくケンカするだろ？",
+  "en": "You know how my old man and I are always fighting?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:821-820"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:826",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ふつうのカミは / つよいかんじょうを / こくふくしているから / あんなケンカなんてしないのさ",
+  "en": "Normal gods have mastered their strong emotions, so they'd never have a row like that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:826-823"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:829",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "たぶん　ほかのカミより / にんげんっぽいんだろうね",
+  "en": "I suppose we're more like humans than the other gods are.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:829-828"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:834",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「はやいはなしが / おれたちゃ　まだまだ / しゅぎょうが　たりないんだよ",
+  "en": "Long story short, the two of us still ain't done near enough training.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:834-831"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:838",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "でも　かんじょうマシーンが / おれたちに　きかねえのは / そのおかげじゃねえかなぁ",
+  "en": "But I'm betting that's exactly why the Emotion Machine don't work on us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:838-836"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:842",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「わかったような / わからないような・・・",
+  "en": "I think I understand... and then again, maybe I don't...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:842-840"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:846",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "でも　びんぼうがみさんが / カミさまらしくないってところは / よくわかったよ",
+  "en": "But the part about Binbogami-san not being very godlike, that I understood perfectly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:846-844"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:849",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「な　なんだとぉ！？",
+  "en": "Wh-what was that!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:849-848"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:854",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ご　ゴメン　わるぎがあって / いったわけじゃ・・・ / ゴメンネ？",
+  "en": "S-sorry! I didn't mean it in a bad way... I'm sorry, okay?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:854-851"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:857",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「フン！",
+  "en": "Hmph!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:857-856"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:872",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「りゅうぐうどうには　いったか？ / そうか　わたしは　まだ / いったことがない",
+  "en": "Have you been to the Dragon Palace Hall? I see. I myself have yet to go.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:872-869"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:874",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "いちどは　いってみたいものだ",
+  "en": "I should like to visit it just once.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:874-874"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:886",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「なに？　ゼウスさまにおこえを / いただいたことがあるのか！？",
+  "en": "What? Zeus-sama has spoken to you in person!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:886-884"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:889",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "う～ん　おまえはひょっとしたら / たいしたヤツかもな",
+  "en": "Hmm... It may be that you are someone quite remarkable.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:889-888"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:901",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「このわしも　だいぶ / とくがたかくなったもんじゃ",
+  "en": "Even I have grown considerably in virtue, you know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:901-899"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:904",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "オモテで　くらせるように / なるのも　もうすこしじゃな",
+  "en": "Before long I shall be allowed to live here on the front side.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:904-903"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:907",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "どうしてそんなことが / わかるのかって？",
+  "en": "How can I tell, you ask?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:907-906"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:911",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "そりゃ　しゅぎょうのせいかを / ステータスやで　しらべて / もらったに　きまっとろうが！",
+  "en": "Why, I had the fruits of my training examined at the Status Shop, of course!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:911-909"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:915",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "おぬしらも　いまのじぶんの / ちからをしりたければ / ステータスやへ　いってみるがよい",
+  "en": "If you too wish to know your present strength, you should pay the Status Shop a visit.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:915-913"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:928",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「こらこら！　これよりおくは / ゆるしを　えているものいがい / かってに　はいってはならん！",
+  "en": "Halt, halt! None may go beyond this point without permission!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:928-925"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:931",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "しちふくじんさまに / あいにきた？",
+  "en": "You came to see the Seven Lucky Gods?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:931-930"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:936",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "あいにくだが / しちふくじんさまは / シュミセンへゆかれておって / いまは　いらっしゃらぬ",
+  "en": "Regrettably, the Seven Lucky Gods have gone to Shumisen and are not here at present.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:936-933"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:946",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "ゼウスさまの　およびでな / なにやら　じゅうだいな / かいぎらしい / とうぶん　おもどりにはならぬぞ",
+  "en": "Zeus-sama summoned them. It seems to be a council of grave importance. They will not return for some time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:946-943"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:951",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんでぇ　ゼウスさまも / しちふくじんさまたちも / みんな　ルスかよ",
+  "en": "What the heck? Zeus-sama, the Seven Lucky Gods, they're all out?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:951-948"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:954",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "こいつあ　みごとに / あてがはずれちまったな",
+  "en": "Well, there goes that bet. We backed the wrong horse good and proper.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:954-953"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:957",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「どうすんだい？　アンタ！",
+  "en": "So what do we do now? Well, you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:957-956"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:962",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ちょっとまてって！ / いまそいつを / かんがえてんだから・・・",
+  "en": "Hold your horses! I'm working on it right now...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:962-959"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:967",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "！　うしろがみチャンがいた！ / そうだよ　うしろがみチャンなら / おれたちを　カミシマまで / つれていけるんじゃねえか？",
+  "en": "Hey! There's Ushirogami-chan! That's it! I bet Ushirogami-chan could take us all the way to Kamishima!",
+  "pre": "{callback:0568}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:967-964"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:972",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「みなおしたよ　アンタ！ / たまには　やくにたつことを / いうもんだねぇ",
+  "en": "I take it all back, dear! You do come out with something useful once in a while!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:972-969"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:981",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「それじゃ　さっそく / その　うしろがみさんって / カミさまのところへいこうよ！",
+  "en": "Then let's go and see this god, this Ushirogami-san, right away!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:981-978"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:989",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ゼウスさまの　およびでな / なにやら　じゅうだいな / かいぎらしい / とうぶん　おもどりにはならぬぞ",
+  "en": "Zeus-sama summoned them. It seems to be a council of grave importance. They will not return for some time.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:989-986"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:995",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カミさまのクニかぁ・・・ / なんか　すごいところに / きちゃったなあ",
+  "en": "The Land of the Gods... I think I've ended up somewhere really amazing.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:995-992",
+   "KKO02_02:221-218",
+   "KKO02_03:76-73",
+   "KKO02_04:186-183"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:1001",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「たぶん　カミさまいがいで / にかいも　ここにきたのは / パルがはじめてじゃない？",
+  "en": "Apart from the gods, Pal must be the first one ever to come here twice, don't you think?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:1001-998",
+   "KKO02_02:227-224",
+   "KKO02_03:82-79",
+   "KKO02_04:192-189"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:1006",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ほかのやつらも / げんきにしてるかな",
+  "en": "Wonder if the rest of the gang's doing okay.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_01:1006-1004",
+   "KKO02_02:232-230",
+   "KKO02_03:87-85",
+   "KKO02_04:197-195"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_01:1009",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ま　とくべつあいたいわけじゃ / ないけどな",
+  "en": "Eh, not that I'm dying to see any of them.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_01:1009-1008",
+   "KKO02_02:235-234",
+   "KKO02_03:90-89",
+   "KKO02_04:200-199"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "ALM01_03:34",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「うっ　うっ　うっ・・・ / アンタ　なんで　あんな / わかい　むすめに・・・",
+  "en": "*Sob, sob*... Oh, how could you... with a young girl like that...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_03:34-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_03:60",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「ふねのれんちゅうに　いって / てだすけしてもらってくれ",
+  "en": "Go to my crew and get them to lend you a hand.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_03:60-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM01_03:65",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「パルくんも　ユキトくんも / ・・・あのひとも　たいへんだな",
+  "en": "Pal-kun, Yukito-kun... and her, too. You've all got it rough.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM01_03:65-63"
+  ],
+  "status": "done"
+ }
+]

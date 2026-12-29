@@ -1,0 +1,156 @@
+[
+ {
+  "id": "EV_012B:2",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「・・・？ / パル　カオルのにおいだぜ！",
+  "en": "...? Pal, I smell Kaoru!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012B:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:5",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "このへやのなかに　カオルが / いるんだよ！",
+  "en": "She's in this room! Kaoru's in here!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_012B:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:71",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルには / このトビラは　おもすぎて / あけられない！",
+  "en": "This door is much too heavy for Pal to open!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012B:71-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:76",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「だめだ！ / オレたちの　ちからじゃ / コイツは　あかねぇや",
+  "en": "No good! We're just not strong enough to get this thing open.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012B:76-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:80",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "まてよ？ / オレが　まえにこのへやで / ひるねしたときは・・・",
+  "en": "Hold on. That time I took a nap in this room...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012B:80-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:82",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "そうだ！",
+  "en": "That's it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012B:82-82"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:86",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "たしか　うらのカベに / ちょうどいい　おおきさの / あなが　あいてたはずだ！",
+  "en": "There oughta be a hole in the back wall, just the right size for us!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012B:86-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:90",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "そうそう！ / まえも　そのあなから / はいったんだ　おもいだした！",
+  "en": "Yeah, yeah! That's how I got in last time, too, through that hole! Now I remember!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012B:90-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:94",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "うらのカベのあな！ / ・・・なにしてんだよ　パル！ / はやくなかに　はいろうぜ！",
+  "en": "The hole in the back wall! ...What're you doing, Pal? C'mon, let's get inside!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_012B:94-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:153",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「ここだよ　ここ / さきに　はいってるぜ",
+  "en": "Over here, over here! I'm going in ahead of you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_012B:153-151"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012B:172",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "カベのあなを　みつけた！",
+  "en": "Pal found the hole in the wall!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_012B:172-172"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "INB01_07:80",
+  "box": "speech",
+  "speaker": "ニュートンふじん",
+  "by": "ニュートンふじん",
+  "jp": "「キィーッ　くやしい！ / いくよ　アップル！",
+  "en": "Eeeek! How infuriating! Come along, Apple!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_07:80-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_07:83",
+  "box": "text",
+  "speaker": "",
+  "by": "ニュートンふじん",
+  "jp": "おまえたちの　あいてなど / するのじゃなかった",
+  "en": "I should never have bothered with the likes of you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "INB01_07:83-82"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_07:87",
+  "box": "text",
+  "speaker": "",
+  "by": "ニュートンふじん",
+  "jp": "まったく　じかんのむだだったわ / カミのクニへの　いりぐちは / じりきで　さがしあててみせる",
+  "en": "What an utter waste of my time! I shall find the entrance to the Land of the Gods by myself!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_07:87-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "INB01_07:97",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだか　よくわからねぇ / ババア　だったな",
+  "en": "I didn't really get what that old bag was all about.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "INB01_07:97-95"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "id": "DBM01_09:22",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こりゃあ　スゲエな",
+  "en": "Whoa, would you look at that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_09:22-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_09:26",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・こんな　きみのわるいもの / みたことないよ",
+  "en": "...I've never seen anything so creepy in my life.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_09:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_09:31",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「それにしても・・・へんな / どうぶつだね　いろんな / どうぶつがまざってるよ",
+  "en": "Still... it's a strange animal. All sorts of animals are mixed up in it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_09:31-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_09:34",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「また　いいんかいのしわざだな",
+  "en": "The Committee's behind this one too, I bet.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_09:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_09:37",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・たぶん",
+  "en": "...Probably.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_09:37-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_09:42",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「それにしても　どうぶつたちを / こんなすがたに　するなんて / ひでぇやろうだな",
+  "en": "Turning animals into a thing like that, though! What kind of louse does that?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_09:42-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_09:49",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "さまざまな　どうぶつが / まざっている　きみょうな / いきものが　かざられている",
+  "en": "On display is a bizarre creature, a mixture of all kinds of animals.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_09:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_09:55",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "いきもののラベルには / キマイラと　かかれている",
+  "en": "The label on the creature reads \"Chimera\".",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_09:55-54",
+   "DBM02_09:12-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_09:141",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ガレキに　ふさがれていて / さきへ　すすめない！",
+  "en": "Rubble blocks the way. Pal can't go any farther!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_09:141-140",
+   "DBM02_09:93-92"
+  ],
+  "status": "done"
+ }
+]

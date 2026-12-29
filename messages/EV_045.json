@@ -1,0 +1,212 @@
+[
+ {
+  "id": "EV_045:52",
+  "box": "speech",
+  "speaker": "おとこのこえ",
+  "by": "おとこのこえ",
+  "jp": "「せんちょう！ / どうやら　きがついたようです",
+  "en": "Captain! Looks like he's come round!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_045:52-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:110",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おう　やっと　めが　さめたか！ / ハハ　びっくりしたぜ！",
+  "en": "Hey there, awake at last! Haha, you gave me quite a shock,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:110-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:113",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "おまえが　あみにかかった / ときはよ",
+  "en": "turning up in my net like that!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_045:113-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:135",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おいおい　むりすんなよ / けっこう　みずをのんでたからな",
+  "en": "Whoa, whoa, take it easy. You swallowed a fair bit of water.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:135-133"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:137",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "おれは　せんちょうってんだ",
+  "en": "The name's Captain.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_045:137-137"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:143",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「・・・パルくんって　いうのか",
+  "en": "...So you're called Pal-kun, are you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:143-142"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:147",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "とりあえず　このふね / せんちょうまるを　しきってる / せんちょうだ",
+  "en": "Anyhow, I'm the captain in charge of this boat, the Senchomaru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:147-145"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:150",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "なまえも　せんちょうだから / こんらん　しねぇようにな",
+  "en": "And my name's Captain, too, so don't let that confuse you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:150-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:153",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "このふねは　ミナトまちに / むかってるから",
+  "en": "This boat's bound for Minato.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:153-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:156",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "それまでは / ゆっくりしていけ！",
+  "en": "Till we get there, you just take it easy!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:156-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:160",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "あいにく　みはりのやろうが / しんこんりょこうちゅうで / いねえんだよ",
+  "en": "Trouble is, our lookout's not aboard. The lad's off on his honeymoon.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:160-158"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:163",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "ま　そのかわりでも / してもらえると　たすかるんだが",
+  "en": "It'd be a big help if you could fill in for him...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:163-162"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:165",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "・・・いいってか",
+  "en": "...You'll do it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:165-165"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:168",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "じゃ　うえのぼうえんきょうを / つかってくれ",
+  "en": "Then use the telescope up top.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_045:168-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_045:171",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "つかいかたは　ふくちょうに / きいてくれ",
+  "en": "Ask the First Mate how it works.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_045:171-170"
+  ],
+  "status": "done"
+ }
+]

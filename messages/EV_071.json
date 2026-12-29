@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_071:1",
+  "box": "speech",
+  "speaker": "こえ",
+  "by": "こえ",
+  "jp": "「おい！　ちょっと　まってくれ！",
+  "en": "Hey! Hold on a second!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_071:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071:116",
+  "box": "speech",
+  "speaker": "ヘンなおとこ",
+  "by": "ヘンなおとこ",
+  "jp": "「おまえは　ゆうしゃか？",
+  "en": "You. Are you a hero?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071:116-115"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071:119",
+  "box": "text",
+  "speaker": "",
+  "by": "ヘンなおとこ",
+  "jp": "じぶんで　ゆうしゃだと / おもうか？",
+  "en": "Do you think of yourself as a hero?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071:119-118"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071:123",
+  "box": "text",
+  "speaker": "",
+  "by": "ヘンなおとこ",
+  "jp": "もし　ゆうしゃと　おもうのなら / ゆうしゃのちからを　つかって / もういちど　ここにこい",
+  "en": "If you do, then use a hero's power and come back to this spot.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071:123-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071:126",
+  "box": "text",
+  "speaker": "",
+  "by": "ヘンなおとこ",
+  "jp": "たとえば　くうかんを / いっしゅんで　とんでくるとかな",
+  "en": "Like crossing space in an instant to get here, for example.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_071:126-125"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071:145",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんだ　なんだ　とつぜん / へんなやつだな",
+  "en": "What the heck was that all about? What a weirdo.",
+  "pre": "{callback:0268}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071:145-143"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071:148",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おい　パル　きにせず / さきを　いそごうぜ",
+  "en": "Hey, Pal, pay him no mind. Let's get going.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_071:148-147"
+  ],
+  "status": "done"
+ }
+]

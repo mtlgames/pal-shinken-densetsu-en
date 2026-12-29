@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_096H:7",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「わしには　わかる！ / こいつは　ごくあくにんじゃ！",
+  "en": "You can't fool me! This one's a villain of the worst kind!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096H:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096H:10",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "めもとをみてみい　いかにも / わるそうなツラがまえじゃ！！",
+  "en": "Just look at those eyes. If that isn't the face of a crook, I don't know what is!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096H:10-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096H:15",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「わしには　さいしょから / わかっとった！",
+  "en": "I knew it right from the start!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096H:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096H:19",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "あのような　すんだ　めをした / せいねんが　あくじをはたらく / はずがない！",
+  "en": "A young man with eyes as clear as those could never do anything wicked!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096H:19-17"
+  ],
+  "status": "done"
+ }
+]

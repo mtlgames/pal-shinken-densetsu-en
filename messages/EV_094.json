@@ -1,0 +1,142 @@
+[
+ {
+  "id": "EV_094:45",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「もう　にげられんぞ / ゆうかいはん / ならびに　だつごくはんたちよ",
+  "en": "There is no escape for you now, you kidnappers and, furthermore, jailbreakers!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_094:45-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_094:49",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "どうせ　ここしか / かくれる　ばしょがないことなど / すっかり　おみとおしだ！",
+  "en": "I was perfectly well aware that you had nowhere to hide but here!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_094:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_094:52",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "それっ！ / ぜんいん　しばりあげろ！",
+  "en": "Now! Tie them up, every last one of them!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_094:52-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_094:152",
+  "box": "speech",
+  "speaker": "しょちょう",
+  "by": "しょちょう",
+  "jp": "「よくも　ワシに　ばけおったな / このニセモノめ！",
+  "en": "How dare you pass yourself off as me, you impostor!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_094:152-150"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_094:155",
+  "box": "text",
+  "speaker": "",
+  "by": "しょちょう",
+  "jp": "おまけに / ろうやに　とじこめおって！",
+  "en": "And locking me up in a cell, on top of it all!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_094:155-154"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_094:159",
+  "box": "speech",
+  "speaker": "ニセしょちょう",
+  "by": "ニセしょちょう",
+  "jp": "「むむむむむッ！ / バレてしまっては　しかたがない",
+  "en": "Grrrrrr! Well, if the game is up, there's no helping it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_094:159-157"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_094:224",
+  "box": "speech",
+  "speaker": "ニセしょちょう",
+  "by": "ニセしょちょう",
+  "jp": "「おれのなは　コロンブスたいし！",
+  "en": "My name is Ambassador Columbus!",
+  "pre": "{callback:0165}{callback:0166}{callback:0167}{callback:0168}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_094:224-223"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_094:229",
+  "box": "speech",
+  "speaker": "コロンブスたいし",
+  "by": "コロンブスたいし",
+  "jp": "「ノストラダムスいいんかいで / もっとも　カラをやぶった / おとこ！",
+  "en": "The Nostradamus Committee's most out-of-his-shell man!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_094:229-226"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_094:234",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "おまえたちを　ゆうかいはんに / したてあげ　あしどめする / よていだったが / こうなっては　やむをえん！",
+  "en": "The plan was to frame you as kidnappers and keep you stuck here, but now you leave me no choice!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_094:234-231"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_094:237",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "ちからずくで　うごけなく / してやる！！",
+  "en": "I'll scramble you by brute force until you can't budge an inch!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_094:237-236"
+  ],
+  "status": "done"
+ }
+]

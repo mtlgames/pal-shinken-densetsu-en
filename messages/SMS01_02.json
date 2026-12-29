@@ -1,0 +1,312 @@
+[
+ {
+  "id": "SMS01_02:10",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「きちゃダメ！",
+  "en": "No! Stay away!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SMS01_02:10-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:23",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「パル　きちゃダメ！",
+  "en": "Pal, no! Stay away!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SMS01_02:23-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:37",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「パル　ダメったら！ / きちゃダメ！",
+  "en": "Pal, I said no! Please, stay away!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SMS01_02:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:95",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「じじいが　のぞみか？",
+  "en": "Is it an old man you wish for?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SMS01_02:95-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:98",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おろかな・・・",
+  "en": "How foolish...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SMS01_02:98-98",
+   "SMS01_02:133-133",
+   "SMS01_02:168-168",
+   "SMS01_02:203-203",
+   "SMS01_02:238-238"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:108",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・すきにするがよい",
+  "en": "...Do as you please.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SMS01_02:108-108",
+   "SMS01_02:143-143",
+   "SMS01_02:178-178",
+   "SMS01_02:213-213",
+   "SMS01_02:248-248"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:130",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「ムシが　のぞみか？",
+  "en": "Is it a bug you wish for?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SMS01_02:130-129"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:165",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「サラリーマンが　のぞみか？",
+  "en": "Is it an office worker you wish for?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SMS01_02:165-164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:200",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「じょしこうせいが　のぞみか？",
+  "en": "Is it a schoolgirl you wish for?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SMS01_02:200-199"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:235",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「モンスターが　のぞみか？",
+  "en": "Is it a monster you wish for?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SMS01_02:235-234"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:293",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ゼウスが　その　しんのすがたを / あらわした！",
+  "en": "Zeus revealed his true form!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SMS01_02:293-292"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:305",
+  "box": "speech",
+  "speaker": "やさしいこえ",
+  "by": "やさしいこえ",
+  "jp": "「パルよ　めをさまして / ごらんなさい",
+  "en": "Pal, open your eyes and look.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SMS01_02:305-303",
+   "EV_212:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:1404",
+  "box": "speech",
+  "speaker": "やさしいこえ",
+  "by": "やさしいこえ",
+  "jp": "「わたしは　ときを　つかさどる / モノ・・・",
+  "en": "I am the one who governs time...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SMS01_02:1404-1402"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:1407",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "あなたたちのことを　ずっと / みてきました",
+  "en": "I have been watching over all of you, all this while.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SMS01_02:1407-1406",
+   "EV_212:1104-1103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:1411",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "そして　パル・・・ / あなたに　もういちど　いのちを / あたえることにします",
+  "en": "And now, Pal... I am going to give you life once more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SMS01_02:1411-1409",
+   "EV_212:1108-1106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:1415",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "あなたのとった　おこないが / ただしかったか　どうかは / わたしは　わかりません",
+  "en": "Whether the things you did were right or not, I do not know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SMS01_02:1415-1413",
+   "EV_212:1112-1110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:1419",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "・・・わたしは　ただ / あなたのじゅんすいな　こころに / むねを　うたれたのです",
+  "en": "...It is only that your pure heart moved me deeply.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SMS01_02:1419-1417",
+   "EV_212:1116-1114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:1421",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "わたしだけでは　ありません",
+  "en": "And I am not the only one.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SMS01_02:1421-1421",
+   "EV_212:1118-1118"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:1424",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "あなたを　おもいつづけている / ひとが　たくさんいます",
+  "en": "There are many people who still hold you in their thoughts.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SMS01_02:1424-1423",
+   "EV_212:1121-1120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:1427",
+  "box": "text",
+  "speaker": "",
+  "by": "やさしいこえ",
+  "jp": "そのひとたちのようすを / みてみますか？",
+  "en": "Would you like to see how they are doing?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SMS01_02:1427-1426",
+   "EV_212:1124-1123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SMS01_02:1434",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ほんとうに　みなくても / よろしいのですね？",
+  "en": "Are you truly sure you do not wish to see them?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SMS01_02:1434-1433"
+  ],
+  "status": "done"
+ }
+]

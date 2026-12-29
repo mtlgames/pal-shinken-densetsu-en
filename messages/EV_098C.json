@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_098C:9",
+  "box": "speech",
+  "speaker": "スカウトマン",
+  "by": "スカウトマン",
+  "jp": "「あっ！　そっちじゃありません / こちらです　こちら",
+  "en": "Ah! Not that way! Over here, please, over here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_098C:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098C:44",
+  "box": "speech",
+  "speaker": "スカウトマン",
+  "by": "スカウトマン",
+  "jp": "「え～　コホン！ / かいていとし　シイラへ / ようこそ！",
+  "en": "Ahem! Welcome to Shiira, the city on the sea floor!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098C:44-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098C:49",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "キミは　しんのゆうしゃとして / めざめるために　まずは / ちょうろうに / あわなければならない",
+  "en": "To awaken as a true hero, the first thing you must do is meet our Elder.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_098C:49-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098C:53",
+  "box": "text",
+  "speaker": "",
+  "by": "スカウトマン",
+  "jp": "ちょうろうは / まちのちゅうおうにある / しんでんにいらっしゃる",
+  "en": "You'll find the Elder in the temple at the center of the city.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_098C:53-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_098C:77",
+  "box": "speech",
+  "speaker": "スカウトマン",
+  "by": "スカウトマン",
+  "jp": "「いきましょう！　いざ　しんでんへ！",
+  "en": "Let's go! Onward, to the temple!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_098C:77-75"
+  ],
+  "status": "done"
+ }
+]

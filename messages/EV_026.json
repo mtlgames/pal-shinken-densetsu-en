@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_026:6",
+  "box": "speech",
+  "speaker": "アナウンス",
+  "by": "アナウンス",
+  "jp": "「ちょうとっきゅう　ウララごう / フジゆきが　とうちゃくします",
+  "en": "The super express Urara Express, bound for Fuji, is now arriving.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_026:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_026:9",
+  "box": "text",
+  "speaker": "",
+  "by": "アナウンス",
+  "jp": "はくせんより　うしろにさがって / おまちください",
+  "en": "Please stand back behind the white line and wait.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_026:9-8"
+  ],
+  "status": "done"
+ }
+]

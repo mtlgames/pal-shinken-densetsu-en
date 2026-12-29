@@ -1,0 +1,184 @@
+[
+ {
+  "id": "EV_125:142",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・パル！",
+  "en": "...Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_125:142-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:173",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「すまない　ほんとに / すまなかった！",
+  "en": "I'm sorry. I'm so, so sorry!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:173-171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:176",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "どうやら　まんまと / だまされていたみたいだ",
+  "en": "It looks like they fooled me completely.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:176-175"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:180",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクのからだのことなんて / どうでもいい　とにかく / キミに　あやまるよ",
+  "en": "Never mind whether I'm hurt or not. I just want to apologize to you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:180-178"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:184",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "きのうのよる　たのみもしない / ルームサービスが　きたときに / きづくべきだった",
+  "en": "I should have noticed last night, when room service came and I'd never even ordered any.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:184-182"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:188",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "しゅっしんちを　きいてきた / ルームサービスを　おかしいと / おもうべきだったんだ",
+  "en": "Room service, asking me where I was from... I should have thought that was strange.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:188-186"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:192",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "くうこうが　ないまちに / ひこうきが　いくわけないのに / そんなことも　みぬけなかった",
+  "en": "Of course no plane flies to a town without an airport. I couldn't even see through that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:192-190"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:194",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクは　おおバカだ！",
+  "en": "I'm such an idiot!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:194-194"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:197",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "とにかく　カオルを / とりもどさなきゃ！",
+  "en": "Anyway, we have to get Kaoru back!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:197-196"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:200",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ボクだけのちからじゃ / なにも　できやしない・・・",
+  "en": "All by myself, I can't do anything...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:200-199"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:203",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・ユキト",
+  "en": "...Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:203-202"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:208",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・パル / あのひこうきは　ヒャクダチに / むかったらしいんだ",
+  "en": "...Pal. I think that plane was headed for Hyakudachi.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_125:208-205"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_125:211",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "いこう　パル / ヒャクダチへ！",
+  "en": "Let's go, Pal. To Hyakudachi!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_125:211-210"
+  ],
+  "status": "done"
+ }
+]

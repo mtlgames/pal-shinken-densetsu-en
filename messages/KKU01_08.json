@@ -1,0 +1,58 @@
+[
+ {
+  "id": "KKU01_08:16",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おお　なつかしきわがやよ！ / ってかんじだな！",
+  "en": "Ahh, home sweet home! That's about the feel of it, eh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_08:16-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_08:21",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだねぇ / なんだか　ずいぶんとながく / るすにしていたようなきがするよ",
+  "en": "It does, doesn't it? It feels like we've left the place empty for such a long time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_08:21-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_08:28",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル！　せっかくきたんだ / うちで　ひとやすみ / していくか？",
+  "en": "Pal! Long as you came all this way, you wanna rest up at our place a while?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KKU01_08:28-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_08:33",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルたちは / びんぼうがみのいえで / ゆっくりやすんだ",
+  "en": "Pal and the others had a good long rest at Binbogami's house.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_08:33-31"
+  ],
+  "status": "done"
+ }
+]

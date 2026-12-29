@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_167:65",
+  "box": "speech",
+  "speaker": "カオルのおばさん",
+  "by": "カオルのおばさん",
+  "jp": "「こ　これはいったい！？ / みこさまが　ふたりも！",
+  "en": "Wh-What is the meaning of this!? There are two Shrine Maiden-samas!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_167:65-63"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_167:69",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "いったいぜんたい / どういうことやら・・・ / ピタゴラスだいそうじょうさま！",
+  "en": "What in the world is going on here...? High Priest Pythagoras-sama!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_167:69-67"
+  ],
+  "status": "done"
+ }
+]

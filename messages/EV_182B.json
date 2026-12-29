@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_182B:212",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんてこった！ / こんどこそ　カオルを / とりかえせたと　おもったのによ",
+  "en": "Of all the rotten luck! I thought we had Kaoru back for sure this time!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_182B:212-209"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_182B:215",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ノストラダムスめ・・・",
+  "en": "That Nostradamus...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_182B:215-214"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_182B:219",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「にげるなんて / ひきょうじゃねえか",
+  "en": "Running away! Now ain't that just plain yellow!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_182B:219-217"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_182B:222",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ったく　せいせいどうどうと / しょうぶしろってんだ！！",
+  "en": "Sheesh! Come out and fight us fair and square!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_182B:222-221"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_182B:227",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「！　みんな　みてごらん！！ / あんなところに　かくしつうろが / あるじゃないのさ！",
+  "en": "! Look, everyone!! There's a secret passage over there!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_182B:227-224"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_182B:231",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ノストラダムスのヤロウ / あそこから　にげやがったんだな",
+  "en": "So that's how that crook Nostradamus got away!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_182B:231-229"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_182B:236",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「まだ　とおくには / いってないはずだよ！ / はやく　おいかけよう！",
+  "en": "He can't have gone far yet! Quick, let's go after him!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_182B:236-233"
+  ],
+  "status": "done"
+ }
+]

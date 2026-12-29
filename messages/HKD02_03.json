@@ -1,0 +1,44 @@
+[
+ {
+  "id": "HKD02_03:10",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「ぼくもう　アイスがたべたい / なんて　ワガママいわないよ！",
+  "en": "I won't be a brat and beg for ice cream anymore!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_03:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_03:23",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「わたし　びしょうじょに / なりたくて　パパにたのんで / ここに　いれてもらったの",
+  "en": "I wanted to be a beautiful girl, so I asked Papa to put me in here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_03:23-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_03:25",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのこ",
+  "jp": "でも　なんだか　あきてきたわ",
+  "en": "But I'm kind of getting bored with it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_03:25-25"
+  ],
+  "status": "done"
+ }
+]

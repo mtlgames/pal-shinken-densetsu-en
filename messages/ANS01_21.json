@@ -1,0 +1,411 @@
+[
+ {
+  "id": "ANS01_21:11",
+  "box": "speech",
+  "speaker": "おとこのかんじゃ",
+  "by": "おとこのかんじゃ",
+  "jp": "「おれ　ひこうきのパイロット / だったんだけど　たかいところが / にがてなんだ",
+  "en": "I used to be an airplane pilot, but I can't stand heights.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:11-8",
+   "ANS03_21:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:14",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのかんじゃ",
+  "jp": "こうしょきょうふしょうという / びょうきらしいんだ",
+  "en": "Apparently it's an illness called acrophobia.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:14-13",
+   "ANS03_21:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:18",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのかんじゃ",
+  "jp": "このびょういんで　なおせると / きいてきたのだけど　ほんとうに / なおるのかな",
+  "en": "I came because I heard this hospital can cure it, but can they really?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:18-16",
+   "ANS03_21:18-16",
+   "ANS02_14:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:45",
+  "box": "speech",
+  "speaker": "おんなのかんじゃ",
+  "by": "おんなのかんじゃ",
+  "jp": "「わたし　ここの　せんせいに / こいを　しちゃったのよ・・・",
+  "en": "I've gone and fallen in love with the doctor here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:45-43",
+   "ANS03_21:45-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:49",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのかんじゃ",
+  "jp": "こくはくしたいけど・・・ / いざ　めんとむかうと / なにも　いえなくて・・・",
+  "en": "I want to tell him, but... when we're face to face, I can't say a word...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:49-47",
+   "ANS03_21:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:53",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのかんじゃ",
+  "jp": "あなた　わたしのかわりに / このきもちを　つたえて / くれないかしら？",
+  "en": "Say, would you tell him how I feel for me?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS01_21:53-51",
+   "ANS03_21:53-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:57",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ありがとう！ / じゃあ　おねがいね！",
+  "en": "Thank you! I'm counting on you, then!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:57-56",
+   "ANS03_21:57-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:64",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・そ　そう / やっぱり　こんなこと / たのめないわよね",
+  "en": "...O-Oh. Of course. I can't really ask somebody to do a thing like this...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:64-62",
+   "ANS03_21:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:68",
+  "box": "speech",
+  "speaker": "おんなのかんじゃ",
+  "by": "おんなのかんじゃ",
+  "jp": "「ねぇ　かれ　なんていってた？",
+  "en": "Well? What did he say?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:68-67",
+   "ANS03_21:68-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:73",
+  "box": "speech",
+  "speaker": "おんなのかんじゃ",
+  "by": "おんなのかんじゃ",
+  "jp": "「えっ！？ / かれも　わたしのことを？",
+  "en": "What!? He feels the same way about me?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:73-71",
+   "ANS03_21:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:85",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのかんじゃ",
+  "jp": "・・・びょうきがなおったら / ふたりきりで　がいこくりょこう / だなんて・・・うそみたい！",
+  "en": "...When I'm well again, a trip abroad, just the two of us... It's like a dream!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:85-83",
+   "ANS03_21:85-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:89",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのかんじゃ",
+  "jp": "そうだ！ / あなたに　なにかおれいを / しなくちゃね！",
+  "en": "Oh, I know! I have to thank you somehow!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:89-87",
+   "ANS03_21:89-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:92",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのかんじゃ",
+  "jp": "つまらないものだけど・・・ / ようは　きもちよね！",
+  "en": "It isn't much, but... it's the thought that counts!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:92-91",
+   "ANS03_21:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:96",
+  "box": "text",
+  "speaker": "",
+  "by": "おんなのかんじゃ",
+  "jp": "パルは / マニキュアを / てにいれた！",
+  "en": "Pal got the Nail Polish!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:96-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:109",
+  "box": "speech",
+  "speaker": "おんなのかんじゃ",
+  "by": "おんなのかんじゃ",
+  "jp": "「ほんとうにありがとう / わたし　しあわせになるわ！",
+  "en": "Thank you so much. I'm going to be happy!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:109-107",
+   "ANS03_21:100-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:116",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・びょうきがなおったら / ふたりきりで　がいこくりょこう / だなんて・・・うそみたい！",
+  "en": "...When I'm well again, a trip abroad, just the two of us... It's like a dream!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:116-114",
+   "ANS03_21:107-105"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:123",
+  "box": "speech",
+  "speaker": "おんなのかんじゃ",
+  "by": "おんなのかんじゃ",
+  "jp": "「わたし　はやく　びょうきを / なおすんだ！",
+  "en": "I'm going to get well just as fast as I can!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:123-121",
+   "ANS03_21:114-112",
+   "ANS02_14:30-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:145",
+  "box": "speech",
+  "speaker": "いしゃ",
+  "by": "いしゃ",
+  "jp": "「・・・はあ / いきるはりあいがない・・・",
+  "en": "...Sigh. I have nothing to live for...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:145-143",
+   "ANS03_21:136-134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:151",
+  "box": "speech",
+  "speaker": "いしゃ",
+  "by": "いしゃ",
+  "jp": "「えっ　かんじゃが　ぼくのことを / すきだって！？ / いったい　それは　だれだい？",
+  "en": "What? A patient says she's in love with me!? Who on earth is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:151-148",
+   "ANS03_21:142-139"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:155",
+  "box": "text",
+  "speaker": "",
+  "by": "いしゃ",
+  "jp": "・・・アンビリーバボー！ / ぼくも　カノジョが / だいすきだったんだ！",
+  "en": "...Un-be-LIEV-able! I've been crazy about her all along!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:155-153",
+   "ANS03_21:146-144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:159",
+  "box": "text",
+  "speaker": "",
+  "by": "いしゃ",
+  "jp": "あのこのびょうきが / なおるまで　だまってようと / おもってたんだけどね・・・",
+  "en": "I meant to keep it to myself until she was cured, you see...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:159-157",
+   "ANS03_21:150-148"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:163",
+  "box": "text",
+  "speaker": "",
+  "by": "いしゃ",
+  "jp": "あのこに　つたえてよ！ / びょうきが　なおったら / がいこくりょこうにいこうって！",
+  "en": "Tell her for me! Tell her that once she's well, we'll take a trip abroad!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:163-161",
+   "ANS03_21:154-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:171",
+  "box": "speech",
+  "speaker": "いしゃ",
+  "by": "いしゃ",
+  "jp": "「ぼくは　あのこのしゅじゅつ / たんとうじゃないけど / せめてせいこうを　いのろう！",
+  "en": "I'm not the one doing her operation, but I can at least pray that it goes well!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:171-168",
+   "ANS03_21:162-159"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:176",
+  "box": "text",
+  "speaker": "",
+  "by": "いしゃ",
+  "jp": "カミさま / ほとけさま / おしゃかさま / ・・・だれに　いのろうかな？",
+  "en": "God, Buddha, Shakyamuni... ...Now, which one should I pray to?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:176-173",
+   "ANS03_21:167-164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:187",
+  "box": "speech",
+  "speaker": "なぞのかんじゃ",
+  "by": "なぞのかんじゃ",
+  "jp": "「フハハハハ・・・！！",
+  "en": "Fwahahahaha...!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:187-186",
+   "ANS03_21:213-212",
+   "ANS02_14:93-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:207",
+  "box": "speech",
+  "speaker": "いしゃ",
+  "by": "いしゃ",
+  "jp": "「まちなさい / ２かいは　びょうとうだよ",
+  "en": "Wait a moment. The second floor is the patients' ward.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_21:207-205",
+   "ANS03_21:187-185",
+   "ANS02_14:67-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_21:210",
+  "box": "text",
+  "speaker": "",
+  "by": "いしゃ",
+  "jp": "かんけいしゃいがい / たちいりきんしだよ",
+  "en": "It's off limits to everyone but staff.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_21:210-209",
+   "ANS03_21:190-189",
+   "ANS02_14:70-69"
+  ],
+  "status": "done"
+ }
+]

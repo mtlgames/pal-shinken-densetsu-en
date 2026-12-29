@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_096F:7",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「そういえば　さいきんこのへんで / ゆうかいはんが　でたって・・・",
+  "en": "Come to think of it, I heard there's been a kidnapper around here lately...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096F:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096F:11",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "わわわ！　おれをゆうかいしても / うちはびんぼうだから / なんのとくもないぞ！",
+  "en": "Whoa, whoa, whoa! There's nothing in it for you if you kidnap me! My family's poor!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096F:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096F:17",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「きいたかい　あんた？ / なんでも　ゆうかいじゃ / なかったらしいじゃないか",
+  "en": "Hey, did you hear? Turns out it wasn't a kidnapping after all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096F:17-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096F:21",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "たんなる　ちゅうがくせいの / いえでだったんだってよ / ひとさわがせだよな！",
+  "en": "Just some middle schooler running away from home, they say. All that fuss over nothing!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096F:21-19"
+  ],
+  "status": "done"
+ }
+]

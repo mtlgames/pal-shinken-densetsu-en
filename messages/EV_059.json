@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_059:35",
+  "box": "speech",
+  "speaker": "きみょうなおとこ",
+  "by": "きみょうなおとこ",
+  "jp": "「この　マルコポーロだんしゃくの / ペットを　きずつけたのは / おまえらだな・・・",
+  "en": "So you are the ones who wounded the pet of Baron Marco Polo...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_059:35-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_059:40",
+  "box": "speech",
+  "speaker": "マルコポーロだんしゃく",
+  "by": "マルコポーロだんしゃく",
+  "jp": "「この　ルクをつかって / ワットの　さくせんの / さまたげとなる　げんじゅうみん",
+  "en": "With this Roc, I am to drive from the forest the natives who hinder Watt's operation,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_059:40-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_059:43",
+  "box": "text",
+  "speaker": "",
+  "by": "マルコポーロだんしゃく",
+  "jp": "アルマニアンどもを　もりから / おいはらう　けいかく",
+  "en": "those wretched Armanians. Such is the plan!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_059:43-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_059:46",
+  "box": "text",
+  "speaker": "",
+  "by": "マルコポーロだんしゃく",
+  "jp": "なんぴとたりとも / じゃまは　させん！",
+  "en": "None shall interfere!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_059:46-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_059:50",
+  "box": "text",
+  "speaker": "",
+  "by": "マルコポーロだんしゃく",
+  "jp": "しかも　おまえたちは / よくみれば　いいんかいの / しょうきんくびども",
+  "en": "What is more, now that I look closely, you are the ones with the Committee's bounty on your heads.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_059:50-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_059:54",
+  "box": "text",
+  "speaker": "",
+  "by": "マルコポーロだんしゃく",
+  "jp": "ノストラダムスいいんかいで / もっとも　おうごんのにあう / おとこ！",
+  "en": "The Nostradamus Committee's most golden man!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_059:54-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_059:58",
+  "box": "text",
+  "speaker": "",
+  "by": "マルコポーロだんしゃく",
+  "jp": "この　マルコポーロだんしゃくが / おまえたちを　たおして / しょうきんを　いただく！",
+  "en": "I, Baron Marco Polo, shall defeat you and collect the bounty!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_059:58-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_059:60",
+  "box": "text",
+  "speaker": "",
+  "by": "マルコポーロだんしゃく",
+  "jp": "いけ！　かいちょうルクよ！！",
+  "en": "Go! My monstrous bird, my Roc!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_059:60-60"
+  ],
+  "status": "done"
+ }
+]

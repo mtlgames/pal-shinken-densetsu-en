@@ -1,0 +1,128 @@
+[
+ {
+  "id": "ICE01_04:11",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おっ　こんどのやつは / うごかねぇ　みたいだな",
+  "en": "Oh, looks like this one here ain't moving.",
+  "pre": "{callback:0168}",
+  "post": "{wait}{page}",
+  "refs": [
+   "ICE01_04:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_04:171",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「アイスが　ながれてるぞ？",
+  "en": "Is that ice cream floating by?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ICE01_04:171-170"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_04:175",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ベルトコンベアで / はこばれているんだ",
+  "en": "It's being carried along on a conveyor belt.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ICE01_04:175-173"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_04:178",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「はこばれるって　どこに？",
+  "en": "Carried along? Where to?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ICE01_04:178-177"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_04:181",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「う～ん　トラックかな",
+  "en": "Um... to a truck, I think.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ICE01_04:181-180"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_04:185",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「じゃあ / こいつにのっちまえば",
+  "en": "So if we hop on this thing...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ICE01_04:185-183"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_04:188",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "その　トラックってやつに / のれるんだな？",
+  "en": "...we get to ride on one of them trucks, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ICE01_04:188-187"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_04:192",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうすれば　げいひんかんまで / ゆくことができるハズだよ",
+  "en": "If we do, it should take us all the way to the State Guest House.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ICE01_04:192-190"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ICE01_04:196",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ようし！ / いっちょ　のってみるか！",
+  "en": "All right! Let's hop on and go for a ride!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ICE01_04:196-194"
+  ],
+  "status": "done"
+ }
+]

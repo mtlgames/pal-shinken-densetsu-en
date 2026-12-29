@@ -1,0 +1,254 @@
+[
+ {
+  "id": "EV_037:1",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あわわ",
+  "en": "Wah-wah-wah!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:1-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:4",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「いてっ！",
+  "en": "Yowch!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:4-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:7",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「あいたたた",
+  "en": "Ow, ow, ow...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:7-6"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:18",
+  "box": "speech",
+  "speaker": "なぞのろうば",
+  "by": "なぞのろうば",
+  "jp": "「やれやれ　こうもかんたんに / わなに　かかるとはのう・・・",
+  "en": "Well, well, well. To think you would walk into my trap as easily as this...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_037:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:25",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あっ　おめえ　カミシマで / オレたちに",
+  "en": "Hey, you're that old lady from Kamishima!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:25-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:28",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "フジのやまのはなしをした / ばあさんだな！",
+  "en": "The one who told us all about Mount Fuji!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:32",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「よくも　アタイたちを / だましてくれたね！",
+  "en": "How dare you trick us like that!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:36",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「くそう・・・　カオルは / カオルは　どこにいるんだ！",
+  "en": "Damn it... Kaoru... Where is Kaoru!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_037:36-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:43",
+  "box": "speech",
+  "speaker": "なぞのろうば",
+  "by": "なぞのろうば",
+  "jp": "「はてさて　おぬしらが / たんじゅんなのか",
+  "en": "Dear, dear. Now, is it that you lot are simple-minded,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:43-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:46",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのろうば",
+  "jp": "このダビンチばばあの　たてた / けいかくが　かんぺきすぎるのか",
+  "en": "or that the plan devised by me, Granny da Vinci, is just too perfect?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:46-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:51",
+  "box": "speech",
+  "speaker": "ダビンチばばあ",
+  "by": "ダビンチばばあ",
+  "jp": "「わしの　ドリルマシーンによって / ふんかすんぜんとなった / このフジのやまに・・・",
+  "en": "My Drill Machine has brought this very Mount Fuji to the brink of eruption...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:51-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:54",
+  "box": "text",
+  "speaker": "",
+  "by": "ダビンチばばあ",
+  "jp": "レコーダーのうたをつかって / きさまらを　おびきだす・・・",
+  "en": "and the song on my recorder has lured you villains here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:54-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:59",
+  "box": "text",
+  "speaker": "",
+  "by": "ダビンチばばあ",
+  "jp": "ノストラダムスさまの　よげんも / めでたく　じつげん / じゃまな　きさまらも / きれいさっぱり　かたづくという",
+  "en": "So Nostradamus-sama's prophecy happily comes true, and you pests are tidied away for good.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:59-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:62",
+  "box": "text",
+  "speaker": "",
+  "by": "ダビンチばばあ",
+  "jp": "いっせきにちょうの / けいかくじゃ！",
+  "en": "Two birds with one stone, that's my plan!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:62-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:66",
+  "box": "text",
+  "speaker": "",
+  "by": "ダビンチばばあ",
+  "jp": "じゃが　せっかくのけいかくも / あまりに　かんぺきすぎては / おもしろみがないのう・・・",
+  "en": "But even a fine plan is no fun when it's too perfect, now is it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:66-64"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:69",
+  "box": "text",
+  "speaker": "",
+  "by": "ダビンチばばあ",
+  "jp": "どれ　ふんかがおこるまでの / たいくつしのぎじゃ",
+  "en": "Come, then. This will pass the time until the eruption.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:69-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:72",
+  "box": "text",
+  "speaker": "",
+  "by": "ダビンチばばあ",
+  "jp": "ノストラダムスいいんかいで / もっとも　うつくしい　ばばあ！",
+  "en": "The Nostradamus Committee's most beautiful old bat!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_037:72-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_037:76",
+  "box": "text",
+  "speaker": "",
+  "by": "ダビンチばばあ",
+  "jp": "この　ダビンチばばあが / おまえたちを　ようがんのうみへ / しずめてくれる！！",
+  "en": "I, Granny da Vinci, will sink you in a sea of lava!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_037:76-74"
+  ],
+  "status": "done"
+ }
+]

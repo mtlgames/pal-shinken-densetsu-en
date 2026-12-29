@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_096A:7",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「このみせのしゅじんから / きいたんだけどさぁ",
+  "en": "So, I heard this from the owner here...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096A:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096A:10",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "なんでも　ふなつきばに / ヘンなヤツがきてるらしいよ",
+  "en": "Apparently there's some weirdo down at the pier.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096A:10-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096A:13",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ゆうしゃをさがしてるんだってさ / ヘンなヤツだよなぁ",
+  "en": "They say he's looking for a hero. What a weirdo, huh?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096A:13-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096A:18",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「キミも / ソバをたべにきたのかい？",
+  "en": "You here for the soba too?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096A:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096A:21",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "このあいだ　みせがあとかたも / なくなっていてビックリしたよ！",
+  "en": "Boy, was I shocked the other day when the shop was gone without a trace!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096A:21-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096A:25",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "もうここのソバが / たべられないって / おもったんだけど",
+  "en": "I figured I'd never get to eat the soba here again...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096A:25-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096A:30",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "みせがあいたってきいて / さっそくきたんだ / あじが　かわってないと / いいんだけどな",
+  "en": "...but then I heard they'd opened back up, so I came straight over. I just hope it still tastes the same.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096A:30-27"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "EV_157:74",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「まて　まて　まてぇ～い！",
+  "en": "Wait, wait, waaait!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_157:74-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_157:77",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル！",
+  "en": "Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_157:77-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_157:82",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「やしきのなかを　ちょろちょろと / かぎまわっていたのは / おまえたちだな　ゲルニカ～！？",
+  "en": "So you're the ones who've been scurrying around the mansion, snooping! Guernicaaa!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_157:82-79"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_157:87",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "われわれの　ひみつを / どこまで　しったのかは / しらぬが　ここから　いかしては / かえさん！　ゲルニカ～！！",
+  "en": "I don't know how much of our secret you've learned, but you won't be leaving here alive! Guernicaaa!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_157:87-84"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_157:253",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「おいし～いアイスクリームで / せいじかどもを　ほねぬきにし",
+  "en": "With deeelicious ice cream, I turn those politicians into spineless jelly...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_157:253-251"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_157:257",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "この　かんじょうマシーンで / おもいのままに　あやつる / わた～しの　けいかく！",
+  "en": "...and with this Emotion Machine, I control them just as I please! That is myyy plan!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_157:257-255"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_157:260",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "じゃまものは　みんなまとめて / じごくいき～！　ゲルニカ～！！",
+  "en": "And everyone in my way goes straight to hellll, the whole lot of you! Guernicaaa!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_157:260-259"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_157:264",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "ノストラダムスいいんかいで / もっとも　バクハツした / げいじゅつか！",
+  "en": "The Nostradamus Committee's most explosive artist!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_157:264-262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_157:268",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "この　ゲルニカおとこが / おまえたちを　げーじゅつてきに / まっさつするで　ゲルニカ～！",
+  "en": "I, Guernica Man, am going to erase you aaartistically! Guernicaaa!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_157:268-266"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_157:271",
+  "box": "speech",
+  "speaker": "ゲルニカおとこ",
+  "by": "ゲルニカおとこ",
+  "jp": "「いくで　ゲルニカ～！！",
+  "en": "Here I come! Guernicaaa!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_157:271-270"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,336 @@
+[
+ {
+  "id": "MNT02_01:690",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「そういや　ふなつきばで / じこがあって / ふねが　でないんだって",
+  "en": "Hey, I hear there was an accident at the pier and the boats aren't going out.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:690-687"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:693",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "アンタら　ふなびんを / まっていたんだっけ",
+  "en": "You guys were waiting for a boat, weren't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:693-692"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:696",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "カミシマに　もどるアテは / あんのかい？",
+  "en": "You got some other way to get back to Kamishima?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:696-695"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:702",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「アンタ　パルっていったっけ / カオルのイヌと / おなじ　なまえだね・・・",
+  "en": "Your name's Pal, right? Same as Kaoru's dog, huh...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:702-699"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:704",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "ユキトのこと・・・よろしくな",
+  "en": "Hey, kid... Take care of Yukito for me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:704-704"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:709",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "アイツ　アツくなると / まわりのことが / めにはいらなくなるヤツ / だから",
+  "en": "Once he gets fired up, that guy can't see anything else around him, so...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:709-706"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:725",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おれ　シラクサに / あそびにいくのが / たのしみだったんだけど・・・",
+  "en": "And I was so looking forward to going to Syracuse for some fun...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:725-722",
+   "MNT03_01:796-793"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:728",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "チックショー！　どこのだれだよ / シラクサで　あばれたやつは！",
+  "en": "Dang it! Who's the jerk who went on a rampage in Syracuse!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:728-727",
+   "MNT03_01:799-798"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:732",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "しゅうりできるまで / あそびに　いけなくなっちゃった / じゃないか！",
+  "en": "Now I can't go and have fun there until it's all fixed up!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:732-730",
+   "MNT03_01:803-801"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:744",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「わたしのしりあいが　シラクサで / はたらいているんだけど",
+  "en": "I know somebody who works in Syracuse.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:744-742",
+   "MNT03_01:829-827"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:747",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "オバケやしきで　へんなきかいを / みつけたっていってたの",
+  "en": "And they told me they found a strange machine in the haunted house.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:747-746",
+   "MNT03_01:832-831"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:750",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "それがヘルスセンターのこわれた / げんいんかしら？",
+  "en": "Do you suppose that's what wrecked the Health Center?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:750-749",
+   "MNT03_01:835-834"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:764",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「さいきんモリを　もって / よろいをきた　れんちゅうが / ウロチョロしとるが",
+  "en": "Lately there's been a bunch in armor loitering about, carrying harpoons.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:764-761",
+   "MNT03_01:864-861"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:768",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "さいきんは / そんなファッションが / はやっとるのかね？",
+  "en": "Is that the fashion these days?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:768-766",
+   "MNT03_01:868-866"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:781",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「はぁ　わしゃ　ことしで / ８９になりますがのぉ",
+  "en": "Eh? Me? I'll be 89 this year, I will.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:781-779",
+   "MNT03_01:881-879"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:793",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「わたし　みたんだよ！ / ウソじゃないって！",
+  "en": "I saw it! I'm not lying, I'm not!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:793-791"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:797",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "マンホールの　なかから / へんなひとが　でてきたんだよ！ / ほんとよ！",
+  "en": "A strange person came out of the manhole! Honest!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:797-795"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:809",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「おれのともだち / うそつきなんだ",
+  "en": "My friend's a big liar.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "MNT02_01:809-807",
+   "MNT03_01:909-907"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:813",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "マンホールから / ひとが　でてくるなんて / きいたことないよ",
+  "en": "I never heard of anybody coming out of a manhole.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:813-811",
+   "MNT03_01:913-911"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:912",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いったい　ほんもののカオルは / どこに　さらわれたんだろう / ねぇ　パル・・・",
+  "en": "Where on earth have they taken the real Kaoru? What do you think, Pal...?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:912-909",
+   "MNT02_02:24-21",
+   "MNT02_03:560-557",
+   "MNT02_04:127-124",
+   "MNT02_06:160-157",
+   "MNT02_07:111-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:917",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・　・・・アンタは / まだ　コリてないみたいだね！",
+  "en": "... ...It seems SOMEBODY still hasn't learned his lesson!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:917-915",
+   "MNT02_02:29-27",
+   "MNT02_03:565-563",
+   "MNT02_04:132-130",
+   "MNT02_06:165-163",
+   "MNT02_07:116-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "MNT02_01:923",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「しかし　いいとこだね　ミナトは / サカナは　うまいし / ネェちゃんは　キレイだし",
+  "en": "Gotta say, though, Minato's a swell place. The fish is tasty, the ladies are pretty...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "MNT02_01:923-920",
+   "MNT02_02:35-32",
+   "MNT02_03:571-568",
+   "MNT02_04:138-135",
+   "MNT02_06:171-168",
+   "MNT02_07:122-119"
+  ],
+  "status": "done"
+ }
+]

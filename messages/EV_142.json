@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_142:9",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「みんなが　きょうりょくして / くれますから　ごしんぱいなく",
+  "en": "Everyone is helping out, so please do not worry.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_142:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_142:13",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "このつぎ　いらっしゃるときには / ちゃんとした　みちを / つくって　おきますよ",
+  "en": "By the next time you visit, we will have built a proper road.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_142:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_142:16",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "このまま　のぼっていくと / どうくつが　あります",
+  "en": "If you keep on climbing from here, you will come to a cave.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_142:16-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_142:19",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "そこから　ヒャクダチのまちへ / むかうことができます",
+  "en": "From there you can make your way to the town of Hyakudachi.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_142:19-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_142:22",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "・・・なごりおしいけど / がんばって　ください",
+  "en": "...I am sorry to see you go, but please do your best.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_142:22-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_142:26",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「こんどは　カオルと / いっしょに　あそびにきます",
+  "en": "Next time I'll come and visit together with Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_142:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_142:30",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「おまちしております / パルさんも　ぜひ",
+  "en": "We look forward to it. Please come too, Pal-san.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_142:30-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_142:32",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "・・・では　おきをつけて",
+  "en": "...Well then, take care on your way.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_142:32-32"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,1047 @@
+[
+ {
+  "id": "COH01_01:317",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「おきゃくさま　おせきまで / ごあんない　いたします",
+  "en": "Allow me to show you to your seat.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:317-315",
+   "COH01_04:286-284"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:406",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「にんげんの　かがくって / やつも　すてたもんじゃないねぇ",
+  "en": "This science the humans have isn't half bad, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:406-404"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:410",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "こんなおっきな　のりものを / おとよりもはやく / とばしちゃうってんだから",
+  "en": "Imagine, sending such a great big thing through the air faster than sound.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:410-408"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:412",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "たいしたもんだよ",
+  "en": "It's really quite something.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:412-412"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:433",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ねぇちゃん！　さけを / もういっぱい　くんな！",
+  "en": "Hey, miss! Gimme another glass of the good stuff!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:433-431"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:436",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "うひひひ / ただざけは　うめぇなぁ！",
+  "en": "Heeheehee! Nothing goes down like free booze!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:436-435"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:458",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「これが　アネスカホークか / せかいで　いちばんはやい / ひこうきだってね",
+  "en": "So this is the Anesca Hawk. They say it's the fastest plane in the world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:458-455"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:461",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "じっさい　カッコイイよな / パルも　そうおもうだろ？",
+  "en": "It really does look cool. Don't you think so too, Pal?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:461-460"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:520",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おれ　ひこうきに　のるの / はじめて / ・・・すごくこわいの",
+  "en": "It's my first time on a plane. ...I'm really scared.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:520-517"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:523",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "だから / はなしかけないでくれる？",
+  "en": "So could you please not talk to me?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:523-522"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:529",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「・・・・・・",
+  "en": "......",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:529-528"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:533",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「！！！！！！",
+  "en": "!!!!!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:533-532"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:537",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「・・・こわかった・・・",
+  "en": "...That was scary...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:537-536"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:554",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「わたし　ほんとうは　ここの / スチュワーデスなの",
+  "en": "Actually, I'm a stewardess on this plane.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:554-552"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:558",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "だけど　いつもサービスしてばかり / だから　たまには　おきゃくとして / のることにしてるの",
+  "en": "But I'm always the one serving, so once in a while I fly as a passenger.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:558-556"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:561",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "そうすると　はっけんがおおくて / べんきょうになるのよ",
+  "en": "You discover so many things that way. It's very educational.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:561-560"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:565",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「・・・・・・",
+  "en": "......",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:565-564"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:582",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「おお　たしか　ウララごうでも / おあいしましたな",
+  "en": "Oh! We met on the Urara Express too, if I'm not mistaken.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:582-580"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:585",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "これから　いよいよ / ハワイにいくんですわ",
+  "en": "And now, at long last, we're off to Hawaii!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:585-584"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:590",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「もうハワイに / とうちゃくするのかいのう？",
+  "en": "Are we landing in Hawaii already?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:590-588"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:593",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "さすがに　はやいもんじゃのう / ムハ　ムハ　ムハムハムハ",
+  "en": "My, that was quick, just as you'd expect. Mwaha, mwaha, mwahahaha!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:593-592",
+   "COH01_04:1035-1034"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:611",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「なんどいっても / わからないのかね / このひとは・・・",
+  "en": "How many times do I have to tell him before it sinks in...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:611-608"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:615",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "がいこくに　いくんじゃなくて / まごに　あいにいくんじゃと / いうとるのに・・・",
+  "en": "We're not going abroad, we're going to see our grandchild. I keep on saying it...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:615-613"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:619",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「ナンマイダブ　ナンマイダブ",
+  "en": "Namu Amida Butsu, Namu Amida Butsu...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:619-618",
+   "COH01_04:1051-1050"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:636",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「おお　とぶぞ！ / ぬおおおおおおおお！！",
+  "en": "Ooh, we're taking off! Nwoooooooooh!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:636-634",
+   "COH01_04:1073-1071"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:641",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「おお　おちるぞ！ / ぬおおおおおおおお！！",
+  "en": "Ooh, we're going down! Nwoooooooooh!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:641-639"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:653",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「おお　おちたぞ！ / ぬおおおおおおおお！！",
+  "en": "Ooh, we went down! Nwoooooooooh!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:653-651"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:682",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「わたしは　ほんものの / スチュワーデスです",
+  "en": "I am a real stewardess.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:682-680"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:685",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "ねむらされて　トイレに / とじこめられて　いました",
+  "en": "I was put to sleep and locked in the toilet.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:685-684"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:688",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「オレが　みつけたんだぜ！",
+  "en": "And I'm the one who found her!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:688-687"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:692",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なに　いってんだい / たまたまじゃないのさ",
+  "en": "Oh, listen to you! That was pure luck.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:692-690"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:696",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "だいたい　あんなに　よくばって / きないしょくを　たべるから / おなかを　こわしちゃうんだよ",
+  "en": "You upset your stomach because you were so greedy with the in-flight meals, that's all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:696-694"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:700",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「バカ　おまえ！ / はずかしいじゃねぇか",
+  "en": "Shut it, you dope! You're embarrassing me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:700-698"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:704",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「いいじゃないか / ほんとのことなんだから",
+  "en": "What's the harm? It's the truth.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:704-702"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:709",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうだよ / そのおかげで　おねえさんが / たすかったんだし",
+  "en": "That's right. And thanks to that, this lady was rescued.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:709-706"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:714",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「そのとおりです / あのときは　たいへん / おせわになりました",
+  "en": "That is quite true. You were a great help to me back there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:714-711"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:718",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「いやぁ　いいってことよ！ / しかしなんだな",
+  "en": "Aw, don't mention it! But I gotta say,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:718-716"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:722",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "こんなきれいな / ねえちゃんから / かんしゃしてもらって・・・",
+  "en": "getting thanked by a good-looking lady like this...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:722-720"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:725",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "なんだか　こそばゆいな / へへへ・・・",
+  "en": "Kinda makes me feel all tickly. Heheheh...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:725-724"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:728",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　なにいってんだい",
+  "en": "Listen to yourself, would you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:728-727"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:732",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "・・・でも　ごめんよ　パル / そのせいで　アンタを / たすけにいくのが　おくれてさ",
+  "en": "...But I'm sorry, Pal. That's why we were so late in coming to help you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:732-730"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:737",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「だけど　じょうきゃくの / ひとたちが　きょうりょく / してくれた　みたいだね",
+  "en": "But it looks like the passengers all worked together to help us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:737-734"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:742",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「わたしを　ふくめて / みなさんが　あなたがたに / かんしゃしています",
+  "en": "All the passengers are grateful to you, and so am I.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:742-739"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:746",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "それに　きちょうも / ぜひ　おれいをいいたいと / もうしております",
+  "en": "And the Pilot would very much like to thank you as well.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:746-744"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:750",
+  "box": "text",
+  "speaker": "",
+  "by": "スチュワーデス",
+  "jp": "どうぞ / まえのそうじゅうせきに / おいでください",
+  "en": "Please come to the cockpit at the front.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:750-748"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:759",
+  "box": "speech",
+  "speaker": "スチュワーデス",
+  "by": "スチュワーデス",
+  "jp": "「どうぞ / まえのそうじゅうせきに / おいでください",
+  "en": "Please come to the cockpit at the front.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:759-756"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:772",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ぼくも　きみをたすけに / いきたかったけど・・・ / こわくて　ダメだった",
+  "en": "I wanted to go and help you too, but... I was too scared. I just couldn't.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:772-769"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:784",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「ねっ　はっけんが / あったでしょ",
+  "en": "See? I did discover something.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:784-782"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:787",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "いざというときに / みんなが　たすけあう",
+  "en": "When it really matters, everybody helps each other.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:787-786"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:791",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "たとえ　たにんでも / こまったときには / ちからを　かしてくれるものだって",
+  "en": "Even perfect strangers will lend you their strength when you're in trouble.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:791-789"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:794",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "あぁ　このしごとを / えらんで　ほんとによかった！！",
+  "en": "Oh, I'm so glad I chose this job!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:794-793"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:813",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「いや　あんたらは / ほんとに　つよいのう",
+  "en": "My, you folks really are strong.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:813-811"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:816",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "わしの　わかいころに / そっくりじゃわい",
+  "en": "You're the spitting image of me when I was young.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:816-815"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:829",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「にせものの　スチュワーデス！？ / にせものでも　スチュワーデスに / なることが　できるのか",
+  "en": "Fake stewardesses!? You mean even a fake can get to be a stewardess?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:829-826"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:833",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "わしも　いちどでいいから / あのせいふくを / きてみたいもんじゃのう！",
+  "en": "Oh, I'd love to put on that uniform myself, just once!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:833-831"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:846",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「おお！ / にせものかぁ！ / おおおおおおおお！！",
+  "en": "Ooh! They were fakes! Ooooooooooh!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:846-843"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:898",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ヒャクダチにいったら / なにしようかな",
+  "en": "What should I do first when I get to Hyakudachi?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:898-896",
+   "COH01_01:950-948"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:995",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「アネスカホークに / のれるなんて / オレ　すごくうれし～",
+  "en": "I can't believe I get to ride the Anesca Hawk. I'm sooo happy!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:995-992"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1048",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ゆったり　アネスカホークで / たびなんて / しあわせだなぁ",
+  "en": "A nice, relaxing trip on the Anesca Hawk. This is the life.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1048-1045"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1058",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「たすかった～",
+  "en": "Pheeew, we're saved!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1058-1057"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1062",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「にせものか！？",
+  "en": "They were fakes!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1062-1061"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1067",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おい　このひこうき / どうなったんだ？",
+  "en": "Hey, what happened to this plane?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1067-1065"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1072",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「すごい　うでまえの / パイロットだな",
+  "en": "That pilot's got some amazing skills.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1072-1070"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1078",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「にせものの　スチュワーデス！？ / なんで　スチュワーデスが / にせものなんだ",
+  "en": "Fake stewardesses!? Why would anybody fake being a stewardess?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1078-1075"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1240",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「こんどは　ひこうきか / でも　このひこうきには / まえから　のってみたかったんだ",
+  "en": "So it's a plane this time. But I've always wanted to fly on this one.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1240-1237",
+   "COH01_02:150-147",
+   "COH01_03:558-555"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1246",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・・・・ / いいんかいが　こんなところまで / てをだしてくるってことは",
+  "en": "...... If the Committee is reaching out to get us even here,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:1246-1243",
+   "COH01_02:156-153",
+   "COH01_03:564-561"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1249",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "いいんかいの　おやだまに / ちかづいてるって　ことかな",
+  "en": "maybe that means we're getting close to whoever is in charge of it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:1249-1248",
+   "COH01_02:159-158",
+   "COH01_03:567-566"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1251",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "たぶん　カオルも　そこに・・・",
+  "en": "And Kaoru is probably there, too...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1251-1251",
+   "COH01_02:161-161",
+   "COH01_03:569-569"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1261",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「また　のりものかい？ / いすが　せまいねぇ・・・",
+  "en": "Another vehicle, is it? These seats are such a squeeze...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1261-1259",
+   "COH01_02:171-169",
+   "COH01_03:579-577"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1267",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「よくやったねぇ！　パル / でも　これからは　もうちょっと / きをつけないと　いけないよ",
+  "en": "You did very well, Pal! But from now on you'll have to be a bit more careful.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1267-1264",
+   "COH01_02:177-174",
+   "COH01_03:585-582"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1277",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　こんなものが　そらを / ほんとうに　とぶんだろうな！",
+  "en": "Hey, you sure a thing like this can really fly through the air!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1277-1275",
+   "COH01_02:187-185",
+   "COH01_03:595-593"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1282",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なぁ　パル / あんなのが　でてくるようじゃ",
+  "en": "Say, Pal. If they're sending the likes of them after us,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "COH01_01:1282-1280",
+   "COH01_02:192-190",
+   "COH01_03:600-598"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "COH01_01:1287",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "オレたちも　ちょっとは / いいんかいのヤツらに / かおが　うれてんのかな / やれやれ　ごくろうなこった",
+  "en": "you reckon the Committee boys are starting to know our faces? Sheesh, they sure go to a lot of trouble.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "COH01_01:1287-1284",
+   "COH01_02:197-194",
+   "COH01_03:605-602"
+  ],
+  "status": "done"
+ }
+]

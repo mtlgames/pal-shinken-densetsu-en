@@ -1,0 +1,156 @@
+[
+ {
+  "id": "SNB01_04:15",
+  "box": "speech",
+  "speaker": "しゅふ",
+  "by": "しゅふ",
+  "jp": "「ヒャクダチにあるデパートに / いきたいのに",
+  "en": "I want to go to the department store in Hyakudachi, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_04:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:18",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "へんな　バリケードがあって / とおれないのよ",
+  "en": "...there's some weird barricade in the way, and I can't get through.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_04:18-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:23",
+  "box": "speech",
+  "speaker": "しゅふ",
+  "by": "しゅふ",
+  "jp": "「ねぇ　きいてよ！ / バリケードがなくなったの！",
+  "en": "Hey, guess what! The barricade's gone!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_04:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:26",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅふ",
+  "jp": "これで　ヒャクダチのデパートの / バーゲンセールに　まにあうわ",
+  "en": "Now I'll be in time for the big sale at the department store in Hyakudachi!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_04:26-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:42",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「ぼく　おるすばんするの",
+  "en": "I'm looking after the house all by myself.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_04:42-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:46",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこ",
+  "jp": "おとうさんもおかあさんも / ヒャクダチのデパートで / ばあげん　なんだって",
+  "en": "Mom and Dad both went to a sail. It's at the department store in Hyakudachi.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_04:46-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:49",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこ",
+  "jp": "ばあげんってなあに？ / スキーでもしてるの？",
+  "en": "What's a sail? Are they on a boat?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_04:49-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:51",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこ",
+  "jp": "えっ！　ち　ちがうの？",
+  "en": "Huh!? Th-they're not?",
+  "pre": "{callback:0865}",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_04:51-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:56",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「あのね / ぼく　おるすばんするんだ",
+  "en": "You know what? I'm going to look after the house.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_04:56-54"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:60",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこ",
+  "jp": "でもね / バリケードが　どうのこうので / まだしなくていいんだって",
+  "en": "But there's a barri-something or other, so they said I don't have to do it yet.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_04:60-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_04:73",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「おれ　しゅふなの / おくさんが　はたらいて / おれが　かじ　たんとうなのよ",
+  "en": "Me, I'm the housewife. My wife goes out to work, and the housework's my department.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_04:73-70"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "ANS02_14:11",
+  "box": "speech",
+  "speaker": "おとこのかんじゃ",
+  "by": "おとこのかんじゃ",
+  "jp": "「・・・おれ　ひこうきのパイロット / だったんだけど　たかいところが / にがてなんだ",
+  "en": "...I used to be an airplane pilot, but I can't stand heights.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_14:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_14:14",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのかんじゃ",
+  "jp": "こうしょきょうふしょうとよばれる / びょうきらしいんだ",
+  "en": "Apparently it's an illness they call acrophobia.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_14:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_14:43",
+  "box": "speech",
+  "speaker": "いしゃ",
+  "by": "いしゃ",
+  "jp": "「ぼくは　あのこのしゅじゅつ / たんとうじゃないけど / せいこうをいのって　なにかしよう",
+  "en": "I'm not the one doing her operation, but I want to do something to pray that it goes well.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS02_14:43-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS02_14:47",
+  "box": "text",
+  "speaker": "",
+  "by": "いしゃ",
+  "jp": "おひゃくどまいりが　いいかな？ / それとも　みずをかぶるかな？ / だけど　なんか　むいみそうだよな",
+  "en": "Visit a shrine a hundred times? Or pour cold water over myself? Somehow it all sounds pointless, though.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS02_14:47-45"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "EV_012A:38",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「さ　ここで　おわかれだよ / わかるだろ？",
+  "en": "Okay, this is where we split up. You get why, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012A:38-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012A:42",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "アタイは・・・さっき / ケンカしちまった　ばかりだからさ / まだ　かおを　だしづらいんだよ",
+  "en": "It's just... I only just had that fight with her. It's still kinda hard to show my face.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_012A:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_012A:46",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "アタイのかわりに　カオルを・・・ / おまえの　ごしゅじんさまを / なぐさめてやんな　たのんだぜ！",
+  "en": "So go in my place, and cheer up Kaoru... cheer up that owner of yours. I'm counting on you, kid!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_012A:46-44"
+  ],
+  "status": "done"
+ }
+]

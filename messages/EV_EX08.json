@@ -1,0 +1,198 @@
+[
+ {
+  "id": "EV_EX08:466",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「いま　けえったぞ！",
+  "en": "I'm home!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX08:466-465"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:469",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "まったく　しごとなんて / ありゃしねぇよ",
+  "en": "Sheesh, there ain't a lick of work out there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX08:469-468"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:474",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　いいかげんに　おしよ / しごと　よりごのみできる / みぶんじゃないだろ！",
+  "en": "Oh, give it a rest, you! You're in no position to be picky about jobs!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX08:474-471"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:482",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「わかってるよ",
+  "en": "Yeah, yeah, I know.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX08:482-481"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:491",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・まったく　ゆうひが / きれいで　あきれるぜ！",
+  "en": "...Sheesh. That sunset's so pretty, it's downright ridiculous!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX08:491-489"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:509",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あいつは　うまく / やってやがるかな",
+  "en": "Wonder if he's doing all right for himself.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX08:509-507"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:513",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「こうやって　きれいなゆうやけ / みていられるんだから・・・",
+  "en": "If we can sit here watching a lovely sunset like this, then...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX08:513-511"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:516",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "あのこはね / アンタとは　ちがうんだよ",
+  "en": "That boy's not like you, you know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX08:516-515"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:520",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そ～ですか / どうせ　オレなんかは・・・",
+  "en": "Oh, is that sooo? Yeah, well, a guy like me's just...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX08:520-518"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:529",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おい　ないてるぞ",
+  "en": "Hey, listen. Somebody's crying.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX08:529-529"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:546",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ど～したの　ん？ / ・・・おなかすいたの？",
+  "en": "What's the maaatter, hm? ...Is your tummy empty?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX08:546-544"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:549",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "おなかすいたの / あら　そう",
+  "en": "Your tummy's empty. Oh, is that it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX08:549-548"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:551",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "じゃ～　まんまに　しましょうね",
+  "en": "Theeen let's get you your din-din, shall we?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX08:551-551"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX08:558",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・ねぇ / ・・・パル",
+  "en": "...Isn't that right? ...Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX08:558-556"
+  ],
+  "status": "done"
+ }
+]

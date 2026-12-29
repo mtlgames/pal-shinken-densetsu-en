@@ -1,0 +1,62 @@
+[
+ {
+  "id": "KMS05_11:10",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「じゃくはいもの　ですが / よろしくおねがいします",
+  "en": "I'm still young and green, but I'll do my best to serve you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS05_11:10-8",
+   "HAL01_02:261-259"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_11:75",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01085601}っすね？",
+  "en": "{var:01085601}, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS05_11:75-74",
+   "KMS07_11:78-77"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_11:79",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01095601}にんまえで / ￥{var:010A5601}に / なりやすが　かまいやせんか？",
+  "en": "Servings: {var:01095601}. That'll be ￥{var:010A5601}. That okay with you?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KMS05_11:79-77",
+   "KMS07_11:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS05_11:114",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「オレたちの / みんしゅうパワーを / みせてやるぜ！",
+  "en": "We're gonna show 'em our people power!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS05_11:114-111",
+   "HAL01_02:274-271"
+  ],
+  "status": "done"
+ }
+]

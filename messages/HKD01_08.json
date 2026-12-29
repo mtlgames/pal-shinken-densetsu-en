@@ -1,0 +1,119 @@
+[
+ {
+  "id": "HKD01_08:11",
+  "box": "speech",
+  "speaker": "やくにん",
+  "by": "やくにん",
+  "jp": "「なんだ　おまえたちは？ / ・・・いいんかい？ / それなら　いてんしたぞ",
+  "en": "Who are you people? ...The Committee? If it's them you want, they've moved.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_08:11-8",
+   "HKD02_08:22-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_08:14",
+  "box": "text",
+  "speaker": "",
+  "by": "やくにん",
+  "jp": "どこに　うつったっけな？ / あれ？　ドわすれしちゃったな",
+  "en": "Where was it they went, now? Huh? It's gone clean out of my head.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_08:14-13",
+   "HKD02_08:25-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_08:18",
+  "box": "text",
+  "speaker": "",
+  "by": "やくにん",
+  "jp": "たしか　ひがしのはしを / わたったところ　だったと / おもったんだけど・・・",
+  "en": "I think it was somewhere across the bridge to the east, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_08:18-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_08:21",
+  "box": "text",
+  "speaker": "",
+  "by": "やくにん",
+  "jp": "くわしいことは / おもいだせないや",
+  "en": "I can't recall the details.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_08:21-20",
+   "HKD02_08:32-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_08:33",
+  "box": "speech",
+  "speaker": "やくにん",
+  "by": "やくにん",
+  "jp": "「このまちの　ひがしに / はしが　あるんだが",
+  "en": "There's a bridge to the east of this town, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_08:33-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_08:36",
+  "box": "text",
+  "speaker": "",
+  "by": "やくにん",
+  "jp": "つうこうしょうが　なければ / とおしてもらえんぞ",
+  "en": "...they won't let you through without a pass.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_08:36-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_08:60",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / あまいこなを / てにいれた！",
+  "en": "Pal got some Sweet Powder!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_08:60-58",
+   "ZAS02_14:147-145"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_08:68",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / あまいこなを / みつけた",
+  "en": "Pal found some Sweet Powder.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_08:68-66",
+   "ZAS02_14:155-153"
+  ],
+  "status": "done"
+ }
+]

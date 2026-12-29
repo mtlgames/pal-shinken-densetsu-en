@@ -1,0 +1,171 @@
+[
+ {
+  "id": "ANS01_17:12",
+  "box": "speech",
+  "speaker": "りょこうしゃ",
+  "by": "りょこうしゃ",
+  "jp": "「わし　こころにきめとるんじゃ / ついらくしたら　まごのだいまで / たたってやる！",
+  "en": "My mind's made up. If this thing crashes, I'll haunt them down to their grandchildren's day!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_17:12-9",
+   "ANS03_17:17-14",
+   "ANS02_10:12-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:25",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「なんだよ！　おいろけたっぷりの / かわいい　スッチーが / いないじゃないか",
+  "en": "Aw, what!? There isn't a single cute, sexy stewardess in here!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_17:25-22",
+   "ANS03_17:43-40",
+   "ANS02_10:25-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:38",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「あら　わたしが　スチュワーデス / だって　よくわかったわね / あなた　ただものじゃないわね！",
+  "en": "My, how did you know I was a stewardess? You're no ordinary person, are you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_17:38-35",
+   "ANS03_17:61-58",
+   "ANS02_10:38-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:50",
+  "box": "speech",
+  "speaker": "おきゃく",
+  "by": "おきゃく",
+  "jp": "「あ　あのぉ・・・ / ひこうきに　のるのはじめてなの",
+  "en": "U-Um... This is my first time on an airplane.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_17:50-48",
+   "ANS03_17:73-71",
+   "ANS02_10:50-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:53",
+  "box": "text",
+  "speaker": "",
+  "by": "おきゃく",
+  "jp": "それでね・・・ / あのぉ　そのぉ・・・",
+  "en": "So, well... Um, you see...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_17:53-52",
+   "ANS03_17:76-75",
+   "ANS02_10:53-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:56",
+  "box": "text",
+  "speaker": "",
+  "by": "おきゃく",
+  "jp": "ひ　ひこうきにのるときって / くつをぬぐんでしょうか！？",
+  "en": "D-Do you have to take your shoes off when you get on an airplane!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_17:56-55",
+   "ANS03_17:79-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:83",
+  "box": "speech",
+  "speaker": "しんろう",
+  "by": "しんろう",
+  "jp": "「ふん　おまえなんかとは / けっこんなんか　するもんか！",
+  "en": "Hmph! As if I'd ever marry somebody like you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_17:83-81",
+   "ANS03_17:106-104",
+   "ANS02_10:83-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:87",
+  "box": "speech",
+  "speaker": "しんぷ",
+  "by": "しんぷ",
+  "jp": "「しょせん　あんたとは / かちかんが　あわないのよ！",
+  "en": "You and I never did share the same values, and that's that!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_17:87-85",
+   "ANS03_17:110-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:116",
+  "box": "speech",
+  "speaker": "はんばいいん",
+  "by": "はんばいいん",
+  "jp": "「こちらでは　ひこうきの / とうじょうチケットを / あつかっております",
+  "en": "This counter handles boarding tickets for our planes.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_17:116-113",
+   "ANS03_17:144-141"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:260",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01235601}ですね？",
+  "en": "{var:01235601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_17:260-259"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_17:264",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01245601}こで / ￥{var:01255601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01245601} for ￥{var:01255601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS01_17:264-262"
+  ],
+  "status": "done"
+ }
+]

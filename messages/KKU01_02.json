@@ -1,0 +1,102 @@
+[
+ {
+  "id": "KKU01_02:16",
+  "box": "speech",
+  "speaker": "たすけがみ",
+  "by": "たすけがみ",
+  "jp": "「え？　うしろがみが / ぼくたちもいかないと / じぶんもいかないって？",
+  "en": "Huh? Ushirogami says she won't go unless we go too?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_02:16-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_02:19",
+  "box": "text",
+  "speaker": "",
+  "by": "たすけがみ",
+  "jp": "よし　わかった！ / ぼくも　ちからをかすよ！",
+  "en": "Okay, got it! I'll lend a hand too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_02:19-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_02:23",
+  "box": "text",
+  "speaker": "",
+  "by": "たすけがみ",
+  "jp": "じゃあ　パル / きみのおせわになるよ！ / よろしくね！",
+  "en": "Then I'll be in your care, Pal! Nice to have you with me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_02:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_02:26",
+  "box": "text",
+  "speaker": "",
+  "by": "たすけがみ",
+  "jp": "たすけがみが / なかまになった！",
+  "en": "Tasukegami joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_02:26-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_02:83",
+  "box": "speech",
+  "speaker": "たすけがみ",
+  "by": "たすけがみ",
+  "jp": "「え？　うしろがみは / どこにいるかって？",
+  "en": "Huh? Where's Ushirogami, you ask?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKU01_02:83-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_02:86",
+  "box": "text",
+  "speaker": "",
+  "by": "たすけがみ",
+  "jp": "うしろがみだったら / みなみのほうのいえにすんでるよ",
+  "en": "If it's Ushirogami you want, she lives in the house to the south.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_02:86-85",
+   "KKU01_03:98-97",
+   "KKU01_04:107-106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKU01_02:101",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ケガをしたら / ここにはいっているクスリで / たすけがみが　なおしてくれるらしい",
+  "en": "If anyone gets hurt, it seems Tasukegami will heal them with the medicine in here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKU01_02:101-99"
+  ],
+  "status": "done"
+ }
+]

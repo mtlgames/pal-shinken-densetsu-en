@@ -1,0 +1,455 @@
+[
+ {
+  "id": "DNT01_01:384",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「きょうは　へんな　てんきだな",
+  "en": "Funny weather we're having today.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:384-383"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:388",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "せいてんなのに　そらから / あめのかわりに　きや　いわが / ふってきおる",
+  "en": "Clear blue sky, and instead of rain it's trees and rocks coming down.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:388-386"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:392",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "こんなひは　ふゆしか　さかなが / つれない　あのいけでも / なんか　つれそうだな",
+  "en": "On a day like this I might even catch something in that pond, and the fish there only bite in winter.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:392-390"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:399",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「このままじゃ　きょうは / さかなは　つれんようじゃの",
+  "en": "At this rate there will be no fish for me today.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:399-397"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:403",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "やっぱり　あのいけは / ふゆにならないと　まったく / ダメじゃの",
+  "en": "That pond's no good at all until winter comes, sure enough.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:403-401"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:407",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "こおりがはれば　シャケやら / ニジマスやら　こばんザメやら / いろいろ　つれるんだがな",
+  "en": "Once it ices over, you can catch all sorts: salmon, rainbow trout, remoras...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:407-405"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:415",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「はやく　ふゆになって / いけが　こおってくれんかなぁ / はらがへってしにそう～",
+  "en": "I wish winter would hurry up and freeze the pond. I'm staaarving!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:415-412"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:420",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「な　なんと　いきなり / ふゆに　なりおったか",
+  "en": "Wh-What's this? Winter, all of a sudden?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:420-418"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:423",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "・・・？ / まわりは　ふゆじゃないぞ",
+  "en": "...? It isn't winter anywhere else.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:423-422"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:427",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "まぁ　ええか / これで　あのいけで　さかなが / つれるんだからの",
+  "en": "Ah, well, who cares? Now I can catch fish in that pond.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:427-425"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:430",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "それにしても　きょうは / ほんとに　へんなひじゃの",
+  "en": "Even so, it really is a strange day today.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:430-429"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:460",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おお　こんなしまに / いけが　あるじゃねえか",
+  "en": "Hey, a pond! On a little island like this!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:460-458"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:464",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「でも　このいけのみずは / のめるのかな？",
+  "en": "But I wonder if this water is safe to drink?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:464-462"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:467",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "あつさで　のどが　カラカラ / なんだけど・・・",
+  "en": "It's so hot, my throat is bone dry...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:467-466"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:472",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「だいじょうぶ！ / この　アタイが　むねをはって / ほしょうするよ",
+  "en": "Don't you worry! I'll stick out my chest and vouch for it myself!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:472-469"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:476",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "この　いけからは / やまの　わきみずと　おなじ / においがするからね",
+  "en": "This pond smells just like the spring water up in the mountains, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:476-474"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:481",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・ただでさえ　からだが / おおきいのに　これいじょう / むねをはってどうするんだ？",
+  "en": "...You're big enough as it is. What're you sticking your chest out even more for?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:481-478"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:484",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なんかいったかい　アンタ",
+  "en": "Did you say something, dear?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:484-483"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:487",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「い　いえ　なんでも・・・",
+  "en": "N-No, dear, not a thing...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:487-486"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:492",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ふう　よかった / とりあえず　のみみずは / なんとかなりそうだね",
+  "en": "Phew, that's a relief. At least we won't have to worry about drinking water.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:492-489"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:500",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ちょっと　のどでも / うるおそうよ",
+  "en": "Let's stop and wet our throats a little.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:500-498",
+   "SIR02_01:588-586"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:507",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "つめたい　みずが / すごく　おいしい！",
+  "en": "The water's so cold! It's delicious!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:507-506",
+   "SIR02_01:554-553",
+   "SIR02_01:595-594"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:521",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルたちの / つかれが　とれた！",
+  "en": "Pal and the others feel refreshed!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:521-520",
+   "SIR02_01:609-608"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:610",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「こんどは　ひやあせがでたよ",
+  "en": "And now I've broken out in a cold sweat...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:610-609"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:640",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "からだじゅうに　やせいの / ちからが　みなぎってくる",
+  "en": "The power of wild nature surges through Pal's whole body.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:640-639",
+   "AAA03_01:278-277"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:693",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / イカを / てにいれた！",
+  "en": "Pal got a Squid!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:693-691"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:701",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / イカを / みつけた",
+  "en": "Pal found a Squid.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:701-699"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:708",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ち　ちょっと / はなしかけないでくれる",
+  "en": "C-Could you not t-talk to me just now?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:708-706"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:711",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "あ　あんまり　こわかったんで / はが　ガチガチなっちゃって",
+  "en": "I w-was so scared, my t-teeth won't stop chattering...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DNT01_01:711-710"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:714",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "う　うまく / しゃべれないんだ・・・",
+  "en": "I c-can't talk p-properly...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:714-713"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:720",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なんだか　ひどいめに / あったね / パル　ケガはないかい？",
+  "en": "Well, that was a nasty turn. Pal, you're not hurt, are you?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:720-717"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DNT01_01:725",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「どこだろうな　ここは？ / ま　なるようになるだろう",
+  "en": "Wonder where we are? Ah, well, things'll work out one way or another.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DNT01_01:725-723"
+  ],
+  "status": "done"
+ }
+]

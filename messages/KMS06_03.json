@@ -1,0 +1,44 @@
+[
+ {
+  "id": "KMS06_03:12",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「もうすぐだぜ / みんしゅうのパワーを / みせてやる！",
+  "en": "Almost there! We're gonna show 'em our people power!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_03:12-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_03:155",
+  "box": "speech",
+  "speaker": "ひとびと",
+  "by": "ひとびと",
+  "jp": "「やるぞ　やるぞ　やるぞ / やるぞ　やるぞ　やるぞ",
+  "en": "We'll beat them! We'll beat them! We'll beat them! We'll beat them! We'll beat them! We'll beat them!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS06_03:155-153"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_03:158",
+  "box": "text",
+  "speaker": "",
+  "by": "ひとびと",
+  "jp": "パルたちは / こころづよくなった！！",
+  "en": "Pal and the others took heart!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_03:158-157"
+  ],
+  "status": "done"
+ }
+]

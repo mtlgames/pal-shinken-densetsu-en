@@ -1,0 +1,156 @@
+[
+ {
+  "id": "EV_065:9",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「おう　パルくんか / ねむれないのか？",
+  "en": "Oh, it's you, Pal-kun. Can't sleep?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_065:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:12",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "おれも　なんだか / ねつけなくってな・・・",
+  "en": "I can't seem to drop off either...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_065:12-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:15",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "こうして　ずっと / うみを　みていたんだ",
+  "en": "I've just been standing here all this time, watching the sea.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_065:15-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:18",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "なぁ　パルくんは / だれかに　こいをしているか？",
+  "en": "Tell me, Pal-kun. Are you in love with somebody?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_065:18-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:21",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "・・・そういや　パルくんには / カオルってこが　いたっけな",
+  "en": "...Come to think of it, Pal-kun, you've got that girl Kaoru, haven't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_065:21-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:25",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "ちがうのか？ / ・・・まぁ　そんなことは / もんだいじゃない",
+  "en": "No? That's not it? ...Well, that doesn't really matter.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_065:25-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:28",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "ただ　ひとを　あいするのは / とても　いいことだ",
+  "en": "It's just that loving somebody is a very fine thing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_065:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:31",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "・・・たとえ　そのあいが / みのらなくとも・・・",
+  "en": "...Even if that love never comes to anything...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_065:31-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:35",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・ってな / うみが　おしえて / くれたんだよ",
+  "en": "...At least, that's what the sea taught me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_065:35-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:39",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルくんも　そのひとのために / できるかぎりのことを / やってみろ！",
+  "en": "You do everything you can for that somebody too, Pal-kun!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_065:39-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_065:218",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「な　なんだ！？",
+  "en": "Wh-What was that!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_065:218-217"
+  ],
+  "status": "done"
+ }
+]

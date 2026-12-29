@@ -1,0 +1,424 @@
+[
+ {
+  "id": "SCM02_01:314",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「せんちょうまるは　ミナトまちに / むかってるでやんす",
+  "en": "The Senchomaru's on course for Minato, aye!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:314-312"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:318",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "それまで　パルさんたちは / せんしつで　ゆっくり / やすんでくんさい",
+  "en": "Till we get there, you and your friends have yourselves a nice rest in the cabin, Pal-san.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:318-316"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:331",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「・・・ / ・・・たのしかったよ / ・・・ありがとう",
+  "en": "... ...Fun, that was. ...Thanks.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:331-328"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:378",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは　ぼうえんきょうを / のぞいた",
+  "en": "Pal looked through the telescope.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:378-377",
+   "SCM02_01:384-383",
+   "KZS01_03:285-284"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:380",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ほしが　きれいだ",
+  "en": "The stars are beautiful.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:380-380"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:387",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しかし　もやがかかっていて / とおくが　よくみえない",
+  "en": "But there's a haze, and it's hard to see anything far away.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:387-386"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:482",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル　きょうは / ちょっと　つかれたな / ゆっくり　やすもうぜ！",
+  "en": "Bit of a tiring day, huh, Pal? Let's have ourselves a nice long rest!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:482-479"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:487",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「な～にが　つかれたって？ / あんな　わかいこむすめに / でれぇ～と　しちゃってさ",
+  "en": "Tiiired, are you? From what? Drooling all over a young thing like that?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:487-484"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:492",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「かあちゃん！ / あ　あれは　あのむすめに / あやつられて　いたんだって！",
+  "en": "Ma! I-I told you, that girl was controlling me the whole time!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:492-489"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:497",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ほ～んとかな？ / ほんとは　あやつられてたフリを / してたんじゃないの",
+  "en": "Oh, reeeally? Are you sure you weren't just pretending to be controlled?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:497-494"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:501",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「かあちゃん　なにを / うたがってんだ？",
+  "en": "Ma, what are you getting all suspicious for?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:501-499"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:505",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "・・・そ　そうか / さては　あのこむすめに / ジェラシーかんじたんだろ？",
+  "en": "...Oh, I-I get it! You were jealous of that girl, bet your boots you were!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:505-503"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:509",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あのとき　やまのかみさんは / たいへん・・・",
+  "en": "You know, back then, Yamanokami-san was in a terrible...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:509-507"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:512",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ユキトッ！",
+  "en": "Yukito!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:512-511"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:517",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あっ　ごめん / やっぱり　こういうことは / いっちゃあ　マズイよね",
+  "en": "Oh! Sorry. I suppose that's not the sort of thing I should bring up, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:517-514"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:522",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだよ / おとなのせかいは / ムズカシイんだから！",
+  "en": "That's right. The world of grown-ups is a complicated place!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:522-519"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:526",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "はぁ～あ　アタイも / すこし　つかれたみたい / パル　すこし　やすもうよ",
+  "en": "Haaah... I think I'm a bit tired myself. Come on, Pal, let's have a little rest.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:526-524"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:530",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "やすみますか？",
+  "en": "Take a rest?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SCM02_01:530-530",
+   "SCM03_01:407-407",
+   "KKU02_08:9-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:593",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「だいじょうぶかい？ / さっきは　だいぶ / あるきまわったからさあ・・・",
+  "en": "Are you sure you're all right? You did an awful lot of walking back there...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:593-590"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:597",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ま　パルが　だいじょうぶだって / そういうんだからさ",
+  "en": "Eh, if Pal says he's all right, then he's all right.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:597-595"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:601",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクも　もうすこし　しおかぜに / あたっていたいな",
+  "en": "I think I'd like to stay out in the sea breeze a bit longer, too.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:601-599"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:604",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「じゃあ　そうしようか",
+  "en": "Well then, let's do that.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:604-603"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:723",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / つりざおを / てにいれた！",
+  "en": "Pal got a Fishing Rod!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:723-721",
+   "SCM02_01:755-753",
+   "KZS01_03:545-543",
+   "DJY01_02:68-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:729",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / つりざおを / みつけた",
+  "en": "Pal found a Fishing Rod.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:729-727",
+   "SCM02_01:761-759",
+   "KZS01_03:553-551",
+   "DJY01_02:77-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:787",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ふがしを / てにいれた！",
+  "en": "Pal got some Fugashi!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:787-785"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:793",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ふがしを / みつけた",
+  "en": "Pal found some Fugashi.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SCM02_01:793-791"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:801",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「たいへんなめに　あっちゃったなぁ / じょそうしたなんて　みんなには / ナイショだよ　ね！　ねってば！",
+  "en": "That was just awful. Don't tell anyone I dressed up as a girl, all right? All right!? Pal!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:801-798",
+   "SCM02_02:358-355",
+   "SCM02_03:324-321"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:805",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・うみは　ひろいねぇ",
+  "en": "...My, the sea is big, isn't it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:805-804",
+   "SCM02_02:362-361",
+   "SCM02_03:328-327"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SCM02_01:810",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ご　ごめんよ　かあちゃん / オレが　わるかったよぉ・・・",
+  "en": "I-I'm sorry, Ma! It was all my fault...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SCM02_01:810-808",
+   "SCM02_02:367-365",
+   "SCM02_03:333-331"
+  ],
+  "status": "done"
+ }
+]

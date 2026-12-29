@@ -1,0 +1,316 @@
+[
+ {
+  "id": "KKO02_02:25",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「ここは　ステータスやだ / ここでは　かくされた / ちからを　しることができる",
+  "en": "This is the Status Shop. Here you may learn of your hidden strengths.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:25-22",
+   "KKO03_12:25-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:28",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "しりたければ　そのろうかを / まっすぐ　わたっていけばよい",
+  "en": "If you wish to know them, proceed straight along that corridor.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_02:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:41",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「おのおのの　おもてには / あらわれぬ　かくされた / ちからを　しるために",
+  "en": "To learn the hidden strengths that do not show on the surface...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:41-38",
+   "KKO03_12:42-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:44",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "おのおのの　すがたをえがいた / かけじくを　しらべてみるがよい",
+  "en": "...examine the Hanging Scroll that bears each one's likeness.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_02:44-43",
+   "KKO03_12:45-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:57",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「ん？　なんじゃ？ / じぶんの　ちからが / わからんじゃと？",
+  "en": "Hm? What is it? You do not understand your own strengths?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:57-54",
+   "KKO03_12:58-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:61",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "ならば　とくと / きかしてしんぜよう / よいかな？",
+  "en": "Then I shall explain them to you in full. Are you ready?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "KKO02_02:61-59",
+   "KKO03_12:62-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:65",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "わかっておるので　あれば / じゅうぶんじゃ",
+  "en": "If you understand already, then all is well.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_02:65-64",
+   "KKO03_12:66-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:71",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "では　ゆくぞ / まずは　しんめい / これは　なまえじゃな / ヒトはみな　なまえがあるじゃろ",
+  "en": "Then let us begin. First, the Divine Name. That is simply your name. Every person has a name, yes?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:71-68",
+   "KKO03_12:72-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:75",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ぞくせいは　いわゆるそしつじゃ / いかずちに　つよかったりなどが / これでわかる",
+  "en": "Element is what one might call your nature. It tells you if you stand up well to Thunder, for instance.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:75-73",
+   "KKO03_12:76-74"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:80",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "こうげきりょくは / うでっぷしの　つよさじゃ / つよけりゃ　てきへの / ダメージが　あがる",
+  "en": "Attack is the strength of your arm. The stronger you are, the more damage you do to the enemy.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:80-77",
+   "KKO03_12:81-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:84",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ぼうぎょりょくは / てきのこうげきを　うけとめる / ガッツのことじゃ",
+  "en": "Defense is the guts it takes to stand up to an enemy's attack.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:84-82",
+   "KKO03_12:85-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:89",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "きようさは / そのまま　きようさじゃ / きようなヤツほど / こうげきをあてやすい",
+  "en": "Dexterity is just that: dexterity. The more dexterous you are, the more easily your attacks land.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:89-86",
+   "KKO03_12:90-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:94",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "すばやさは　つまり / みのこなしの　ことじゃ / こうげきする / はやさもあらわしておる",
+  "en": "Speed, in short, is how nimbly you move. It also shows how quickly you attack.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:94-91",
+   "KKO03_12:95-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:99",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうびは / じぶんのそうびする / どうぐの / なまえがひょうじされておる",
+  "en": "Equipment shows the names of the items you have equipped.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:99-96",
+   "KKO03_12:100-97"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:103",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ＬＶは / どのくらいせいちょうしたかを / あらわしておる",
+  "en": "LV shows how far you have grown.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:103-101",
+   "KKO03_12:104-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:107",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ちなみに　けいけんちじゃがな / どれくらい　ぼうけんしたかが / わかるんじゃ",
+  "en": "Experience, by the way, tells you how much adventuring you have done.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:107-105",
+   "KKO03_12:108-106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:110",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ＨＰは　じぶんのたいりょく / ＭＰは　きりょくじゃ",
+  "en": "HP is your stamina, and MP is your willpower.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:110-109",
+   "KKO03_12:111-110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:115",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "まきもの　とくしゅなじゅつは / あとなんかい　じゅつを / きたえれば　レベルがあがるかを / あらわしておるのじゃ",
+  "en": "Scrolls and special arts show how many more times you must practice an art before its level goes up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:115-112",
+   "KKO03_12:116-113"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:119",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ながながはなしたが・・・ / どうじゃ　じぶんのちからを / しった　かんそうは？",
+  "en": "That was a long lecture... So, how does it feel to know your own strengths?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KKO02_02:119-117",
+   "KKO03_12:120-118"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:122",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "まぁ　もういちど　じぶんを / みつめてみることじゃ",
+  "en": "Well, it does one good to take another look at oneself.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_02:122-121",
+   "KKO03_12:123-122"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KKO02_02:157",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・なにも　みえない / かんじられない・・・",
+  "en": "...Nothing can be seen. Nothing can be felt...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KKO02_02:157-156",
+   "KKO03_12:157-156"
+  ],
+  "status": "done"
+ }
+]

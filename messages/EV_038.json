@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_038:698",
+  "box": "speech",
+  "speaker": "ダビンチばばあ",
+  "by": "ダビンチばばあ",
+  "jp": "「まさか・・・そんな・・・ / わしの　ドリルマシーンが / こわれるなんて・・・",
+  "en": "It can't be... No... My Drill Machine, broken...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_038:698-695"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_038:711",
+  "box": "speech",
+  "speaker": "ダビンチばばあ",
+  "by": "ダビンチばばあ",
+  "jp": "「わらっておる / やまが　わらっておる！",
+  "en": "It's laughing! The mountain is laughing!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_038:711-709"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_038:741",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「あつっ！",
+  "en": "Hot, hot!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_038:741-740"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_038:744",
+  "box": "speech",
+  "speaker": "ダビンチばばあ",
+  "by": "ダビンチばばあ",
+  "jp": "「ぎゃあ～っ！",
+  "en": "Gyaaah!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_038:744-743"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_038:748",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「なにやってんだ　パル！ / いそいで　のぼらなきゃ！",
+  "en": "What are you doing, Pal!? We have to climb, quickly!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_038:748-746"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_038:814",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「はやく　はやく！",
+  "en": "Hurry! Hurry!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_038:814-813"
+  ],
+  "status": "done"
+ }
+]

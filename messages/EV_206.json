@@ -1,0 +1,128 @@
+[
+ {
+  "id": "EV_206:28",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「わたしと　たたかう　つもりか？",
+  "en": "Do you intend to fight me?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_206:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_206:30",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "おまえは　みにくい",
+  "en": "You are ugly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_206:30-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_206:32",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "いやしい　こえ",
+  "en": "A vulgar voice.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_206:32-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_206:34",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "ふけつな　におい",
+  "en": "An unclean smell.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_206:34-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_206:36",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "やばんな　こころ・・・",
+  "en": "A savage heart...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_206:36-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_206:39",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "おまえは　このカミのせいいきに / ふさわしくない",
+  "en": "You are not worthy of this sacred ground of the gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_206:39-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_206:41",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "だが　カミは　かんだいだ",
+  "en": "But a god is generous.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_206:41-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_206:44",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "けなげな　おまえのレベルに / わたしが　あわせてやろう",
+  "en": "You try so very hard. I shall lower myself to your level.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_206:44-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_206:46",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "すがたを　えらぶがいい",
+  "en": "Choose the form I am to take.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_206:46-46"
+  ],
+  "status": "done"
+ }
+]

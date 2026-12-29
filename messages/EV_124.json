@@ -1,0 +1,44 @@
+[
+ {
+  "id": "EV_124:92",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「いま　なにか　おっこったぞ！",
+  "en": "Something just fell out of the sky!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_124:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_124:94",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "あれは　まさか・・・",
+  "en": "That couldn't be...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_124:94-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_124:96",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "とにかく　いってみよう　パル",
+  "en": "Anyhow, let's go have a look, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_124:96-96"
+  ],
+  "status": "done"
+ }
+]

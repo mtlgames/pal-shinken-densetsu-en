@@ -1,0 +1,58 @@
+[
+ {
+  "id": "KMS07_03:19",
+  "box": "speech",
+  "speaker": "コロンブスたいし",
+  "by": "コロンブスたいし",
+  "jp": "「なにぃ！？ / ノストラダムスさまが / なくなられた！？",
+  "en": "What!? Nostradamus-sama has passed away!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_03:19-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_03:23",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "・・・・・・・・・・・・・・・ / ・・・・・・・・・・・・・・・ / ・・・・・・・・・・・・・・・",
+  "en": "............... ............... ...............",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_03:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_03:26",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "どこへ　しゅうしょくしようかと / かんがえちゅうなんだ",
+  "en": "I'm busy thinking about where to look for a job.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_03:26-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_03:28",
+  "box": "text",
+  "speaker": "",
+  "by": "コロンブスたいし",
+  "jp": "ほうっておいてくれ",
+  "en": "Leave me alone.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_03:28-28"
+  ],
+  "status": "done"
+ }
+]

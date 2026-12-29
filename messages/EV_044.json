@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_044:282",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「うわわわっ！",
+  "en": "Uwawawah!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_044:282-281"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_044:285",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「うわ～！",
+  "en": "Uwaaah!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_044:285-284"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_044:297",
+  "box": "speech",
+  "speaker": "モナリザじじい",
+  "by": "モナリザじじい",
+  "jp": "「とまらん　とまらんー！",
+  "en": "It won't stop! It won't stooop!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_044:297-296"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_044:301",
+  "box": "text",
+  "speaker": "",
+  "by": "モナリザじじい",
+  "jp": "これじゃ　だいじなきかいが / こわれてしまう！ / せいぎょできん！",
+  "en": "My precious machine will break at this rate! I can't control it!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_044:301-299"
+  ],
+  "status": "done"
+ }
+]

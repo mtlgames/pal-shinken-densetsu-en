@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_014:22",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・ごめんね　とつぜん / なんだか　とても / こわくなってしまって・・・",
+  "en": "...I'm sorry I ran off. I just got so scared all of a sudden...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_014:22-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_014:33",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「な　なに？ / このおと・・・？",
+  "en": "Wh-what? What's that sound...?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_014:33-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_014:439",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「キャ～ッ！",
+  "en": "Eeeek!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_014:439-438"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_014:677",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「キャ～ッ！ / たすけて！ / たすけて　ユキトくん！",
+  "en": "Eeeek! Help me! Help me, Yukito-kun!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_014:677-674"
+  ],
+  "status": "done"
+ }
+]

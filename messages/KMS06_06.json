@@ -1,0 +1,46 @@
+[
+ {
+  "id": "KMS06_06:489",
+  "box": "speech",
+  "speaker": "りんじアルバイト",
+  "by": "りんじアルバイト",
+  "jp": "「いらっしゃいませ！",
+  "en": "Welcome!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS06_06:489-488"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_06:514",
+  "box": "speech",
+  "speaker": "りんじアルバイト",
+  "by": "りんじアルバイト",
+  "jp": "「いらっしゃいませ！",
+  "en": "Welcome!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_06:514-513",
+   "KMS06_06:522-521"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS06_06:767",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "うすぐらくてシーンとしている / ちょっと　きみがわるいので / はいるのをためらった・・・",
+  "en": "It was dim and dead silent inside. It felt a little creepy, so Pal hesitated to go in...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS06_06:767-765",
+   "KMS07_06:561-559"
+  ],
+  "status": "done"
+ }
+]

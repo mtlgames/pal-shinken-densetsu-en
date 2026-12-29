@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_208:134",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「おまえは　おどろく / そして　きょうふする",
+  "en": "You will be astonished. And then you will know terror.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_208:134-132"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_208:138",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "いまのは　わたしが / そうぞうした　もののひとつに / すぎん",
+  "en": "What you saw just now is merely one of the things I have created.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_208:138-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_208:141",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "そして　おまえも　また / そのひとつに　すぎない",
+  "en": "And you, too, are merely one of them.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_208:141-140"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_208:144",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "おまえは / よくできた　さくひんだ",
+  "en": "You are a well-made work.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_208:144-143"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_208:147",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "それほど　カオルが　ほしいなら / くれてやる",
+  "en": "If you want Kaoru so badly, I will let you have her.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_208:147-146"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_208:180",
+  "box": "speech",
+  "speaker": "ゼウス",
+  "by": "ゼウス",
+  "jp": "「どれでも　きにいったのを / もっていけばいい",
+  "en": "Take whichever one you like.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_208:180-178"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_208:184",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウス",
+  "jp": "わたしは　わたしのカオルと / ちぎりをかわし　あらたな / さくひんを　つくる",
+  "en": "I shall be joined with my own Kaoru, and make a new work.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_208:184-182"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_208:188",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウス",
+  "jp": "このほしを　すべて　むに / もどしたのち　ふたたび / ヒトとなのる　せいめいをな",
+  "en": "Once I have returned all of this star to nothing, I shall again make life that calls itself human.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_208:188-186"
+  ],
+  "status": "done"
+ }
+]

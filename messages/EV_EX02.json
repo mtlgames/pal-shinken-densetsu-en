@@ -1,0 +1,408 @@
+[
+ {
+  "id": "EV_EX02:556",
+  "box": "speech",
+  "speaker": "ピカール",
+  "by": "ピカール",
+  "jp": "「うまれたぞ！",
+  "en": "We have a birth!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:556-555"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:559",
+  "box": "text",
+  "speaker": "",
+  "by": "ピカール",
+  "jp": "ライトしまいが　おめでただっ！ / あら？",
+  "en": "It's a happy event for the Wright Sisters! ...Huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:559-558"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:563",
+  "box": "speech",
+  "speaker": "ダーウィン",
+  "by": "ダーウィン",
+  "jp": "「おいおい・・・あわてんでいいよ / ゆっくりしゃべってくれ",
+  "en": "Now, now... There's no need to panic. Speak slowly, if you please.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:563-561"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:568",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「つまり　うまれたのね / で　しまいのどっち？ / あね？　それともいもうと？",
+  "en": "In other words, the baby's here. So, which sister? The older one? Or the younger one?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:568-565"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:572",
+  "box": "speech",
+  "speaker": "ピカール",
+  "by": "ピカール",
+  "jp": "「オホン！　おどろくなかれ / しまいとも　ほぼどうじに・・・",
+  "en": "Ahem! Prepare to be amazed! Both sisters, at almost the very same time...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX02:572-570"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:580",
+  "box": "speech",
+  "speaker": "ガリレオ",
+  "by": "ガリレオ",
+  "jp": "「おとこか　おんなか？",
+  "en": "Boys or girls?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:580-579"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:584",
+  "box": "speech",
+  "speaker": "ピカール",
+  "by": "ピカール",
+  "jp": "「な　なんと！ / ４にんとも　おんな！",
+  "en": "W-Would you believe it! All four of them are girls!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:584-582"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:587",
+  "box": "speech",
+  "speaker": "ニュートン",
+  "by": "ニュートン",
+  "jp": "「４にん？",
+  "en": "Four?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:587-586"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:590",
+  "box": "speech",
+  "speaker": "ピカール",
+  "by": "ピカール",
+  "jp": "「そう　ふたごが　ふたくみ",
+  "en": "That's right! Two pairs of twins!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:590-589"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:593",
+  "box": "speech",
+  "speaker": "いちどう",
+  "by": "いちどう",
+  "jp": "「おい　おい　おい　おい　おい",
+  "en": "Hey, hey, hey, hey, hey!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX02:593-592"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:607",
+  "box": "speech",
+  "speaker": "ピカール",
+  "by": "ピカール",
+  "jp": "「あねのほうが　２じ　３６ぷん / ２８１０グラムと / ２７３５グラム",
+  "en": "The older sister, at 2:36: 2,810 grams and 2,735 grams!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:607-604"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:611",
+  "box": "text",
+  "speaker": "",
+  "by": "ピカール",
+  "jp": "いもうとは　２じ　３８ぷん / ３０５０グラムと / ２９４０グラム",
+  "en": "The younger sister, at 2:38: 3,050 grams and 2,940 grams!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:611-609"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:613",
+  "box": "text",
+  "speaker": "",
+  "by": "ピカール",
+  "jp": "４にんとも　ごたいまんぞく！",
+  "en": "And all four are perfectly healthy!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:613-613"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:616",
+  "box": "speech",
+  "speaker": "いちどう",
+  "by": "いちどう",
+  "jp": "「お～～～～～～～～～～～っ！",
+  "en": "Ohhhhhhhhhhh!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX02:616-615"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:630",
+  "box": "speech",
+  "speaker": "エジソン",
+  "by": "エジソン",
+  "jp": "「じゃあ　ミーは　たっぷりと / おもちゃを　つくっておこう",
+  "en": "Then yours truly had better get busy building a whole lot of toys!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:630-628"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:634",
+  "box": "speech",
+  "speaker": "スチーブンソン",
+  "by": "スチーブンソン",
+  "jp": "「オレは　こどもようのきしゃを / つくってやる",
+  "en": "Me, I'll build 'em a kid-sized steam train.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX02:634-632"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:643",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「おんなのこなんだから　やっぱり / ベビーふくが　いいわよ",
+  "en": "They're girls, so baby clothes would be best, of course.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX02:643-641"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:652",
+  "box": "speech",
+  "speaker": "ガリレオ",
+  "by": "ガリレオ",
+  "jp": "「・・・おんなのこか / どうも　かってが　わからん",
+  "en": "...Girls, hm? I admit it, I am quite out of my depth.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:652-650"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:656",
+  "box": "speech",
+  "speaker": "エジソン",
+  "by": "エジソン",
+  "jp": "「いったい　どんなものを / よろこぶのだろうか・・・・",
+  "en": "What in the world do little girls like? Yours truly has to wonder...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:656-654"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:660",
+  "box": "speech",
+  "speaker": "ニュートン",
+  "by": "ニュートン",
+  "jp": "「わたしは　べんきょうを / おしえて　あげるわ",
+  "en": "I shall teach them their lessons.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX02:660-658"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:669",
+  "box": "speech",
+  "speaker": "スチーブンソン",
+  "by": "スチーブンソン",
+  "jp": "「べんきょう　なんかいい / こどもは　げんきであれば・・・",
+  "en": "Who needs lessons? As long as a kid's full of pep...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:669-667"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:673",
+  "box": "speech",
+  "speaker": "ダーウィン",
+  "by": "ダーウィン",
+  "jp": "「うむ　そのとおり / げんきが　いちばんだな",
+  "en": "Mm, precisely. Being full of pep comes first.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:673-671"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:676",
+  "box": "speech",
+  "speaker": "エジソン",
+  "by": "エジソン",
+  "jp": "「ゆうきが　あって　つよくて",
+  "en": "And full of courage, and strong...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:676-675"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:680",
+  "box": "speech",
+  "speaker": "ワット",
+  "by": "ワット",
+  "jp": "「・・・もう / おんなのこ　だってば！",
+  "en": "...Oh, honestly! They're girls, I tell you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:680-678"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:684",
+  "box": "speech",
+  "speaker": "ガリレオ",
+  "by": "ガリレオ",
+  "jp": "「やさしい　こころのもちぬしに / なると　いいのう・・・",
+  "en": "I hope they grow up to have kind hearts...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:684-682"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:687",
+  "box": "speech",
+  "speaker": "ピカール",
+  "by": "ピカール",
+  "jp": "「あいつのように・・・",
+  "en": "Just like him...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX02:687-686"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:695",
+  "box": "speech",
+  "speaker": "ピカール",
+  "by": "ピカール",
+  "jp": "「・・・あ　いかん / じゃ　となりのこしつにも / しらせに　いかなくちゃ！",
+  "en": "...Oh, shoot! I've got to go and tell the private room next door, too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX02:695-692"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:699",
+  "box": "text",
+  "speaker": "",
+  "by": "ピカール",
+  "jp": "オレたちより　じゅうしょうだし / いつも　いつも　ひとりで / さびしがってるからな",
+  "en": "He's hurt worse than us, and he's always, always lonely, all by himself in there.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX02:699-697"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX02:746",
+  "box": "speech",
+  "speaker": "かんごふ",
+  "by": "かんごふ",
+  "jp": "「はい　みなさん！ / けんしんのじかんですよ",
+  "en": "All right, everyone! Time for your checkups.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX02:746-744"
+  ],
+  "status": "done"
+ }
+]

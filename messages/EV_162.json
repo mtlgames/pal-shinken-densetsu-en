@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_162:39",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「あぁ　あなたがパルさんですね / おはなしは　スズキさんから / きいています",
+  "en": "Ah, so you're Pal-san. Suzuki-san has told us all about you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_162:39-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_162:41",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "さぁ　どうぞ　おとおりください",
+  "en": "Please, go right on through.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_162:41-41"
+  ],
+  "status": "done"
+ }
+]

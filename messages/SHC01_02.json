@@ -1,0 +1,44 @@
+[
+ {
+  "id": "SHC01_02:41",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「このかんじょうマシーンが / ヘルスセンターの　のりものを / あやつっていたんだ！",
+  "en": "This Emotion Machine was controlling the rides at the Health Center!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_02:41-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_02:44",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あわだってんぞ",
+  "en": "Hey, it's foaming up!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_02:44-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_02:49",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「すごい　いきおいだね / いつばくはつするか / わからないよ",
+  "en": "Goodness, look at it go! It could explode any second.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_02:49-46"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "SIR01_07:45",
+  "box": "speech",
+  "speaker": "じゅうぎょういん",
+  "by": "じゅうぎょういん",
+  "jp": "「いらっしゃいませ！",
+  "en": "Welcome!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_07:45-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_07:49",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅうぎょういん",
+  "jp": "ダンジョンマニアのいこいのば / ぼうけんしゃのやどに / ようこそ！",
+  "en": "Welcome to the Adventurers' Inn, where dungeon maniacs come to relax!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_07:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_07:52",
+  "box": "text",
+  "speaker": "",
+  "by": "じゅうぎょういん",
+  "jp": "１ぱく　￥{var:01065601}になります / おとまりになりますか？",
+  "en": "One night is ￥{var:01065601}. Will you be staying the night?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SIR01_07:52-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_07:181",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01225601}ですね？",
+  "en": "{var:01225601}, is it?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_07:181-180"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_07:185",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "{var:01235601}にんまえで / ￥{var:01065601}に / なりますが　よろしいですか？",
+  "en": "An order for {var:01235601} will be ￥{var:01065601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SIR01_07:185-183"
+  ],
+  "status": "done"
+ }
+]

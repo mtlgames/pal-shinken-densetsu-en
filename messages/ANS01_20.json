@@ -1,0 +1,32 @@
+[
+ {
+  "id": "ANS01_20:73",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01085601}ですね？",
+  "en": "{var:01085601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_20:73-72",
+   "ZAS01_05:73-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_20:77",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01095601}こで / ￥{var:010A5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01095601} for ￥{var:010A5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS01_20:77-75",
+   "ZAS01_05:77-75"
+  ],
+  "status": "done"
+ }
+]

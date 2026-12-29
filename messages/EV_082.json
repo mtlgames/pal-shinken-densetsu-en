@@ -1,0 +1,240 @@
+[
+ {
+  "id": "EV_082:16",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あ～ぁ　ばくはつしちゃった",
+  "en": "Ohhh... It blew up.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:16-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:20",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そんなことより　ほら / あれを　みなよ",
+  "en": "Never mind that. Look, over there!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:20-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:34",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・あっ！ / ふなつきばが　こわれてる！ / ・・・ど　どうしよう",
+  "en": "...Oh! The pier is destroyed! ...Wh-What do we do?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:34-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:37",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "これじゃ　カミシマに / かえれないよ",
+  "en": "Now we can't get back to Kamishima.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_082:37-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:111",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・あっ！？",
+  "en": "...Hey!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:111-110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:115",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "やっぱ　そうだ / ここは　にんげんのほようじょ / なんだよな",
+  "en": "I knew it! This here's a holiday resort for humans, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:115-113"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:119",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "・・・て　ことは / インバも　このちかくに / あるはずだ",
+  "en": "...Which means Inba's got to be someplace near here, too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:119-117"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:122",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「インバ？",
+  "en": "Inba?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:122-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:125",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「カミさまたちのほようじょさ",
+  "en": "It's the holiday resort for us gods.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:125-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:129",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "パル　ユキト　よろこべ！ / カミシマへ / かえることができるぜ！",
+  "en": "Pal, Yukito, good news! We can get back to Kamishima!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:129-127"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:132",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ホント？",
+  "en": "Really?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:132-131"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:137",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おう！ / インバから　カミのクニへいけば / しちふくじんさまたちにあえる",
+  "en": "You bet! From Inba we can go to the Land of the Gods, and that's where the Seven Lucky Gods are!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:137-134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:142",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "しちふくじんさまたちなら / おれたちを　カミシマへもどす / なんざ　あさめしまえって / すんぽうよ",
+  "en": "And for the Seven Lucky Gods, sending us back to Kamishima's a piece of cake. That's how it works, see?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:142-139"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:145",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なるほど　さすがだね　アンタ！",
+  "en": "I see! That's my clever husband!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:145-144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:150",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「よっしゃ！ / そうと　きまれば　さっそく / インバに　むかおうじゃねぇか",
+  "en": "All right! That settles it. Let's get ourselves over to Inba, right now!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:150-147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:154",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「だけど　アンタたち / きっと　おどろくよ",
+  "en": "You two are in for quite a surprise, though.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_082:154-152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_082:162",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「まぁ　それは / ついてからのおたのしみ！ / はやく　さきに　すすもうぜ！",
+  "en": "Eh, you'll find out when we get there! Come on, let's get moving!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_082:162-159"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "SKR01_04:57",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01075601}ですね？",
+  "en": "{var:01075601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_04:57-56",
+   "SKR01_10:61-60",
+   "SKR02_04:57-56",
+   "SKR02_09:61-60",
+   "SKR03_04:57-56",
+   "SKR03_09:61-60",
+   "MNT01_06:61-60",
+   "MNT02_06:61-60",
+   "KMS03_05:69-68",
+   "ANS03_20:69-68",
+   "ZAS01_07:66-65",
+   "ZAS01_08:66-65",
+   "SNB01_09:61-60",
+   "KMS04_05:69-68",
+   "KMS05_05:69-68",
+   "MNT03_06:61-60",
+   "ANS02_13:69-68",
+   "ZAS02_05:71-70",
+   "ZAS02_07:66-65",
+   "ZAS02_08:66-65",
+   "KMS07_05:69-68"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_04:61",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01085601}こで / ￥{var:01095601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01085601} for ￥{var:01095601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SKR01_04:61-59",
+   "SKR02_04:61-59",
+   "SKR03_04:61-59",
+   "KMS03_05:73-71",
+   "ANS03_20:73-71",
+   "KMS04_05:73-71",
+   "KMS05_05:73-71",
+   "ANS02_13:73-71",
+   "ZAS02_05:75-73",
+   "KMS07_05:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_04:96",
+  "box": "speech",
+  "speaker": "あんないにん",
+  "by": "あんないにん",
+  "jp": "「ここは　てんぼうだいです",
+  "en": "This is the observation deck.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_04:96-95",
+   "SKR02_04:96-95",
+   "SKR03_04:96-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_04:100",
+  "box": "text",
+  "speaker": "",
+  "by": "あんないにん",
+  "jp": "ぼうえんきょうを　のぞくと / うつくしい　サクランのまちの / けしきが　みわたせます",
+  "en": "If you look through the telescope, you can enjoy a lovely view over the whole town of Sakuran.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SKR01_04:100-98",
+   "SKR02_04:100-98",
+   "SKR03_04:100-98"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SKR01_04:102",
+  "box": "text",
+  "speaker": "",
+  "by": "あんないにん",
+  "jp": "ぜひ　いちど　ごらんください",
+  "en": "Please, do take a look.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SKR01_04:102-102",
+   "SKR02_04:102-102",
+   "SKR03_04:102-102"
+  ],
+  "status": "done"
+ }
+]

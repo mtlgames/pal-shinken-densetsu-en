@@ -1,0 +1,464 @@
+[
+ {
+  "id": "EV_185:115",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「よくも　ニセモノを / つかませおって！",
+  "en": "How dare you palm off a fake on me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_185:115-113"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:206",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「きさまも　ようなしだ！",
+  "en": "You are of no more use to me, either!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_185:206-205"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:264",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ピ　ピーコ！",
+  "en": "P-Piko!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_185:264-263"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:271",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル　すまない！",
+  "en": "Pal, I'm sorry!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_185:271-270"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:327",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「・・・ククク / このわしが　ここまで / おいつめられようとはな・・・",
+  "en": "...Heh heh heh. To think that I would be cornered like this...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:327-324"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:330",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "しかし　よちとは / ふしぎなものよ",
+  "en": "Yet foresight is a curious thing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:330-329"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:335",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "しらぬものには　ばんのうとも / おもえよう　このちからも / ただそれだけでは / なににもならぬ",
+  "en": "Those who do not know it may think it almighty. But even this power, by itself, amounts to nothing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:335-332"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:338",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "みとおした　みらいを / おもうようにできるだけの・・・",
+  "en": "To shape the future one has foreseen as one wishes, one must have...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:338-337"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:340",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "えいちと！",
+  "en": "Wisdom!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:340-340"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:342",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "ちからと！",
+  "en": "Strength!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:342-342"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:345",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "しんねんとが　あってこそ / はじめて　いみをもつものなのだ",
+  "en": "And conviction! Only with all of these does foresight have any meaning.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:345-344"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:347",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "・・・・・・さて",
+  "en": "......Now then.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:347-347"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:351",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "カミとのたたかいに / やぶれた　わしは / ビジョンを　みた・・・",
+  "en": "After I was defeated in the battle with the gods, I saw a vision...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:351-349"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:356",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "それは　やがてあらわれる / うんめいのしょうじょ / カミにたいする　きりふだである / カオルのことであった",
+  "en": "It was of the Girl of Destiny, who would one day appear. Our trump card against the gods. It was of Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:356-353"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:361",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "そして　おまえたちが / カオルをうばうべく / カミから　つかわされることも / わかった",
+  "en": "And I learned that you, too, would be sent by the gods to steal Kaoru away.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:361-358"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:366",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "そしてときはきた / わしは　もてるちからで / れんぽうせいふを　りようして / いいんかいを　そしきした",
+  "en": "Then the time came. With all the power I had, I made use of the Federal Government and formed the Committee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:366-363"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:369",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "あとは　おまえたちの / しるところだ・・・",
+  "en": "The rest you know...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:369-368"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:373",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "しかしどうだ！ / きりふだである　カオルを / わがてに　おさめようとも・・・",
+  "en": "But look what came of it! Even with Kaoru, our trump card, in my grasp...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:373-371"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:377",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "じんるいのみらいのビジョンは / ぜつぼうと　はめつを / うつすのみであった・・・",
+  "en": "The vision of humankind's future showed me only despair and ruin...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:377-375"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:381",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "であればこそ！ / ぜんじんるいを　カミとの / けっせんに　おもむかせ",
+  "en": "That is the very reason! To send all of humankind into the decisive battle with the gods...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:381-379"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:385",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "はかりしれぬ　きょうふから / じんるいを　かいほうするための / しはい！",
+  "en": "To set humankind free from a fear beyond measure... For that, I had to rule!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:385-383"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:390",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "そして　きょうだいなカミの / せいしんをも　こんらんさせる / じんるいのきりふだ / かんじょうマシーン！",
+  "en": "And humankind's trump card, which confounds even the minds of the mighty gods: the Emotion Machine!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:390-387"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:394",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "すべては　このわしが / もてるすべてのえいちを / かたむけて　かんせいさせた",
+  "en": "All of it was my own work, brought to completion with all the wisdom I possess.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:394-392"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:397",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "じんるいきゅうさいの / シナリオだったのだ！",
+  "en": "It was my scenario for the salvation of humankind!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:397-396"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:399",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "そして　わしはみた！",
+  "en": "And then I saw it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:399-399"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:404",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "すべてのじんるいが / そのひとみに　きぼうをたたえ / いきいきと　おのれのせいを / いとなむ　みらいのビジョンを！",
+  "en": "A vision of the future, where all people live their own lives to the full, with hope shining in their eyes!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:404-401"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:408",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "わがけいかくを　おそれる / カミによって　はけんされた / きさまらは　じつによくやった",
+  "en": "You were sent by the gods, who feared my plan. And you have done your work well indeed.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:408-406"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:413",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "わしをここまで　おいつめたのだ / てきながら　みごとなものよ / てんじょうのカミも / さぞや　ほくそえんでおろう",
+  "en": "You have driven me this far. For enemies, you are admirable. The gods in heaven must be gloating.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:413-410"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:416",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "・・・ククク / しかし　ふしぎだのう",
+  "en": "...Heh heh heh. And yet, how strange.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:416-415"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:420",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "それでも / じんるいのビジョンは / はんえいを　うつしておるぞ",
+  "en": "Even now, my vision of humankind shows it flourishing.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:420-418"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:424",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "どうやら　このわしに / たおされるのが　きさまらの / うんめいだったらしいな",
+  "en": "It would seem that your destiny was to be struck down by me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:424-422"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:429",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "さあ　きさまらのみらいを / おしえてやったぞ / あらがえるものならば / あらがってみせるがよい！",
+  "en": "There. I have told you your future. If you can defy it, then let me see you defy it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_185:429-426"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_185:433",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "わしのように　みらいを / かえることが　できるかな？ / ククク・・・いくぞ！！",
+  "en": "Can you change the future, as I have done? Heh heh heh... Here I come!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_185:433-431"
+  ],
+  "status": "done"
+ }
+]

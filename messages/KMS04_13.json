@@ -1,0 +1,86 @@
+[
+ {
+  "id": "KMS04_13:12",
+  "box": "speech",
+  "speaker": "カオルのおばさん",
+  "by": "カオルのおばさん",
+  "jp": "「ひい　ふう　みい　よ / よ・・・よ　よ？ / ひい　ふう　みい・・・",
+  "en": "One, two, three, f-- f... f-four? One, two, three...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_13:12-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_13:15",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "そのかずに　わざわいあれ / ３になって　でなおしてこい",
+  "en": "A curse upon that number! Come back when you are three.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_13:15-14"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_13:70",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「もう　はいるひつようはないよ",
+  "en": "There's no need to go in there anymore.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_13:70-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_13:74",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あっ　かいだんだ",
+  "en": "Oh, there's a staircase.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_13:74-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_13:78",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なかに / だれかいるんじゃねぇか",
+  "en": "You think somebody's in there?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS04_13:78-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS04_13:81",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「いってみようかね　パル",
+  "en": "Let's go and see, shall we, Pal?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS04_13:81-80"
+  ],
+  "status": "done"
+ }
+]

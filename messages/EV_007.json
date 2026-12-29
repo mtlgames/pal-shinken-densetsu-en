@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_007:35",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「そうだ　パル！ / ユキトくんに　たのんでみましょ",
+  "en": "I know, Pal! Let's try asking Yukito-kun!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_007:35-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_007:38",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "きっと　だいじょうぶよ / どうぶつが　すごくすきだから",
+  "en": "I'm sure it'll be fine. He really loves animals.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_007:38-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_007:42",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "いまは　じゅけんべんきょうで / あたまが　いっぱいだろうけど / わたしが　たのめば・・・",
+  "en": "I bet all he can think about right now is studying for his entrance exams, but if I'm the one asking...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_007:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_007:44",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "うん　だいじょうぶ！",
+  "en": "Yes, it'll be fine!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_007:44-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_007:46",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "きっと　おまえをかってくれるわ",
+  "en": "I'm sure he'll take you in.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_007:46-46"
+  ],
+  "status": "done"
+ }
+]

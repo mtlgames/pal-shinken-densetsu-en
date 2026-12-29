@@ -1,0 +1,352 @@
+[
+ {
+  "id": "SIR01_12:34",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「いらっしゃいませ！ / ダンジョンや　へようこそ！！",
+  "en": "Welcome! Welcome to the Dungeon Shop!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:34-32"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:39",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "ここは / シイラかんこうきょうかいが / ほこる / きょういのダンジョンです！",
+  "en": "This is the pride of the Shiira Tourist Association, the Dungeon of Wonders!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:39-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:43",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "にゅうじょうりょうは / ￥{var:01055601}になります / やってみますか？",
+  "en": "Admission is ￥{var:01055601}. Would you like to give it a try?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SIR01_12:43-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:50",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ありがとうございます！",
+  "en": "Thank you very much!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:50-50"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:54",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ただし　はいってきた / いりぐちから / そとへでてしまうと",
+  "en": "Please note that if you go back out through the entrance you came in by...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:54-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:58",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "また￥を　いただきませんと / はいれませんので / きをつけてください",
+  "en": "...we can't let you in again unless you pay again, so do be careful.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:58-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:61",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "それから　なかにはアイテムが / いっぱいおちていますが",
+  "en": "Also, there are lots of items lying around inside, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:61-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:65",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "よっぽど　めがよくないと / わかりませんので / よ～く　さがしてくださいね",
+  "en": "...you need really sharp eyes to spot them, so please look veeery carefully.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:65-63"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:67",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "いっぱい　もってってくださいよ",
+  "en": "Help yourself to as many as you can find!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:67-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:69",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "では！　ごゆっくりと！",
+  "en": "Well then! Take your time and enjoy!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_12:69-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:78",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "そうですか・・・ / ではまたの　きかいに / ごりようください・・・",
+  "en": "I see... Then we hope to serve you some other time...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_12:78-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:82",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "おきゃくさまの　おてもちでは / にゅうじょう　できません",
+  "en": "I'm afraid you don't have enough money with you to go in.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:82-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:93",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「よやくをいれた / ホッターだが・・・",
+  "en": "The name is Hotter. I have a reservation...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:93-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:98",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「ホッターさまですね / では　どうぞ / ごりようください！",
+  "en": "Hotter-sama, yes. Please, go right in!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_12:98-95"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:104",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「さぁ！　どうぞ / きょういのダンジョンへ！",
+  "en": "Now then! Step right into the Dungeon of Wonders!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_12:104-102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:161",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「はい！　おつかれさまでした！ / また　ごひいきに / おねがいしますよ！",
+  "en": "There we are! Well done in there! We hope you'll come and see us again!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_12:161-158"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:169",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「はい！　おつかれさまでした！ / また　ごひいきに / おねがいしますよ！",
+  "en": "There we are! Well done in there! We hope you'll come and see us again!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:169-166"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:173",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「やっぱり　ダンジョンは / サイコ～！",
+  "en": "Dungeons really are the BEST!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:173-171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:177",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "てんいんくん！ / さっそく　じかいのぶんを / よやくさせてもらうよ！",
+  "en": "My good man! I'd like to reserve my next visit right away!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:177-175"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:180",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「ありがとうございます！",
+  "en": "Thank you very much!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:180-179"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:183",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "ホッターは / ￥５００を　しはらった！",
+  "en": "Hotter paid ￥500!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_12:183-182"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:191",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「いや～　おきゃくさん / なかなか　ゆうきが / おありでいらっしゃる",
+  "en": "My, my! You are quite the courageous one, aren't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:191-188"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:194",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "また　ごひいきに / おねがいしますよ！",
+  "en": "We hope you'll come and see us again!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_12:194-193"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:231",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「こっちじゃないよ　パル",
+  "en": "It isn't this way, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_12:231-230"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_12:235",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「はやく　ダンジョンってやつに / いってみようぜ",
+  "en": "Let's hurry up and see what this dungeon thing's all about.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_12:235-233"
+  ],
+  "status": "done"
+ }
+]

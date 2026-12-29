@@ -1,0 +1,1035 @@
+[
+ {
+  "id": "SIR01_01:440",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「おや？　また　りくのひとが / つれてこられたのか・・・ / しょうがないなあ",
+  "en": "Oh? Another land person got dragged down here? What a nuisance...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:440-437"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:444",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "どこを　さがしても / いやしないって / でんせつのゆうしゃなんて",
+  "en": "Search all you like, there's no such thing as that legendary hero.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:444-442"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:457",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「あら　おにいさん　いいおとこ / ひょっとして　りくから / つれてこられたの？",
+  "en": "Ooh, hello, handsome. Did you get brought down here from the land, by any chance?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:457-454"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:459",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "さいきん　おおいのよねぇ",
+  "en": "There's been a lot of that lately.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:459-459"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:464",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "でんせつの　ゆうしゃと / まちがわれちゃって / ここに　つれてこられる / ひとって！",
+  "en": "People getting mistaken for the legendary hero and hauled all the way down here, I mean!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:464-461"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:476",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「おや　こんにちは　りくのひと / ここは　うみのそこのまちシイラ",
+  "en": "Oh, hello there, land person. This is Shiira, the city on the sea floor.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:476-474"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:479",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "りくには　ない　ゆうがさの / あるまちさ",
+  "en": "A city with an elegance you won't find on land.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:479-478"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:492",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「おにいちゃん　りくのひと？ / りくって　おもしろい？ / ぼく　いったことがないんだ",
+  "en": "Are you a land person, mister? Is the land fun? I've never been there.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:492-489"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:505",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「あら　あなた　りくのひとね / こんな　うみのそこに / なんのようなの？",
+  "en": "Oh my, you're a land person. What brings you all the way down to the sea floor?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:505-502"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:509",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "わかった！　わたしがあんまり / かわいいから　さらって / みせものに　するつもりね！",
+  "en": "I know! I'm so cute that you're going to carry me off and put me in a sideshow!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:509-507"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:527",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「なんか　ホッターさん / やっと　しごとするきに / なったみたいだよ",
+  "en": "Sounds like Hotter-san finally feels like working again.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:527-524"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:538",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「あなた　えんとつそうじできる？ / もう　どこにいったのよ！ / ホッターさんたらぁ！",
+  "en": "Can you sweep a chimney? Oh, where has he got to!? Hotter-san, really!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:538-535"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:543",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「もう！ / いつまでまてばいいのよ！",
+  "en": "Oh, come on! How much longer do I have to wait!?",
+  "pre": "{callback:0607}",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:543-541"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:555",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「このまちを　つうかしたい？ / そいつは　ざんねんだな",
+  "en": "You want to pass through the city? Well, that's too bad.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:555-553"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:559",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "もんばんの　カジが / いじけちゃって / もんを　あけてくれないんだ",
+  "en": "Kaji, the gatekeeper, is having a sulk and won't open the gate for us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:559-557"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:562",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "まぁ　いちど　かじやのカジに / おねがいしてみるんだな",
+  "en": "Oh well, you could always try asking Kaji yourself. He's at the smithy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:562-561"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:617",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「・・・・・・",
+  "en": "......",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:617-616"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:620",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "でぐちの　あたりをちらちら / みている",
+  "en": "The sea dweller keeps glancing over at the exit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:620-619"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:622",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "どうやら　まよっているらしい",
+  "en": "And seems to be torn about something.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:622-622"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:633",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「あら？　そこは　ちじょうにでる / トンネルよ / あなたは　ちじょうにでたいの？",
+  "en": "Oh? That's the tunnel up to the surface. Do you want to go up there?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:633-630"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:637",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "おかあさんが　いってたケド / ちじょうは　キケンがいっぱい / だから　いっちゃダメって",
+  "en": "Mom says the surface is full of danger, though, so I must never, ever go.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:637-635"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:639",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "でも・・・これは　だまっててね",
+  "en": "But... keep this a secret, okay?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:639-639"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:643",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "カジさんに　たのんで　ひそかに / トンネルを　あけてもらおうと / したんだけどね",
+  "en": "I tried to get Kaji-san to open up the tunnel for me on the sly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:643-641"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:647",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "ホッターさんのことで　きげんが / わるいらしくて / あけてくれないの",
+  "en": "But he's in a bad mood because of Hotter-san, and he won't open it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:647-645"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:650",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "カジさん　きげんなおして / くれないかなぁ",
+  "en": "I wish Kaji-san would cheer up already.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:650-649"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:654",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "そうしたら　ここのトンネル / あけてもらって　ちじょうに / いけるのにぃ・・・",
+  "en": "Then he'd open this tunnel for me, and I could go up to the surface...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:654-652"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:661",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「さっきの　ちじょうのはなしは / ないしょよ　ナイショ！",
+  "en": "What I said about the surface is a secret, remember? Our little secret!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:661-659"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:663",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "にがわらいを　うかべている",
+  "en": "The sea dweller gives a wry smile.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:663-663"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:676",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「うまそうな　サカナだなぁ / この　イロといい　ツヤといい / なんともいえないぜ",
+  "en": "Now that's a tasty-looking fish. The color, the shine... Ain't no words for it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:676-673"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:687",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「がんばって　おいで",
+  "en": "Do your best out there, now.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:687-686"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:700",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「う～ん　どうしようかなぁ / さきに　ぶきやにいこうか / それとも　ぼうぐやにしようか",
+  "en": "Um, what should I do? Should I go to the weapon shop first? Or maybe the armor shop...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:700-697"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:747",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "げんざい　いりぐちせんようです / でぐちは　はんたいがわを / ごりようください / シイラかんこうきょうかい",
+  "en": "This way is currently entrance only. To exit, please use the opposite side.{nl}Shiira Tourist Association",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:747-744"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:759",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「かんこうきょうかい・・・だって",
+  "en": "It says \"Tourist Association\"...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:759-758"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:761",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "だれがくるんだろ？　こんなとこ",
+  "en": "Who would ever come here, I wonder? To a place like this?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:761-761"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:766",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・そうだね　ひあたり / わるそうだし　ふとんは / ひにあてられないし",
+  "en": "...You're right. It can't get much sun, and you'd never be able to air your futon.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:766-763"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:769",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そんな　もんだいじゃ　ないって",
+  "en": "That ain't exactly the problem here, Ma.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:769-768"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:774",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「まってください / パルさん！",
+  "en": "Please wait, Pal-san!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:774-772"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:778",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "わたしと　いっしょに / ダンジョンやを / こうりゃくするんでしょ",
+  "en": "You're going to clear the Dungeon Shop together with me, aren't you?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:778-776"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:839",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とびらは　おもくて / ひらきそうにない",
+  "en": "The door is heavy. It doesn't look like it will open.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:839-838"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:844",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「う～ん　アタイのちからでも / あかないトビラ・・・",
+  "en": "Hmm, a door that won't open even with my strength...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:844-842"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:848",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「かあちゃん　そんなに / おちこむなって",
+  "en": "Aw, Ma, don't take it so hard.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:848-846"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:853",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうですよ　それよりも / とびらを　うごかせるひとが / いるかどうか　さがしましょう",
+  "en": "He's right. Why don't we look around for someone who might be able to move the door?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:853-850"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:857",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうしようか・・・ / こうしててもしょうがない",
+  "en": "I suppose we should... No use just standing about here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:857-855"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:860",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「さ　いこうぜ",
+  "en": "C'mon, let's get going.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:860-859"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1114",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "てんないかいそうさぎょうにて / しばらく　おやすみさせて / いただきます",
+  "en": "We are closed for a while as we redecorate the shop.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1114-1112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1118",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ひとつきご　オープンよてい / すえながく　おつきあいください / シイラかんこうきょうかい",
+  "en": "Due to open in one month. We look forward to serving you for years to come.{nl}Shiira Tourist Association",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1118-1116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1149",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「これは　いらっしゃいませ！",
+  "en": "Well, well! Welcome!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1149-1148"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1153",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "とうてんでは　ダンジョンマニア / すいぜんのしなじなを / とりそろえてございます",
+  "en": "In this shop we stock a full range of goods to make any dungeon maniac drool.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1153-1151"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1157",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "なにか　おさがしでしたら / わたくしが　おてつだい / いたしますよ",
+  "en": "If you are looking for anything in particular, I will be happy to assist you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1157-1155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1166",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そんなものを　かって / どうするんだよ　パル",
+  "en": "What're you gonna do with a thing like that, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1166-1164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1169",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "やくに　たたないんだから / やめとけよ",
+  "en": "It ain't gonna do you any good, so don't bother.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1169-1168"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1174",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「ダメですよ　ここのぶきは / やくにたちません",
+  "en": "Don't do it! The weapons they sell here are useless.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1174-1172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1242",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "とうてんでは　あたらしく / サービスメニューのセットを / ていきょうさせていただきます",
+  "en": "Our shop is now offering a new selection of special value sets.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1242-1240",
+   "SIR02_01:799-797"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1245",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "Ａセットなどは / いかがでしょうか？",
+  "en": "May I interest you in Set A, for example?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1245-1244"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1248",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "やすくて　こうかのよいぼうぐが / そろっていて　おかいどくですよ",
+  "en": "It is full of inexpensive, effective armor. A real bargain!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1248-1247"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1257",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「やめとけ　やめとけ！ / やくに　たたないんだから",
+  "en": "Don't do it, don't do it! It won't do you any good!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1257-1255"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1260",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "めざとい　オレがいうんだから / しんようしろって",
+  "en": "You're hearing it from me, and I've got an eye for these things. Trust me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1260-1259"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1266",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「きくだけ　ムダですよ / ここのぶきは　やくに / たたないんですから",
+  "en": "There's no point even asking. The weapons here are useless, after all.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1266-1263"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1341",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:018B5601}ですね？",
+  "en": "{var:018B5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1341-1340",
+   "SIR01_01:1450-1449"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1345",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:018C5601}こで / ￥{var:018D5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:018C5601} for ￥{var:018D5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SIR01_01:1345-1343",
+   "SIR01_01:1454-1452"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1382",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「うーん　このウォーターガンの / かがやきといったら / もー　もー　たまらん！",
+  "en": "Ooh, just look at the gleam on this water gun! It's, it's... It's too much for me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1382-1379"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1386",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "ピュッとでる　みずのでかたも / もうしぶんない！ / いいしごと　してますなぁ！",
+  "en": "And the way the water squirts out? Flawless! Now that's what I call craftsmanship!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1386-1384"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1490",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「あら　あなた　おさかなを / かいにきたの？",
+  "en": "Oh, hello. Have you come to buy fish?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1490-1488",
+   "SIR02_01:1031-1029"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1494",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "ここに　さかなをかいにくる / かいていじんなんて　いないわよ / まわりに　たくさんいるんだから",
+  "en": "No sea dweller ever comes here to buy fish. There are plenty swimming all around us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1494-1492"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1497",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "えっ？　ここでなにを / しているかですって？",
+  "en": "Hm? Then what am I doing here, you ask?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1497-1496"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1500",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "ここだけの　はなしよ・・・ / サクラよ　サクラ！",
+  "en": "Just between you and me... I'm a shill. They pay me to look like a customer!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1500-1499"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1510",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カミさまのクニ・・・ / かいていじんのクニ・・・",
+  "en": "The Land of the Gods... The land of the sea dwellers...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1510-1508",
+   "SIR01_02:73-71",
+   "SIR01_03:68-66",
+   "SIR01_04:172-170",
+   "SIR01_05:156-154",
+   "SIR01_06:216-214",
+   "SIR01_07:217-215",
+   "SIR01_12:245-243"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1513",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "こんなクニにいったなんて / しんじては　もらえないだろうな",
+  "en": "I don't think anyone will ever believe that I've been to places like these.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1513-1512",
+   "SIR01_02:76-75",
+   "SIR01_03:71-70",
+   "SIR01_04:175-174",
+   "SIR01_05:159-158",
+   "SIR01_06:219-218",
+   "SIR01_07:220-219",
+   "SIR01_12:248-247"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1518",
+  "box": "speech",
+  "speaker": "ホッター",
+  "by": "ホッター",
+  "jp": "「がんばりましょう！ / わたしのために！",
+  "en": "Let's do our best! For my sake!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SIR01_01:1518-1516",
+   "SIR01_02:81-79",
+   "SIR01_03:76-74",
+   "SIR01_04:180-178",
+   "SIR01_05:164-162",
+   "SIR01_06:224-222",
+   "SIR01_07:225-223",
+   "SIR01_12:253-251"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1522",
+  "box": "text",
+  "speaker": "",
+  "by": "ホッター",
+  "jp": "あっ　わたしのためじゃなくて / パルさんたちの / ためでもあるんですね",
+  "en": "Oh, not only for my sake. It's for yours too, isn't it, Pal-san?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1522-1520",
+   "SIR01_02:85-83",
+   "SIR01_03:80-78",
+   "SIR01_04:184-182",
+   "SIR01_05:168-166",
+   "SIR01_06:228-226",
+   "SIR01_07:229-227",
+   "SIR01_12:257-255"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SIR01_01:1528",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「みずのなかに　いるとは / とても　おもえないよ / げかいのにんげんも　すごいね！",
+  "en": "You'd never think we were under the water. The humans in the world below are really something!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SIR01_01:1528-1525",
+   "SIR01_02:91-88",
+   "SIR01_03:86-83",
+   "SIR01_04:190-187",
+   "SIR01_05:174-171",
+   "SIR01_06:234-231",
+   "SIR01_07:235-232",
+   "SIR01_12:263-260"
+  ],
+  "status": "done"
+ }
+]

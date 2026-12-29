@@ -1,0 +1,100 @@
+[
+ {
+  "id": "HAL02_05:9",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「いくよパル",
+  "en": "Let's go, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_05:9-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_05:21",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル！　もうすこしで / カオルにあえるぜ！",
+  "en": "Pal! Just a little more and you'll get to see Kaoru!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_05:21-19"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_05:33",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「さぁ / カオルをたすけにいこう！",
+  "en": "Come on, let's go and rescue Kaoru!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_05:33-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_05:55",
+  "box": "speech",
+  "speaker": "カオルのこえ",
+  "by": "カオルのこえ",
+  "jp": "「・・・パル！ / パル　きちゃダメ！",
+  "en": "...Pal! Pal, don't come here!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_05:55-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_05:69",
+  "box": "speech",
+  "speaker": "カオルのこえ",
+  "by": "カオルのこえ",
+  "jp": "「・・・ダメったら / それいじょう　ちかづいちゃダメ！",
+  "en": "...I said no! Don't come any closer!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_05:69-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_05:83",
+  "box": "speech",
+  "speaker": "カオルのこえ",
+  "by": "カオルのこえ",
+  "jp": "「パル　ダメ！ / きちゃダメ！",
+  "en": "Pal, no! Don't come here!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HAL02_05:83-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HAL02_05:86",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのこえ",
+  "jp": "わたしのために / きずつかないで！",
+  "en": "Don't get hurt because of me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HAL02_05:86-85"
+  ],
+  "status": "done"
+ }
+]

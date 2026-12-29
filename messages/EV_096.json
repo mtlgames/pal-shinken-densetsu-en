@@ -1,0 +1,198 @@
+[
+ {
+  "id": "EV_096:43",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「こんなところに　いたのか / おまえは　やはり　ゆうしゃ / じゃないな",
+  "en": "So this is where you were. I knew it. You're no hero.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:43-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:47",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "おまえが　ゆうしゃなら / ゆうしゃのちからを　つかって / オレとあった　ミナトまちにこい",
+  "en": "If you are a hero, use a hero's power and come to Minato, where you met me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:47-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:51",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こい　こいってな！ / おれたちゃ　いそがしいんだよ！",
+  "en": "Come here, come there! We're busy people, you know!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:51-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:55",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "ゆうしゃだかなんだか / しらねぇが　おととい / きやがれってんだ！",
+  "en": "Hero or whatever, I don't know and I don't care! Go take a hike and don't come back!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:55-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:60",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ちょっとまって！ / あなたは　ゆうしゃを / さがしているんですよね？",
+  "en": "Wait a minute! You're looking for a hero, aren't you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:60-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:65",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「オレだけじゃない / なかまたちと　てわけして / せかいじゅうで　さがしてるんだ",
+  "en": "Not just me. My people have split up to search all over the world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:65-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:70",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あの・・・ボクたち / カオルっていう　おんなのこを / さがしているんです",
+  "en": "Um... We're looking for someone too, a girl named Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:70-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:73",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "なにか　こころあたり / ありませんか？",
+  "en": "Would you happen to know anything about her?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:73-72"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:78",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「オレは　しらないが / なかまのなかには　なにか / しってるやつが　いるかもな",
+  "en": "I don't. But one of my people might know something.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:78-75"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:81",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "ゆうしゃよりは / みつけやすいだろうし・・・",
+  "en": "She's bound to be easier to find than a hero...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:81-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:85",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ぜひ　なかまのひとたちに / あわせてください！",
+  "en": "Then please, let us meet your people!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:85-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:90",
+  "box": "speech",
+  "speaker": "かいていじん",
+  "by": "かいていじん",
+  "jp": "「・・・だめだ / オレたちには　そんなことより / じゅうような　しめいがある",
+  "en": "...No. We've got a mission, and it matters more than that.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:90-87"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:94",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "・・・おまえたちが / ゆうしゃだったら　ちからに / ならないでもないが・・・",
+  "en": "...Now, if you were heroes, I might not be against lending you a hand...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096:94-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096:99",
+  "box": "text",
+  "speaker": "",
+  "by": "かいていじん",
+  "jp": "おまえたちが　ゆうしゃなら / ゆうしゃのちからを　つかって / オレとあった　ミナトまちにこい / それじゃな！",
+  "en": "If you are heroes, use a hero's power and come to Minato, where you met me. So long!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096:99-96"
+  ],
+  "status": "done"
+ }
+]

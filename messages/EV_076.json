@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_076:2",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「・・・い　いやぁ / あなたたち　おつよいですねぇ",
+  "en": "...M-My, my. You people are quite strong, aren't you?",
+  "pre": "{callback:0833}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_076:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_076:4",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "さっ　どんどん　いきましょう",
+  "en": "Come, let's keep right on going.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_076:4-4"
+  ],
+  "status": "done"
+ }
+]

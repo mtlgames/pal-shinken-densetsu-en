@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_020:86",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「しょうぶあった！",
+  "en": "The match is decided!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_020:86-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_020:88",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "このしょうぶ　パルのかちとする",
+  "en": "I declare Pal the winner of this match.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_020:88-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_020:132",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「・・・パル！",
+  "en": "...Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_020:132-131"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_020:135",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "やくそくしてくれ / かならず　カオルを　たすけると",
+  "en": "Promise me. Promise you'll save Kaoru, no matter what.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_020:135-134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_020:138",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "あのやさしかった　カオルを / たすけると",
+  "en": "Kaoru was so kind to us. Promise you'll save her.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_020:138-137"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_020:141",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・そうか　やくそく / してくれるか",
+  "en": "...Yeah? So you promise.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_020:141-140"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_020:145",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "パル　すべて　まかせたぞ / いつのひか　うまれかわった / おまえのすがたを　みせてくれ",
+  "en": "Pal, it's all up to you now. Someday, let me see you when you've been reborn.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_020:145-143"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_020:314",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「しょうしゃ　パルよ / このおくへと　すすむがよい",
+  "en": "Pal, victor of the match, you may proceed to the inner sanctum.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_020:314-312"
+  ],
+  "status": "done"
+ }
+]

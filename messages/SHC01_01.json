@@ -1,0 +1,716 @@
+[
+ {
+  "id": "SHC01_01:421",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おいおい　どこにいくんだよ / パル？",
+  "en": "Hey, hey, where do you think you're going, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:421-419"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:425",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あと　すこしで　カオルに / あえるんだ",
+  "en": "I'm this close to seeing Kaoru again!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:425-423"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:428",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ほかの　ことなんか / している　ひまないよ！",
+  "en": "We don't have time for anything else!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:428-427"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:459",
+  "box": "speech",
+  "speaker": "セーブいぬ",
+  "by": "セーブいぬ",
+  "jp": "「つかれているようだワン！ / かいふくさせるワン！",
+  "en": "You look tired! Let me heal you, woof!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:459-457",
+   "SHC01_03:671-669"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:474",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルたちの / つかれがとれた",
+  "en": "Pal and the others felt refreshed.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:474-473",
+   "SHC01_03:695-694"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:528",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ていきせん？ / ていきせんに　のりにきたのか",
+  "en": "The boat? You came to catch the regular boat?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:528-526"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:530",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "そいつは　ざんねんだったな",
+  "en": "Well, that's too bad.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:530-530"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:534",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "シラクサヘルスセンターで / いへんが　おこったとかで / とうぶん　うんこうしないってさ",
+  "en": "Something strange happened at the Syracuse Health Center, so they won't be running for a while.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:534-532"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:555",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "はりがみがでている",
+  "en": "There's a notice on the wall.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:555-555",
+   "KMS03_01:996-996",
+   "KMS04_01:1570-1570",
+   "KMS07_01:983-983"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:560",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "シラクサヘルスセンターの / いちじへいさにともない / うんきゅうさせていただきます / ミナトせんぱくかぶしきがいしゃ",
+  "en": "Due to the temporary closure of the Syracuse Health Center, all sailings are suspended.{nl}Minato Shipping Co., Ltd.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:560-557"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:572",
+  "box": "speech",
+  "speaker": "ふなつきばのあんないじょ",
+  "by": "ふなつきばのあんないじょ",
+  "jp": "「すいません / きょうのふねのうんこうは / しゅうりょうなんですぅ～",
+  "en": "I'm sorryyy. There are no more boats running today.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:572-569"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:577",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「え！？ / そ　そんな・・・",
+  "en": "What!? N-No, that can't be...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:577-575"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:582",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "やっと　カオルにあえると / おもってたのに・・・ / ふねが / うんこうしないなんて・・・",
+  "en": "Just when I thought I'd finally get to see Kaoru... I can't believe the boats aren't running...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:582-579"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:586",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ほらほら　ユキトにパル！ / そんなかおしないで",
+  "en": "Now, now, Yukito, Pal! Don't make such long faces.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:586-584"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:589",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "なにも　ずっと　うんこうしない / ってわけじゃ　ないんだから",
+  "en": "It's not as if the boats have stopped running forever.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:589-588"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:594",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「かあちゃんの　いうとおりだ / その　シラクサヘルスセンター / ってところでなにかあったんだろ",
+  "en": "Ma's right. Something must've happened at this Syracuse Health Center place, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:594-591"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:598",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "だったら　そこにいって / いつから　ふねが　うんこうを / はじめるのか　きいてみようぜ",
+  "en": "So let's go over there and ask them when the boats are going to start running again.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:598-596"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:602",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「うん　それも　そうだね / そうしようよ　パル",
+  "en": "Yes, I suppose you're right. Let's do that, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:602-600"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:615",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「はい　いらっしゃい！！",
+  "en": "Welcome!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:615-614",
+   "SHC01_01:692-691",
+   "SHC01_03:732-731",
+   "SHC01_03:809-808"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:653",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:01485601}ですね？",
+  "en": "{var:01485601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:653-652",
+   "SHC01_01:730-729"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:657",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:01495601}こで / ￥{var:014A5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:01495601} for ￥{var:014A5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SHC01_01:657-655",
+   "SHC01_01:734-732"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:809",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「ここは　ヘルスセンターです",
+  "en": "This is the Health Center.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:809-808"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:813",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "ただいま　じじょうにより / かんけいしゃ　いがいは / たちいりきんしになっています",
+  "en": "Due to circumstances, it is currently closed to all but authorized personnel.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:813-811"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:818",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「ふなつきばは / にしのほうですよ",
+  "en": "The pier is over to the west.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:818-816"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:829",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "くびわにリンゴがたの / かざりをつけている",
+  "en": "It has an apple-shaped charm on its collar.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:829-828"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:894",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「まずは　このかんらんしゃです / よろしく　おねがいします",
+  "en": "First of all, this Ferris wheel. If you would be so kind.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:894-892"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:899",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「す　すばらしい！ / つぎはこちらです",
+  "en": "M-Marvelous! The next one is right this way.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:899-897"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:962",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「つぎは　このコーヒーカップです / よろしく　おねがいします",
+  "en": "Next, these coffee cups. If you would be so kind.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:962-960"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:967",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「・・・な　な～んか　あっさり / とめちゃいましたね・・・",
+  "en": "...Y-You stopped that one rather easily, didn't you...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:967-965"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:969",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "さ　はやくつぎいきましょう！",
+  "en": "Now, let's hurry along to the next!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:969-969"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1008",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「つぎは / このジェットコースターです",
+  "en": "Next is this roller coaster.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:1008-1006"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1011",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "よろしく / おねがいしますよ～",
+  "en": "If you would be sooo kind.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1011-1010"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1016",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「・・・あは / あははは・・・",
+  "en": "...Aha... Ahahaha...",
+  "pre": "{callback:0805}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:1016-1014"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1019",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "いがいとよわいですねぇ～ / きたいしてたのに・・・",
+  "en": "That was surprisingly weak, wasn't it? And I had such hopes for it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:1019-1018"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1022",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "い　いや　こっちのはなしです / え～と　つぎいきましょう",
+  "en": "Oh, n-no, just talking to myself. Er, let's move on to the next.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1022-1021"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1101",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「ささっ　おつぎは / このかいぞくせん・・・",
+  "en": "Now then, next up is this pirate ship...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:1101-1099"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1105",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "！？{callback:0836} / あいつらめ / かってにでてったな！？",
+  "en": "!?{callback:0836} Why, those little...! They went out without permission!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:1105-1103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1109",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やっぱり　あのかいぞくせんは / ここの　だったんだよ！",
+  "en": "I knew it! That pirate ship was from here!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:1109-1107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1112",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「・・・・・・・・・・・・・・",
+  "en": "..............",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1112-1111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1195",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ヘルスセンターに　とりついていた / じゃあくないしが　ひとつになって / おそいかかってきた！",
+  "en": "The Evil Will that possessed the Health Center gathered into one and attacked!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1195-1193"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1875",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「だれもいない　ゆうえんちって / なんか　みょうなきぶんになるよ",
+  "en": "An amusement park with nobody in it gives you a strange sort of feeling.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:1875-1873",
+   "SHC01_02:87-85",
+   "SHC01_03:890-888"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1878",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "やっぱ　にぎわってたほうが / ふんいきあるよな",
+  "en": "I think it has a lot more atmosphere when it's full of people.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1878-1877",
+   "SHC01_02:90-89",
+   "SHC01_03:893-892"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1888",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「シラクサヘルスセンターが / こんなことに・・・",
+  "en": "I can't believe this happened to the Syracuse Health Center...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:1888-1886",
+   "SHC01_02:100-98",
+   "SHC01_03:903-901"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1891",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "こわれるまえに　おもいっきり / あそびたかったなぁ・・・",
+  "en": "I wish I could've had one really good day here before it got wrecked...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1891-1890",
+   "SHC01_02:103-102",
+   "SHC01_03:906-905"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1906",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「また　へんなのりものが / いっぱいあるねぇ",
+  "en": "My, here's another whole bunch of peculiar rides.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1906-1904",
+   "SHC01_02:118-116",
+   "SHC01_03:921-919"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1918",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「まぁ　しょうがないよね / これは　ふかこうりょく　って / やつだから・・・",
+  "en": "Well, it couldn't be helped. This is what they call \"circumstances beyond our control\"...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SHC01_01:1918-1915",
+   "SHC01_02:130-127",
+   "SHC01_03:933-930"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1922",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "でも　にんげんのほようじょを / いっぺんじっくりと / みたかったねぇ",
+  "en": "Still, I'd have liked to take a good long look around a human holiday resort for once.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1922-1920",
+   "SHC01_02:134-132",
+   "SHC01_03:937-935"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1938",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なるほどねぇ / にんげんは　こういうところが / すきなのか・・・",
+  "en": "I get it. So this is the kind of place humans go for, huh...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1938-1935",
+   "SHC01_02:150-147",
+   "SHC01_03:953-950"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SHC01_01:1950",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「くよくよしても　はじまらねぇよ / がんばっていこうぜ　パル",
+  "en": "Moping ain't going to get us anywhere. Let's give it our best shot, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SHC01_01:1950-1948",
+   "SHC01_02:162-160",
+   "SHC01_03:965-963"
+  ],
+  "status": "done"
+ }
+]

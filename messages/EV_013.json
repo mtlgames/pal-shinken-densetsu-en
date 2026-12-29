@@ -1,0 +1,226 @@
+[
+ {
+  "id": "EV_013:3",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「こんなところだけど　がまんしてね / わたしには　これぐらいしか / できないの",
+  "en": "It's not much of a place, but please put up with it. This is about all I can do for you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:6",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "・・・かわいい　ねがお・・・ / どんなゆめを　みているのかしら？",
+  "en": "...You're so cute when you're asleep... I wonder what you're dreaming about.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:6-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:9",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "そういえば　ゆうべ　わたしが / みた　ゆめは　おかしなゆめだったわ",
+  "en": "That reminds me. The dream I had last night was such a strange one.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_013:9-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:25",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ふしぎなうたが　ながれてるの / たくさんのふしぎなひとたちが / みえるんだけど・・・",
+  "en": "There's a mysterious song playing. And I can see lots of mysterious people, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:25-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:28",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "おわりのほうは　こわくて / よくおぼえてないの",
+  "en": "The last part was so scary, I don't remember it very well.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:32",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "・・・そう / ながれていた　ふしぎなうたは / こんなうただったわ",
+  "en": "...Oh, yes. The mysterious song that was playing went like this.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:38",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "あまねく　てんに　あふれでた / あまたのいきものたちより",
+  "en": "From the countless living things that filled the heavens far and wide,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:38-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:42",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "このよの　ことわり　みだす / ２つあしのものたち　あらわれ / カミのしんぴ　おかすとき",
+  "en": "there shall rise the two-legged ones, who upset the order of this world. And when they trespass on the mystery of the gods,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:45",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "きょうふのだいおう　そらより / いかりとともに　あらわれ・・・",
+  "en": "the great King of Terror shall come down from the sky in wrath...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_013:45-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:54",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ああっ！　ダメッ！！",
+  "en": "Aah! No!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_013:54-54"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:92",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「パル！　おきろ　パル！",
+  "en": "Pal! Wake up, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_013:92-91"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:106",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「やっと　おきたか・・・ / いいきなもんだな",
+  "en": "Awake at last, huh... Must be nice, not having a care in the world.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:106-104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:110",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "カオルか？　カオルなら / うたをうたっているとちゅうで / かおいろが　サッとかわって",
+  "en": "Kaoru? Well, she was right in the middle of singing when she suddenly went white as a sheet,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:110-108"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:113",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "すごい　いきおいで / とびだしていっちまったよ",
+  "en": "and then she went tearing out of here like crazy.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:113-112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:117",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "なぁ　パル / オレたち　また / すてられちまったのかなぁ",
+  "en": "Hey, Pal... You think we got dumped again?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_013:117-115"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_013:119",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "・・・　・・・",
+  "en": "... ...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_013:119-119"
+  ],
+  "status": "done"
+ }
+]

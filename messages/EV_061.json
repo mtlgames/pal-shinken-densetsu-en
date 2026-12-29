@@ -1,0 +1,156 @@
+[
+ {
+  "id": "EV_061:90",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「すっかり　めいわく / かけちまったね",
+  "en": "I've been an awful bother to you all, haven't I?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_061:90-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:94",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "もうだいじょうぶ / なくだけないたら / だいぶ　すっきりしたよ",
+  "en": "I'm all right now. I cried as much as I could cry, and I feel a good deal better.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_061:94-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:98",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "でも　もういちど / あのひとにあって / たしかめたいんだよ",
+  "en": "But I want to see him one more time and make sure.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_061:98-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:101",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「おい　おまえら",
+  "en": "Hey, you two.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_061:101-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:103",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "ごくろうだったな",
+  "en": "Good work, lads.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_061:103-103"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:244",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "やまのかみが / なかまになった！",
+  "en": "Yamanokami joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_061:244-243"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:258",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「みじかいあいだ　でしたけど / ホント　スリルがあって / たのしかったでやんす",
+  "en": "It wasn't for long, but it was a real thrill. I had a grand time, aye!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_061:258-255"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:261",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "おい　おまえも　なんか / いったらどうでい？",
+  "en": "Hey, how about you say something, too?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_061:261-260"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:266",
+  "box": "speech",
+  "speaker": "せんいん",
+  "by": "せんいん",
+  "jp": "「とても　ほこりたかい / きもちに　なったよ / これが　ゆうきなのかな",
+  "en": "I feel very proud. Maybe this is what courage is.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_061:266-263"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:270",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「・・・やまのかみさん / おれは　いつでも　まってるぜ",
+  "en": "...Yamanokami-san, I'll be waiting for you, always.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_061:270-268"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_061:273",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "えんりょせずに　おれのむねに / とびこんで　きてくれ！",
+  "en": "Don't hold back. Just come and throw yourself into my arms!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_061:273-272"
+  ],
+  "status": "done"
+ }
+]

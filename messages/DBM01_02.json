@@ -1,0 +1,496 @@
+[
+ {
+  "id": "DBM01_02:213",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やっと　ひとのいる　まちに / でられるね",
+  "en": "We can finally get to a town with people in it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:213-211"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:217",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「どうぶつが　ひとのことばを / はなすとは　びっくりしたな",
+  "en": "Animals talking human language, though! That one gave me a turn.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:217-215"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:223",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なんか　おとがしなかったかい？",
+  "en": "Did you hear something just now?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:223-222"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:226",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「きのせいだよ　かあちゃん",
+  "en": "You're imagining things, Ma.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:226-225"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:274",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「むむっ？　あやしいかっこう！ / いいんかいのまわしものとみた！ / みんな　かかれえっ！",
+  "en": "Aha! What suspicious outfits! Committee spies, I'll bet! Get them, everyone!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:274-271"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:302",
+  "box": "speech",
+  "speaker": "メタルソルジャー",
+  "by": "メタルソルジャー",
+  "jp": "「むむっ　レジスタンスめ！ / こんなところに　かくれて / いたとは！",
+  "en": "Aha! The Resistance! So this is where you've been hiding!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:302-299"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:307",
+  "box": "speech",
+  "speaker": "レジスタンスＡ",
+  "by": "レジスタンスＡ",
+  "jp": "「な　なにい？ / うしろからも　てきか？ / はさみうちとは　ひきょうな！",
+  "en": "Wh-What!? Enemies behind us, too? A pincer attack? That's dirty!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:307-304"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:312",
+  "box": "speech",
+  "speaker": "レジスタンスＢ",
+  "by": "レジスタンスＢ",
+  "jp": "「メ　メタルソルジャー！ / くそぅ　はかったな！ / いいんかいめ！",
+  "en": "M-Metal Soldiers! Curse you, Committee! You set us up!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:312-309"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:317",
+  "box": "speech",
+  "speaker": "レジスタンスＡ",
+  "by": "レジスタンスＡ",
+  "jp": "「いったん　ひきあげだ！ / こんどあったら　めにもの / いわせてやるぞ！　いいんかい！",
+  "en": "Fall back for now! Next time we meet, we'll show you what's what, Committee!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:317-314"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:321",
+  "box": "speech",
+  "speaker": "レジスタンスＣ",
+  "by": "レジスタンスＣ",
+  "jp": "「キャー　なんだかわからないけど / みんな　にげるザマス！",
+  "en": "Eeek! I haven't the faintest idea what's going on, but one simply must run, everyone!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:321-319"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:399",
+  "box": "speech",
+  "speaker": "メタルソルジャー",
+  "by": "メタルソルジャー",
+  "jp": "「のこったのは　４にんだけか / まあいい　みんなまとめて / しまつしてやる！！",
+  "en": "Only the four of you left? No matter. I'll finish you all off together!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:399-396"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:421",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「さっきの　どうぶつのまちは / おどろいたよ",
+  "en": "That Animal Town back there was quite a surprise.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:421-419",
+   "SNB01_01:1729-1727",
+   "SNB01_02:513-511",
+   "SNB01_03:123-121",
+   "SNB01_04:106-104",
+   "SNB01_05:443-441",
+   "SNB01_09:151-149"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:425",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "おどろき　ついでにいえば / タツさんって　あの / リュウのこどもなんだってね",
+  "en": "And speaking of surprises, I hear Dragon-san is the son of an actual dragon.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:425-423",
+   "SNB01_01:1733-1731",
+   "SNB01_02:517-515",
+   "SNB01_03:127-125",
+   "SNB01_04:110-108",
+   "SNB01_05:447-445",
+   "SNB01_09:155-153"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:430",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "リュウ　なんて / くうそうじょうの　いきものかと / おもっていたけど / ほんとに　いたんだね",
+  "en": "I always thought dragons were imaginary creatures, but they really did exist.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:430-427",
+   "SNB01_01:1738-1735",
+   "SNB01_02:522-519",
+   "SNB01_03:132-129",
+   "SNB01_04:115-112",
+   "SNB01_05:452-449",
+   "SNB01_09:160-157"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:441",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル　カミシマにむかうなら / ほうこうがちがうよ / はやく　カミシマにいこう",
+  "en": "Pal, this is the wrong way if you're heading for Kamishima. Let's hurry to Kamishima.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:441-438",
+   "SNB01_01:1749-1746",
+   "SNB01_02:533-530",
+   "SNB01_03:143-140",
+   "SNB01_04:126-123",
+   "SNB01_05:463-460",
+   "SNB01_09:171-168"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:451",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル　ここになんかようが / あるのかい？",
+  "en": "Pal, do you have some business here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:451-449",
+   "SNB01_01:1759-1757",
+   "SNB01_02:543-541",
+   "SNB01_03:153-151",
+   "SNB01_04:136-134",
+   "SNB01_05:473-471",
+   "SNB01_09:181-179"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:455",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ないんだったら / はやく　ノストラダムスを / たおしちゃってさあ",
+  "en": "If you don't, let's hurry up and beat Nostradamus,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:455-453",
+   "SNB01_01:1763-1761",
+   "SNB01_02:547-545",
+   "SNB01_03:157-155",
+   "SNB01_04:140-138",
+   "SNB01_05:477-475",
+   "SNB01_09:185-183"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:457",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "カオルを　たすけにいこうよ！",
+  "en": "and go and save Kaoru!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:457-457",
+   "SNB01_01:1765-1765",
+   "SNB01_02:549-549",
+   "SNB01_03:159-159",
+   "SNB01_04:142-142",
+   "SNB01_05:479-479",
+   "SNB01_09:187-187"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:475",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ヒャクダチにいけば　きっと / カオルにあえるよ！",
+  "en": "Once we get to Hyakudachi, you'll see Kaoru, I'm sure of it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:475-473",
+   "SNB01_01:1783-1781",
+   "SNB01_02:567-565",
+   "SNB01_03:177-175",
+   "SNB01_04:160-158",
+   "SNB01_05:497-495",
+   "SNB01_09:205-203"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:478",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "だって　パルは / こんなにがんばってるもの",
+  "en": "After all, look how hard you've been trying, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:478-477",
+   "SNB01_01:1786-1785",
+   "SNB01_02:570-569",
+   "SNB01_03:180-179",
+   "SNB01_04:163-162",
+   "SNB01_05:500-499",
+   "SNB01_09:208-207"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:488",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「パル　カミシマにいくんじゃ / なかったのかい",
+  "en": "Weren't we going to Kamishima, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:488-486",
+   "SNB01_01:1796-1794",
+   "SNB01_02:580-578",
+   "SNB01_03:190-188",
+   "SNB01_04:173-171",
+   "SNB01_05:510-508",
+   "SNB01_09:218-216"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:492",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "カオルちゃんのことが / すごく　しんぱいだよ / はやくカミシマにいこうよ",
+  "en": "I'm worried sick about Kaoru-chan. Let's hurry up and get to Kamishima!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:492-490",
+   "SNB01_01:1800-1798",
+   "SNB01_02:584-582",
+   "SNB01_03:194-192",
+   "SNB01_04:177-175",
+   "SNB01_05:514-512",
+   "SNB01_09:222-220"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:503",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「どうしたんだい　パル / ここには　もう / ようがないはずだろ",
+  "en": "What's the matter, Pal? We shouldn't have any business left here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:503-500",
+   "SNB01_01:1811-1808",
+   "SNB01_02:595-592",
+   "SNB01_03:205-202",
+   "SNB01_04:188-185",
+   "SNB01_05:525-522",
+   "SNB01_09:233-230"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:506",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "カオルは / きっと　パルをまってるよ",
+  "en": "I'm sure Kaoru is waiting for you, Pal.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:506-505",
+   "SNB01_01:1814-1813",
+   "SNB01_02:598-597",
+   "SNB01_03:208-207",
+   "SNB01_04:191-190",
+   "SNB01_05:528-527",
+   "SNB01_09:236-235"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:523",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ヒャクダチってところに / きっと　カオルがいるぜ！ / がんばろうぜ　パル！",
+  "en": "I bet Kaoru's in that Hyakudachi place! Let's give it all we've got, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:523-520",
+   "SNB01_01:1831-1828",
+   "SNB01_02:615-612",
+   "SNB01_03:225-222",
+   "SNB01_04:208-205",
+   "SNB01_05:545-542",
+   "SNB01_09:253-250"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:534",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「カミシマか・・・ / きっと　カオルがいるぜ！ / がんばろうぜ　パル！",
+  "en": "Kamishima, huh... I bet that's where Kaoru is! Let's give it all we've got, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:534-531",
+   "SNB01_01:1842-1839",
+   "SNB01_02:626-623",
+   "SNB01_03:236-233",
+   "SNB01_04:219-216",
+   "SNB01_05:556-553",
+   "SNB01_09:264-261"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:545",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「どうしたっていうんだ　パル / もう　カオルをたすけるのを / あきらめたのか？",
+  "en": "What's got into you, Pal? You given up on saving Kaoru already?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "DBM01_02:545-542",
+   "SNB01_01:1853-1850",
+   "SNB01_02:637-634",
+   "SNB01_03:247-244",
+   "SNB01_04:230-227",
+   "SNB01_05:567-564",
+   "SNB01_09:275-272"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "DBM01_02:549",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おれのしってる / パルってやつは / そんな　ヤツじゃないぞ！",
+  "en": "The Pal I know ain't that kind of guy!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "DBM01_02:549-547",
+   "SNB01_01:1857-1855",
+   "SNB01_02:641-639",
+   "SNB01_03:251-249",
+   "SNB01_04:234-232",
+   "SNB01_05:571-569",
+   "SNB01_09:279-277"
+  ],
+  "status": "done"
+ }
+]

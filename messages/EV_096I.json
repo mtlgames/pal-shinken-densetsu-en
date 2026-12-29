@@ -1,0 +1,30 @@
+[
+ {
+  "id": "EV_096I:8",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「まったく　ぶっそうな　よのなかに / なったもんだねぇ / ゆうかいだなんて・・・",
+  "en": "My, my, what a dangerous world it's become. Kidnappings, of all things...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096I:8-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096I:14",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「ポスターのひとはゆうかいはんじゃ / なかったんだってねぇ / まだまだ　よのなかへいわだよ",
+  "en": "I hear the person on the poster wasn't a kidnapper after all. There's peace in the world yet.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096I:14-11"
+  ],
+  "status": "done"
+ }
+]

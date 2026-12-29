@@ -19,7 +19,9 @@ def main():
         print("no dump in rom/: hash check skipped")
     steps.append(["-m", "pytest", "-q", "tests"])
     if (ROOT / "tools/batches.py").exists():
-        steps.append(["tools/batches.py", "lint"])
+        steps += [["tools/batches.py", "lint"], ["tools/units.py", "--check"]]
+    if any((ROOT / "work/gfx/orig").glob("*.png")):  # the originals are not in git: tools/gfx.py export
+        steps.append(["tools/gfx.py", "check"])
     running = [(" ".join(step), subprocess.Popen([sys.executable, "-X", "utf8", *step], cwd=ROOT, encoding="utf-8",
                                                  stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
                                                  stderr=subprocess.STDOUT)) for step in steps]

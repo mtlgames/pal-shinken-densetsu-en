@@ -1,0 +1,268 @@
+[
+ {
+  "id": "EV_EX05:548",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「おい　しってるでやんすか / せんちょう / また　フラれたでやんすよ",
+  "en": "Hey, did you hear? The Captain's been turned down again, aye.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:548-545"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:550",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "そう　あのみせの・・・ホラ",
+  "en": "You know, by that one from the shop over there...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:550-550"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:554",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "あんなのに　フラれちゃあ / せんちょうも / おしまいでやんすね",
+  "en": "Turned down by the likes of her! The Captain's done for, aye.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:554-552"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:558",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "いっしょう / どくしんけっていって / やつでやんすかね",
+  "en": "Is he what they call a confirmed bachelor, do you suppose? For life?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX05:558-556"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:566",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「どくしんじゃ　いけねぇか？",
+  "en": "Something wrong with being a bachelor?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX05:566-565"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:574",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「いゃあっ　せんちょ～！",
+  "en": "Waaah! C-Captain!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:574-573"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:578",
+  "box": "text",
+  "speaker": "",
+  "by": "ふくちょう",
+  "jp": "・・・おしいこと / したでやんすね / あの　おじょうさんは・・・",
+  "en": "...You let a good one get away there, aye. That young lady, I mean...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX05:578-576"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:586",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「・・・おとこはよ",
+  "en": "...A man, you see...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:586-585"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:589",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「えっ？",
+  "en": "Huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:589-588"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:593",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「おとこはよ　こころに / たったひとり・・・",
+  "en": "A man, you see, needs just one, deep in his heart...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX05:593-591"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:601",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「めがみが　いればいいのよ",
+  "en": "Just one goddess, and he's all right.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:601-600"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:604",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「めがみでやんすか・・・",
+  "en": "A goddess, aye...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:604-603"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:612",
+  "box": "speech",
+  "speaker": "せんちょう",
+  "by": "せんちょう",
+  "jp": "「たとえ　それが　まぼろしでも",
+  "en": "Even if she's nothing but a vision.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:612-611"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:615",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "まぼろしを　おいかけることが / おとこいき　なんだよ",
+  "en": "Chasing after a vision, that's what makes a man a man.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_EX05:615-614"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:618",
+  "box": "text",
+  "speaker": "",
+  "by": "せんちょう",
+  "jp": "それで　また　おとこは / つよく　なれるのさ",
+  "en": "And that's how a man grows strong again.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX05:618-617"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:627",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「ふとっためがみの / まぼろしでやんすね",
+  "en": "A vision of a fat goddess, aye.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX05:627-625"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:635",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「・・・うん？",
+  "en": "...Hm?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX05:635-634"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:653",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「せんちょう！ / ひいてる　ひいてるでやんすよ！",
+  "en": "Captain! You've got a bite! You've got a bite, aye!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX05:653-651"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_EX05:662",
+  "box": "speech",
+  "speaker": "ふくちょう",
+  "by": "ふくちょう",
+  "jp": "「せんちょう！ / はやく　はやくするでやんす！",
+  "en": "Captain! Quick, be quick about it, aye!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_EX05:662-660"
+  ],
+  "status": "done"
+ }
+]

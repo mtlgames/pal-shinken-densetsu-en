@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_194:291",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "みんなのこえが　きこえる / びんぼうがみ　やまのかみ / ユキト　ピーコ・・・",
+  "en": "Everyone's voices could be heard. Binbogami, Yamanokami, Yukito, Piko...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_194:291-289"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_194:293",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "・・・そして　カオル",
+  "en": "...And Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_194:293-293"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_194:295",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "みんなのこえが　きこえる",
+  "en": "Everyone's voices could be heard.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_194:295-295"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_194:298",
+  "box": "speech",
+  "speaker": "こえ",
+  "by": "こえ",
+  "jp": "「パルッ！",
+  "en": "Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_194:298-297"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_194:302",
+  "box": "text",
+  "speaker": "",
+  "by": "こえ",
+  "jp": "みんなの　おもいが / きょうじんな　よろいとなって / パルを　つつみこんだ！",
+  "en": "Everyone's feelings became a mighty armor and wrapped themselves around Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_194:302-300"
+  ],
+  "status": "done"
+ }
+]

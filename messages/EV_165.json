@@ -1,0 +1,128 @@
+[
+ {
+  "id": "EV_165:43",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「みこさま　みこさま　みこさま",
+  "en": "Shrine Maiden-sama! Shrine Maiden-sama! Shrine Maiden-sama!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_165:43-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_165:45",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "みこさま　ありがたや",
+  "en": "Blessed be our Shrine Maiden-sama...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_165:45-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_165:49",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "みこさま　みこさま　みこさま / みこさま　みこさま　みこさま / みこさま　みこさま　みこさま",
+  "en": "Maiden-sama Maiden-sama Maiden-sama Maiden-sama Maiden-sama Maiden-sama Maiden-sama Maiden-sama Maiden-sama",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_165:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_165:54",
+  "box": "speech",
+  "speaker": "クローンカオル",
+  "by": "クローンカオル",
+  "jp": "「わ　わたしは　みこじゃ・・・ / ・・・みこじゃないわ！ / ちょ　ちょっと・・・きゃっ！",
+  "en": "I-I'm no shrine... I am not a shrine maiden! W-Wait a... Eek!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_165:54-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_165:196",
+  "box": "speech",
+  "speaker": "クローンカオル",
+  "by": "クローンカオル",
+  "jp": "「ユキトさん・・・！ / ユキトさんたすけて！",
+  "en": "Yukito-san...! Yukito-san, help me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_165:196-194"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_165:200",
+  "box": "text",
+  "speaker": "",
+  "by": "クローンカオル",
+  "jp": "このひとたち　へんなんです！ / わたしを　だれかと / まちがえているんです！",
+  "en": "There's something wrong with these people! They've mistaken me for somebody else!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_165:200-198"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_165:274",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「いまのは・・・カオル？",
+  "en": "Was that... Kaoru?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_165:274-273"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_165:277",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「どうなってんだ？",
+  "en": "What's going on here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_165:277-276"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_165:281",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「と　とにかく　あとを / おいかけよう！",
+  "en": "A-Anyway, let's go after them!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_165:281-279"
+  ],
+  "status": "done"
+ }
+]

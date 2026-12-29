@@ -1,0 +1,198 @@
+[
+ {
+  "id": "KMS02_06:50",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / あみかけのセーターを / みつけた",
+  "en": "Pal found an unfinished sweater.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:50-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:54",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "セーターのちゅうおうには / おおきなもじで　ＹＵＫＩＴと / とちゅうまで　あまれている",
+  "en": "Across the middle of the sweater, in big letters, the knitting gets as far as \"YUKIT\".",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_06:54-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:78",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / カオルのにっきを / みつけた",
+  "en": "Pal found Kaoru's Diary.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:78-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:81",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "にっきには　カオルのまいにちが / かかれている",
+  "en": "Kaoru's day-to-day life is written in the diary.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:81-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:85",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ないようは　よくわからないが / ユキトくん　というもじが / たくさん　かかれている",
+  "en": "It's hard to tell what it says, but the words \"Yukito-kun\" are written there many times.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_06:85-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:109",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ユキトへのてがみを / みつけた",
+  "en": "Pal found a Letter to Yukito.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:109-107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:113",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "てがみからは　どこか / いっしょうけんめいに / かいたようすが　つたわってくる",
+  "en": "Something about the letter shows how hard she tried when she wrote it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:113-111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:123",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル　このユキトって　やろうは / いったい　なにものなんだ？",
+  "en": "Hey, Pal, who in the world is this Yukito guy?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:123-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:128",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "・・・・・・ほう　すると / そのユキトってやつは / おまえのさがしている　カオルと / いいなかってわけかい",
+  "en": "......Huh. So you're saying this Yukito and the Kaoru you're looking for are sweethearts, eh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:128-125"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:132",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「カオルは　このいえに / いないようだから",
+  "en": "It doesn't look like Kaoru's in this house...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:132-130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:135",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ユキトって　ボーイのところに / いってみようかね",
+  "en": "...so come on, you two, let's go and see this Yukito boy.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_06:135-134"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:165",
+  "box": "speech",
+  "speaker": "カオルのおばさん",
+  "by": "カオルのおばさん",
+  "jp": "「あっ！　あなたたち！",
+  "en": "Ah! You people!",
+  "pre": "{callback:0145}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:165-164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:168",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "まったく　ひとさまのいえに / どこから　はいってくるのよ！",
+  "en": "Honestly! Just how did you get into someone else's house!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_06:168-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_06:171",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "さあ　ここから　はやく / でていって　ちょうだい！",
+  "en": "Now get out of here this instant! Shoo, shoo!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_06:171-170"
+  ],
+  "status": "done"
+ }
+]

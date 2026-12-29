@@ -1,0 +1,213 @@
+[
+ {
+  "id": "ALM02_06:76",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「おまえ　よくやった / ルク　しま　とびたった / シャネリアン　もどった",
+  "en": "You did well. The Roc flew away from the island. The Chanelians are back.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_06:76-73"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:80",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "アルマニアン　たすかった / シャネリアン　たすかった / やくそく　ほうび　やる",
+  "en": "The Armanians are saved. The Chanelians are saved. As promised, we give a reward.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_06:80-78"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:84",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "たから　これ　このやじり / てんから　ふってきた / みんなの　たから",
+  "en": "This is the treasure. This arrowhead fell from the sky. It is everyone's treasure.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_06:84-82"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:86",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "これ　やる",
+  "en": "We give it to you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_06:86-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:101",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "こころに　やさしいカオルの / おもいでが　よみがえってくる",
+  "en": "Memories of gentle Kaoru come back to life in Pal's heart.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_06:101-100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:161",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「いま　いけにえ　いる / だから　だいじょうぶ",
+  "en": "Now we have a sacrifice. So, no problem.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_06:161-159"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:175",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「おまえ　ルク　たおす / だから　だいじょうぶ",
+  "en": "You will beat the Roc. So, no problem.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_06:175-173"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:181",
+  "box": "speech",
+  "speaker": "アルマニアンリーダー",
+  "by": "アルマニアンリーダー",
+  "jp": "「ルク　しま　とびたった / シャネリアン　もどった / しま　へいわ　もどった",
+  "en": "The Roc flew away from the island. The Chanelians are back. Peace is back on the island.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_06:181-178"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:184",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "アルマニアン　たすかった / シャネリアン　たすかった",
+  "en": "The Armanians are saved. The Chanelians are saved.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_06:184-183"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:187",
+  "box": "text",
+  "speaker": "",
+  "by": "アルマニアンリーダー",
+  "jp": "おれたち　おまえたち / わすれない",
+  "en": "We will not forget you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_06:187-186"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:237",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「いま　いけにえ　いる / だから　だいじょうぶ",
+  "en": "Now we have a sacrifice. So, no problem.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_06:237-235"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:242",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「おまえ　ルク　たおす / だから　だいじょうぶ",
+  "en": "You will beat the Roc. So, no problem.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_06:242-240"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:247",
+  "box": "speech",
+  "speaker": "アルマニアン",
+  "by": "アルマニアン",
+  "jp": "「しま　へいわ　もどった / おまえ　よくやった",
+  "en": "Peace is back on the island. You did well.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_06:247-245",
+   "ALM03_02:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:271",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / イヤリングを / てにいれた！",
+  "en": "Pal got some Earrings!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ALM02_06:271-269"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ALM02_06:279",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / イヤリングを / みつけた",
+  "en": "Pal found some Earrings.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ALM02_06:279-277"
+  ],
+  "status": "done"
+ }
+]

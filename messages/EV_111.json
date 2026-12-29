@@ -1,0 +1,86 @@
+[
+ {
+  "id": "EV_111:149",
+  "box": "speech",
+  "speaker": "キュリーにとうへい",
+  "by": "キュリーにとうへい",
+  "jp": "「ぎゃあ～っ　あつい！ / あたまが　もえています～！",
+  "en": "Eeeeek! Hot! My head is on fiiire!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_111:149-147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_111:160",
+  "box": "speech",
+  "speaker": "キュリーにとうへい",
+  "by": "キュリーにとうへい",
+  "jp": "「てんかぁ～！",
+  "en": "Ignitiooon!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_111:160-159"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_111:196",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ひゃあ～　すっげえなあ",
+  "en": "Whoooa! Now that's something, ain't it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_111:196-195"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_111:200",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あれじゃ　せんこうじゃなくて / まさに　はなびだよね",
+  "en": "That wasn't an incense stick. That was a real live firework.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_111:200-198"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_111:205",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「でも　これで　やつらも / ゆうれいを　あやつることが / できなくなったね",
+  "en": "But now they can't control the ghosts anymore, can they?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_111:205-202"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_111:210",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「うん / ピーコっていう　ゆうれいも / これで　ひとあんしんだね",
+  "en": "Right. That ghost called Piko can rest easy now, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_111:210-207"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "KMS07_07:15",
+  "box": "speech",
+  "speaker": "カオルのおばさん",
+  "by": "カオルのおばさん",
+  "jp": "「・・・あの　しゅうきょうは / いったいなんだったのかしら？",
+  "en": "...Whatever was that religion all about, I wonder?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_07:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_07:20",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "でも　おかねはもうかるわね / カオル・・・いえカオルさま / これからは　あなたが / きょうそさまですよ",
+  "en": "Still, there's money in it. Kaoru... no, Kaoru-sama, from now on, you shall be our Holy Founder!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_07:20-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_07:25",
+  "box": "text",
+  "speaker": "",
+  "by": "カオルのおばさん",
+  "jp": "わたしたち　ふたりで / おろかな　みんしゅうを / だまして・・・じゃない / みちびいてゆきましょう",
+  "en": "The two of us shall deceive the foolish masses... I mean, guide them!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_07:25-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_07:28",
+  "box": "speech",
+  "speaker": "クローンカオル",
+  "by": "クローンカオル",
+  "jp": "「・・・はい　おばさま",
+  "en": "...Yes, Auntie.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_07:28-27"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_07:36",
+  "box": "speech",
+  "speaker": "カオルのおばさん",
+  "by": "カオルのおばさん",
+  "jp": "「カオルさま　わたしたちの / きょうだんのなまえは / なににしましょうか？",
+  "en": "My dear Kaoru-sama, what shall we name our little cult?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_07:36-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_07:60",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルはなかをのぞいた",
+  "en": "Pal looked inside.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_07:60-60"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_07:62",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "なかはまっくらだ",
+  "en": "It was pitch-dark in there.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_07:62-62"
+  ],
+  "status": "done"
+ }
+]

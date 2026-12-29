@@ -1,0 +1,226 @@
+[
+ {
+  "id": "EV_016:37",
+  "box": "speech",
+  "speaker": "かんり",
+  "by": "かんり",
+  "jp": "「よくぞ　まいった / そなたが　パル　そして / そちらが　パレであるな",
+  "en": "You have done well to come. You must be Pal, and you must be Palle.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:37-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:40",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "これから　つらく　きびしい / しゅぎょうを　はじめる",
+  "en": "Your training, long and harsh, will now begin.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:40-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:43",
+  "box": "text",
+  "speaker": "",
+  "by": "かんり",
+  "jp": "さぁ　しゅぎょうを　つかさどる / しちふくじんさまの　おめみえだ",
+  "en": "Now, you shall be presented to the Seven Lucky Gods, who preside over the training.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_016:43-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:658",
+  "box": "speech",
+  "speaker": "びしゃもんてん",
+  "by": "びしゃもんてん",
+  "jp": "「パルに　パレ / これが　ゼウスさまが / よんだ　いきものか？",
+  "en": "Pal and Palle. So these are the creatures Zeus-sama called here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:658-655"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:662",
+  "box": "speech",
+  "speaker": "じゅろうじん",
+  "by": "じゅろうじん",
+  "jp": "「なんと　まぁ　ちいさく / かよわい　いきものたちよのぉ",
+  "en": "Well, well. What small and frail little creatures they are.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:662-660"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:666",
+  "box": "speech",
+  "speaker": "ほてい",
+  "by": "ほてい",
+  "jp": "「おまえたちを　いちにんまえに / するのは　たいへんそうじゃ",
+  "en": "Oho! Making something of you two is going to be hard work!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:666-664"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:671",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「ゼウスさまのおおせとはいえ / いやはや　ほねのおれる / やっかいごとだ",
+  "en": "It may be the will of Zeus-sama, but what a tiresome ordeal this will be.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:671-668"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:676",
+  "box": "speech",
+  "speaker": "えびす",
+  "by": "えびす",
+  "jp": "「おまえたちのしゅぎょうは / ながいときを　すごしたなかで / さいだいの　めんどうかもしれん",
+  "en": "Now then, in all our long years, training you may prove to be the greatest bother of them all.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:676-673"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:681",
+  "box": "speech",
+  "speaker": "べんざいてん",
+  "by": "べんざいてん",
+  "jp": "「おまえたち　ここでのしゅぎょうは / なみたいていのことでは / ありませんよ",
+  "en": "The training here is no ordinary matter, you two.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:681-678"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:684",
+  "box": "text",
+  "speaker": "",
+  "by": "べんざいてん",
+  "jp": "ほんとうに / だいじょうぶですか？",
+  "en": "Are you truly certain you will be all right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:684-683"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:687",
+  "box": "speech",
+  "speaker": "ふくろくじゅ",
+  "by": "ふくろくじゅ",
+  "jp": "「まぁ　がんばることじゃ",
+  "en": "Hohoho! Well, do your best.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_016:687-686"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:700",
+  "box": "speech",
+  "speaker": "ゼウスのこえ",
+  "by": "ゼウスのこえ",
+  "jp": "「しゅぎょうは　つらく　そして / きびしいだろう",
+  "en": "The training will be hard, and it will be harsh.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:700-698"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:703",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "ちからつき　かくごが / ゆらぐ　かもしれぬ",
+  "en": "Your strength may run out. Your resolve may waver.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:703-702"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:705",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "だが　わたしは　しんじている",
+  "en": "But I believe.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:705-705"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:709",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "たのもしく　せいちょうした / おまえたちに　ふたたび / あえることを・・・",
+  "en": "I believe that I will meet you again, once you have grown strong and dependable...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_016:709-707"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_016:714",
+  "box": "text",
+  "speaker": "",
+  "by": "ゼウスのこえ",
+  "jp": "そして　しゅじんを / たすけるに　ふさわしい / めをした　おまえたちに / あえることを・・・",
+  "en": "And that when we meet again, I will see in your eyes that you are worthy to save your mistress...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_016:714-711"
+  ],
+  "status": "done"
+ }
+]

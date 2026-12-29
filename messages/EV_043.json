@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_043:211",
+  "box": "speech",
+  "speaker": "じじいのこえ",
+  "by": "じじいのこえ",
+  "jp": "「みつけたぞ！ / わが　さいあいのつま / ダビンチのかたきたちよ！",
+  "en": "I've found you! You're the ones who took my beloved wife da Vinci from me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_043:211-208"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_043:232",
+  "box": "speech",
+  "speaker": "じじいのこえ",
+  "by": "じじいのこえ",
+  "jp": "「わしは　モナリザじじい！",
+  "en": "I am Grandpa Mona Lisa!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_043:232-231"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_043:237",
+  "box": "speech",
+  "speaker": "モナリザじじい",
+  "by": "モナリザじじい",
+  "jp": "「ノストラダムスいいんかいで / もっとも　ほほえみのにあう / かわいい　モナリザじじいが",
+  "en": "The Nostradamus Committee's most adorable man, with the most winning smile! I, Grandpa Mona Lisa,",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_043:237-234"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_043:241",
+  "box": "text",
+  "speaker": "",
+  "by": "モナリザじじい",
+  "jp": "つまのつくった　このメカで / おまえらを　うみのもくずに / してくれる！",
+  "en": "will send you to the bottom of the sea with this machine my wife built!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_043:241-239"
+  ],
+  "status": "done"
+ }
+]

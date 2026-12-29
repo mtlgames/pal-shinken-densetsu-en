@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_096J:7",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「さいきん / ゆうかいはんが　でるんだよ",
+  "en": "There's been a kidnapper around lately, you know.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096J:7-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096J:11",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "ぼくねぇ　ゆうかいはんは / うちゅうじんじゃないかって / おもうんだ！",
+  "en": "You know what? I think the kidnapper's an alien!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096J:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096J:15",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "なぜかって？ / だって　みみがながいし / うちゅうふくみたいなのきてるし",
+  "en": "How come? 'Cause he's got long ears, and he wears a thing like a space suit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096J:15-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096J:18",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "そういえば　おにいちゃんに / そっくりだよ・・・！！",
+  "en": "Hey, he looks just like you, mister...!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096J:18-17"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096J:21",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "アワワワ　ぼくをさらっても / なんのとくもないよ！",
+  "en": "Eeeek! You won't get anything for kidnapping me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096J:21-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096J:26",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「あっ！ / ゆうかいはんのおにいちゃん！",
+  "en": "Ah! It's the kidnapper guy!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096J:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096J:29",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "うたがいがはれて　よかったね！ / ところで・・・",
+  "en": "I'm glad they know you didn't do it! By the way...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096J:29-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096J:32",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "おにいちゃん / どこのほしから　きたの？",
+  "en": "What planet are you from, mister?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096J:32-31"
+  ],
+  "status": "done"
+ }
+]

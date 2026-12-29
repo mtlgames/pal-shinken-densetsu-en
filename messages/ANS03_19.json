@@ -1,0 +1,118 @@
+[
+ {
+  "id": "ANS03_19:48",
+  "box": "text",
+  "speaker": "",
+  "by": "かかりいん",
+  "jp": "はい　たしかに / どうぞ　ごとうじょうください",
+  "en": "Yes, that's all in order. Please go ahead and board.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_19:48-47",
+   "HKD02_10:44-43",
+   "ANS02_12:44-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_19:57",
+  "box": "speech",
+  "speaker": "かかりいん",
+  "by": "かかりいん",
+  "jp": "「おきゃくさま / このつうろを　まっすぐ / おすすみください",
+  "en": "Please go straight down this corridor.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_19:57-54",
+   "HKD02_10:70-67",
+   "ANS02_12:70-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_19:88",
+  "box": "speech",
+  "speaker": "かかりいん",
+  "by": "かかりいん",
+  "jp": "「もうしわけありませんが / とうじょうしめきりです / つぎのびんを　おまちください",
+  "en": "We're very sorry, but boarding has closed. Please wait for the next flight.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_19:88-85"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_19:91",
+  "box": "text",
+  "speaker": "",
+  "by": "かかりいん",
+  "jp": "おみおくりのかたは / そうげいデッキのほうへ　どうぞ",
+  "en": "If you're here to see somebody off, please use the observation deck.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_19:91-90"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_19:122",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「うわー　アネスカホークだ！",
+  "en": "Wow! It's the Anesca Hawk!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_19:122-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_19:125",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんか　かみみてえだ",
+  "en": "Looks kinda like it's made of paper.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_19:125-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_19:129",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ま　ヒャクダチってところに / いければいいんじゃない",
+  "en": "Well, as long as it gets us to this Hyakudachi place, who cares?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_19:129-127"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_19:132",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「はやく　のろうよ　パル！",
+  "en": "Let's get on, Pal! Hurry!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_19:132-131"
+  ],
+  "status": "done"
+ }
+]

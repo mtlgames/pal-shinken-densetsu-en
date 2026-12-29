@@ -1,0 +1,604 @@
+[
+ {
+  "id": "EV_022:2",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「ぜんいんのはなしを / きいたみたいだな",
+  "en": "It seems you have heard what everyone had to say.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:5",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "みんなが　いったことは / よくおぼえて　おくんだぞ",
+  "en": "Be sure to remember well all that they told you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:9",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "わしからは　おまえのたびを / たすける　なかまを / しょうかいしてやろう",
+  "en": "For my part, I shall introduce you to the companions who will aid you on your journey.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:13",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "そのまえに　いまいちど / みんなに　そのすがたを / ひろうして　やってくれ",
+  "en": "Before that, show everyone that new form of yours once more.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_022:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:73",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「それでは　しょうかいしよう / びんぼうがみと　やまのかみだ",
+  "en": "Then allow me to introduce them. These are Binbogami and Yamanokami.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_022:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:158",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・アンタ！ / また　あたらしい　おんなに / てをだしたんだって！？",
+  "en": "...You! I hear you've been messing around with some new woman again!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:158-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:162",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・かあちゃん　それは / まったくの　ごかいだってば",
+  "en": "...Ma, I'm telling you, you got it all wrong!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:162-160"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:167",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「とぼけたって　ムダだよ！ / くもがみさんが　わざわざ / おしえて　くれたんだからね",
+  "en": "It's no use playing innocent! Kumogami-san went out of his way to tell me all about it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:167-164"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:170",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「だ～か～ら～・・・",
+  "en": "Like I keep saaaying...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:170-169"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:174",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「コラコラ　ふたりとも / いいかげんにせい！",
+  "en": "Now, now, you two! That is quite enough!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:174-172"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:177",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "まったく・・・パルが / あきれているではないか",
+  "en": "Honestly... Can you not see that Pal is appalled?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:177-176"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:180",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・だって　だいこくさま",
+  "en": "...But, Daikoku-sama...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:180-179"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:184",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「すいませんねぇ　へっへ / ほんと　くちうるさいヤツでして",
+  "en": "Awful sorry about this, heh heh. She's a real nag, this one.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:184-182"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:189",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「むむむ　もとはといえば・・・ / え～い！　さっさと　パルに / あいさつせんか！",
+  "en": "Hrmmm. If we are to speak of who started it... Enough! Hurry up and greet Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:189-186"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:192",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ヘへ～っ！",
+  "en": "Y-yes, sir!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_022:192-191"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:246",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「アンタが　パルか？ / オレは　びんぼうがみってぇ / ケチな　カミさまさ",
+  "en": "So you're Pal, huh? Name's Binbogami. I'm just a two-bit god of poverty.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:246-243"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:249",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "きいたところによりゃぁ / オンナがらみの　たびだって？",
+  "en": "From what I hear, there's a girl at the bottom of this trip of yours, eh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:249-248"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:253",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "まぁ　そっちのほうめんは / オレさまの　とくいぶんやって / やつだからよ",
+  "en": "Well, that department just so happens to be my specialty, see?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:253-251"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:256",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "おおぶねに　のったつもりで / なんでも　そうだんしてくれや！",
+  "en": "You're in safe hands, so come to me for advice on anything you like!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:256-255"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:260",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "そうそう / とくいといえば / もうひとつ",
+  "en": "Oh yeah, speaking of specialties, I got one more.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:260-258"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:264",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "オレは　たたかいで / たおしたてきを　￥にかえられる / ちからがあるんだ",
+  "en": "I got the power to turn the enemies we beat in battle into ￥.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:264-262"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:268",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "どうだい　すげぇちからだろ？ / かならず　￥にかえられるって / わけじゃねぇがな",
+  "en": "How about that? Some power, huh? Mind you, it ain't a sure bet they'll turn into ￥ every time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:268-266"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:270",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "もういっちょ　すげぇはなしはよ",
+  "en": "And here's another sweet deal for you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:270-270"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:273",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "しばらくオレと　たびをすれば / アンタも　そのちからが",
+  "en": "Stick with me on the road for a while, and that power...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:273-272"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:276",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "つかえるように / なるってことなんだよ！",
+  "en": "...is gonna be yours to use too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:276-275"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:279",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "いや～　アンタ　とくしたね！ / ま　よろしくな！",
+  "en": "Boy, you got yourself a real bargain! Anyway, glad to know you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:279-278"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:284",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「ぬぬぬぬ / こりぬやつめ・・・ / さぁ　やまのかみも！",
+  "en": "Grrr... The man never learns... Now, Yamanokami, you too!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_022:284-281"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:324",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「・・・アタイは　やまのかみ",
+  "en": "...I'm Yamanokami, the mountain goddess.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:324-323"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:329",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "ほかでもない　だいこくさまの / いいつけだもの / ツレは　きにいらないけど・・・ / ドンと　ちからになるよ！",
+  "en": "Well, it's Daikoku-sama himself who's asking. I can't say I care for the company, but... you can count on me, dear!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:329-326"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:339",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "やまのかみと / びんぼうがみが / なかまになった！",
+  "en": "Yamanokami and Binbogami joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_022:339-337"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:359",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「やいやい！　それが　ダンナを / つかまえて　いうセリフか！？ / この　オタンコナス！",
+  "en": "Hey, hey, hey! Is that any way to talk about your own husband!? You knucklehead!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:359-356"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:370",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なにおぅ！？ / この　ヒョーロクダマの / カイショナシ！！",
+  "en": "What was that!? Why, you empty-headed, good-for-nothing lump!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:370-367"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:387",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「え～い　やめんか！",
+  "en": "Enough, both of you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:387-386"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:391",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "おまえら　ふうふときたら / ねんがらねんじゅう / ケンカばかり　しおって！",
+  "en": "What a couple you are! Quarreling from one end of the year to the other!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:391-389"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:393",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "・・・さて　パルよ",
+  "en": "...Now then, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:393-393"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:396",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "こんな　ちょうしで / いささか　こころもとなかろう",
+  "en": "With the two of them like this, you must feel somewhat uneasy.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:396-395"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:399",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "しかし　いざとなれば / たよりになる　れんちゅうじゃ",
+  "en": "But when it truly matters, they are people you can rely on.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:399-398"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:403",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "それから　おまえたちに / わしら　しちふくじんの / まきものを　さずけよう！",
+  "en": "And now, we, the Seven Lucky Gods, shall bestow our scrolls upon you all!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_022:403-401"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:499",
+  "box": "speech",
+  "speaker": "だいこくてん",
+  "by": "だいこくてん",
+  "jp": "「このまきものさえあれば / おまえたちも　じんつうりきが / つかえるようになる",
+  "en": "With these scrolls, you too will be able to use divine power.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:499-496"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:501",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "ぞんぶんに　やくだてるがよい",
+  "en": "Put them to full use.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:501-501"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:503",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "それでは　にんげんのせかいに！",
+  "en": "And now, to the world of humans!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:503-503"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:505",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "さぁ　ゆけ　パル！",
+  "en": "Go forth, Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_022:505-505"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_022:508",
+  "box": "text",
+  "speaker": "",
+  "by": "だいこくてん",
+  "jp": "たびのせいこうを / いのっておるぞ",
+  "en": "I shall be praying for the success of your journey.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_022:508-507"
+  ],
+  "status": "done"
+ }
+]

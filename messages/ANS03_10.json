@@ -1,0 +1,44 @@
+[
+ {
+  "id": "ANS03_10:14",
+  "box": "text",
+  "speaker": "",
+  "by": "イヤミなおんな",
+  "jp": "どうみても / びんぼうそうざますけど / とまれるんざぁますか？",
+  "en": "You do look dreadfully poor, but can you really afford to stay here, I ask you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS03_10:14-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_10:87",
+  "box": "speech",
+  "speaker": "フロント",
+  "by": "フロント",
+  "jp": "「いってらっしゃいませ！！",
+  "en": "Have a pleasant day!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS03_10:87-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS03_10:95",
+  "box": "text",
+  "speaker": "",
+  "by": "フロント",
+  "jp": "しゅくはくりょうきんは / １ぱく　￥{var:01065601}になりますが / よろしいですか？",
+  "en": "Our rate is ￥{var:01065601} for one night. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS03_10:95-93"
+  ],
+  "status": "done"
+ }
+]

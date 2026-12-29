@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_175:5",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「パルさん　おまちしてました",
+  "en": "Pal-san, we have been waiting for you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_175:5-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_175:9",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "どうやら　このひこうきのしたに / タカラモノが / うまってるらしいんです",
+  "en": "It seems the treasure is buried underneath this plane.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_175:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_175:13",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "わたしが　ごうれいを / かけますから　いっしょに / おしてみてください",
+  "en": "I will give the signal, so please push together with us.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_175:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_175:63",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「まえに　おしてください / それじゃ　いきますよ",
+  "en": "Please push forward. Now then, here we go.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_175:63-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_175:67",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "それでは　みなさん！ / いち　にの　さんで / うごかします",
+  "en": "All right, everyone! We move it on the count of three.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_175:67-65"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_175:69",
+  "box": "text",
+  "speaker": "",
+  "by": "タツ",
+  "jp": "いち　にの　さん！",
+  "en": "One, two, three!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_175:69-69"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_175:158",
+  "box": "speech",
+  "speaker": "タツ",
+  "by": "タツ",
+  "jp": "「いち　にの　さん！",
+  "en": "One, two, three!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_175:158-157"
+  ],
+  "status": "done"
+ }
+]

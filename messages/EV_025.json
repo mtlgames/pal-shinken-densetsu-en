@@ -1,0 +1,58 @@
+[
+ {
+  "id": "EV_025:5",
+  "box": "speech",
+  "speaker": "てんちょう",
+  "by": "てんちょう",
+  "jp": "「はい　ごくろうさん！ / アルバイトだい　だよ",
+  "en": "Right, good work, everyone! Here are your wages.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_025:5-3"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_025:57",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「よし！　これで　なんとか / ウララごうに　のれそうだ",
+  "en": "Great! With this, I think we can just about ride the Urara Express.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_025:57-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_025:125",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・　そ　それじゃあ / ウララごうの　きっぷだいは / ボクが　あずかっておくからね",
+  "en": "...Th-then I'll hold on to the money for our Urara Express tickets, okay?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_025:125-122"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_025:129",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ユキトは　きっぷだいを / じぶんのポケットに / しまった",
+  "en": "Yukito put the ticket money away in his own pocket.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_025:129-127"
+  ],
+  "status": "done"
+ }
+]

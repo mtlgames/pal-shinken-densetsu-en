@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_154:36",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・カオル！",
+  "en": "...Kaoru!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_154:36-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_154:38",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "カオル　ぶじだったのか！？",
+  "en": "Kaoru, you're all right!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_154:38-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_154:42",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「アマネク・・・チヘイニ / アフレ・・・",
+  "en": "...THAT FILLED... OVER THE HORIZON... FAR AND...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_154:42-40"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_154:45",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・えっ？",
+  "en": "...Huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_154:45-44"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_154:49",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「・・・フノダイオウ　ソラヨリ / イカリトトモニ　アラワレ・・・",
+  "en": "...NG OF TERROR SHALL COME DOWN FROM THE SKY IN WRATH...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_154:49-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_154:54",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ち　ちがう！ / カオルじゃない！ / ・・・クローンだ！！",
+  "en": "N-no! This isn't Kaoru! ...It's a clone!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_154:54-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_154:56",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "ち　ちっくしょう！",
+  "en": "D-damn it all!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_154:56-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_154:61",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・おい　ユキト！ / さきを　いそぐぞ / とにかく　だっしゅつしねぇとな",
+  "en": "...Hey, Yukito! We gotta keep moving! First things first, we get outta here.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_154:61-58"
+  ],
+  "status": "done"
+ }
+]

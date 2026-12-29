@@ -1,0 +1,114 @@
+[
+ {
+  "id": "KZS01_04:46",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ガレキで　みちが / ふさがれている！",
+  "en": "The way is blocked by rubble!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_04:46-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_04:123",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / スープを / てにいれた！",
+  "en": "Pal got some Soup!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_04:123-121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_04:131",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / スープを / みつけた",
+  "en": "Pal found some Soup.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_04:131-129"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_04:157",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ニラを / てにいれた！",
+  "en": "Pal got some Garlic Chives!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_04:157-155"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_04:164",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おいおい　なんでこんなん / あるんだ？",
+  "en": "Hey, hey, what's this stuff doing here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_04:164-162"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_04:169",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「まるで　ひとが / すんでいるみたい / だねえ",
+  "en": "Goodness, it's almost as if somebody's living here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_04:169-166"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_04:172",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「キミわるい～～",
+  "en": "That's creeepy...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_04:172-171"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_04:177",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ニラを / みつけた",
+  "en": "Pal found some Garlic Chives.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_04:177-175"
+  ],
+  "status": "done"
+ }
+]

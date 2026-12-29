@@ -1,0 +1,184 @@
+[
+ {
+  "id": "EV_187:362",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「こ　これは・・・いったい・・・ / この　ちっぽけなキバはなんだ？",
+  "en": "Wh-what... is this...? What is this puny little fang?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_187:362-360"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:365",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "・・・み　みえぬ！ / ビジョンがみえぬ！？",
+  "en": "...I c-cannot see! I cannot see the vision!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_187:365-364"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:368",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "・・・なぜだ・・・ / なぜ　このわしが！？",
+  "en": "...Why...? Why should this happen to me!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_187:368-367"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:371",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "みらいは・・・じんるいの・・・ / じんるいのみらいは・・・",
+  "en": "The future... Humankind's... The future of humankind...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_187:371-370"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:402",
+  "box": "speech",
+  "speaker": "ノストラダムス",
+  "by": "ノストラダムス",
+  "jp": "「・・・みえた！ / ビジョンがみえたぞ！",
+  "en": "...I see it! I can see the vision!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_187:402-400"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:404",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "フフ・・・フハハハ・・・",
+  "en": "Heh heh... Hahaha...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_187:404-404"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:407",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "じんるいは　いきておる！ / いきておるぞ！！",
+  "en": "Humankind lives! It lives!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_187:407-406"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:410",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "すばらしき　みらい！ / うつくしき　みらい！",
+  "en": "What a wonderful future! What a beautiful future!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_187:410-409"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:414",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "わしが　もとめた・・・ / へいわと　やすらぎにみちた / じんるいの　みらい！！",
+  "en": "The future I sought for humankind... A future filled with peace and tranquility!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_187:414-412"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:419",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "わしは　しぬ・・・ / しかし　カミよ！　みるがいい！ / じんるいは　ほろびぬ！ / わしは　かったのだ！！",
+  "en": "I am dying... But look, you gods! Look well! Humankind will not perish! I have won!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_187:419-416"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:424",
+  "box": "text",
+  "speaker": "",
+  "by": "ノストラダムス",
+  "jp": "フハハ・・ハハ・・・ / わしの　かちだ！ / もう・・・おもいのこすことは / ・・・ない・・・",
+  "en": "Hahaha... haha... Victory is mine! Now... I have nothing left... to regret...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_187:424-421"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:467",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「パル！ / ばくはつするぞ！ / はやくにげよう！",
+  "en": "Pal! This thing's gonna blow! Let's get out of here, quick!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_187:467-464"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_187:544",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「はやくしろっつってんだろ　パル",
+  "en": "I said hurry it up, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_187:544-543"
+  ],
+  "status": "done"
+ }
+]

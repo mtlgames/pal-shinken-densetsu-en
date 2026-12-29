@@ -1,0 +1,212 @@
+[
+ {
+  "id": "EV_072:2",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「シラクサヘルスセンターは / げんさい　へいさちゅうです",
+  "en": "The Syracuse Health Center is closed at present.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:2-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:6",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "アトラクションに / じこが　はっせいして / きかいが　ぼうそうしております",
+  "en": "There has been an accident with the attractions, and the machines are running wild.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:6-4"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:10",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "・・・えっ？ / あなたたちが　ぼうそうを / とめてくださるって！",
+  "en": "...Pardon? You people will stop them for us!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:10-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:14",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　おい！ / そんなこと　いってないぞ！",
+  "en": "Hey, hey! Nobody said nothing like that!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:14-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:19",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「そうですか / とめてくださるのですか・・・ / それでは　ぜひ　おねがいします",
+  "en": "I see. So you will stop them for us... Then by all means, please do.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:19-16"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:24",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんなんだ　コイツは・・・ / やいやい！ / ひとのはなしを　ききやがれ！",
+  "en": "What's with this guy...? Hey, hey, hey! Listen when a fella's talking to you!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:24-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:29",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタ　ひとにむかって / そんなふうに / いうもんじゃないよ",
+  "en": "Now, dear, that's no way to speak to a person.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:29-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:33",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "どうせ　ここがなおらないと / ていきせんに　のれないんだから / なんとかして　あげましょうよ",
+  "en": "We can't take the boat until this place is fixed anyway, so let's do something to help the man.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:33-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:37",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「さすが　おじょうさん！ / はなしが　はやいですね",
+  "en": "I knew I could count on you, young lady! You're so quick on the uptake!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:37-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:41",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ア　アンタぁ！ / おじょうさんだって！",
+  "en": "D-Dear! He called me \"young lady\"!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:41-39"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:46",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あちゃ～　おいおい　おまえ / そんなことで　なに　かおを / あからめてるんだ！",
+  "en": "Oh, brother. Hey, hey, what are you going all red in the face for over a thing like that!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:46-43"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:50",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そういうわけで　かんりにんさん / ボクたちが　なんとかします",
+  "en": "So that's how it is, Manager-san. We'll take care of it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:50-48"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:53",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "それで　どのアトラクションが / ぼうそうしているんですか？",
+  "en": "So, which of the attractions are running wild?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:53-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:58",
+  "box": "speech",
+  "speaker": "かんりにん",
+  "by": "かんりにん",
+  "jp": "「ぼうそうしているのは / すべてのアトラクションなんです / もうてがつけられなくって・・・",
+  "en": "All of the attractions are, I'm afraid. We simply can't do a thing with them...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_072:58-55"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_072:62",
+  "box": "text",
+  "speaker": "",
+  "by": "かんりにん",
+  "jp": "それでは　わたしが / さきに　おりますので / あとから　おいでください",
+  "en": "Well then, I'll go down ahead of you. Please follow after me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_072:62-60"
+  ],
+  "status": "done"
+ }
+]

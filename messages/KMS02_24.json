@@ -1,0 +1,156 @@
+[
+ {
+  "id": "KMS02_24:28",
+  "box": "speech",
+  "speaker": "しゅにん",
+  "by": "しゅにん",
+  "jp": "「よーし！ / ふうせんくばりの　しごとを / せつめいするぞ！",
+  "en": "All right! Let me explain the balloon job!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:28-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:32",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "みせのまえで　みちをとおる / こどもたちに　ふうせんを / くばるのが　しごとだ",
+  "en": "Your job is to hand out balloons in front of the store to the children passing by.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:32-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:35",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "それには　ふうせんを / ふくらまさなければ　ならない",
+  "en": "To do that, you'll have to blow up the balloons.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:35-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:39",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "まず　ボンベのまえで / けっていを / れんだ　する",
+  "en": "First, stand in front of the gas tank and press the confirm button rapidly.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:39-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:43",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "ちょうどいい　おおきさまで / ふうせんを　ふくらませたら / こどもたちが　くるのをまつんだ",
+  "en": "Once you've blown the balloon up to just the right size, wait for a child to come.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:43-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:47",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "こどもがきたら / けっていで / ふうせんを　てわたす",
+  "en": "When a child comes, press the confirm button to hand over the balloon.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:47-45"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:50",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "おとなに　ふうせんをわたしても / うけとっては　くれないからな！",
+  "en": "Adults won't take a balloon, even if you try to give them one!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:50-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:54",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "それと　ふうせんには / いくつかの　しゅるいがあって / ふくらむスピードが　ちがうんだ",
+  "en": "Also, there are several kinds of balloons, and they fill up at different speeds.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:54-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:59",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "どの　ふうせんも / ふくらませすぎると / はれつして　しまうから / きをつけてくれよ！",
+  "en": "Any balloon will burst if you blow it up too much, so be careful!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:59-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:62",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "わたせたかずが　すくなかったら / バイトだいは　はらえないよ",
+  "en": "If you don't hand out enough of them, I can't pay you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_24:62-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_24:189",
+  "box": "text",
+  "speaker": "",
+  "by": "しゅにん",
+  "jp": "もういちど / チャレンジしてもらわないと / いけないな！",
+  "en": "You'll have to give it another try!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_24:189-187"
+  ],
+  "status": "done"
+ }
+]

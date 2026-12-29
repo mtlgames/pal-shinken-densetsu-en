@@ -1,0 +1,114 @@
+[
+ {
+  "id": "EV_178:345",
+  "box": "speech",
+  "speaker": "ようきなおとこ",
+  "by": "ようきなおとこ",
+  "jp": "「ダハハッ　ダハッ　ダハハハハッ / ダハ　ダハ　ダハハハッ　ダハッ / ダハッ　ダハハッ　ダハハハッ",
+  "en": "Bwahaha! Bwaha! Bwahahahaha! Bwaha! Bwaha! Bwahahaha! Bwaha! Bwahaha! Bwahahaha!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_178:345-342"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_178:350",
+  "box": "text",
+  "speaker": "",
+  "by": "ようきなおとこ",
+  "jp": "おれさまは / ノストラダムスいいんかいで / もっとも　マシンにちかいおとこ / スチーブンソンおやかた！",
+  "en": "The Nostradamus Committee's man closest to a machine! That's me, Boss Stephenson!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_178:350-347"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_178:354",
+  "box": "speech",
+  "speaker": "ロケットみたいなきかい",
+  "by": "ロケットみたいなきかい",
+  "jp": "「オレサマハ / のすとらだむすイインカイデ",
+  "en": "I AM THE NOSTRADAMUS COMMITTEE'S...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_178:354-352"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_178:357",
+  "box": "text",
+  "speaker": "",
+  "by": "ロケットみたいなきかい",
+  "jp": "モットモ　ニンゲンニチカイ / ましーん！　ろけっとゴウ！！",
+  "en": "...MACHINE CLOSEST TO A MAN! ROCKET!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_178:357-356"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_178:361",
+  "box": "speech",
+  "speaker": "スチーブンソンおやかた",
+  "by": "スチーブンソンおやかた",
+  "jp": "「いいんかいのジャマをするヤツは / ゆるせん！",
+  "en": "Anybody who gets in the Committee's way gets no mercy from me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_178:361-359"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_178:365",
+  "box": "text",
+  "speaker": "",
+  "by": "スチーブンソンおやかた",
+  "jp": "いたいおもいをさせず / いっしゅんで / あのよに　おくってやる！！",
+  "en": "It won't hurt a bit. I'll send you to the next world in a flash!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_178:365-363"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_178:367",
+  "box": "text",
+  "speaker": "",
+  "by": "スチーブンソンおやかた",
+  "jp": "いくぞ　ロケットごう！",
+  "en": "Let's get to work, Rocket!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_178:367-367"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_178:370",
+  "box": "speech",
+  "speaker": "ロケットごう",
+  "by": "ロケットごう",
+  "jp": "「ヘイ　オヤカタ！！",
+  "en": "YES, BOSS!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_178:370-369"
+  ],
+  "status": "done"
+ }
+]

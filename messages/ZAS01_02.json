@@ -1,0 +1,100 @@
+[
+ {
+  "id": "ZAS01_02:11",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「こわかったよなぁ・・・ / でも　こんかいのことを / ほんにかくと　うれるかも？",
+  "en": "That was scary, wasn't it... But if I wrote a book about it, it might sell, you know?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_02:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_02:23",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「よく　ケガにんがでなかったわね / パイロットのうでが　いいのよ！",
+  "en": "It's a wonder nobody got hurt. That pilot must be really good!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_02:23-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_02:26",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "きっと・・・ / すご～く　ハンサムなんだわ！",
+  "en": "And I bet... sooo handsome, too!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_02:26-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_02:39",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「わしゃ　じょうきゃくじゃないよ / かんこうで　ピラミッドを / みにきてたら　あんた！",
+  "en": "Me? I'm no passenger. I'm a tourist. I came to see the pyramids, and what do you know!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ZAS01_02:39-36"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_02:43",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "まさか　こんなものまで / みれるとはの！ / ながいきはするもんじゃ！",
+  "en": "I never dreamed I'd get to see a thing like this, too! It pays to live a long life!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_02:43-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_02:56",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「わたしも　となりにいる / おじいさんと　おおきなおとが / したから　みにきたんです",
+  "en": "I heard a loud noise, so I came to look as well, with the old gentleman beside me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_02:56-53"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ZAS01_02:69",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「おお　じこだ！ / おお　すんごいことに / なってるよ！",
+  "en": "Ooh, a crash! Ooh, it's an awesome mess!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ZAS01_02:69-66"
+  ],
+  "status": "done"
+ }
+]

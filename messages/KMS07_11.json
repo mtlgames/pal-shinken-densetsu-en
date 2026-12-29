@@ -1,0 +1,58 @@
+[
+ {
+  "id": "KMS07_11:11",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「ちゅうぼうは　ぼくらの / せんじょうです / はいらないでください",
+  "en": "The kitchen is our battlefield. Please stay out.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_11:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_11:13",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "なんちゃって",
+  "en": "Just kidding.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_11:13-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_11:117",
+  "box": "speech",
+  "speaker": "スズキ",
+  "by": "スズキ",
+  "jp": "「よっしゃ！ / ノストラダムスいいんかいを / たおしたから",
+  "en": "All right! Now that we've beaten the Nostradamus Committee...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS07_11:117-114"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS07_11:121",
+  "box": "text",
+  "speaker": "",
+  "by": "スズキ",
+  "jp": "こころおきなく / うちのわけえのを　びしばしと / きたえてやるとするか！",
+  "en": "I can drill my young fellas good and hard, with nothing else on my mind!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS07_11:121-119"
+  ],
+  "status": "done"
+ }
+]

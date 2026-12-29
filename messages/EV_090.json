@@ -1,0 +1,156 @@
+[
+ {
+  "id": "EV_090:9",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なんだい　パル / おろおろしちまってさ",
+  "en": "What's the matter, Pal? You're all in a dither.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_090:9-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:13",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "アタイたちは　もっと　すごい / こんなんを　きりぬけて / きたんじゃないのさ",
+  "en": "Haven't we made it through far worse scrapes than this?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_090:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:16",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "まぁ　あんしんして / アタイに　まかせなさい",
+  "en": "Now, now, don't you worry. Just leave it to me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_090:16-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:163",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「はい　これで　オーケー！",
+  "en": "There! That'll do it!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_090:163-162"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:180",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おい　おい　おいてくなよ！",
+  "en": "Hey, hey! Don't leave me behind!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_090:180-179"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:281",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル！",
+  "en": "Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_090:281-280"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:346",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル！ / ちょうどいいや / たすけに　きたんだよ",
+  "en": "Pal! Perfect timing. I came to rescue you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_090:346-343"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:351",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "けいさつしょないの / けいかんたちは　オーケーだよ / いまごろ　ボクが　さしいれた / スープで　ぐっすりさ",
+  "en": "The officers in the station are taken care of. I brought them some soup, and by now they're all fast asleep.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_090:351-348"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:355",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "じじょうを / いくらせつめいしても / わかってくれなくてさ",
+  "en": "No matter how often I explained things, they just wouldn't understand.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_090:355-353"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:359",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "しかたがないから / ひじょうしゅだんに / でたってワケ！",
+  "en": "I had no choice, so I resorted to emergency measures!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_090:359-357"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_090:363",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "さぁ！ / ぬけだすなら　いまのうち！ / みんな　こっち　こっち",
+  "en": "Come on! If we're going to escape, it has to be now! Everyone, this way, this way!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_090:363-361"
+  ],
+  "status": "done"
+ }
+]

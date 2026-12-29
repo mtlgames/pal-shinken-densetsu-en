@@ -1,0 +1,72 @@
+[
+ {
+  "id": "EV_067:24",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「それにしても / かいぞくせんって / こんなひろさだったっけ？",
+  "en": "Even so, was the pirate ship always this big inside?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_067:24-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_067:29",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「まぁ　むかしに　きたのだから / ひろくかんじた / だけじゃないか？",
+  "en": "Eh, you were just a little squirt back then. Probably only felt big, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_067:29-26"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_067:32",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうだねぇ・・・",
+  "en": "Yes, I suppose so...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_067:32-31"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_067:34",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "なんかうしろにいるよ！",
+  "en": "There's something behind us!",
+  "pre": "{callback:0167}",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_067:34-34"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_067:71",
+  "box": "speech",
+  "speaker": "かいぞくせんちょう",
+  "by": "かいぞくせんちょう",
+  "jp": "「ガギーッ！！",
+  "en": "GRAAAK!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_067:71-70"
+  ],
+  "status": "done"
+ }
+]

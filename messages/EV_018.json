@@ -1,0 +1,44 @@
+[
+ {
+  "id": "EV_018:10",
+  "box": "speech",
+  "speaker": "パレ",
+  "by": "パレ",
+  "jp": "「パル！ / おまえも　しゅぎょうを / やりとげたのか！",
+  "en": "Pal! You made it through the training too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_018:10-7"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_018:13",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "よかったな！ / パル　やったな！",
+  "en": "That's great! You did it, Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_018:13-12"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_018:16",
+  "box": "text",
+  "speaker": "",
+  "by": "パレ",
+  "jp": "ふたりで　いっしょに / カオルを　たすけようぜ！",
+  "en": "C'mon, let's go save Kaoru, the two of us together!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_018:16-15"
+  ],
+  "status": "done"
+ }
+]

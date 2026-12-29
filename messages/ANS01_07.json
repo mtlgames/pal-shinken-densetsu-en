@@ -1,0 +1,50 @@
+[
+ {
+  "id": "ANS01_07:11",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「こんかいは　ハズレたな / どれもこれも　いまいちだよ",
+  "en": "This exhibition's a dud. Not one of them does anything for me.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_07:11-9",
+   "ANS03_07:11-9",
+   "ANS02_04:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_07:25",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「あなたのしゅみは？ / わたしは　いんしょうはが / すきなんだけど・・・",
+  "en": "What sort of art do you like? I'm fond of the Impressionists, myself...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_07:25-22",
+   "ANS03_07:25-22",
+   "ANS02_04:25-22"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_07:29",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "こんかいは　ゆうめいな / さくひんがないから / あんまり　おもしろくないわ",
+  "en": "There are no famous works this time, so it isn't all that interesting.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_07:29-27",
+   "ANS03_07:29-27",
+   "ANS02_04:29-27"
+  ],
+  "status": "done"
+ }
+]

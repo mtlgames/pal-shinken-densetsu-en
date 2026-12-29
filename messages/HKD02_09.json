@@ -1,0 +1,289 @@
+[
+ {
+  "id": "HKD02_09:11",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「あのじこから / ふっきゅうするまで / けっこうはやかったなぁ",
+  "en": "They got things up and running again pretty quickly after that accident.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_09:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:14",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "そのおかげで　アネスカまで / ひとっとびで　いけるよ",
+  "en": "Thanks to that, Anesca is just one quick hop away.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:14-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:27",
+  "box": "speech",
+  "speaker": "おんなのこ",
+  "by": "おんなのこ",
+  "jp": "「ねぇ　わたし　ひこうきに / はじめてのるんだけど / たのしいの？",
+  "en": "Hey, this is my first time on a plane. Is it fun?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:27-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:39",
+  "box": "speech",
+  "speaker": "りょこうしゃ",
+  "by": "りょこうしゃ",
+  "jp": "「ト・・・ / トイレ・・・",
+  "en": "B... Bathroom...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_09:39-37"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:41",
+  "box": "text",
+  "speaker": "",
+  "by": "りょこうしゃ",
+  "jp": "トイレは　どこ！？",
+  "en": "Where's the bathroom!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:41-41"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:54",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「・・・はぁ / なんで　ふっきゅう / しちゃったのかしら",
+  "en": "...Sigh. Why did they have to go and get it running again?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_09:54-51"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:57",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "しごとを　わすれて / のんびりとできたのに・・・",
+  "en": "I was able to forget about work and take it easy...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:57-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:70",
+  "box": "speech",
+  "speaker": "かかりいん",
+  "by": "かかりいん",
+  "jp": "「とう　くうこうを / ごりよういただき / まことに　ありがとうございます",
+  "en": "Thank you very much for using our airport today.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:70-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:82",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「・・・あれ？ / スッチーが　みあたらないな？",
+  "en": "...Huh? I don't see any stewardesses around.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:82-80"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:95",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「やっと　ふっきゅうしたなぁ / これで　かんたんに / アネスカに　もどれるよ",
+  "en": "Flights are finally running again. Now I can get back to Anesca without any trouble.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:95-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:134",
+  "box": "speech",
+  "speaker": "はんばいいん",
+  "by": "はんばいいん",
+  "jp": "「いらっしゃいませ　こちらでは / とうじょうチケットを / あつかっております",
+  "en": "Welcome! This counter handles boarding tickets for our planes.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_09:134-131",
+   "HKD02_09:145-142",
+   "ANS02_10:302-299",
+   "ANS02_10:313-310"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:137",
+  "box": "text",
+  "speaker": "",
+  "by": "はんばいいん",
+  "jp": "１まい￥{var:010D5601}に / なりますが　よろしいですか？",
+  "en": "That's 1 ticket for ￥{var:010D5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HKD02_09:137-136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:148",
+  "box": "text",
+  "speaker": "",
+  "by": "はんばいいん",
+  "jp": "４まい￥{var:010D5601}に / なりますが　よろしいですか？",
+  "en": "That's 4 tickets for ￥{var:010D5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HKD02_09:148-147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:157",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "かいてきな　そらのたびを / おたのしみください / ありがとうございました",
+  "en": "Thank you very much. Please enjoy a pleasant journey through the skies.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:157-155",
+   "ANS02_10:325-323"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:164",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "またのごりようを / おまちしております",
+  "en": "We look forward to serving you again.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:164-163",
+   "ANS02_10:332-331"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:168",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "もうしわけありませんが / ￥が　たりないようです",
+  "en": "I'm very sorry, but you don't seem to have enough ￥.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_09:168-167"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:171",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "またの　ごりようを / おまちいたしております",
+  "en": "We look forward to serving you again.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:171-170",
+   "ANS02_10:339-338"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:176",
+  "box": "speech",
+  "speaker": "はんばいいん",
+  "by": "はんばいいん",
+  "jp": "「かいてきな　そらのたびを / おたのしみください",
+  "en": "Please enjoy a pleasant journey through the skies.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD02_09:176-174",
+   "ANS02_10:344-342"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:249",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:011E5601}ですね？",
+  "en": "{var:011E5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD02_09:249-248"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD02_09:253",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:011F5601}こで / ￥{var:010D5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:011F5601} for ￥{var:010D5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "HKD02_09:253-251"
+  ],
+  "status": "done"
+ }
+]

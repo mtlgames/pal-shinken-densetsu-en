@@ -1,0 +1,1004 @@
+[
+ {
+  "id": "SNB01_01:507",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ヒャクダチか・・・ / こんどこそ　カオルに / あえそうだな",
+  "en": "Hyakudachi, huh... Looks like we'll get to see Kaoru this time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:507-504"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:512",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「カオル　ぶじで　いるかなぁ / しんぱいだよ・・・ / ねえ　パル",
+  "en": "I wonder if Kaoru is safe. I'm so worried... Aren't you, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:512-509"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:517",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ほら！　パルもユキトも / しんぱいそうな　かおを / しなさんなって！",
+  "en": "Come on, you two! Pal, Yukito, wipe those worried looks off your faces!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:517-514"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:520",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "カオルは　きっと / ぶじでいるよ！",
+  "en": "Kaoru is safe, I'm sure of it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:520-519"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:524",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ぜんはいそげだ！ / さぁ　いこうぜ！",
+  "en": "No time like the present! C'mon, let's go!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:524-522"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:870",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「ボウリングじょうの　あたりに / いたのは　レジスタンスの / メンバーだったのね",
+  "en": "So those people around the bowling alley were members of the Resistance.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:870-867"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:874",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "でも　もくてきは / はたしたんでしょ？ / まだ　かいさんしないのかしら",
+  "en": "But they got what they were after, didn't they? Why haven't they disbanded yet?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:874-872"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:878",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「ここは　サンバレのまちよ",
+  "en": "This is the town of Sun Valley.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:878-877"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:882",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "さいきん　ボウリングじょうの / あたりに　おかしなかっこの / ひとたちがいるの",
+  "en": "Lately there have been oddly dressed people hanging around the bowling alley.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:882-880"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:886",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "わたし　おそわれないかしら / こわいわ / あなたたちも　きをつけてね",
+  "en": "What if they attack me? I'm scared. You be careful, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:886-884"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:904",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「いいんかいの　じけんでは / れんぽうせいふ　じたいも / だまされていたのですね",
+  "en": "So in the Committee affair, even the Federal Government itself was being deceived.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:904-901"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:910",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「どうも　このまちのひとたちは / いいんかいのことを / わるくおもっているようです",
+  "en": "The people of this town seem to think badly of the Committee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:910-907"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:915",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "いいんかいが　われわれを / しはいしようとしている　なんて / うわさまで　ながれています / こまったものです",
+  "en": "There's even a rumor going around that the Committee is trying to control us. It's most troubling.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:915-912"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:932",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「ねぇ　おにいちゃん / レジとタンスのいみ　わかった？",
+  "en": "Hey, did you find out what a rest-a-dance is?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:932-930"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:936",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "みんな　これをいったら / わらうんだよ / しつれいしちゃうよね！",
+  "en": "Everybody laughs when I say it! How rude!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:936-934"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:941",
+  "box": "speech",
+  "speaker": "こども",
+  "by": "こども",
+  "jp": "「あのさ　ぼくの　おとうさん / レジとタンスの　いちいんなんだ",
+  "en": "You know what? My dad's in the rest-a-dance!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:941-939"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:945",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "でも　このことって / だれにも　いっちゃ / いけないっていうんだ・・・",
+  "en": "But he says I'm not allowed to tell anybody about it...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:945-943"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:948",
+  "box": "text",
+  "speaker": "",
+  "by": "こども",
+  "jp": "でも　おにいちゃん・・・ / レジとタンスって　なに！？",
+  "en": "But, mister... what is a rest-a-dance!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:948-947"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:971",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ヨッ！　あんたか！ / さっきは　しらばっくれて / わるかったな",
+  "en": "Yo! It's you! Sorry for playing dumb with you before.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:971-968"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:975",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "きいたぜ！　あんたも / いいんかいと　たたかって / いるんだってな",
+  "en": "I heard! You're fighting the Committee, too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:975-973"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:978",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "やつらは　てごわいぜ！ / あんたも　きをつけな！",
+  "en": "They're a tough bunch! You watch yourself out there!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:978-977"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:984",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「えっ！？ / レジスタンス？ / お　おれ　なんにも　しらないよ",
+  "en": "Huh!? The Resistance? I-I don't know a thing about it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:984-981"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:989",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「そうか　いいんかいは / たおれたか",
+  "en": "So the Committee's been brought down, huh?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:989-987"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:992",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "オレたちのどりょくが　みを / むすんだんだな",
+  "en": "All our hard work paid off.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:992-991"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:995",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "また　ちからをかりたいときは / オレたちに　こえをかけてくれ",
+  "en": "If you ever want our help again, just give us a shout.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:995-994"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:999",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "オレたちがくめば / どんなもんだいも / いっぱつで　カ・イ・ケ・ツよ！",
+  "en": "With us working together, any problem gets S-O-L-V-E-D in one shot!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:999-997"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1002",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "まっ　とうぜんだよなっ！ / ワッハッハッハッハ！",
+  "en": "Well, of course it does! Wahahahaha!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1002-1001"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1020",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「いいんかいが　なくなって / メンバーだった　おとうとは / どうなるかとおもったけど・・・",
+  "en": "With the Committee gone, I wondered what would become of my brother. He was a member...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1020-1017"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1024",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "このまちの　ひとたちは / おとうとを　あたたかく / むかえいれてくれたのよ",
+  "en": "But the people of this town welcomed him back with open arms.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1024-1022"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1027",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "わるいのは　ノストラダムス / だけなんだからって・・・",
+  "en": "They said the only one to blame is Nostradamus...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1027-1026"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1032",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「うちの　おとうとは / いいんかいのメンバーなの",
+  "en": "My little brother is a member of the Committee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1032-1030"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1036",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "・・・ひょっとして / あなた　レジスタンスに / はいるつもり？",
+  "en": "...You're not thinking of joining the Resistance, are you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1036-1034"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1040",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "もしそうなら　ゆるせないわ / おとうとに / いいつけちゃうから！",
+  "en": "If you are, I won't stand for it. I'll tell my brother on you!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1040-1038"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1058",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「いやあ　レジスタンスは / がんばったのう！",
+  "en": "My, my, the Resistance did a fine job!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1058-1056"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1061",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "わしも　ハルマまで / いきたかったわい",
+  "en": "I'd have liked to go all the way to Haruma myself.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1061-1060"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1066",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「わしも　もうすこし / わかければのう・・・",
+  "en": "If only I were a little younger...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1066-1064"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1070",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "レジスタンスに　さんかして / ノストラダムスいいんかいと / たたかうんじゃがな",
+  "en": "I'd join the Resistance and fight the Nostradamus Committee, I would.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1070-1068"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1087",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「おや　ひとりかえ？ / あまり　むりをせぬようにな",
+  "en": "Oh, are you all alone? Mind you don't overdo it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1087-1085"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1097",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「どうやら　レジスタンスと / せっしょく　できたようじゃな",
+  "en": "So you've managed to make contact with the Resistance, I see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1097-1095"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1099",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "まぁ　むりはせぬようにな",
+  "en": "Well, mind you don't overdo it.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1099-1099"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1105",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「レジスタンス？ / シーッ！　めったなことを / いうでないぞ！！",
+  "en": "The Resistance? Shh! You mustn't say such things out loud!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1105-1102"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1110",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "たしかに　このまちには / レジスタンスがおるが / いいんかいに　きづかれまいと / いきを　ひそめておるのじゃ",
+  "en": "There is a Resistance in this town, it's true, but they're lying low so the Committee won't notice.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1110-1107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1115",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "レジスタンスと / れんらくを　とりたければ / まちのひとに / はなしを　きいてみなされ",
+  "en": "If you want to get in touch with the Resistance, try talking to the townspeople.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1115-1112"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1132",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「いいんかいが　なくなったのね / これで　よるもあんしんね",
+  "en": "So the Committee's gone. Now I can feel safe at night, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1132-1130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1142",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「なぜか　バリケードが / なくなったわ",
+  "en": "The barricade's gone. I wonder why.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1142-1140"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1144",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "なにかあるのかしら・・・",
+  "en": "I wonder if something's going on...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1144-1144"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1150",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「このまちにある　はしから / ヒャクダチって　まちに / いけるんだけど",
+  "en": "You can get to a town called Hyakudachi from the bridge in this town, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1150-1147"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1153",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "いま　バリケードがはってあって / とおることが　できないのよ",
+  "en": "...there's a barricade across it right now, so nobody can get through.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1153-1152"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1171",
+  "box": "speech",
+  "speaker": "サブリーダー",
+  "by": "サブリーダー",
+  "jp": "「ゆーけー　わこうどよー / ちのはーてまーでーもー / ちからのかぎーりー",
+  "en": "Ooonward, ye youuuths! To the eeends of the eaaarth! With aaall of your miiight!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1171-1168"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1173",
+  "box": "text",
+  "speaker": "",
+  "by": "サブリーダー",
+  "jp": "まだ　うたっている",
+  "en": "He is still singing.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1173-1173"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1182",
+  "box": "speech",
+  "speaker": "サブリーダー",
+  "by": "サブリーダー",
+  "jp": "「{callback:060A}おれは　ぜったい　みとめん！！",
+  "en": "{callback:060A}I'll never accept this, never!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1182-1181"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1186",
+  "box": "text",
+  "speaker": "",
+  "by": "サブリーダー",
+  "jp": "リーダーが　みとめても / おれは　カオルを　てにいれて / かくめいを　なしとげるのだ！！",
+  "en": "The Leader may accept it, but I'm going to get my hands on Kaoru and see the revolution through!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1186-1184"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1190",
+  "box": "text",
+  "speaker": "",
+  "by": "サブリーダー",
+  "jp": "ゆーけー　わこうどよー / ちのはーてまーでーもー / ちからのかぎーりー",
+  "en": "Ooonward, ye youuuths! To the eeends of the eaaarth! With aaall of your miiight!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1190-1188"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1193",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんなんだ　コイツ",
+  "en": "What's with this guy?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1193-1192"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1197",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ち　ちかよらないほうが / いいですよ",
+  "en": "I-I think we'd better not go near him.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1197-1195"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1201",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「よのなか　へんなヤツらが / おおくなったねえ",
+  "en": "Honestly, there are more and more oddballs in the world these days.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1201-1199"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1206",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「こんなん　ほっといて / さっさと　いこうぜ / なあ　パル",
+  "en": "Forget this nut and let's get a move on already. Right, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1206-1203"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1210",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「かっこうだと　ボクたちのほうが / ヘンかも・・・",
+  "en": "Going by our clothes, we might be the odd ones...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1210-1208"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1221",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ボウリングじょうに　いってみな / なかまには　おれが / はなしを　つけておくよ",
+  "en": "Try the bowling alley. I'll put in a word for you with my comrades.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1221-1218"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1226",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「うん？　レジスタンス？ / おれは　なんにも　しらんぜ！",
+  "en": "Hm? The Resistance? I don't know a thing about it!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1226-1224"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1228",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "パルは　じじょうを　はなした！",
+  "en": "Pal explained the situation!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1228-1228"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1232",
+  "box": "speech",
+  "speaker": "あやしいおとこ",
+  "by": "あやしいおとこ",
+  "jp": "「そうか　なかまを　たすけて / くれたのは　あんたたちか・・・",
+  "en": "I see. So you're the ones who helped our comrades...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1232-1230"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1237",
+  "box": "text",
+  "speaker": "",
+  "by": "あやしいおとこ",
+  "jp": "ボウリングじょうに　いってみな / なかまには　おれが / さきにいって　はなしを / つけておくよ",
+  "en": "Try the bowling alley. I'll go on ahead and put in a word for you with my comrades.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1237-1234"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1298",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "バリケードで　ふさがれている",
+  "en": "The way is blocked by a barricade.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1298-1298"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1319",
+  "box": "speech",
+  "speaker": "レジスタンス",
+  "by": "レジスタンス",
+  "jp": "「リーダーから　はなしは / きいております",
+  "en": "The Leader has told us all about you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1319-1317"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1322",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "はしの　バリケードを / てっきょしておきました",
+  "en": "We have cleared away the barricade on the bridge.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1322-1321"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1326",
+  "box": "text",
+  "speaker": "",
+  "by": "レジスタンス",
+  "jp": "ヒャクダチには　ここから / いくことが　できます / どうか　おきをつけて！",
+  "en": "You can get to Hyakudachi from here. Please be careful out there!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1326-1324"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1339",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「なによ　あんたたち！？ / ここに　なんのよう！？",
+  "en": "Who do you people think you are!? What do you want here!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1339-1337"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1342",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "ここをとおせですって？ / フン！　やーよ！",
+  "en": "You want me to let you through? Hmph! No way!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "SNB01_01:1342-1341"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1432",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:018E5601}ですね？",
+  "en": "{var:018E5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "SNB01_01:1432-1431",
+   "SNB01_01:1515-1514",
+   "SNB01_01:1608-1607",
+   "SNB01_01:1691-1690",
+   "HKD01_01:1737-1736"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "SNB01_01:1436",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:018F5601}こで / ￥{var:01905601}に / なりますが　よろしいですか？",
+  "en": "That's {var:018F5601} for ￥{var:01905601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "SNB01_01:1436-1434",
+   "SNB01_01:1519-1517",
+   "SNB01_01:1612-1610",
+   "SNB01_01:1695-1693",
+   "HKD01_01:1741-1739"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,91 @@
+[
+ {
+  "id": "ANS01_08:11",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「サーカスも　じだいおくれかね / おきゃくさんが　ちっとも / きやしない",
+  "en": "Maybe circuses are behind the times. We hardly get any customers at all.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_08:11-8",
+   "ANS01_08:45-42",
+   "ANS03_08:32-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_08:24",
+  "box": "speech",
+  "speaker": "しはいにん",
+  "by": "しはいにん",
+  "jp": "「こんな　きゃくのいりじゃ / こんげつも　あかじだ",
+  "en": "With a turnout like this, we'll be in the red again this month.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_08:24-22",
+   "ANS03_08:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_08:28",
+  "box": "text",
+  "speaker": "",
+  "by": "しはいにん",
+  "jp": "このホールが　こどもたちで / いっぱいになった　むかしが / なつかしい・・・",
+  "en": "How I miss the old days, when this hall was full of children...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_08:28-26",
+   "ANS03_08:68-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_08:32",
+  "box": "text",
+  "speaker": "",
+  "by": "しはいにん",
+  "jp": "なにか　じだいにマッチした / めあたらしい　だしものは / ないだろうか？",
+  "en": "Isn't there some fresh new act out there, something that suits the times?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "ANS01_08:32-30",
+   "ANS03_08:72-70"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_08:93",
+  "box": "speech",
+  "speaker": "てんいん",
+  "by": "てんいん",
+  "jp": "「{var:010A5601}ですね？",
+  "en": "{var:010A5601}, is it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "ANS01_08:93-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "ANS01_08:97",
+  "box": "text",
+  "speaker": "",
+  "by": "てんいん",
+  "jp": "{var:010B5601}こで / ￥{var:010C5601}に / なりますが　よろしいですか？",
+  "en": "That's {var:010B5601} for ￥{var:010C5601}. Is that all right?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "ANS01_08:97-95"
+  ],
+  "status": "done"
+ }
+]

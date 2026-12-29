@@ -1,0 +1,104 @@
+[
+ {
+  "id": "KMS02_11:9",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「わしゃ　ひとりぐらしでな",
+  "en": "I live all on my own, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_11:9-8",
+   "KMS03_16:9-8",
+   "KMS04_18:9-8",
+   "KMS05_16:9-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_11:13",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "いつも　さんぽしとった / あの　かわいらしい　こいぬが / だいすきじゃったんじゃ",
+  "en": "There was a sweet little puppy who was always out for a walk. I was so very fond of him.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_11:13-11",
+   "KMS03_16:13-11",
+   "KMS04_18:13-11",
+   "KMS05_16:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_11:16",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "なんという / なまえじゃったかな？",
+  "en": "Now, what was his name again?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_11:16-15",
+   "KMS03_16:16-15",
+   "KMS04_18:16-15",
+   "KMS05_16:16-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_11:19",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "そう　そう！ / パルじゃ！",
+  "en": "Yes, yes! It was Pal!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_11:19-18",
+   "KMS03_16:19-18",
+   "KMS04_18:19-18",
+   "KMS05_16:19-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_11:22",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "なんと！ / おまえさんもパルか！",
+  "en": "Good heavens! Your name is Pal too?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS02_11:22-21",
+   "KMS03_16:22-21",
+   "KMS04_18:22-21",
+   "KMS05_16:22-21"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS02_11:25",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "しかし　にんげんにしては / へんななまえじゃな・・・",
+  "en": "Rather an odd name for a human, though...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS02_11:25-24",
+   "KMS03_16:25-24",
+   "KMS04_18:25-24",
+   "KMS05_16:25-24"
+  ],
+  "status": "done"
+ }
+]

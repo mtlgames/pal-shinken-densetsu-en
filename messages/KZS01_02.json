@@ -1,0 +1,188 @@
+[
+ {
+  "id": "KZS01_02:22",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ハイレグみずぎを / てにいれた！",
+  "en": "Pal got a Racy Swimsuit!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_02:22-20",
+   "DJY01_02:182-180"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:30",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ハイレグみずぎを / みつけた",
+  "en": "Pal found a Racy Swimsuit.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_02:30-28",
+   "DJY01_02:191-189"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:56",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ネックレスを / てにいれた！",
+  "en": "Pal got a Necklace!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_02:56-54",
+   "DJY01_02:144-142"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:64",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ネックレスを / みつけた",
+  "en": "Pal found a Necklace.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_02:64-62",
+   "DJY01_02:153-151"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:109",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「しゃらくせえ！ / いったい　なんびきでてくんだ！",
+  "en": "Aw, for crying out loud! Just how many of these things are there!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_02:109-107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:113",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「やっぱり　もとをたたないと / だめみたいだね",
+  "en": "I think it's no use unless we stop them at the source.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_02:113-111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:118",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「しかし　もとが　どこにあるのか / わかりゃしない・・・ / どうする　アンタ？",
+  "en": "But we haven't a clue where the source is... What do we do, dear?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_02:118-115"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:122",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「しょうがない / ほかの　へやも　さがすか",
+  "en": "Ain't got much choice. Let's go look in the other rooms.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_02:122-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:126",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「これいじょう　にんぎょうが / でてこないうちに　いこう",
+  "en": "Let's go, before any more puppets come out.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_02:126-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:191",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「いまのヤツが　このふねの / おやだまだったらしいな",
+  "en": "Looks like that one was the big boss of this ship.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_02:191-189"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:195",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "だとしたら / もう　にんぎょうも　おそって / こねぇんじゃねぇか？",
+  "en": "If that's so, those puppets ain't going to come after us anymore, right?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_02:195-193"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:200",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「それじゃあ　はやいとこ / せんちょうさんたちの　ところへ / すけだちに　いこうじゃないの",
+  "en": "Then let's hurry back to the Captain and his crew and lend them a hand!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KZS01_02:200-197"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KZS01_02:203",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうだね　いこう！　パル！",
+  "en": "Right, let's go! Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KZS01_02:203-202"
+  ],
+  "status": "done"
+ }
+]

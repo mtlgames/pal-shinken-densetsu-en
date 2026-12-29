@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_028:13",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「とまっちまうなんて / いったい　どうしたんだ？",
+  "en": "It went and stopped on us. What in blazes is going on?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_028:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_028:18",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「こんなところで　とまったら / いつまで　たっても / フジのむらに　いけないね",
+  "en": "If we're stuck in a place like this, we'll never get to Fuji Village, will we?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_028:18-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_028:23",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ここが　どこかもわからんからな / だが　このままいても / ラチがあかんしな",
+  "en": "We don't even know where \"here\" is. But sitting on our backsides won't get us anywhere either.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_028:23-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_028:28",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうだね　このままじゃ / いつ　たいおうするか / わからないからね",
+  "en": "You're right. At this rate, there's no telling when they'll do something about it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_028:28-25"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_028:33",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ここは　いっちょ / オレたちだけで　そとに / いってみるか",
+  "en": "Then how about we go outside and take a look for ourselves?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_028:33-30"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_028:36",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そうしよう！",
+  "en": "Yes, let's do that!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_028:36-35"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_028:41",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「たかい￥を　はらったのに / けっきょく　あるきになるなんて / ・・・はぁ～あ",
+  "en": "We paid all that money, and we end up walking after all... Haaah...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_028:41-38"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "id": "KMS01_04:9",
+  "box": "speech",
+  "speaker": "せいと",
+  "by": "せいと",
+  "jp": "「きみたちは　ノラなのかい？",
+  "en": "Are you two strays?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_04:9-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:13",
+  "box": "text",
+  "speaker": "",
+  "by": "せいと",
+  "jp": "ちがうんだったら / ふりょうに　いじめられる　まえに / はやく　うちへ　かえりなよ",
+  "en": "If you're not, hurry on home before the delinquents start picking on you.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_04:13-11"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:31",
+  "box": "speech",
+  "speaker": "たいいくきょうし",
+  "by": "たいいくきょうし",
+  "jp": "「あっ　おまえたち / どっから　はいってきたんだ！？",
+  "en": "Hey! You there! How did you two get in here!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_04:31-29"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:34",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "はやく　でていかないと / ひどいめにあわせるぞ！！",
+  "en": "Leave the premises at once, or you will regret it!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_04:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:59",
+  "box": "speech",
+  "speaker": "たいいくきょうし",
+  "by": "たいいくきょうし",
+  "jp": "「むむう　ワシとしたことが / たかが　イヌあいてに / つい　ムキになってしまった",
+  "en": "Hrmm. That a man like me should lose his temper, and over a mere dog...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_04:59-56"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:63",
+  "box": "text",
+  "speaker": "",
+  "by": "たいいくきょうし",
+  "jp": "さいきん　ふりょうども　あいてに / ストレスが　たまっておった / からのう　ゆるせよ　ワンこう！",
+  "en": "Dealing with those delinquents has had me under a lot of stress lately. Forgive me, pooch!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_04:63-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:73",
+  "box": "speech",
+  "speaker": "たいいくきょうし",
+  "by": "たいいくきょうし",
+  "jp": "「さっきは　わるかったな / そのうち　べんとうを / わけてやるから　ゆるしてくれよ",
+  "en": "I was in the wrong earlier. I'll share my lunch with you one of these days, so forgive me, all right?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_04:73-70"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:86",
+  "box": "speech",
+  "speaker": "ふりょう",
+  "by": "ふりょう",
+  "jp": "「なんだぁ　おめぇ！ / なんか　モンクあんのか？ / お～っ！",
+  "en": "What's your problem!? You got something to say to me? Huh!?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_04:86-83"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:90",
+  "box": "text",
+  "speaker": "",
+  "by": "ふりょう",
+  "jp": "チキショウ　キョウコのやつ / カオル　カオルって / おれのこと　ムシしやがって！",
+  "en": "Damn that Kyoko! It's always Kaoru this, Kaoru that, and she never even notices me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "KMS01_04:90-88"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:94",
+  "box": "text",
+  "speaker": "",
+  "by": "ふりょう",
+  "jp": "・・・あんなやつに　どうして / ホレちまったんだろ　オレ・・・ / はあ　キョウコ・・・",
+  "en": "...Why'd I have to go and fall for a girl like that...? Haah... Kyoko...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_04:94-92"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:125",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「さぁ　こっちだぜ",
+  "en": "C'mon, it's this way.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_04:125-124"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:159",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「おい　おくじょうは　こっちだぜ / しょうがねぇ　イヌだ",
+  "en": "Hey, the roof's this way. You're one hopeless dog.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_04:159-157"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "KMS01_04:210",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "カギが　かかっていて / すすめない！",
+  "en": "It's locked. There's no getting through!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "KMS01_04:210-209"
+  ],
+  "status": "done"
+ }
+]

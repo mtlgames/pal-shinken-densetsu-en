@@ -1,0 +1,100 @@
+[
+ {
+  "id": "EV_079:3",
+  "box": "speech",
+  "speaker": "なぞのおとこ",
+  "by": "なぞのおとこ",
+  "jp": "「やっと　きましたね / あなたたちを　おまちして / おりました",
+  "en": "So you've come at last. I have been waiting for you.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_079:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_079:6",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのおとこ",
+  "jp": "さきほどは　みぐるしいところを / おみせしてしまって・・・",
+  "en": "Do forgive me for the unsightly display earlier...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_079:6-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_079:11",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのおとこ",
+  "jp": "よそういじょうに　あなたたちが / がんばるものですから / しょうしょう　あわだてて・・・ / いや　あわててしまって・・・",
+  "en": "You all did so much better than I expected that I got into a bit of a lather... I mean, a bit of a fluster...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_079:11-8"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_079:16",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのおとこ",
+  "jp": "すこし　こんらんして / しまいましたが / シャンプーのおかげで / スッキリ　サッパリしました",
+  "en": "I was a little confused, but thanks to my shampoo, I am now squeaky clean and thoroughly refreshed.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_079:16-13"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_079:21",
+  "box": "text",
+  "speaker": "",
+  "by": "なぞのおとこ",
+  "jp": "ノストラダムスさまの / ごきたいに　こたえるためにも / この　アルキメデスほうしが / みずから　おあいていたします！",
+  "en": "To live up to the hopes of Nostradamus-sama, I, Friar Archimedes, shall deal with you personally!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_079:21-18"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_079:25",
+  "box": "speech",
+  "speaker": "アルキメデスほうし",
+  "by": "アルキメデスほうし",
+  "jp": "「ノストラダムスいいんかいで / もっとも　キレイずきなおとこ！",
+  "en": "The Nostradamus Committee's cleanest man!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_079:25-23"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_079:29",
+  "box": "text",
+  "speaker": "",
+  "by": "アルキメデスほうし",
+  "jp": "この　アルキメデスほうしが / おまえたちのような　バイキンを / しょうどくしてあげましょう！！",
+  "en": "I, Friar Archimedes, shall disinfect germs like you!!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_079:29-27"
+  ],
+  "status": "done"
+ }
+]

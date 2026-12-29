@@ -1,0 +1,143 @@
+[
+ {
+  "id": "EV_088:13",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「とつぜん　かえってきたら / パパや　ママも / ビックリするだろうな",
+  "en": "Dad and Mom are going to be so surprised to see me home out of the blue.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_088:13-10"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_088:17",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "とにかく　ゆっくりやすもうよ / さ　えんりょしないで！ / はいった　はいった！",
+  "en": "Anyway, let's have a good rest. Come on, don't be shy! In you go, in you go!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_088:17-15"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_088:22",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「！　ここは　たしか / ユキトんちだったよな？",
+  "en": "Hey! Ain't this Yukito's place?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_088:22-20"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_088:26",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「うん　でも　カオルのことが / しんぱいだよ",
+  "en": "Yes, but I'm worried about Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_088:26-24"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_088:29",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "はやく　カオルのいえに / いこう！　パル！",
+  "en": "Let's hurry to Kaoru's house, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_088:29-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_088:33",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・・・・",
+  "en": "......",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_088:33-32",
+   "KMS04_14:521-520"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_088:40",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「うん　さっきのカオルの / ようすが　きになってさ",
+  "en": "Yes... I can't stop thinking about how Kaoru was acting just now.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_088:40-38"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_088:44",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "やっぱり　おばさんにあって / カオルのようすを / きいてみようよ！",
+  "en": "I think we should see her aunt after all and ask how Kaoru has been!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_088:44-42"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_088:49",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「そりゃ　かまわねえけど・・・ / よっしゃ！　きがすむまで / つきあったるぜ！",
+  "en": "Well, I don't mind... All right! I'm in till you're good and satisfied!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_088:49-46"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_088:52",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "もういちど　カオルのいえに / いこうぜ！　パル！",
+  "en": "Let's go to Kaoru's house one more time, Pal!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_088:52-51"
+  ],
+  "status": "done"
+ }
+]

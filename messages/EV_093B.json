@@ -1,0 +1,44 @@
+[
+ {
+  "id": "EV_093B:6",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "アルバイトぼしゅうちゅう / ・・・と　かかれている",
+  "en": "It says \"Now hiring part-time staff.\"",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_093B:6-5"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_093B:11",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "ポスターがはってある / そこには　パルたちのにがおえが / えがかれている",
+  "en": "There is a poster on the wall. It has sketches of Pal and the others on it.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_093B:11-9"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_093B:15",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "しめいてはい / ユキトくんゆうかいはんにん / ・・・とかかれている",
+  "en": "It says \"WANTED: The kidnappers of Yukito-kun.\"",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_093B:15-13"
+  ],
+  "status": "done"
+ }
+]

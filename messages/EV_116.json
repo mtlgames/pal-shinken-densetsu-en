@@ -1,0 +1,170 @@
+[
+ {
+  "id": "EV_116:31",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・パル / ほんとうの　ほんものの / カオルだよ",
+  "en": "...Pal. It's Kaoru. The real, genuine Kaoru.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:31-28"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:34",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「パル？",
+  "en": "Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:34-33"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:50",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あぁ　ボクと　いっしょに / たびをした　なかまさ / なぁ　パル！",
+  "en": "Yes, he's the friend who's been traveling with me. Right, Pal?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:50-47"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:55",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「ごめんなさい / わたしのかっていた　イヌと / おなじ　なまえだから",
+  "en": "I'm sorry. It's just that you have the same name as the dog I used to have.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:55-52"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:60",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「イヌだって！ / ハハハ　そういえば　そんな / なまえだよな　パル",
+  "en": "A dog! Hahaha! Come to think of it, it does sound like a dog's name, Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:60-57"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:64",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「どことなく　わたしのかっていた / イヌのパルに　にてるきもするし",
+  "en": "And somehow I feel you look a little like him, too. Like my dog Pal.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:64-62"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:69",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうかな　だけど　パルを / イヌと　いっしょにしちゃ / しつれいじゃないか",
+  "en": "Do you think so? But it's rude to lump Pal together with a dog, isn't it?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:69-66"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:73",
+  "box": "speech",
+  "speaker": "カオル",
+  "by": "カオル",
+  "jp": "「そうよね / パルさん　ゴメンね",
+  "en": "You're right. I'm sorry, Pal-san.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:73-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:83",
+  "box": "text",
+  "speaker": "",
+  "by": "カオル",
+  "jp": "だけど　パル　いまごろ / どこに　いるのかな・・・",
+  "en": "But I wonder where Pal is right now...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_116:83-82"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:118",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パル　わるいけど　ふたりきりに / させてくれないか？",
+  "en": "I'm sorry, Pal, but could you leave the two of us alone?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:118-116"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:120",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "つもるはなしもあるからさ",
+  "en": "We have so much to talk about.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_116:120-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_116:122",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "な　たのむよ　パル！",
+  "en": "Please, Pal! Do this for me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_116:122-122"
+  ],
+  "status": "done"
+ }
+]

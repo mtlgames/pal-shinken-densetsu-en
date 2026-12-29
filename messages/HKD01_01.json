@@ -1,0 +1,1134 @@
+[
+ {
+  "id": "HKD01_01:552",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "うちがわから / カギが　かかっている",
+  "en": "It's locked from the inside.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:552-551"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:646",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とびらは　かたく / とざされている",
+  "en": "The door is shut tight.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:646-645"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:674",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "もんは　かたく / とざされている",
+  "en": "The gate is shut tight.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:674-673",
+   "HKD02_01:1452-1451"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:690",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "かんけいしゃいがい / たちいりを　きんしする / ヒャクダチ・アイス",
+  "en": "Authorized Personnel Only{nl}Hyakudachi Ice Cream",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:690-688"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:850",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "パルは / ほんぶのカギを / つかった！",
+  "en": "Pal used the Base Key!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:850-848"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:873",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「お？　なんだ？ / あかないぞ",
+  "en": "Huh? What gives? It won't open.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:873-871"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:936",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「やや　あんたがた / どこから　きなすった？",
+  "en": "My, my! And where might you folks have come from?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:936-934"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:939",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "な　な　なんと！ / サンバレからとな！",
+  "en": "Wh-wh-what! From Sun Valley, you say!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:939-938"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:943",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "・・・ということは / はしのバリケードは / なくなったんじゃな！",
+  "en": "...Then that means the barricade on the bridge is gone!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:943-941"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:947",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "わしも　やっと / サンバレのうちに / かえれるわい！",
+  "en": "At long last, I can go home to Sun Valley too!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:947-945"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:960",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「このまちには　とってもおいしい / アイスクリームをつくる / こうじょうがあるんだ",
+  "en": "This town's got a factory that makes really yummy ice cream.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:960-957"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:963",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこ",
+  "jp": "ノストラダムスいいんかいが / まちおこしに　たてたんだって",
+  "en": "They say the Nostradamus Committee built it to liven up the town.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:963-962"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:968",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこ",
+  "jp": "おかげで　ぼくのだいすきな / アイスクリームが / いっぱい　たべられるんだ！ / いいんかい　サイコー！！",
+  "en": "Thanks to them, I get to eat tons of ice cream, my favorite thing ever! The Committee's the best!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:968-965"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:982",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「ときどき　げいひんかんの　ほうから　かなしげなうたが / きこえてくるんじゃ",
+  "en": "Now and then, a sad sort of song comes drifting over from the State Guest House.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:982-979"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:985",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "あれは　いったい　だれが / うたって　おるのかのう？",
+  "en": "Who in the world could it be, singing like that?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:985-984"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:998",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「ヒャクダチへ　ようこそ！ / このまちには　くうこうもあって / いろいろなひとが　おとずれます",
+  "en": "Welcome to Hyakudachi! We even have an airport, so all sorts of people visit our town.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:998-995"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1003",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "れんぽうせいふのげいひんかんや / アイスクリームこうじょうも / あって　とても / いいところですよ",
+  "en": "There's the Federal Government's State Guest House, and an ice cream factory too. It's a wonderful place!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1003-1000"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1016",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「あなた　しってる？ / ザッショさばくに　ひこうきが / おちたそうよ",
+  "en": "Have you heard? They say a plane crashed in the Zassho Desert.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1016-1013",
+   "HKD02_01:1329-1326"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1030",
+  "box": "speech",
+  "speaker": "おばあさん",
+  "by": "おばあさん",
+  "jp": "「わしのまごが　サナトリウムに / はいっておるんじゃ / びょうきにまけん　いいこじゃよ",
+  "en": "My grandchild's in the sanatorium, you see. Won't give in to that illness. Such a good child.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1030-1027"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1034",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "ただ　クイズが　すきでな / だれかれ　かまわず / もんだいを　だしよる",
+  "en": "Only, the child's mad about quizzes. Throws questions at anyone and everyone.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1034-1032"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1037",
+  "box": "text",
+  "speaker": "",
+  "by": "おばあさん",
+  "jp": "あれさえなきゃ・・・ / いいこなんじゃが",
+  "en": "If it weren't for that... Such a good child, too.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1037-1036"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1050",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「このまちは　いいところでしょ？ / ぜーんぶ / いいんかいの　おかげなのよ",
+  "en": "Isn't this a nice town? And we owe it aaall to the Committee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1050-1047"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1054",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "そんな　いいひとたちに / はむかう　レジスタンスって / なんて　おろかなのかしら！",
+  "en": "Imagine that Resistance, standing up against such good people. What fools they must be!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1054-1052"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1067",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「げいひんかんには / れんぽうせいふの　せいじかが / でいりしてるんだが・・・",
+  "en": "Federal Government politicians are always in and out of the State Guest House, but...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1067-1064"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1071",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "さいきん　せいじにかんしては / ノストラダムスいいんかいに / まかせっきりらしいね",
+  "en": "...these days they seem to leave all the politics to the Nostradamus Committee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1071-1069"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1075",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "いっそのこと　いいんかいに / すべてをまかせてしまえば / いいのにな",
+  "en": "They might as well go all the way and leave everything to the Committee.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1075-1073"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1078",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "おれは　そっちのほうが / あんしんできると　おもうよ",
+  "en": "If you ask me, we could all rest a lot easier that way.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1078-1077"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1094",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「どうだい？ / いま　チラっと　みえたのは / やっぱり　カオルだったかい？",
+  "en": "Well? We only caught a glimpse just now, but was it Kaoru after all?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1094-1091"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1098",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「うん　まちがいない / カオルだ！",
+  "en": "Yes, there's no mistake. It's Kaoru!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1098-1096"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1103",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「よーし！　それじゃ　あとは / どうやって　たすけだすかだ / それが　もんだいだな",
+  "en": "All right! Then all that's left is how we bust her out. And that's the tricky part.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1103-1100"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1108",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「なんか　いいにおいがしたぜ！ / ・・・なんの　においだ？",
+  "en": "Something smelled real good just now! ...What is that?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1108-1106"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1113",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ほんと　あまいにおいがする / ・・・これって　たしか / アイスクリームのにおいだ",
+  "en": "You're right, there's a sweet smell. ...I think that's... It's the smell of ice cream!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1113-1110"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1116",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "でも　なんで　げいひんかんに / アイスクリームが・・・？？？",
+  "en": "But why would there be ice cream at the State Guest House...???",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1116-1115"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1119",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「なんだか　あやしいね",
+  "en": "There's something fishy going on here.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1119-1118"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1124",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「そうだ！　げいひんかんに / しのびこむ　いいアイデアを / おもいついたぞ！",
+  "en": "I've got it! I just had a great idea for sneaking into the State Guest House!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1124-1121"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1128",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "いまみたいに　ではいりしてる / トラックに　しのびこめば / ボクらも　なかに　はいれるよ！",
+  "en": "There are trucks going in and out, like just now. If we sneak onto one, we can get inside too!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1128-1126"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1131",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「それは　めいあんだね！",
+  "en": "Now that's a bright idea!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1131-1130"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1134",
+  "box": "text",
+  "speaker": "",
+  "by": "やまのかみ",
+  "jp": "でも　あのトラックには / どうやって　しのびこむんだい？",
+  "en": "But how do we go about sneaking onto one of those trucks?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1134-1133"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1138",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「とりあえず　てがかりは / あの　あまいにおいだよ",
+  "en": "For now, our clue is that sweet smell.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1138-1136"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1141",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "アイスクリームこうじょうを / さがしてみよう！",
+  "en": "Let's try looking for the ice cream factory!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1141-1140"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1285",
+  "box": "speech",
+  "speaker": "ガードマン",
+  "by": "ガードマン",
+  "jp": "「つうこうしょうを / はいけんします",
+  "en": "May I see your pass, please?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1285-1283"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1311",
+  "box": "speech",
+  "speaker": "ガードマン",
+  "by": "ガードマン",
+  "jp": "「はい　パルさん / ５さいですね",
+  "en": "Very good. Pal-san, age five.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1311-1309"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1315",
+  "box": "text",
+  "speaker": "",
+  "by": "ガードマン",
+  "jp": "あっ　きさまら！ / よくみれば　てはいちゅうの / パルと　そのなかまだな！",
+  "en": "Hey, you lot! Now that I look closer, you're Pal and his gang, the ones on the wanted list!",
+  "pre": "{callback:010B}",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1315-1313"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1321",
+  "box": "speech",
+  "speaker": "ガードマン",
+  "by": "ガードマン",
+  "jp": "「ほうこく　ほうこく！ / てはいちゅうのパルいちみを / はっけん！",
+  "en": "Reporting, reporting! Pal and his gang, the wanted criminals, have been sighted!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1321-1318"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1324",
+  "box": "text",
+  "speaker": "",
+  "by": "ガードマン",
+  "jp": "しきゅう　おうえんを・・・ / {callback:070B}　・・・あれ　こない・・・",
+  "en": "Requesting backup at once... {callback:070B}...Huh? Nobody's coming...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1324-1323"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1330",
+  "box": "speech",
+  "speaker": "ガードマン",
+  "by": "ガードマン",
+  "jp": "「しつれいしました～！",
+  "en": "S-so sorry to have troubled youuu!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1330-1329"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1355",
+  "box": "speech",
+  "speaker": "ガードマン",
+  "by": "ガードマン",
+  "jp": "「だめだ　だめだ / つうこうしょうがないと / ここは　とおさせんよ",
+  "en": "No, no, no. Nobody gets through here without a pass.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1355-1352"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1388",
+  "box": "speech",
+  "speaker": "けいびいん",
+  "by": "けいびいん",
+  "jp": "「ただいま　アネスカホークが / ついらくしたため　ひこうきは / うんこうしておりません",
+  "en": "Due to the crash of the Anesca Hawk, no planes are flying at present.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1388-1385"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1392",
+  "box": "text",
+  "speaker": "",
+  "by": "けいびいん",
+  "jp": "このじこにより　とうくうこうは / へいさちゅうですので / おひきとりください",
+  "en": "The airport is closed because of this accident, so please turn back.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1392-1390"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1404",
+  "box": "speech",
+  "speaker": "みはり",
+  "by": "みはり",
+  "jp": "「もう　ここには　だれもいないよ",
+  "en": "There's nobody here anymore.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1404-1403"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1408",
+  "box": "text",
+  "speaker": "",
+  "by": "みはり",
+  "jp": "いいんかいほんぶは / カミシマのひがしにある / ハルマとうに　いてんしたんだ",
+  "en": "Committee headquarters has moved to Haruma Island, east of Kamishima.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1408-1406"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1466",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ここが　アイスこうじょうか / あま～い　においが / たちこめてるぜ",
+  "en": "So this is the ice cream factory, huh. The air's thick with that sweeeet smell.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1466-1463"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1487",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あっ！　いりぐちかな",
+  "en": "Ah! Is this the entrance?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1487-1486"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1511",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「けんがくさせてもらえるかな？",
+  "en": "Do you think they'd let us take a tour?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1511-1510"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1515",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おいおい　カオルを / さがすほうが　さきだろ",
+  "en": "Whoa, whoa. Finding Kaoru comes first, remember?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1515-1513"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1518",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そのとおりだよ　ユキトちゃん",
+  "en": "He's quite right, Yukito-chan.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1518-1517"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1521",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ゴメン・・・",
+  "en": "Sorry...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1521-1520"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1578",
+  "box": "speech",
+  "speaker": "おんな",
+  "by": "おんな",
+  "jp": "「え～　みぎてに　みえますのが / かのゆうめいな　げいひんかん / でございます",
+  "en": "Ahem. On your right, ladies and gentlemen, is the famous State Guest House.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1578-1575"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1581",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "このたてものは・・・ / あらっ？　きいていたのね",
+  "en": "This building was... Oh? You were listening, were you?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1581-1580"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1585",
+  "box": "text",
+  "speaker": "",
+  "by": "おんな",
+  "jp": "わたしは　バスガイドなの / れんしゅうしているんだから / じゃましないでちょうだい！",
+  "en": "I'm a tour bus guide. I'm practicing here, so please don't bother me!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1585-1583"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1597",
+  "box": "speech",
+  "speaker": "おとこ",
+  "by": "おとこ",
+  "jp": "「あんた　このまちに / かんこうかい？",
+  "en": "You here in town to see the sights?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1597-1595"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1600",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "だったら　げいひんかんに / いってみるといい",
+  "en": "Then you ought to go to the State Guest House.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1600-1599"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1603",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "こころを　ゆさぶる / あの　メロディー・・・",
+  "en": "Ah, that melody... It shakes you to the very soul...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1603-1602"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1608",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "このみちを　まっすぐいった / ところにある / レンガのたてものが / げいひんかんだ",
+  "en": "Go straight down this road, and the brick building you come to is the State Guest House.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1608-1605"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1612",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "あとは　アイスこうじょうかな / おいしい　アイスクリームを / つくってるんだ",
+  "en": "After that, I guess it'd be the ice cream factory. They make some tasty ice cream there.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1612-1610"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1615",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "あま～い　においがしたら / そこが　アイスこうじょうだ",
+  "en": "Once you smell something sweeeet, you've found the ice cream factory.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1615-1614"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1617",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこ",
+  "jp": "ゆっくり　してくといいよ",
+  "en": "Take your time and enjoy yourself.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1617-1617"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1629",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「ワーイ！ / ブランコ　ブランコ！",
+  "en": "Yaaay! Swings, swings!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1629-1627"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1641",
+  "box": "speech",
+  "speaker": "おとこのこ",
+  "by": "おとこのこ",
+  "jp": "「おにいちゃん！ / じゅんばんだよ！",
+  "en": "Hey, mister! We're taking turns!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1641-1639"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1644",
+  "box": "text",
+  "speaker": "",
+  "by": "おとこのこ",
+  "jp": "ブランコに　のりたいんなら / うしろに　ならんでよ！",
+  "en": "If you want to go on the swings, get in line at the back!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1644-1643"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1663",
+  "box": "speech",
+  "speaker": "おじいさん",
+  "by": "おじいさん",
+  "jp": "「うちのまごたちと / よく　このこうえんに / あそびにきますのじゃ",
+  "en": "I often come to this park to play with my grandchildren, I do.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1663-1660"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1668",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "しかし　いいんかいが / きてからというもの / くるまのつうこうが / おおくなってのぉ",
+  "en": "But ever since the Committee came, there's been a good deal more traffic, you see.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1668-1665"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1672",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "ますます　まごたちから / めを　はなせなく / なりましたですじゃ",
+  "en": "More than ever, I daren't take my eyes off the little ones, no sir.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1672-1670"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1676",
+  "box": "text",
+  "speaker": "",
+  "by": "おじいさん",
+  "jp": "アイスこうじょうができて / まちが　はんえいするのは / ええんじゃが・・・",
+  "en": "It's all very well that the ice cream factory has made the town prosper, but...",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1676-1674"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1682",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "はるか　かなたを / みつめている",
+  "en": "He is gazing far off into the distance.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1682-1681"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1771",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ボクたちと　おなじように / ノストラダムスたちと / たたかってるひとがいる",
+  "en": "There are other people fighting Nostradamus and his followers, just like us.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "HKD01_01:1771-1768",
+   "HKD01_02:131-128",
+   "HKD01_03:74-71",
+   "HKD01_04:88-85",
+   "HKD01_05:512-509",
+   "HKD01_06:391-388",
+   "HKD01_07:418-415"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1774",
+  "box": "text",
+  "speaker": "",
+  "by": "ユキト",
+  "jp": "それが　わかって / こころづよくなった！",
+  "en": "Now that I know that, I feel a lot more confident!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1774-1773",
+   "HKD01_02:134-133",
+   "HKD01_03:77-76",
+   "HKD01_04:91-90",
+   "HKD01_05:515-514",
+   "HKD01_06:394-393",
+   "HKD01_07:421-420"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1780",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「にんげんのなかにも / さっきの　まちのひとみたいな / ひとも　いるんだねぇ",
+  "en": "So even among humans, there are people like those folks back in town, hm?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1780-1777",
+   "HKD01_02:140-137",
+   "HKD01_03:83-80",
+   "HKD01_04:97-94",
+   "HKD01_05:521-518",
+   "HKD01_06:400-397",
+   "HKD01_07:427-424"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "HKD01_01:1786",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「おれは　レジスタンスのやつらが / きにいった！ / おれたちも　まけてられねぇぞ！",
+  "en": "Those Resistance guys are all right by me! We can't let 'em show us up!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "HKD01_01:1786-1783",
+   "HKD01_02:146-143",
+   "HKD01_03:89-86",
+   "HKD01_04:103-100",
+   "HKD01_05:527-524",
+   "HKD01_06:406-403",
+   "HKD01_07:433-430"
+  ],
+  "status": "done"
+ }
+]

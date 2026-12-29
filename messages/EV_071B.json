@@ -1,0 +1,352 @@
+[
+ {
+  "id": "EV_071B:3",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「お　おい！ / ユキト　ユキトじゃないか！ / こんなところで　なにしてんだ！",
+  "en": "H-Hey! Yukito? It IS you! What are you doing in a place like this!?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_071B:3-0"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:52",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「・・・キョウコ！？ / キミこそ　どうして / ここにいるんだ",
+  "en": "...Kyoko!? What are YOU doing here?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:52-49"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:61",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「なにいってんだ！　アタイは / うまれたときから　ずっと / このまちに　すんでるんだよ",
+  "en": "What're you talking about? I've lived in this town since the day I was born.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:61-58"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:65",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "ここから　カミシマまで / ふねで　つうがくしてるの / しらなかったのかい",
+  "en": "I take the boat from here to school in Kamishima. You mean you didn't know?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:65-63"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:69",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "それはそうと　ユキト / アンタ　さいきん　がっこう / サボッてんだって？",
+  "en": "Anyway, Yukito, what's this I hear about you cutting school lately?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:69-67"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:74",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「あ　い　いや・・・ / ちょっと　ぐあいが・・・ / ほかに　やることがあって・・・",
+  "en": "Oh, um, well... I haven't been feeling too... There was something else I had to do...",
+  "pre": "{callback:0766}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:74-71"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:79",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「ふ～ん　そうか / でもアタイ　ちょっと / アンタのこと　みなおしたぜ！",
+  "en": "Hmm, that so? Y'know, I gotta say, I think a little more of you now!",
+  "pre": "{callback:0510}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:79-76"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:84",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "まじめで　べんきょうだけの / おかたいやつだと / おもってたら　いきなり / がっこう　サボッてるんだからな",
+  "en": "Here I had you down as a serious, stuffy guy who does nothing but study, and all of a sudden you're cutting school!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:84-81"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:88",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "ところでアンタ　さいきん / カオルに　なにかいったのかい？ / カオル　すこし　ヘンなんだよ",
+  "en": "Say, did you say something to Kaoru lately? She's been acting kinda weird.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:88-86"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:92",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "アタイが　はなしかけても / うわのそらだし　アンタとのこと / きいても　はんのうナシ",
+  "en": "Even when I talk to her, she's miles away. I ask about you and her, and I get zero reaction.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:92-90"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:95",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "やすみじかんも　ひとりで / ボーッとしてるしさ",
+  "en": "And at recess she just sits by herself, spacing out.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:95-94"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:99",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "きょうだって　アタイが / うちに　あそびにこいって / つれてきたら",
+  "en": "Like today. I told her to come hang out at my place, and I brought her over and everything...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:99-97"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:103",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "ろくにあそびもしないで / はやく　かえらないと・・・ / とかいって　かえっちまった",
+  "en": "But she hardly hung out at all. Just said \"I'd better get home soon...\" and off she went.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:103-101"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:127",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「ちょ　ちょっとまって！ / カ　カオルがいるのかい？",
+  "en": "W-Wait a minute! K-Kaoru's here!?",
+  "pre": "{callback:0166}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:127-125"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:131",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「なにいってんだ？ / そんなの　あたりまえだろ",
+  "en": "What're you talking about? Of course she is.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:131-129"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:135",
+  "box": "text",
+  "speaker": "",
+  "by": "キョウコ",
+  "jp": "もう　ふなつきばから / カミシマゆきの　ふねに / のった　ところだろうな",
+  "en": "She's probably just getting on the boat to Kamishima at the pier.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_071B:135-133"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:192",
+  "box": "speech",
+  "speaker": "ユキト",
+  "by": "ユキト",
+  "jp": "「パルッ！ / カオルが　かえってきてるって！ / カオル　カオルが　カオルがっ！",
+  "en": "Pal! She says Kaoru's back! Kaoru! It's Kaoru! Kaoru is...!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:192-189"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:196",
+  "box": "speech",
+  "speaker": "キョウコ",
+  "by": "キョウコ",
+  "jp": "「なに　あわててるんだい？ / いそげば　まにあうかも",
+  "en": "What's the big panic? If you hurry, you might still catch her.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:196-194"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:218",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「ユキトッ！！！",
+  "en": "Yukito!!!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_071B:218-217"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:235",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「あーあ　いっちゃったよ / きが　はやいなぁ　あいつ",
+  "en": "Aaand there he goes. That kid sure don't waste any time.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:235-233"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:240",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「そんなこと　いってられないよ / はやく　ユキトを　おいかけて / いかないと",
+  "en": "This is no time for chitchat! Come on, we have to go after Yukito, quickly!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:240-237"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:245",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ちげえねえ / パル　あいつ　つかまったんだろ / アルマニアンに",
+  "en": "You got that right. Pal, didn't he go and get himself nabbed by those Armanians?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:245-242"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:249",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "また　だれかに / つかまっていたりしたら / たいへんだぜ",
+  "en": "If somebody's nabbed him again, we got a real mess on our hands.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_071B:249-247"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:253",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「アンタだって　へんな / むすめに　だまされたしねぇ",
+  "en": "You're a fine one to talk, falling for that strange girl's tricks.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_071B:253-251"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_071B:263",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「・・・・・さ　いそごうぜ",
+  "en": ".....S-So, let's get a move on.",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_071B:263-262"
+  ],
+  "status": "done"
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "id": "EV_096B:64",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「ごめんね　おそくなって / なんだか　みんなと / おわかれするのが　つらくって",
+  "en": "Sorry I'm so late. It's just sooo hard to say goodbye to everyone, you know?",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096B:64-61"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:99",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「ところで　さっき　うみにきえた / おとこのひとが　いってた / ゆうしゃのちからって・・・",
+  "en": "By the way, that hero's power the man who vanished into the sea was talking about...",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096B:99-96"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:102",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "きっと　あたしのことだと / おもうの",
+  "en": "I'm sure he meant me.",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096B:102-101"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:104",
+  "box": "text",
+  "speaker": "",
+  "by": "うしろがみ",
+  "jp": "そうよね？",
+  "en": "Don't you think so?",
+  "pre": "",
+  "post": "",
+  "refs": [
+   "EV_096B:104-104"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:108",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "でしょ～！ / やっぱり　そうなのよ",
+  "en": "Riiight? I knew it had to be me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096B:108-107"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:113",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "え～っ！ / ぜったい　ぜぇ～ったいに / そうに　きまってるわよ",
+  "en": "Whaaat? It absolutely, positively has to be me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096B:113-111"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:118",
+  "box": "text",
+  "speaker": "",
+  "by": "",
+  "jp": "とにかく　いってみればわかるわ / そうだ！ / やまのかみさんに / ついちゃおっと",
+  "en": "Anyway, we'll find out if we go. I know! I'll just tag along with Yamanokami-san!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096B:118-115"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:121",
+  "box": "speech",
+  "speaker": "やまのかみ",
+  "by": "やまのかみ",
+  "jp": "「えっ！　アタイ？",
+  "en": "Huh!? With me?",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096B:121-120"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:125",
+  "box": "speech",
+  "speaker": "うしろがみ",
+  "by": "うしろがみ",
+  "jp": "「な～んか　あんしんそうだから / ってことでよろしくね",
+  "en": "You just seem sooo safe to be with. So that's settled. Take good care of me!",
+  "pre": "",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096B:125-123"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:128",
+  "box": "speech",
+  "speaker": "びんぼうがみ",
+  "by": "びんぼうがみ",
+  "jp": "「ギクゥ・・・",
+  "en": "Gulp...",
+  "pre": "{callback:0868}",
+  "post": "{wait}{reset}",
+  "refs": [
+   "EV_096B:128-127"
+  ],
+  "status": "done"
+ },
+ {
+  "id": "EV_096B:131",
+  "box": "text",
+  "speaker": "",
+  "by": "びんぼうがみ",
+  "jp": "うしろがみが / なかまになった！",
+  "en": "Ushirogami joined the party!",
+  "pre": "",
+  "post": "{wait}{page}",
+  "refs": [
+   "EV_096B:131-130"
+  ],
+  "status": "done"
+ }
+]
