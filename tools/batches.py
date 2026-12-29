@@ -47,6 +47,7 @@ BLANK = " 　"
 # ---- ADAPTER: this game's text format (rules in tools/palscript.py, layout in tools/fit.py) ----
 TOKEN = re.compile(r"\{[^}\n]*\}")  # control codes and placeholders; must survive translation
 FREE = {"{nl}"}  # layout codes the English may place freely
+EXTRA_PAGE = "{wait}{reset}"  # between two pages of a scenario box whose English needs more rows (docs/re/text.md)
 VARIABLE = r"\{(?:var|number)[^}]*\}"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "さま": "-sama", "くん": "-kun", "ちゃん": "-chan"}
@@ -83,6 +84,15 @@ def speaker_of(entry):
     if entry.get("speaker"):
         return entry["speaker"]
     return f"({entry['by']})" if entry.get("by") else ""
+
+
+def pair_label(entry):
+    """What the reviewer sees between id and Japanese: the speaker, or the kind and limit of a table's entry."""
+    if "refs" in entry and entry["box"] != "name":
+        return speaker_of(entry)
+    other = [f"; {en} in {scenes.replace('|', ', ')}" for jp, scenes, en, *_ in read_tsv(ROOT/"messages/speaker_scenes.tsv")
+             if entry["box"] == "name" and jp == entry["jp"]]
+    return f"[{palscript.group_name(entry)}, {palscript.label(entry)}{''.join(other)}]"
 
 
 def limit_label(entry):
@@ -175,7 +185,8 @@ def problems(entry, en, terms):
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
     want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
-    have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
+    codes = en.replace(EXTRA_PAGE, "") if "refs" in entry else en
+    have = Counter(t.lower() for t in TOKEN.findall(codes) if not free(t))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
@@ -395,6 +406,11 @@ def pairs(names, out, lang2=None):
         want |= {r[0] for r in read_tsv(TL / f"{b}.tsv")}
         made = max((f.stat().st_mtime for f in TL.glob(f"{b}.out.*")), default=0)
         new.update((k, (v, made)) for k, v in read_out(b))
+    return write_pairs(want, new, out, lang2)
+
+
+def write_pairs(want, new, out, lang2=None):
+    """new: {id: (English, time written)} of batch outputs the script may not hold yet."""
     text, english = [], {}
     for path, _, entries in docs():
         keys, edited = [entry_key(e) for e in entries], path.stat().st_mtime
@@ -408,7 +424,7 @@ def pairs(names, out, lang2=None):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            text.append(f"{'>>' if k in want else '  '} {k} | {speaker_of(e)} | {e['jp']}")
+            text.append(f"{'>>' if k in want else '  '} {k} | {pair_label(e)} | {e['jp']}")
             text.append(f"   {english[k]}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")

@@ -69,6 +69,22 @@ def test_redraw_check_catches_stray_pixels_and_untouched_boxes():
     assert any("16-colour" in p for p in gfx.problems("x", old, new, [(0, 0, 16, 8)]))
 
 
+def test_redraw_check_finds_strokes_left_beside_a_box():
+    old = Image.new("RGB", (40, 24), "white").quantize(4)
+    ink = next(i for i in range(4) if old.getpalette()[i*3:i*3+3] != old.getpalette()[old.getpixel((0, 0))*3:][:3])
+    for x in range(17, 22):
+        old.putpixel((x, 10), ink)
+    assert gfx.leftovers(old, [(10, 8, 12, 6)]) == []
+    assert gfx.leftovers(old, [(10, 8, 10, 6)]) == [((10, 8, 10, 6), [(20, 10), (21, 10)], False)]
+    assert gfx.leftovers(old, [(10, 8, 10, 6), (20, 8, 10, 6)]) == []
+
+
+def test_a_scenario_box_may_take_extra_pages():
+    box = {"id": "X:1", "box": "text", "speaker": "", "jp": "みこさま", "refs": ["X:1-1"]}
+    assert batches.problems(box, "One.{wait}{reset}Two.", []) == []
+    assert batches.problems(box, "One.{wait}Two.", [])
+
+
 def test_icon_words_lie_inside_their_redrawn_area():
     boxes = gfx.rects()
     lines = (ROOT / "gfx/words.tsv").read_text(encoding="utf-8").splitlines()[1:]

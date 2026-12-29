@@ -21,6 +21,13 @@ translation quality.
   and Co-Pilot on the plane.
 - In battle messages {actor} and {target} are names.
 
+- An entry with `[kind, limit]` instead of a speaker comes from a table: name (the speaker label over a box), item, enemy,
+  location, effect, equipment, insert (a name put into {item}, {spell}, {status} or {element}), party, config, card, combat
+  (a message drawn right after the name of whoever acts, so many start with a blank or {nl}). The limit is hard: pixels in
+  a proportional menu font, columns x rows, or bytes (one per character, {target} and the like 2). Count before you
+  suggest, and suggest only what fits. A name must say what the Japanese says, spell a glossary name exactly, be told
+  apart from its neighbours and keep its pun.
+
 ## Judge
 - Accuracy: mistranslation, omission, addition, wrong speaker or addressee, reversed meaning. Quote the JP and say
   what it means.

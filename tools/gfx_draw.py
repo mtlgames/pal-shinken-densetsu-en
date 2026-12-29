@@ -270,10 +270,10 @@ def menu(im, name):
         write(im, u+2, v+4, text, ink)
         RECTS[name].append(box)
     if name == "menu2":
-        for y in (48, 64):                      # to whom, by whom: one English question
+        for y, text in ((48, "Target?"), (64, "User?")):  # which member receives it, which one acts
             box = (170, y+2, 36, 12)
             fill(im, box, 9)
-            centre(im, box, "Who?", 5)
+            centre(im, box, text, 5)
             RECTS[name].append(box)
     cells(im, name, [(48+16*n, 0, t) for n, t in enumerate(
         ("TALK", "MAGIC", "SEARCH", "ITEMS", "FIGHT", "ESCAPE", "GUARD", "COOK", "YES", "NO"))], (48, 0, 160, 16))

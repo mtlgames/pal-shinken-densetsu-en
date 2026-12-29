@@ -2,7 +2,8 @@
 
     python -X utf8 tools/gfx.py export      work/gfx/orig/<name>.png from work/disc/tree (palette index = pixel value)
     python -X utf8 tools/gfx.py check       every gfx/en/*.png: same size and depth, no index the format can't hold,
-                                            pixels changed only inside the rectangles of gfx/rects.tsv
+                                            pixels changed only inside the rectangles of gfx/rects.tsv, and no
+                                            stroke of the Japanese left beside them
     python -X utf8 tools/gfx.py sizes       packed bytes before and after each redraw
 
 SOURCES names each image: file, archive member (or none), and which TIM of that file in stream order. gfx/en/<name>.png
@@ -12,6 +13,7 @@ that. The town tilesets are packed again, byte for byte the same, in other maps:
 import argparse
 import struct
 import sys
+from collections import Counter
 from pathlib import Path
 
 from latin import pack, unpack
@@ -166,6 +168,37 @@ def problems(name, old, new, boxes):
     return out
 
 
+def leftovers(old, boxes, pad=4):
+    """[(box, pixels, joins_art)]: strokes of the original that start in a box and run on where no box clears them.
+
+    The rule of the skill's rectcover.py, on all boxes of a picture together: icon cells touch, so a stroke that runs
+    into the next cleared cell is no leftover. joins_art: it reaches the edge of the margin, so it is the picture's own
+    line, not a letter's.
+    """
+    rgb = old.convert("RGB")
+    px, width, height = rgb.load(), *old.size
+    cleared = {(i, j) for x, y, w, h in boxes for i in range(x, x+w) for j in range(y, y+h)}
+    out = []
+    for x, y, w, h in boxes:
+        x0, y0, x1, y1 = max(x-pad, 0), max(y-pad, 0), min(x+w+pad, width), min(y+h+pad, height)
+        ink = set()
+        for j in range(y0, y1):
+            columns = range(x0, x1)
+            margin = [i for i in columns if not x <= i < x+w] if y <= j < y+h else columns
+            paper = Counter(px[i, j] for i in margin or columns).most_common(1)[0][0]
+            ink |= {(i, j) for i in columns if px[i, j] != paper}
+        seen = {p for p in ink if x <= p[0] < x+w and y <= p[1] < y+h}
+        todo = list(seen)
+        while todo:
+            i, j = todo.pop()
+            near = {(i+a, j+b) for a in (-1, 0, 1) for b in (-1, 0, 1)} & ink - seen
+            seen |= near
+            todo += near
+        if left := sorted(seen - cleared):
+            out.append(((x, y, w, h), left, any(i in (x0, x1-1) or j in (y0, y1-1) for i, j in left)))
+    return out
+
+
 def check():
     """Against the originals when they have been exported; the files' own consistency always."""
     from PIL import Image
@@ -176,7 +209,10 @@ def check():
         if not path.exists() or name not in boxes:
             out.append(f"{name}: not redrawn")
         elif (ORIG/f"{name}.png").exists():
-            out += problems(name, Image.open(ORIG/f"{name}.png"), Image.open(path), boxes[name])
+            old = Image.open(ORIG/f"{name}.png")
+            out += problems(name, old, Image.open(path), boxes[name])
+            out += [f"{name}: {len(left)} pixels of the original lettering left beside {box}, first at {left[0]}"
+                    for box, left, art in leftovers(old, boxes[name]) if not art]
         else:
             out.append(f"{name}: no original exported (run: python -X utf8 tools/gfx.py export)")
     out += [f"{name}: rectangles for an unknown picture" for name in boxes if name not in SOURCES]

@@ -58,7 +58,9 @@ flattened: no text.
 
 Every row above is redrawn. `tools/gfx_draw.py` draws `gfx/en/<name>.png` and writes `gfx/rects.tsv` (what each redraw may change);
 `tools/gfx_credits.py` draws the credits cards. The pictures hold original art around the English, so git has only the cards: on a clone run
-`tools/gfx.py export` and `tools/gfx_draw.py` first. `python -X utf8 tools/gfx.py check` proves each picture against the original.
+`tools/gfx.py export` and `tools/gfx_draw.py` first. `python -X utf8 tools/gfx.py check` proves each picture against the original:
+nothing changed outside the cleared rectangles, and no stroke of the Japanese left beside them. The skill's `rectcover.py` tests every rectangle alone and
+so reports six icon cells each in `menu1` and `menu2`, whose strokes run into the next cell: that one is cleared too.
 Nothing is in the build yet: that is phase 7. All of them pack smaller than the originals (`tools/gfx.py sizes`), so each can go back in place.
 
 | Row | Picture | English |
@@ -68,7 +70,7 @@ Nothing is in the build yet: that is phase 7. All of them pack smaller than the 
 | GFX-03, 04, 05 | `opn_title`, `opn_shadow`, `ending_title` | the same subtitle; 戦闘 BATTLE, 守島 ISLAND |
 | GFX-06 | `save` | Location:, FILE 1, FILE 2, FILE 3 |
 | GFX-07 | `badges` | ATTACK DEFEND HEAL ENEMY ALLY ALL ONE FOOD, 32x12 plates in the font atlas's last kana row (v=96) |
-| GFX-08, 09 | `menu1`, `menu2` | labels in place; command, tab, flag, skill, god and element kanji as 32x8 words |
+| GFX-08, 09 | `menu1`, `menu2` | labels in place; command, tab, flag, skill, god and element kanji as 32x8 words; in `menu2` 誰に？ Target? (who receives it), 誰が？ User? (who acts) |
 | GFX-10 | `mg04` | 0 to 9, 10, kan |
 | GFX-11 | `credits/<frame>.png` | 23 cards, from `gfx/credits.tsv` (transcription, English, frame ranges) |
 | BG-01 | `kiba`, `e095` | FANG |
@@ -86,6 +88,7 @@ Nothing is in the build yet: that is phase 7. All of them pack smaller than the 
   Badges are drawn at `0x8003495C`. `ALL` in `menu2` is 16x8. The other icons (tabs, 済 無, dog skills, gods, elements) still need their call traced
   with `tools/debug/sprites.lua`. A cell left on the old u, v shows blank.
 - **Diamonds**, for placing: `0x8002D994` (0,32 48x32) and (208,200 48x32); selected one `0x80031994`; 誰が？ `0x8002E0BC` (168,64 48x16).
+  Prove on a cold boot that both plates show: "User?" when choosing who acts, "Target?" (168,48 48x16) when choosing who receives it.
   Stat labels come through `0x8006DB44` from `0x800499FC`, `0x8004A3D4`, `0x8004A40C`.
 - **Menu font.** `tools/menufont.py`: glyphs flush left, advance from its width table through the hook that exists already (`tools/english.asm`, sp+1C);
   digits and characters without a glyph 6 px, space 3 px. `batches.py check` measures item names, effects and choices with it, so the fixed

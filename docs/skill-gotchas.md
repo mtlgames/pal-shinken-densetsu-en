@@ -11,4 +11,7 @@
 - `assets/batches.py` - The leading-blank rule rejects a line whose hanging indent under a dropped opening quote is dropped as well.
 - `scripts/review_agent.py` - Codex takes about 160 s for 120 entries at high effort. A pool of 16 at once ran without errors; a report without "### Assessment" is a cut-off run.
 - `references/translation.md` - Ask reviewers for `suggested EN: "whole line"`: findings then become `batches.py fix` rows with no retyping, and Minor findings cost nothing to apply at once.
+- `assets/batches.py` - `split` skips rows that already have English, and `chapters` leaves out names and menus: tables translated in the terms pass are then reviewed by nobody (843 lines here). Count the ids of all pairs files and chapters against the script.
+- `scripts/qa_gate.py` - `verdict` can turn an old report into a verdict for text the reviewer never saw. Store the hash of the reviewed file beside the report and refuse the report once the file differs (`tools/review.py`).
+- `scripts/rectcover.py` - It tests each rectangle alone, so touching icon cells fail although the neighbour is cleared too. Test the strokes against all cleared cells together (`leftovers()` in `tools/gfx.py`).
 - `references/graphics.md` - A redrawn tileset still carries the original art. Keep it out of git and commit the script that draws it.
