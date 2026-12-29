@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics redraws are next. The current disc is the diagnostic marker build.
+- **Phase:** 7. Insert the translation and the redraws. The current disc is still the diagnostic marker build.
 - **Done:**
   - Phase 0 (setup): repo wired, tools fetched, original disc boots headless to the title menu (`tools/routes/boot.txt`), emulator self-check passes, guard hook verified.
   - Phase 1 (research & recon): full RE notes recorded and verified in `docs/re/` (`disc-and-compression.md`, `text.md`, `memory-and-freespace.md`, `graphics.md`, indexed in `docs/re/README.md`).
@@ -17,7 +17,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 5 (engine and markers): `python -X utf8 tools/check_phase5.py` exited 0. The marker build boots, writes a save and renders all 95 printable ASCII glyphs in both fonts. Ten cold-boot routes, three viewer pages and 16 measured groups passed with zero box problems. Reclassified three SLPS rows as data. Current totals are 26,807 candidates and 4,316 data rows. `tools/check.py` passed all 17 tests.
     - `tools/build.py --marker` inserts markers and the engine. The plain build is still Japanese. See `docs/re/english.md`, `docs/boxes.tsv` and the generated ID-to-group export `work/qa/marker/ids.tsv`. The 256-byte reader and rebuilt SN archive used a peak single-file pool of 10,726/13,312 bytes. Recheck combined arena usage with final translations.
   - Phase 6 (translation and redraws): `python -X utf8 tools/check_phase6.py` exits 0.
-    - All 8,528 entries are in English: dialogue in `messages/` (whole boxes, `tools/units.py`), names in `messages/_speakers.json`, the rest in `script/SLPS` and `script/BATTLE`. Codex reviewed all 59 batches and read all 22 chapters in story order; its findings, Minor ones too, are applied. Reports: `work/review/`, `work/qa/story/`.
+    - All 8,528 entries are in English: dialogue in `messages/` (whole boxes, `tools/units.py`), names in `messages/_speakers.json`, the rest in `script/SLPS` and `script/BATTLE`. Codex reviewed all 59 batches and read all 22 chapters in story order; every Critical and Important finding is fixed (a few in other words than suggested, mostly for byte limits) and nearly all Minor ones; the declined suggestions are listed in `work/tl/skip.txt`. Chapters 20 and 22 had Important story findings and were fixed without a second read. Reports: `work/review/`, `work/qa/story/`.
+    - `check_phase6.py` needs those reports, which are not in git; a text change after this makes its story check fail until the chapter is read again.
+    - Estimate of the scenario text pool: the largest scene (SKR01_01) needs about 10,200 of 13,312 bytes. Not measured in the game.
     - 20 pictures and 23 credits cards are redrawn (`docs/re/graphics.md`, section 3). All pack smaller than the originals.
     - Decisions made on the way: D9 to D16 in `docs/decisions.md`.
 - **Next:** Phase 7. Nothing of phase 6 is in the build yet. In this order:
@@ -28,4 +30,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
   5. Then `tools/check.py`, `romdiff.py` and the marker path kept apart from the real build.
 - **Look at in the game (phase 8):** the twins' boxes split in two halves (EV_138, COH01_03); BATTLE:1:58 says Bamboo Sword where the item is probably the Old Plate, as in the original; `{target} gang` (SLPS:0x800B7958); Ushirogami's menu with the longest place names.
 - **Open bugs:** none.
-- **Waiting on the user:** (not blocking) physical keyboard input in the PCSX-Redux window is unconfirmed: this run was unattended and only scripted input was tested, which works. To check: open `tools/pcsx/pcsx-redux.exe`, load the disc and press Enter (Start) at the title.
+- **Waiting on the user:** (not blocking) six staff names in the credits have uncertain readings, listed in D16 of `docs/decisions.md`. (not blocking) physical keyboard input in the PCSX-Redux window is unconfirmed: this run was unattended and only scripted input was tested, which works. To check: open `tools/pcsx/pcsx-redux.exe`, load the disc and press Enter (Start) at the title.
