@@ -16,6 +16,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Fixed the viewer's enemy and fixed-width SLPS name boundaries. All IDs resolve to the original bytes. PCSX-Redux displayed three samples (`work/qa/extract/sheet.png`). `tools/check.py` passed with 13 tests.
   - Phase 5 (engine and markers): `python -X utf8 tools/check_phase5.py` exited 0. The marker build boots, writes a save and renders all 95 printable ASCII glyphs in both fonts. Ten cold-boot routes, three viewer pages and 16 measured groups passed with zero box problems. Reclassified three SLPS rows as data. Current totals are 26,807 candidates and 4,316 data rows. `tools/check.py` passed all 17 tests.
     - `tools/build.py --marker` inserts markers and the engine. The plain build is still Japanese. See `docs/re/english.md`, `docs/boxes.tsv` and the generated ID-to-group export `work/qa/marker/ids.tsv`. The 256-byte reader and rebuilt SN archive used a peak single-file pool of 10,726/13,312 bytes. Recheck combined arena usage with final translations.
-- **Next:** Phase 6. Read the skill's translation and graphics notes. Prepare batches using the measured groups, glossary and controls, redraw the graphics survey, run codex reviews and the chapter story gate. Keep the marker path separate from final insertion.
+  - Phase 6 (translation and redraws): `python -X utf8 tools/check_phase6.py` exits 0.
+    - All 8,528 entries are in English: dialogue in `messages/` (whole boxes, `tools/units.py`), names in `messages/_speakers.json`, the rest in `script/SLPS` and `script/BATTLE`. Codex reviewed all 59 batches and read all 22 chapters in story order; its findings, Minor ones too, are applied. Reports: `work/review/`, `work/qa/story/`.
+    - 20 pictures and 23 credits cards are redrawn (`docs/re/graphics.md`, section 3). All pack smaller than the originals.
+    - Decisions made on the way: D9 to D16 in `docs/decisions.md`.
+- **Next:** Phase 7. Nothing of phase 6 is in the build yet. In this order:
+  1. Insert `messages/` into `A/SN.A` (format: `docs/re/text.md`, "Where the English lives"). `tools/fit.py` must do the wrapping: the text was checked with it. Apply `messages/speaker_scenes.tsv`. Recheck the scenario pool in RAM with the final text.
+  2. Insert the SLPS and BATTLE text. `tools/batches.py check` already holds fixed fields to their byte limits.
+  3. Engine: menu font (`tools/menufont.py`), the yen sign at 0x5C in both fonts, icon words as 32x8 sprites. All three are described under "What phase 7 has to do" in `docs/re/graphics.md`.
+  4. Pictures, credits movie, every copy of the town tilesets.
+  5. Then `tools/check.py`, `romdiff.py` and the marker path kept apart from the real build.
+- **Look at in the game (phase 8):** the twins' boxes split in two halves (EV_138, COH01_03); BATTLE:1:58 says Bamboo Sword where the item is probably the Old Plate, as in the original; `{target} gang` (SLPS:0x800B7958); Ushirogami's menu with the longest place names.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) physical keyboard input in the PCSX-Redux window is unconfirmed: this run was unattended and only scripted input was tested, which works. To check: open `tools/pcsx/pcsx-redux.exe`, load the disc and press Enter (Start) at the title.
