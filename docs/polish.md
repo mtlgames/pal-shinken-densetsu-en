@@ -32,10 +32,10 @@ are in the script and in git history, not here. Everything must be ticked before
 - [x] EV_198:144 - "it'd be fine if you died" sounds detached - waived: it is what Palle says word for word, and the bluntness is the confession
 
 ## This round
-- [x] NAME:ふくちょう - First Mate is wrong aboard the plane - waived: messages/speaker_scenes.tsv makes the label Co-Pilot in COH01_02, EV_140 and ZAS01_03
-- [x] SLPS:0x800111A8 - "Fried Mackerel" for アジフライ - waived: "Fried Horse Mackerel" does not fit 16 bytes, and "Aji" appears nowhere else in the English
+- [x] NAME:ふくちょう - First Mate is wrong aboard the plane - done: messages/speaker_scenes.tsv makes the label Co-Pilot in COH01_02, EV_140 and ZAS01_03
+- [x] SLPS:0x800111A8 - "Fried Mackerel" names the wrong fish - done: "Fried Aji"
 - [x] SLPS:0x800119C4 - ごまのはい can be 護摩の灰, ritual ash - waived: both messages of this item (SLPS:0x8008F24C, SLPS:0x8008F27C) joke about sesame, so the name must say sesame
 - [x] EV_071B:127 - one reader wanted "Kaoru's back!?", the next "Kaoru's here!?" - waived: カオルがいるのかい says "here", and it stays so
 - [x] EV_004:35 - "here you are leaving one" is a little stiff for Palle - waived: a matter of taste, and four earlier reads let it stand
 - [x] URA01_02:148 - the quotation marks differ from the other shop lines - waived: this box has 「 and no speaker's name, and the glossary keeps the quotes there
-- [x] SLPS:0x80012880 - "Config" is an abbreviation - waived: the title menu's own artwork says CONFIG, and both open the same screen
+- [x] SLPS:0x80012880 - "Config" is an abbreviation - done: "Settings"

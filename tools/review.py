@@ -4,7 +4,8 @@
                                                         the manifest, reviews the chapters whose text no report has read,
                                                         and writes the verdicts
     python -X utf8 tools/review.py tables               the text in no chapter (names, items, menus, battle messages):
-                                                        every line whose English no report has read goes into a new
+                                                        every line no report has read as it stands (label, names by
+                                                        scene, Japanese, English) goes into a new
                                                         work/review/tNN.txt (pairs) and is reviewed
     python -X utf8 tools/review.py batch b001 ..        work/review/<batch>.txt (batches.py pairs) -> <batch>.md
     python -X utf8 tools/review.py fixes NAME ..        findings of those reports (01, t03, b012) that still apply; their
@@ -156,8 +157,14 @@ def table_ids(known):
 
 
 def seen(source):
-    """{id: digest of the English its pairs file showed}."""
-    return dict(line.split("\t") for line in text_of(source.with_name(source.name + ".hashes")).splitlines())
+    """Every reviewed entry of a pairs file as the reviewer read it: id, label (kind, limit, scene names), Japanese,
+    English. The .hashes file beside it holds the English only; it serves `batches.py fix --since`, not this check."""
+    rows = text_of(source).splitlines()
+    return {f"{row}\n{en}" for row, en in zip(rows, rows[1:]) if row.startswith(">> ")}
+
+
+def shown_now(entry):
+    return batches.pair_text(entry, entry.get("en") or "")
 
 
 def tables():
@@ -165,9 +172,9 @@ def tables():
 
 
 def unread(known):
-    """Table lines whose present English no finished review has read."""
-    read = {(k, d) for source, report in tables() if done(report, source) for k, d in seen(source).items()}
-    return [k for k in table_ids(known) if (k, batches.digest(known[k]["en"])) not in read]
+    """Table lines that no finished review has read as they stand now."""
+    read = set().union(*(seen(source) for source, report in tables() if done(report, source)))
+    return [k for k in table_ids(known) if shown_now(known[k]) not in read]
 
 
 def write_tables(known):
@@ -201,7 +208,7 @@ def status():
         if done(report, source):
             shown = seen(source)
             out += [f"{source.stem}: {f}" for f in unsettled(
-                text_of(report), known, filed, lambda key: shown.get(key) == batches.digest(known[key].get("en") or ""))]
+                text_of(report), known, filed, lambda key: shown_now(known[key]) in shown)]
     print("\n".join(out[:60]))
     print(f"{len(told)} lines in {len(chapters())} chapters, {len(listed)} in tables, {len(out)} open")
     return 1 if out else 0

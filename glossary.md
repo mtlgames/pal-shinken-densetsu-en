@@ -229,8 +229,11 @@ Names exactly as in the item list. Lower case only when the text talks about the
 | あやしいざっし | Shady Magazine | | | |
 | うめおにぎり | Plum Onigiri | | Yukito's cooking | |
 | まきもの | scroll | | | |
+| アジフライ | Fried Aji | 16 bytes | the dish's usual English name; the fish alone is Horse Mackerel, and サバ is Mackerel | Fried Mackerel |
+| コンフィグ | Settings | 8 | never the abbreviation | Config |
 
 Too short or too common to enforce, but use them: ライト Flashlight, ラジオ Radio, エビ Shrimp, タイ Sea Bream, アジ Horse Mackerel,
+サバ Mackerel,
 サメ Shark, イカ Squid, スープ Soup, ニラ Garlic Chives, おちゃ Tea, ふがし Fugashi, チョコレート Chocolate, カーネーション Carnation,
 シャンプー Shampoo, しんぶん Newspaper, ふとん Futon, タイツ Tights, こうすい Perfume, もうふ Blanket (Palle stole Pal's), キバ fang,
 やせい wild nature, きのみ fruit (the fruit of rebirth, never "nut"), じゅつ art ("the Art of Fire"; in menus Magic),
@@ -266,6 +269,7 @@ EV_172 sings "over the horizon" (チヘイニ) for "the heavens", and adds a sec
 - だれかとは おおちがいだね: "quite unlike somebody I know". カイショナシ: "good-for-nothing". シャバ: "the outside".
 - ラブラブパワー: "lovey-dovey power". みんしゅうパワー: "people power".
 - ふくちょう is two people: First Mate on the boat, Co-Pilot on the plane (COH01_02, EV_140, ZAS01_03). きちょう: Pilot.
+- しゅふ is Housewife, but the man in MNT01_03 is Househusband. Labels that change by scene: `messages/speaker_scenes.tsv`.
 - かんり (Attendant, Land of the Gods) is not かんりにん (Manager, health center).
 
 ## Decisions from earlier batches

@@ -27,6 +27,8 @@ translation quality.
   a proportional menu font, columns x rows, or bytes (one per character, {target} and the like 2). Count before you
   suggest, and suggest only what fits. A name must say what the Japanese says, spell a glossary name exactly, be told
   apart from its neighbours and keep its pun.
+- A name's label can end in `; X in SCENE, SCENE`: in those scenes the box shows X instead of the English below. Judge
+  each X as well, against that scene in `messages/SCENE.json`, and say in the assessment what you think of it.
 
 ## Judge
 - Accuracy: mistranslation, omission, addition, wrong speaker or addressee, reversed meaning. Quote the JP and say

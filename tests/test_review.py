@@ -5,6 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
+import batches  # noqa: E402
 import review  # noqa: E402
 
 REPORT = """### Issues
@@ -46,3 +47,28 @@ def test_only_a_waiver_settles_a_serious_finding(tmp_path, monkeypatch):
     review.POLISH.write_text("- [x] EV_001:5 - gist - waived: the scene needs it\n", encoding="utf-8")
     assert "Important EV_001:5" not in review.unsettled(REPORT, KNOWN, review.polish())
     assert review.unsettled(REPORT, KNOWN, {}, lambda key: False) == ["Minor The whole scene drags."]
+
+
+def test_a_table_line_is_read_again_when_anything_the_reviewer_saw_changes(tmp_path, monkeypatch):
+    names = tmp_path/"messages/speaker_scenes.tsv"
+    names.parent.mkdir()
+    names.write_text("jp\tscenes\ten\tnote\nしゅふ\tMNT01_03\tHousehusband\ta man\n", encoding="utf-8")
+    monkeypatch.setattr(batches, "ROOT", tmp_path)
+    monkeypatch.setattr(review, "REVIEW", tmp_path)
+    monkeypatch.setattr(review, "table_ids", list)
+    entry = {"id": "NAME:しゅふ", "jp": "しゅふ", "en": "Housewife", "box": "name", "refs": []}
+    known = {entry["id"]: entry}
+    source, report = tmp_path/"t01.txt", tmp_path/"t01.md"
+    source.write_text(batches.pair_text(entry, entry["en"]) + "\n## END - 1 entries\n", encoding="utf-8")
+    assert "Househusband in MNT01_03" in source.read_text(encoding="utf-8")
+    report.write_text(REPORT, encoding="utf-8")
+    review.stamp(report).write_text(review.digest(source), encoding="utf-8")
+    assert review.unread(known) == []
+    assert review.unread({entry["id"]: entry | {"en": "Homemaker"}}) == [entry["id"]]
+    assert review.unread({entry["id"]: entry | {"jp": "しゅふ！"}}) == [entry["id"]]
+    before = names.read_text(encoding="utf-8")
+    for old, new in (("Househusband", "Homemaker"), ("MNT01_03", "MNT01_01")):
+        names.write_text(before.replace(old, new), encoding="utf-8")
+        assert review.unread(known) == [entry["id"]]
+    names.write_text(before, encoding="utf-8")
+    assert review.unread(known) == []

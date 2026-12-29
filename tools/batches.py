@@ -409,6 +409,11 @@ def pairs(names, out, lang2=None):
     return write_pairs(want, new, out, lang2)
 
 
+def pair_text(entry, en, mark=">>"):
+    """The two lines a reviewer reads for one entry. tools/review.py compares them whole to tell what was read."""
+    return f"{mark} {entry_key(entry)} | {pair_label(entry)} | {entry['jp']}\n   {en}"
+
+
 def write_pairs(want, new, out, lang2=None):
     """new: {id: (English, time written)} of batch outputs the script may not hold yet."""
     text, english = [], {}
@@ -424,8 +429,7 @@ def write_pairs(want, new, out, lang2=None):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            text.append(f"{'>>' if k in want else '  '} {k} | {pair_label(e)} | {e['jp']}")
-            text.append(f"   {english[k]}")
+            text.append(pair_text(e, english[k], ">>" if k in want else "  "))
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
     text.append(f"## END - {len(want)} entries")  # reviewers stop after one Read pass; this tells them they did

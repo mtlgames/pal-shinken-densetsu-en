@@ -128,7 +128,7 @@ Note: `SLPS_003.46` also uses standard `sprintf` `%s` / `%d` placeholders in a h
   record of the original operands. A box is a run of consecutive `10` operands pushed last line first; identical boxes in all scenes share one entry, and
   `refs` names every occurrence as SCENE:first-last operand. The build puts `pre` and `post` back around the text, wraps the English with `tools/fit.py`
   (36 cells, 4 rows, 3 under a speaker's name) and spreads the lines over the operands; more pages than the original go in one operand with `{wait}{reset}`.
-- **Speaker names:** `messages/_speakers.json`, once per name; exceptions by scene in `messages/speaker_scenes.tsv` (ふくちょう is Co-Pilot on the plane).
+- **Speaker names:** `messages/_speakers.json`, once per name; exceptions by scene in `messages/speaker_scenes.tsv` (ふくちょう is Co-Pilot on the plane, しゅふ is Househusband in MNT01_03).
 - **Everything else:** the `en` fields of `script/SLPS/SLPS.json` and `script/BATTLE/*.json`.
 - `tools/batches.py lint` checks all of it: every line translated, control codes, widths, byte limits of fixed fields, glossary, encoding.
 
