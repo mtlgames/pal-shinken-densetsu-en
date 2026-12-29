@@ -7,6 +7,16 @@ All findings below are **verified** from `dumpsxiso` (mkpsxiso 2.30), disassembl
 - **Track 2 (CD-DA):** `CDDA/DUMMY.WAV` (32,768,108 bytes; referenced in ISO tree as `CDDA/DUMMY.DA`).
 - **`SYSTEM.CNF`:** `BOOT = cdrom:\SLPS_003.46;1`, `TCB = 4`, `EVENT = 16`, `STACK = 801FFF00`.
 
+### Identity build (verified)
+`python -X utf8 tools/build.py --identity` checks the dump hashes, extracts to a fresh temporary directory with
+`dumpsxiso -x tree -s layout.xml`, and runs mkpsxiso 2.30 there. The relative XML paths keep the working copy
+independent of `work/disc/tree`. The test in `tests/test_build.py` also checks that a temporary edit reaches the BIN.
+
+The output combines the original track files in order. All 62,146 data sectors and 14,082 audio-track sectors
+match the originals byte for byte, including the 150-sector audio pregap. The single-file cue uses absolute
+times of `13:48:46` and `13:50:46` for track 2 indexes 00 and 01. The combined BIN is 179,288,256 bytes
+(SHA-1 `28a22bf90202b65cb4cbb5ecdd1be35bad91cdd1`). This check treats the game archives as opaque files.
+
 ### Top-level files
 | File | Size (bytes) | Purpose |
 |---|---:|---|

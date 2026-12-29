@@ -6,7 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Once per clone: `git config core.hooksPath tools/hooks`
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check, boots the original disc)
 - Check:    `python -X utf8 tools/check.py`  (dump hash, tests, lint; the pre-commit hook runs this)
-- Build:    `python -X utf8 tools/build.py`  -> build/pal_en.cue + .bin (written in phase 3; it runs `tools/check_rom.py` first)
+- Build:    `python -X utf8 tools/build.py`  -> build/pal_en.cue + .bin (checks the dump first). Add `--identity` to rebuild without edits and compare both tracks and cue indexes.
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/pal_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (original: `"rom/Pal - Shinken Densetsu (Japan).cue"`)
 - Warp:     `python -X utf8 tools/skill.py emu.py build/pal_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 2500 --sheet` (names: `tools/debug/scenes.tsv`; cheats: `GOD=1`, `NOENC=1`, `FAST=1`; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/debug/check_phase2.py [--rom build/pal_en.cue] [--resume]` (regenerates `work/saves/*.mcd`, `work/states/*.sstate` + proof shots via `scene_states.py regen`, and tests the string viewer)

@@ -33,9 +33,11 @@ Current progress: [docs/status.md](docs/status.md).
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched disc
+## Rebuild the Japanese disc
 
-The build isn't written yet; this is what it will need: Python 3.12+ and your own dump of the Japanese game.
+The current build reproduces the Japanese disc without edits. Use Python 3.12+ on Windows with your own dump
+and [mkpsxiso v2.30](https://github.com/Lameguy64/mkpsxiso/releases/tag/v2.30). Place `dumpsxiso.exe` and
+`mkpsxiso.exe` in `tools/mkpsxiso/mkpsxiso-2.30-win64/`.
 
 ```sh
 git clone https://github.com/mtlgames/pal-shinken-densetsu-en
@@ -45,8 +47,11 @@ git config core.hooksPath tools/hooks
 #   Pal - Shinken Densetsu (Japan).cue
 #   Pal - Shinken Densetsu (Japan) (Track 1).bin   146,167,392 bytes, SHA-1 9c33a197d8083345705f1a96f9c052bd7cb495ae
 #   Pal - Shinken Densetsu (Japan) (Track 2).bin    33,120,864 bytes, SHA-1 e8a05b973bc929757d6686ffa5be225da9ecaa7d
-python -X utf8 tools/check.py                          # dump hash + tests + text lint
+python -X utf8 tools/build.py --identity               # compare both tracks and check the cue indexes
+python -X utf8 tools/check.py                          # dump hash + tests (requires pytest)
 ```
+
+Open `build/pal_en.cue` in the emulator. Its companion `build/pal_en.bin` contains both tracks in sequence.
 
 ## Support
 
