@@ -16,7 +16,7 @@ this game. D6-D8 come from this run's instructions.
 | D5 | 2026-12-30 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); the Japanese logo stays only if it has no official English version |
 | D6 | 2026-12-30 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking |
 | D7 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex |
-| D8 | 2026-12-30 | Publishing | - | Push to main; never `gh release create`, never change the repo's visibility. The run ends at a verified release zip |
+| D8 | 2026-12-30 | Publishing (replaced by D31) | - | Push to main; never `gh release create`, never change the repo's visibility. The run ends at a verified release zip |
 
 ## Decided by the phase 6 agent (unattended run, D6). The owner can overrule any of them
 
@@ -59,3 +59,9 @@ this game. D6-D8 come from this run's instructions.
 |---|---|---|---|---|
 | D29 | 2026-12-31 | `patchaudit.py` carry limit (23.1 MB uncompressed > 16 MB default) | degrade credits qscale to ~10; raise `MAX_CARRY_MB` to 24 | Raised `MAX_CARRY_MB` to 24 in `tools/release.py`: `patchaudit.py` reports 0 bytes of original data carried verbatim; the 23.1 MB uncompressed carry is 100% translation-authored content (19.9 MB across 1,491 repeated frames of 88 freshly rendered greyscale English credit cards per D21 with zero original footage/audio, 2.2 MB of redrawn map tilesets, 0.8 MB of translated scenario text) and compresses to a 2.3 MB `.xdelta` patch |
 | D30 | 2026-12-31 | Split-track PS1 Redump release format | patch combined BIN (carries 33 MB Track 2 audio); patch Track 1 only | Patch `Pal - Shinken Densetsu (Japan) (Track 1).bin` only (`build/pal_en_track1.bin`): Track 2 CD-DA audio is byte-identical to the original and stays untouched alongside the player's original `.cue` (`references/platform-ps1.md` §Release) |
+
+## Decided by the owner after the run
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D31 | 2026-12-31 | Publish v1.0 | - | "publish then clean up": repo made public and `v1.0` released on GitHub, as the sibling repos were, then `clean.py`. A later release still needs the owner's word |
