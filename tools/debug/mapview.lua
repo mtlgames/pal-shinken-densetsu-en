@@ -19,7 +19,9 @@ local patched = false
 L.on_exec(0x80015164, function()
   if patched or not warped or r32(0x800B806C) ~= OPS then return end
   patched = true
-  for _, at in ipairs(MAPOPS) do poke(0x801B9A7C + 4 * at, MAPID); poke(0x801B9A7C + 4 * at + 1, math.floor(MAPID / 256)) end
+  for _, at in ipairs(MAPOPS) do w16(0x801B9A7C + 4 * at, MAPID) end
+  -- The player must stand inside the map, or it stays black: near the top left corner fits the smallest.
+  for _, at in ipairs(POSOPS) do w16(0x801B9A7C + 4 * at, 10); w16(0x801B9A7C + 4 * (at + 1), 8) end
 end)
 
 local function towards(from, to)

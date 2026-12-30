@@ -244,7 +244,7 @@ IN_WINDOW = ("battle", "cooking", "description", "scroll", "system", "dialogue",
 ENEMY = "BATTLE:3:3"  # Psycho Soldier
 
 
-def message_bytes():
+def message_bytes(groups=IN_WINDOW):
     """[(id, English bytes, Japanese bytes)] of every message the dialogue window shows, as the game hands it over:
     a name in front of the strings the game appends to one. The macros are still in it."""
     table = jp_table()
@@ -252,7 +252,7 @@ def message_bytes():
     battle = (ROOT/"work/disc/tree/BATTLE.B").read_bytes()
     out = []
     for e in entries():
-        if e["box"] not in IN_WINDOW or e["id"].startswith("BATTLE:3"):
+        if e["box"] not in groups or e["id"].startswith("BATTLE:3"):
             continue
         raw = (battle if e["id"].startswith("BATTLE") else exe)[e["offset"]:e["offset"]+e["size"]]
         if e["id"].startswith("BATTLE"):
@@ -325,8 +325,13 @@ def messages(_):
 
 SNAKE = "! " + ("down ! "*9 + "right ! " + "up ! "*9 + "right ! ")*4
 TABS = ("attack", "defend", "heal", "curios", "food")
+SHOPPING = "circle w40 ! "*3 + "down ! "*7 + "right w8 ! circle w20 ! circle w20 ! " + "circle w40 ! "*5  # from the greeting on
+SLOT_LABEL ="SLPS:0x80010784"  # the only string of the save screens that is not a prompt
 DETAIL = "item_"  # these screens: one tile per item detail panel, repeats dropped
-# name -> (scene of warp.lua, frame it stands at, steps of screens.lua, more variables)
+SCENES = [line.split("\t")[0] for line in (LUA/"scenes.tsv").read_text(encoding="utf-8").splitlines()
+          if line and not line.startswith("#")]
+# name -> (scene of warp.lua, frame it stands at, steps of screens.lua, more variables; MAX = frames before it gives up,
+# CARD = memory card of work/saves put in the slot)
 SCREENS = {
     **{f"item_{tab}": ("menu_field_diamond", 2350, f"left circle w40 {'right w8 '*n}circle w12 {SNAKE}", {"GAP": 7})
        for n, tab in enumerate(TABS)},
@@ -358,6 +363,19 @@ SCREENS = {
     "title": ("title", 1900, "! w60 ! down ! down ! w200 !", {}),
     "game_over": ("game_over", 2250, "! " + "w30 ! "*12, {}),
     **{f"names_{part+1}": ("battle_cmd", 2350, "@name circle w6 ! cross w6 "*48, {"NAMES": part}) for part in range(4)},
+    "boot": ("title", 300, "! w50 "*30, {}),
+    "credits": ("ending_credits", 4200, "! w190 "*90, {"MAX": 26000}),
+    "card_prompts": ("menu_load", 2400, "w60 " + "@prompt circle w40 ! circle w40 circle w40 circle w40 "*17, {"PROMPTS": True}),
+    "card_load": ("menu_load", 2400, "! w60 ! circle w20 ! w30 ! w60 ! w100 ! w200 !", {"CARD": "fuj_max.mcd"}),
+    "card_load_low": ("menu_load", 2400, "w60 ! circle w20 ! w60 ! w300 !", {"CARD": "fuj_low.mcd"}),
+    "card_save": ("menu_save", 2560, "circle w20 ! " + "w180 ! "*6 + "circle w60 ! "*3, {}),
+    "card_overwrite": ("menu_save", 2560, "circle w40 ! left w10 ! circle w40 ! " + "w180 ! "*6 + "circle w60 ! "*3, {"CARD": "fuj_max.mcd"}),
+    "mg04_weights": ("mg04_scale", 2360, "@weigh w2 ! "*3, {}),
+    "shop_equip": ("shop_equip", 2560, "! " + "up w16 "*7 + "! left w16 ! circle w40 ! " + SHOPPING, {}),
+    "shop_food": ("shop_food", 2560, "! " + "up w16 "*10 + "! left w16 left w16 up w16 up w16 ! circle w40 ! " + SHOPPING, {}),
+    **{f"scene_{n}": (n, 2380, "! " + "w50 ! "*4, {}) for n in SCENES
+       if n.startswith(("ch", "battle_boss", "battle_late", "attract", "ending_epi"))},
+    **{n: (n, 2360, "! " + "circle w40 ! "*12, {}) for n in SCENES if n.startswith("mg")},
 }
 
 
@@ -392,9 +410,13 @@ def screens(wanted):
         out = RUNS/lang/f"screen_{name}"
         clean(out)
         variables = {"SCENE": f"'{scene}'", "START": start, "STEPS": f"'{steps}'", **more}
+        frames, card = variables.pop("MAX", 9000), variables.pop("CARD", None)
         if "NAMES" in more:
             variables["NAMES"] = names_table(lang, more["NAMES"])
-        return emu(cues[lang], out, scripts, variables, 9000)
+        if "PROMPTS" in more:
+            variables["PROMPTS"] = "{" + ",".join(f"'{r[1 if lang == 'en' else 2].hex()}'"
+                                                  for r in message_bytes(("save",)) if r[0] != SLOT_LABEL) + "}"
+        return emu(cues[lang], out, scripts, variables, frames, *(["--sav", str(ROOT/"work/saves"/card)] if card else []))
     result = run_pool([(lang, n) for lang in cues for n in table], run, workers=WORKERS,
                       key=lambda j: digest(disc[j[0]], lua, table[j[1]]),
                       marker=lambda j: RUNS/j[0]/f"screen_{j[1]}"/"done")
@@ -444,10 +466,15 @@ def screen_sheets(name):
         paste_pairs(folder/f"{name}__{page//limit+1:02}.png", tiles[page:page+limit], 2)
 
 
+# fang tablet, VOID emblem, E357, scales, opening, ending, chapter select
+PICTURES = ("EV_203", "EV_021B", "EV_188", "EV_191", "GHK01_03", "KKO01_04", "OPN", "END", "SELECT", "END01_01", "TYOURO")
+
+
 def play(wanted):
-    """Every event scene as the game plays it, circle pressed all the way: maps, story pictures, minigames."""
+    """The scenes with redrawn story pictures, the minigames, opening and ending as the game plays them, circle pressed
+    all the way. (The other event scenes show only text, which `boxes` covers; name any scene to play it.)"""
     from PIL import Image, ImageDraw
-    names = wanted or sorted(n for n in scenario_ops.load() if n.startswith("EV_") or n in ("OPN", "END", "TYOURO"))
+    names = wanted or sorted(n for n in scenario_ops.load() if n.startswith("EV_MG") or n in PICTURES)
     scripts = "textlog.lua", "playscene.lua"
     lua = b"".join((LUA/s).read_bytes() for s in scripts)
     cues = {"en": EN, "jp": JP}
@@ -526,6 +553,8 @@ def maps(wanted):
     host = "HKD01_01"  # opens without dialogue; its own first map number is replaced
     ops, args, names = scenario_ops.load()[host]
     spots = [i-1 for i in range(1, len(ops)) if ops[i] == CALL and names[args[i]][0] == "MAP" and args[i-1] == 38]
+    stand = [i-2 for i in range(2, len(ops)) if ops[i] == CALL and names[args[i]][0] == "CHARPOS"
+             and ops[i-2] == ops[i-1] == 0x0F]
     table, held = {}, {}
     for n, sheets in sorted(sign_maps().items()):  # the same tile looks the same everywhere: three maps a tileset
         if str(n) in wanted if wanted else any(held.get(s, 0) < 3 for s in sheets):
@@ -543,6 +572,7 @@ def maps(wanted):
         clean(out)
         return emu(cues[lang], out, ("mapview.lua",),
                    {"SCENE": f"'{host}'", "OPS": len(ops), "MAPOPS": "{" + ",".join(map(str, spots)) + "}",
+                    "POSOPS": "{" + ",".join(map(str, stand)) + "}",
                     "MAPID": number, "SIZE": size}, 9000)
     result = run_pool([(lang, n) for lang in cues for n in table], run, workers=WORKERS,
                       key=lambda j: digest(disc[j[0]], lua, spots, size),
@@ -551,7 +581,10 @@ def maps(wanted):
     tiles, seen = [], set()
     for number, sheets in table.items():
         shown = 0
-        for path in sorted((RUNS/"en"/f"map_{number:03}").glob("m*.png")):
+        shots = sorted((RUNS/"en"/f"map_{number:03}").glob("m*.png"))
+        if all(max(high for _, high in Image.open(p).convert("RGB").getextrema()) < 40 for p in shots):
+            failed.append(f"map {number}: black")
+        for path in shots:
             twin = RUNS/"jp"/f"map_{number:03}"/path.name
             if not twin.exists():
                 continue

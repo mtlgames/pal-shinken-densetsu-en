@@ -101,6 +101,88 @@
 ; shops the pair covers x 176 to 217, between the longest effect text (ends at 175) and the money purse (218).
 .org 0x80034b38
     addiu v0,s3,0x15
+
+; A scenario variable ({var:...5601}) is printed in upper case and full width: "Radio" showed as wide "RADIO ".
+; Copy the formatted value as it is, without an item name's pad space. s4 + gp[14] = where it goes.
+.org 0x80014040
+.area 0xd0
+    lw a0,0x14(gp)
+    addiu a1,sp,0x10
+    jal 0x800618b4          ; strcpy
+    addu a0,a0,s4
+    lw a0,0x14(gp)
+    jal 0x800618f8          ; strlen
+    addu a0,a0,s4
+    blez v0,var_done
+    lw a0,0x14(gp)
+    addiu v0,v0,-1
+    addu a0,a0,s4
+    addu a0,a0,v0
+    lbu v1,0(a0)
+    ori v0,zero,0x20
+    bne v1,v0,var_done
+    nop
+    sb zero,0(a0)
+var_done:
+    j 0x80014114
+    nop
+.endarea
+
+; The scales minigame wrote each pan's weight as a column: tens, the kanji ten, ones, kan. Write the number on one
+; row with the unit below. s0 pan, s1 ones, s2 x, s3 tens; the routine's end restores them. The first instruction
+; is a branch delay slot. Drawing: a0 u, a1 v, a2 w, a3 h, then x, y, depth on the stack.
+.org 0x8005a5b0
+.area 0x26c
+    move s0,zero
+    lui v0,0x800b           ; as before: the sheet's palette
+    lhu v0,0x7ebc(v0)
+    lui at,0x800c
+    addiu v0,v0,9
+    sh v0,-0x7de8(at)
+pan:
+    addu v0,gp,s0
+    lbu s1,0xb79(v0)
+    ori s2,zero,0x3c
+    beqz s0,weigh
+    ori v0,zero,10
+    ori s2,zero,0xf5
+weigh:
+    divu s1,v0
+    mflo s3
+    mfhi s1
+    ori v1,zero,0x48
+    sw v1,0x14(sp)
+    sw v0,0x18(sp)
+    beqz s3,ones
+    sw s2,0x10(sp)
+    addiu v0,s2,-4
+    sw v0,0x10(sp)
+    sll a0,s3,4
+    ori a1,zero,0xc0
+    ori a2,zero,16
+    jal 0x8006df98
+    ori a3,zero,16
+    addiu v0,s2,5
+    sw v0,0x10(sp)
+ones:
+    sll a0,s1,4
+    ori a1,zero,0xc0
+    ori a2,zero,16
+    jal 0x8006df98
+    ori a3,zero,16
+    sw s2,0x10(sp)
+    ori v0,zero,0x55
+    sw v0,0x14(sp)
+    ori a0,zero,0xb0
+    ori a1,zero,0xc0
+    ori a2,zero,16
+    jal 0x8006df98
+    ori a3,zero,16
+    beqz s0,pan
+    ori s0,zero,1
+    j 0x8005a81c
+    nop
+.endarea
 .endif
 
 .org 0x800b6200

@@ -405,13 +405,14 @@ def cloth(im, name, box):
     RECTS.setdefault(name, []).append(box)
 
 
-def wipe(im, name, box, ink):
-    """Take the letters (these palette indexes) off a board with a grain: refill them from the clean pixels of their row."""
+def wipe(im, name, box, ink, rim=()):
+    """Take the letters (these palette indexes) off a board with a grain: refill them from the clean pixels of their row,
+    rim colours left out."""
     x, y, w, h = box
     clean = []
     for j in range(y, y+h):
         row = [im.getpixel((i, j)) for i in range(x, x+w)]
-        clean = [v for v in row if v not in ink] or clean
+        clean = [v for v in row if v not in ink and v not in rim] or clean
         for i, v in enumerate(row):
             if v in ink:
                 im.putpixel((x+i, j), clean[(7*i + 3*j) % len(clean)])
@@ -498,8 +499,8 @@ def store(im, name):
     fill(im, (x, y+6, 64, 18), 14)
     fill(im, (x, y+24, 64, 2), 12)
     for post in (6, 24, 38, 56):
-        fill(im, (x+post, y+26, 3, 6), 9)
-    centre(im, (x, y+6, 64, 18), "FUTAKOSHI", 8, bold=1, sy=2)
+        fill(im, (x+post, y+26, 3, 6), 1)
+    centre(im, (x, y+6, 64, 18), "FUTAKOSHI", 5, bold=1, sy=2)  # browns of the kanji: 8 and 9 are bright red here
     RECTS[name] = [box]
 
 
@@ -616,12 +617,12 @@ def sides(im, name):
     """Lacquered door emblems of the Land of the Gods: front in one piece, back cut down the middle over two tiles."""
     carved = {2, 8, 11, 12, 13, 14}
     front = (173, 173, 39, 40)
-    wipe(im, name, front, carved)
+    wipe(im, name, front, carved, {7, 10})
     centre(im, front, "FRONT", 12, bold=1, sy=2, edge=10)
     halves = ((237, 13, 19, 38), (224, 77, 19, 38))
     whole = Image.new("P", (38, 38))
     for n, box in enumerate(halves):
-        wipe(im, name, box, carved)
+        wipe(im, name, box, carved, {7, 10})
         whole.paste(im.crop((box[0], box[1], box[0]+19, box[1]+38)), (19*n, 0))
     centre(whole, (0, 0, 38, 38), "BACK", 12, bold=1, sy=2, edge=10)
     for n, box in enumerate(halves):

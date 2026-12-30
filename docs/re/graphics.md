@@ -67,7 +67,7 @@ All of them pack smaller than the originals (`tools/gfx.py sizes`), and the buil
 |---|---|---|
 | GFX-01 | `logo_toei` | TOEI VIDEO CO., LTD. / TOEI TOKYO STUDIOS. **Kept Japanese:** 東映 inside the triangle, the company's registered mark |
 | GFX-02 | `opn_banner` | Legend of the Divine Dog |
-| GFX-03, 04, 05 | `opn_title`, `opn_shadow`, `ending_title` | the same subtitle; 戦闘 BATTLE, 守島 ISLAND |
+| GFX-03, 04, 05 | `opn_title`, `opn_shadow`, `ending_title` | the same subtitle; 戦闘 BATTLE, 守島 KAMISHIMA |
 | GFX-06 | `save` | Location:, FILE 1, FILE 2, FILE 3 |
 | GFX-07 | `badges` | ATTACK DEFEND HEAL ENEMY ALLY ALL ONE FOOD, 32x12 plates in the font atlas's last kana row (v=96) |
 | GFX-08, 09 | `menu1`, `menu2` | labels in place; command, tab, flag, skill, god and element kanji as 32x8 words; in `menu2` 誰に？ Target? (who receives it), 誰が？ User? (who acts) |
@@ -80,6 +80,34 @@ All of them pack smaller than the originals (`tools/gfx.py sizes`), and the buil
 | BG-05 | `market`, `market2` | ANTIQUES, RICE |
 | BG-06 | `hospital` | WAJIN HOSPITAL (the script reads it ワジンびょういん) |
 | BG-07 | `store`, `hyakudachi` | FUTAKOSHI (the sign is 二越, the script's ふたこしデパート); 百館 is Hyakudachi, already in letters beside it: an aeroplane |
+
+### Town signs the first survey missed (phase 8)
+
+Phase 1 looked by eye only at the 7 map tilesets the OCR had flagged. The OCR misses small signs, and one palette of 16 leaves many tiles
+unreadable. In phase 8 every distinct picture of `MP.A`, `EV.A`, `CH.A`, `PT.A` and `MN.A` was put on sheets with the clearest palette for each
+32x32 cell (`python -X utf8 tools/debug/art_sheets.py`) and read twice: by the agent and by codex. All of these are redrawn too:
+
+| Picture | Tileset | Japanese -> English |
+|---|---|---|
+| `town` (more) | `001.M` #3 | 安 / 売 / 安売 SALE, カミシマストア KAMISHIMA STORE, 守島駅 KAMISHIMA STATION, 宿 INN |
+| `shops`, `shops2` | `001.M` #7, `293.M` #3 | 寿司 SUSHI; 寿々木 SUZUKI and 守島 KAMISHIMA, which share the right half 蕎麦 SOBA; the store |
+| `soba`, `kstore`, `kstore2` | `048.M` #1 and #2, `255.M` #0 | the same signs in the ruined town |
+| `gate` | `005.M` #5 | 出 OUT, 入 IN |
+| `souvenirs`, `inn` | `008.M` #1, #2 | 土産 GIFTS, 宿 INN |
+| `arcade`, `arcade2`, `arcade3` | `014.M` #1, `268.M` #4, #1 | 10周年セール 10 YEAR SALE, 大バーゲン BIG SALE, ミナト座 MINATO THEATER |
+| `pier` | `016.M` #0 | 入口 IN, ふなつきば PIER, ゴミ BIN |
+| `rooftop` | `022.M` #0 | 二越 FUTAKOSHI, the same picture as `store` |
+| `sobastand`, `electric` | `027.M` #1, #2 | 立食いソバ SOBA STAND, 古本買い USED BOOKS, ナカザト電器 NAKAZATO ELECTRIC, 米 RICE, 宿 INN |
+| `sanatorium` | `038.M` #5 | サナトリウム SANATORIUM, over two tiles |
+| `inba` | `042.M` #0 | 印旛 INBA (road sign) |
+| `sides` | `085.M` #0 | 表 FRONT, 裏 BACK: door emblems of the two sides of the Land of the Gods |
+| `wishes` | `094.M` #2 | サラリーマン OFFICE WORKER, モンスター MONSTER, 女子校生 SCHOOL GIRL, じじい OLD MAN, 虫 BUG, worded as in EV_207 |
+| `gears` | `232.M` #1 | 歯車キケン！らっかちゅうい DANGER: GEARS / FALL HAZARD |
+| `rice003` to `rice268` | 11 tilesets | 米 RICE, the plate of the rice shop |
+
+The station sign reads 守島 in letters as KAMISHIMA, so the title atlas's 守島 button is KAMISHIMA, not ISLAND as first drawn.
+Left as they are: 〒 (the postal mark, a symbol) and lettering that is only scribble in the original (posters, vending machines, small notices).
+Everything a player can make out as writing is in the table.
 
 ### What phase 7 has to do for them
 - **Icon words.** `gfx/words.tsv` maps each old 16x16 cell (picture, old_u, old_v) to its word (u, v, w, h). Same texture page and palette. The sprite

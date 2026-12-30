@@ -40,3 +40,12 @@ this game. D6-D8 come from this run's instructions.
 | D19 | 2026-12-30 | Target badges in pairs (ENEMY ALL) overlap at 32 px each | abbreviate; stack; narrower letters | Three-pixel letters on 24 and 16 px plates, moved between the effect text and the shop's money panel: whole words (D4) |
 | D20 | 2026-12-30 | Memory card title (seen only in the BIOS card manager, Shift-JIS only) | full-width location; drop the location | `ＰＡＬ：Ｆ１　Ｌｖn`: a full-width English place name does not fit the 24 bytes the game leaves. The in-game save screen shows the place |
 | D21 | 2026-12-30 | Credits movie | runtime overlay; re-encode the text frames | Re-encode only the frames that hold text (`tools/strvideo.py`); photographs and audio stay byte for byte |
+
+## Decided by the phase 8 agent (unattended run, D6). The owner can overrule any of them
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D22 | 2026-12-31 | Words on the command diamonds touch the next plate | shorten; narrower letters | Three-pixel letters: the words stay whole (D4) |
+| D23 | 2026-12-31 | Item effect ？？？ (item with no effect) | "???"; "---" | "---": the original menu font draws that character as a dash, so the player never saw question marks |
+| D24 | 2026-12-31 | Small signs in the maps (shops, banners) that phase 1 missed | leave as scenery; redraw | Redraw all that can be read as writing (D3, D5). Scribble stays. A sign keeps its size, so long texts are worded short: 立食いソバ SOBA STAND, 10周年セール 10 YEAR SALE, 古本買い USED BOOKS |
+| D25 | 2026-12-31 | 守島 on the title atlas | ISLAND; KAMISHIMA | KAMISHIMA: the station sign in the town gives this reading |

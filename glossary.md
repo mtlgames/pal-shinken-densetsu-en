@@ -173,6 +173,8 @@ Speaker labels are translated once, in `messages/_speakers.json`; jokes and unen
 | タナカいいん | Tanaka Clinic | | | |
 | カミシマストア | Kamishima Store | | | |
 | スーパーカミシマ | Super Kamishima | | | |
+| ミナト座 | Minato Theater | | sign only | |
+| 守島駅 | Kamishima Station | | sign only; 守島 is Kamishima | |
 
 ## Items
 Names exactly as in the item list. Lower case only when the text talks about the thing in general.

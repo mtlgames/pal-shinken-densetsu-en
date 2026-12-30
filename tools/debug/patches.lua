@@ -18,6 +18,31 @@ function PATCH.name()
   end
 end
 
+-- Memory card prompts: the dialogue window's loader (0x800805F0, a2 = string) gets the next PROMPTS entry (hex) instead.
+if PROMPTS then
+  local prompt, swap = 0, false
+  function PATCH.prompt()
+    prompt = prompt + 1
+    swap = PROMPTS[prompt] ~= nil
+    if swap then put(0x801F7000, PROMPTS[prompt] .. "00") end
+  end
+  L.on_exec(0x800805F0, function() -- both messages of one load: the progress line and its result. Windows 1-3: the slots
+    local r = PCSX.getRegisters().GPR.n
+    if swap and r.a0 == 0 then r.a2 = 0x801F7000 end
+  end)
+end
+
+-- The scales minigame (gp = 800B6E60): show the weights of both pans, one and two digits.
+local weigh = 0
+function PATCH.weigh()
+  local pans = { { 7, 23 }, { 10, 0 }, { 48, 9 } }
+  weigh = weigh % #pans + 1
+  poke(0x800B7324, 0x40)
+  poke(0x800B6E60 + 0xB78, 0)
+  poke(0x800B6E60 + 0xB79, pans[weigh][1])
+  poke(0x800B6E60 + 0xB7A, pans[weigh][2])
+end
+
 -- Four people in the party with the longest numbers the status screen has room for.
 function PATCH.max()
   for p = 0, 3 do
