@@ -121,6 +121,8 @@ def main(argv=None) -> int:
     ap.add_argument("--tsv", help="TSV file of id<TAB>hex_bytes")
     ap.add_argument("--frames", type=int, default=6000)
     ap.add_argument("--sheet", action="store_true", help="build a zoomed text-box contact sheet")
+    ap.add_argument("--whole", action="store_true",
+                    help="load each string once, unsplit, and shoot every stop at its waits")
     a = ap.parse_args(argv)
 
     tree = Path(a.tree)
@@ -152,6 +154,8 @@ def main(argv=None) -> int:
         "--var", f"STRINGS_FILE={in_bin.as_posix()!r}",
         "--frames", str(a.frames),
     ]
+    if a.whole:
+        cmd += ["--var", "WHOLE=true"]
     r = subprocess.run(cmd, cwd=ROOT, stdin=subprocess.DEVNULL)
     if r.returncode != 0:
         return r.returncode

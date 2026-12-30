@@ -16,14 +16,21 @@ from pal_text import ROOT, jp_table
 
 def main(out, *wanted):
     table = jp_table(True)
-    speakers = {u["jp"]: u["en"] for u in insert.load("messages/_speakers.json")}
+    speaker = insert.speaker_names()
     boxes = {}
     for path in sorted((ROOT/"messages").glob("*.json")):
         for unit in json.loads(path.read_text(encoding="utf-8")):
             if unit["box"] in ("speech", "text", "voice") and "{var" not in unit["en"]:
-                top, last = map(int, unit["refs"][0].split(":")[1].split("-"))
-                name = unit["speaker"] and speakers[unit["speaker"]]
-                boxes[unit["id"]] = "".join(insert.operands(unit, name, top-last+1))
+                # A box shown in several scenes may be labelled differently in each: the id takes the first
+                # scene's label, every other label gets its own row, "<id>@<scene>".
+                labels = {}
+                for ref in unit["refs"]:
+                    scene, span = ref.split(":")
+                    top, last = map(int, span.split("-"))
+                    name = speaker(scene, unit["speaker"])
+                    labels.setdefault("".join(insert.operands(unit, name, top-last+1)), scene)
+                for n, (text, scene) in enumerate(labels.items()):
+                    boxes[f"{unit['id']}@{scene}" if n else unit["id"]] = text
     if not wanted:
         def lines(text):
             return [fit.size(line) for line in re.split(r"\{(?:nl|wait|reset|page)\}", text) if line]

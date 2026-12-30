@@ -1,6 +1,7 @@
 """Rebuild Pal from the verified split-track dump. --identity tests an unedited rebuild."""
 import argparse
 import hashlib
+import json
 import subprocess
 import tempfile
 from pathlib import Path
@@ -80,12 +81,19 @@ def build(*, identity=False, marker=False):
             records = markers.patch(folder)
         elif not identity:
             import insert
-            insert.patch(folder)
+            records = insert.patch(folder)
+            (folder / "writes.json").write_text(json.dumps(records), encoding="utf-8")
         pack(folder)
         if identity:
             verify_identity(folder)
         for filename in ("pal_en.bin", "pal_en.cue"):
             (folder / filename).replace(output / filename)
+        # The log belongs to the English disc just written; an identity or marker disc has none.
+        log = output / "pal_en.writes.json"
+        if (folder / "writes.json").exists():
+            (folder / "writes.json").replace(log)
+        else:
+            log.unlink(missing_ok=True)
     print("Built build/pal_en.cue + build/pal_en.bin")
     return records
 

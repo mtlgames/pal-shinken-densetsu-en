@@ -19,3 +19,4 @@
 - `references/platform-ps1.md` - armips opens `.incbin` files even inside an `.ifdef` branch it skips, and `-equ NAME 1` does not define NAME for `.ifdef`: use `-definelabel`.
 - `references/graphics.md` - To put a redraw back at exactly its old length, pad a Gage BPE stream with empty blocks (5 or 7+ bytes); for a gap of 1-4 or 6, repack with another block size.
 - `references/platform-ps1.md` - A yen or other sign moved to byte 0x5C can hit an escape check in the script loader (Pal skips a `$` variable after 0x5C).
+- `references/emulator-qa.md` - A string viewer that splits pages before loading them hides window-length limits: also replay the longest strings as one load (Pal cut every load at 255 halfwords).

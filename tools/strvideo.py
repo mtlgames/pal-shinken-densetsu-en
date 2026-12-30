@@ -132,8 +132,9 @@ def card_image(card, strength, cache={}):
     return np.rint(paper + (cache[card]-paper)*strength/STEPS)
 
 
-def insert(path):
-    movie = bytearray(path.read_bytes())
+def planned(movie):
+    """The original movie with every frame of the plan encoded into it."""
+    movie = bytearray(movie)
     found = frames(movie)
     done = {}
     plan = fades()
@@ -143,8 +144,12 @@ def insert(path):
         if key not in done:
             done[key] = encode(card_image(card, strength), len(sectors)*DATA)
         write_frame(movie, sectors, done[key])
-    path.write_bytes(movie)
-    print(f"{len(plan)} credits frames replaced ({len(done)} distinct)")
+    print(f"{len(plan)} credits frames encoded ({len(done)} distinct)")
+    return movie
+
+
+def insert(path):
+    path.write_bytes(planned(path.read_bytes()))
 
 
 def raw_sectors(movie, sectors):

@@ -11,8 +11,17 @@ COLS = 36
 ROWS = 4
 CODE = re.compile(r"\{[^}]*\}")
 # Longest expansion of each macro, in cells: the longest names and numbers the game can substitute.
-SIZES = {"target": 18, "actor": 18, "item": 16, "status": 10, "element": 7, "spell": 10, "number": 7, "heart": 2}
+# A number is up to seven full-width digits (800314C0, 80031C40), two cells each.
+SIZES = {"target": 18, "actor": 18, "item": 16, "status": 10, "element": 7, "spell": 10, "number": 14, "heart": 2}
 VAR = 10
+# The window decodes one load into 512 halfwords, terminator included (english.asm drops the cut at 255).
+LOAD = 512
+
+
+def loaded(value, text):
+    """Most halfwords a string can decode to: a byte makes one at most, plus what the game substitutes into it."""
+    macros = [name for name in re.findall(r"\{([a-z]+)[^}]*\}", text) if name == "var" or name in SIZES]
+    return len(value) + sum(VAR if name == "var" else SIZES[name] for name in macros) + 16*text.count("%s")
 # Pixels for the menu renderer: item column before the quantity, effect rows, status fields, one-line choices.
 PIXELS = {"item": 72, "effect": 100, "party": 64, "equipment": 65, "choice": 132}
 

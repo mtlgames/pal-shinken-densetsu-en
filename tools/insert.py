@@ -3,6 +3,7 @@ into an unpacked disc tree (tools/build.py calls patch()). Never writes to scrip
 
 Layout rules live in fit.py, menufont.py and palscript.py; tools/batches.py lints the text with the same ones.
 """
+import hashlib
 import json
 import re
 import struct
@@ -71,14 +72,20 @@ def operands(unit, speaker, count):
     return joined + [""]*(count-len(joined))
 
 
-def scenario_text():
-    """{(scene, operand): bytes} for every translated scenario operand."""
-    table = jp_table(True)
+def speaker_names():
+    """scene, Japanese label -> the English label the build shows there."""
     speakers = {u["jp"]: u["en"] for u in load("messages/_speakers.json")}
     local = {}
     for line in (ROOT/"messages/speaker_scenes.tsv").read_text(encoding="utf-8").splitlines()[1:]:
         jp, scenes, en, *_ = line.split("\t")
         local.update({(jp, scene): en for scene in scenes.split("|")})
+    return lambda scene, jp: jp and local.get((jp, scene), speakers[jp])
+
+
+def scenario_text():
+    """{(scene, operand): bytes} for every translated scenario operand."""
+    table = jp_table(True)
+    speaker = speaker_names()
     out = {}
     for path in sorted((ROOT/"messages").glob("*.json")):
         if path.stem == "_speakers":
@@ -88,11 +95,14 @@ def scenario_text():
             for ref in unit["refs"]:
                 scene, span = ref.split(":")
                 top, last = map(int, span.split("-"))
-                name = unit["speaker"] and local.get((unit["speaker"], scene), speakers[unit["speaker"]])
+                name = speaker(scene, unit["speaker"])
+                box = b""
                 for n, text in enumerate(operands(unit, name, top-last+1)):
                     value = encode(table, text)
                     require(len(value) < 256, f"{ref}: operand over the 256-byte read buffer")
                     out[scene, top-n] = value
+                    box += value
+                window(ref, box, unit["en"])
     return out
 
 
@@ -156,7 +166,37 @@ def right_aligned(text, value, size):
     return (FULL*wide + b" "*narrow + value).ljust(size, b"\0")
 
 
-def exe_text(exe):
+def window(ident, value, text):
+    """One load of the dialogue window must decode inside its buffer."""
+    length = fit.loaded(value, text)
+    require(length < fit.LOAD, f"{ident}: up to {length} halfwords in one window load, {fit.LOAD-1} fit")
+
+
+class Writes:
+    """Every write the build intends into the executable: the phase 7 check reads each one back (romdiff.py)."""
+    def __init__(self, original):
+        self.original = bytes(original)
+        self.log = []
+        self.pointers = []  # moved strings: id, pointer words, assigned address, text
+
+    def add(self, start, new, writer):
+        old = self.original[start:start+len(new)]
+        self.log.append([start, old.hex(), bytes(new).hex(), writer])
+
+    def stage(self, before, after, writer):
+        """Record the runs of bytes one stage changed."""
+        require(len(before) == len(after), f"{writer}: the executable changed size")
+        start = None
+        for i in range(len(after)+1):
+            changed = i < len(after) and before[i] != after[i]
+            if changed and start is None:
+                start = i
+            elif not changed and start is not None:
+                self.add(start, after[start:i], writer)
+                start = None
+
+
+def exe_text(exe, writes):
     table = jp_table()
     entries = load("script/SLPS/SLPS.json")
     moved = []
@@ -192,15 +232,17 @@ def exe_text(exe):
         elif e["max"]:
             slot = e["max"]
         require(box != "item" or len(value) <= 16, f"{ident}: {value!r} over 16 bytes")
+        window(ident, value, text)
         if len(value) <= slot:
             exe[pos:pos+slot] = value.ljust(slot, b"\0")
+            writes.add(pos, value.ljust(slot, b"\0"), ident)
         else:
             require(e["ptr"] and not e["max"], f"{ident}: {len(value)} bytes in a slot of {slot}")
             moved.append((e, value))
-    relocate(exe, moved)
+    relocate(exe, moved, writes)
 
 
-def relocate(exe, moved):
+def relocate(exe, moved, writes):
     """Put strings that outgrew their slots into the retired font, and repoint their pointer words."""
     free = [list(FREE)]
     for e, _ in moved:  # their own slots become room for others
@@ -215,6 +257,7 @@ def relocate(exe, moved):
             merged.append([start, end])
     for e, _ in moved:
         check_only_pointers(exe, BASE + e["offset"], {int(p, 16) for p in e["ptr"]}, e["id"])
+    bounds = [tuple(r) for r in merged]  # the loop below moves each range's start forward
     for start, end in merged:
         exe[start-BASE:end-BASE] = bytes(end-start)
     for e, value in sorted(moved, key=lambda m: -len(m[1])):
@@ -224,8 +267,13 @@ def relocate(exe, moved):
         exe[best[0]-BASE:best[0]-BASE+len(value)] = value
         for p in e["ptr"]:
             struct.pack_into("<I", exe, int(p, 16)-BASE, best[0])
+            writes.add(int(p, 16)-BASE, struct.pack("<I", best[0]), f"{e['id']} pointer")
+        writes.pointers.append([e["id"], e["ptr"], best[0], value.hex()])
         best[0] += need
-    print(f"{len(moved)} executable strings moved, {sum(e-s for s, e in merged)} bytes spare")
+    spare = sum(e-s for s, e in merged)
+    for start, end in bounds:
+        writes.add(start-BASE, exe[start-BASE:end-BASE], "moved strings")
+    print(f"{len(moved)} executable strings moved, {spare} bytes spare")
 
 
 def check_only_pointers(exe, address, pointers, ident):
@@ -275,6 +323,7 @@ def battle_text(data):
                 # 800308d8 expands the message into a 128-byte buffer.
                 longest = len(value) + sum(16*value.count(k.encode("cp932")) for k in "敵味")
                 require(longest < 128, f"{e['id']}: {longest} bytes expanded")
+                window(e["id"], value, e["en"])
             block += value + b"\0"  # no alignment: the reader walks bytes
         parts[part] = bytes(block) + bytes(-len(block) % 4)  # the stat tables behind stay word-aligned
     body = (b"\xff"*4).join(parts)
@@ -329,20 +378,30 @@ def widths_table():
 
 
 def patch(folder):
+    """Patch the unpacked tree. Returns the write log the phase 7 check reads back."""
     tree = folder/"tree"
     exe_path = tree/"SLPS_003.46"
     exe = bytearray(exe_path.read_bytes())
+    writes = Writes(exe)
     archive = tree/"A/SN.A"
     rebuilt = scenario_archive(exe, archive.read_bytes())
     archive.write_bytes(rebuilt)
-    exe_text(exe)
+    # scenario_archive() rewrites the scene table inside the executable.
+    writes.stage(writes.original, exe, "scene table")
+    exe_text(exe, writes)
+    before = bytes(exe)
     fonts(exe)
+    writes.stage(before, exe, "font")
     battle = tree/"BATTLE.B"
     battle.write_bytes(battle_text(battle.read_bytes()))
-    gfx.insert(tree, exe, {"badges": menu_font})
+    gfx.insert(tree, exe, {"badges": menu_font})  # reads the executable only
     exe_path.write_bytes(exe)
     strvideo.insert(tree/"MOV/END.STR")
     (folder/"icons.bin").write_bytes(icon_table())
     (folder/"widths.bin").write_bytes(widths_table())
     subprocess.run([ROOT/"tools/armips/armips.exe", ROOT/"tools/english.asm", "-erroronwarning", "-definelabel", "FINAL", "1"],
                    cwd=folder, check=True, stdin=subprocess.DEVNULL)
+    writes.stage(bytes(exe), exe_path.read_bytes(), "english.asm")
+    rebuilt = {"A/SN.A", "BATTLE.B", *(path for path, _, _ in gfx.SOURCES.values())}
+    return {"exe": writes.log, "pointers": writes.pointers,
+            "files": {rel: hashlib.sha1((tree/rel).read_bytes()).hexdigest() for rel in sorted(rebuilt)}}

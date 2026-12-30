@@ -58,6 +58,11 @@
 .org 0x80014b54
     nop
 
+; The window loader decodes up to 512 halfwords, then cuts the text at halfword 255. English loads run longer
+; than the Japanese (at most 213), and nothing else uses the upper half: drop the cut. insert.py checks the length.
+.org 0x8008079c
+    nop
+
 ; Memory card title: the BIOS card manager reads Shift-JIS only, so format the level without the location.
 .org 0x80026830
     addiu a2,sp,0x28

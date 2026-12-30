@@ -43,7 +43,8 @@ local ADDR_TXT_SPD   = 0x800B7891
 local ADDR_WIN0_SPD  = 0x800D7428
 local ADDR_WIN0_CUR  = 0x800D743C
 local ADDR_WIN0_TOT  = 0x800D7440
-local SCRATCH_BUF    = 0x801F7000 -- 2 KB inside unused BSS-to-stack gap (0x801F6CF4..0x801F7FEF)
+local ADDR_WIN0_ACK  = 0x800D7424 -- 1: printing stopped at a wait; 2: acknowledged
+local SCRATCH_BUF   = 0x801F7000 -- 2 KB inside unused BSS-to-stack gap (0x801F6CF4..0x801F7FEF)
 
 -- Split a raw game string into individual pages so 0x8002CE9C (which closes cleanly when no 0x07
 -- wait code is pending) renders and closes every page deterministically.
@@ -75,6 +76,8 @@ local function split_pages(raw)
   return pages
 end
 
+-- WHOLE=true hands each string to the game in one load, waits and resets included: what the game itself does.
+-- A page is shot each time the window stops printing, then circle advances past the wait.
 local function u32_from(s, pos)
   local b1, b2, b3, b4 = s:byte(pos, pos + 3)
   return b1 + b2 * 256 + b3 * 65536 + b4 * 16777216
@@ -119,7 +122,7 @@ local function build_page_queue()
       end
       raw = table.concat(bytes)
     end
-    local pages = split_pages(raw)
+    local pages = WHOLE and { raw } or split_pages(raw)
     for pno, ptext in ipairs(pages) do
       page_queue[#page_queue + 1] = {
         str_idx = idx,
@@ -133,6 +136,7 @@ local function build_page_queue()
 end
 
 local ready = false
+local last_cur, still, stops = -1, 0, 0
 local next_idx = 1
 local active_page = nil
 local page_shot = false
@@ -154,7 +158,7 @@ L.on_exec(0x8002D060, function()
 
   local regs = PCSX.getRegisters()
   regs.GPR.n.a0 = SCRATCH_BUF
-  poke(ADDR_TXT_SPD, 0)
+  if not WHOLE then poke(ADDR_TXT_SPD, 0) end
   if entry.is_first then
     L.log("TEXT " .. entry.id)
   end
@@ -196,14 +200,36 @@ L.on_frame(function(n)
     return
   end
 
-  poke(ADDR_TXT_SPD, 0)
-  poke(ADDR_WIN0_SPD, 0xFF)
+  if not WHOLE then -- instant printing also jumps over waits
+    poke(ADDR_TXT_SPD, 0)
+    poke(ADDR_WIN0_SPD, 0xFF)
+  end
 
   if sub == 0x8002CE9C and active_page then
     wait_close_frames = 0
     local cur = r32(ADDR_WIN0_CUR)
     local tot = r32(ADDR_WIN0_TOT)
-    if tot == 0 or cur >= tot then
+    if WHOLE then
+      if cur ~= last_cur then
+        last_cur, still = cur, 0
+        return
+      end
+      still = still + 1
+      if still == 30 then
+        stops = stops + 1
+        L.shot(string.format("sv_%04d_whole_p%02d.png", active_page.str_idx, stops))
+        L.log(string.format("SV_STOP %s stop=%d at=%d of=%d frame=%d", active_page.id, stops, cur, tot, n))
+        -- At a {wait} the examine box never answers: do what the game's own text loops do (8008203C).
+        if cur < tot and peek(ADDR_WIN0_ACK) == 1 then
+          poke(ADDR_WIN0_ACK, 2)
+        else
+          L.press("circle", 6)
+          L.press("-", 10)
+        end
+        still = 0
+        last_cur = -1
+      end
+    elseif tot == 0 or cur >= tot then
       box_settled = box_settled + 1
       if not page_shot and box_settled >= 6 then
         local safe_id = active_page.id:gsub("[^%w_%-]", "_")
