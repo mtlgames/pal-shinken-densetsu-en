@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator. `python -X utf8 tools/build.py` builds the English disc.
+- **Phase:** 9. Release (phases 1 to 8 are done). `python -X utf8 tools/build.py` builds the English disc.
 - **Done:**
   - Phase 0 (setup): repo wired, tools fetched, original disc boots headless to the title menu (`tools/routes/boot.txt`), emulator self-check passes, guard hook verified.
   - Phase 1 (research & recon): full RE notes recorded and verified in `docs/re/` (`disc-and-compression.md`, `text.md`, `memory-and-freespace.md`, `graphics.md`, indexed in `docs/re/README.md`).
@@ -28,7 +28,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - The second phase 7 review (two Important, two Minor) is fixed: strings the game appends after a name now keep that room on the first row (`docs/re/english.md`, "Appended strings"), ailment messages have their space, item names lose the menu pad in messages, and the gate compares every copy of a redrawn picture. The rebuilt routines were run in Unicorn over every ailment, stat change, action and item; not seen in PCSX-Redux.
   - Phase 8 (QA in the emulator): `python -X utf8 tools/check_phase8.py` exits 0. How it works and how to run a round: `docs/re/qa.md`.
     - Five tours (`tools/tour.py`) show every scenario box, message, menu, name, sign and minigame with the original beside it. Codex gave every sheet a verdict on this disc. Of 8,226 translated strings 8,223 were shown; the other three have their reason in `docs/text_unshown.tsv`.
-    - Fixed on the way: menu text 2 px too high with cut descenders, curio descriptions running onto their frame, full-width shop names and numbers, off-centre enemy name plates, the scales' weight, the prize page behind CONGRATULATION (whole page was Japanese), about thirty town signs the first survey missed, and a handful of lines.
+    - Fixed on the way: menu text 2 px too high with cut descenders, wide digits in battle messages, curio descriptions running onto their frame, full-width shop names and numbers, off-centre enemy name plates, the scales' weight, the prize page behind CONGRATULATION (whole page was Japanese), about thirty town signs the first survey missed, and a handful of lines.
     - Seen in English: both prompts ("User?", "Target?"), the four dog commands in the field and in battle, gods, elements, DONE (no code draws NONE), the Toei card, the fang tablet, the scales' numerals, all minigames, `￥` before a variable (AAA01_01:736). The VOID emblem, `_KIBA.P` and `E338.P` are never shown by the game.
     - Not covered: a real playthrough. The tours reach scenes by warp or by stepping their print calls, so walking between scenes, long sessions and the shared string arena are for the agent playtest of phase 9.
 - **Next:** Phase 9. Write `tools/release.py` from the skill's `assets/release.py`, have agent playtesters play every chapter on the release candidate, take the 4 page screenshots, fill the README and build the zip. After any change to text, code or art: a new round as in `docs/re/qa.md`. `tools/debug/built_boxes.py` turns any box id into the bytes the build gives it, for `view_strings.py --rom build/pal_en.cue --tsv`. `view_strings.py --id` still reads the original tree. `tools/check_phase5.py` leaves the marker disc in `build/`: run `tools/build.py` again after it.
