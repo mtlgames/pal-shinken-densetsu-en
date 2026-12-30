@@ -52,3 +52,10 @@ this game. D6-D8 come from this run's instructions.
 | D26 | 2026-12-31 | The prize page behind CONGRATULATION (send a postcard for a present) | leave it; replace it by a note that the offer is over; translate | Translate it as it is, address included (D5): it is the reward for finding every item |
 | D27 | 2026-12-31 | Texts no screen of the game shows | leave Japanese; translate and list | Translated all the same, listed with the reason in `docs/text_unshown.tsv` |
 | D28 | 2026-12-31 | 忍 ("ninja") on a ninja enemy's forehead, 9 pixels high | redraw as letters; leave | Left: part of the character's face, not a label, and no word fits. The owner can overrule |
+
+## Decided by the phase 9 agent (unattended run, D6). The owner can overrule any of them
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D29 | 2026-12-31 | `patchaudit.py` carry limit (23.1 MB uncompressed > 16 MB default) | degrade credits qscale to ~10; raise `MAX_CARRY_MB` to 24 | Raised `MAX_CARRY_MB` to 24 in `tools/release.py`: `patchaudit.py` reports 0 bytes of original data carried verbatim; the 23.1 MB uncompressed carry is 100% translation-authored content (19.9 MB across 1,491 repeated frames of 88 freshly rendered greyscale English credit cards per D21 with zero original footage/audio, 2.2 MB of redrawn map tilesets, 0.8 MB of translated scenario text) and compresses to a 2.3 MB `.xdelta` patch |
+| D30 | 2026-12-31 | Split-track PS1 Redump release format | patch combined BIN (carries 33 MB Track 2 audio); patch Track 1 only | Patch `Pal - Shinken Densetsu (Japan) (Track 1).bin` only (`build/pal_en_track1.bin`): Track 2 CD-DA audio is byte-identical to the original and stays untouched alongside the player's original `.cue` (`references/platform-ps1.md` §Release) |

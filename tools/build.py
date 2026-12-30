@@ -88,12 +88,19 @@ def build(*, identity=False, marker=False):
             verify_identity(folder)
         for filename in ("pal_en.bin", "pal_en.cue"):
             (folder / filename).replace(output / filename)
-        # The log belongs to the English disc just written; an identity or marker disc has none.
+        # The log and Track 1 split belong to the English disc just written; an identity or marker disc has neither.
         log = output / "pal_en.writes.json"
+        track1 = output / "pal_en_track1.bin"
         if (folder / "writes.json").exists():
             (folder / "writes.json").replace(log)
+            audio = TRACKS[1].read_bytes()
+            combined = (output / "pal_en.bin").read_bytes()
+            if not combined.endswith(audio):
+                raise ValueError("Track 2 (CD audio) in build/pal_en.bin does not match the original dump")
+            track1.write_bytes(combined[:-len(audio)])
         else:
             log.unlink(missing_ok=True)
+            track1.unlink(missing_ok=True)
     print("Built build/pal_en.cue + build/pal_en.bin")
     return records
 

@@ -52,6 +52,8 @@ SOURCES = {
     "gate": ("A/MP.A", "005.M", 5),
     "souvenirs": ("A/MP.A", "008.M", 1),
     "inn": ("A/MP.A", "008.M", 2),
+    "fuji": ("A/MP.A", "008.M", 4),
+    "trailhead": ("A/MP.A", "008.M", 0),
     "arcade": ("A/MP.A", "014.M", 1),
     "arcade2": ("A/MP.A", "268.M", 4),
     "arcade3": ("A/MP.A", "268.M", 1),

@@ -596,6 +596,28 @@ def inn(im, name):
     RECTS[name].append(curtain)
 
 
+def fuji(im, name):
+    """Fuji Village station/lodge plaque (Fuji / 富士 over two tiles) and the 万や wooden shop board."""
+    halves = ((202, 173, 22, 15), (192, 205, 22, 15))
+    whole = Image.new("P", (44, 15))
+    for n, box in enumerate(halves):
+        wipe(im, name, box, {9, 11})
+        whole.paste(im.crop((box[0], box[1], box[0]+22, box[1]+15)), (22*n, 0))
+    centre(whole, (0, 0, 44, 15), "FUJI", 9, sx=2, sy=2)
+    for n, box in enumerate(halves):
+        im.paste(whole.crop((22*n, 0, 22*n+22, 15)), box[:2])
+    board = (196, 108, 25, 9)
+    wipe(im, name, board, {6})
+    centre(im, board, "SHOP", 6)
+
+
+def trailhead(im, name):
+    """Wooden log sign at the Mount Fuji trailhead (登山口)."""
+    board = (102, 203, 50, 12)
+    wipe(im, name, board, {9, 10, 11})
+    centre(im, board, "TRAILHEAD", 9, face="slim")
+
+
 def arcade(im, name):
     tenth, sale = (225, 66, 14, 57), (241, 66, 14, 48)
     wipe(im, name, tenth, {8, 10, 11})
@@ -737,7 +759,8 @@ PICTURES = {"opn_title": atlas, "opn_shadow": atlas, "ending_title": atlas, "opn
             "logo_toei": logo_toei, "save": save, "prize": prize, "mg04": mg04, "menu1": menu, "menu2": menu, "badges": badges,
             "kiba": tablet, "e095": tablet, "e051": e051, "town": town, "bento": bento, "market": market,
             "market2": market, "hospital": hospital, "store": store, "hyakudachi": hyakudachi,
-            "shops": shops, "shops2": shops, "gate": gate, "souvenirs": souvenirs, "inn": inn, "arcade": arcade,
+            "shops": shops, "shops2": shops, "gate": gate, "souvenirs": souvenirs, "inn": inn,
+            "fuji": fuji, "trailhead": trailhead, "arcade": arcade,
             "arcade2": arcade, "arcade3": arcade, "pier": pier, "rooftop": store, "sobastand": sobastand,
             "electric": electric, "sanatorium": sanatorium, "soba": soba, "kstore": kstore, "kstore2": kstore,
             "inba": inba, "sides": sides, "wishes": wishes, "gears": gears, "crate007": crate, "crate244": crate, **dict.fromkeys(RICE, rice_only)}

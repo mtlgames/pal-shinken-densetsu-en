@@ -117,6 +117,7 @@ unreadable. In phase 8 every distinct picture of `MP.A`, `EV.A`, `CH.A`, `PT.A` 
 | `inn` (more) | `008.M` #2 | 湯 BATH, the middle cloth of a doorway curtain |
 | `arcade`, `arcade2` (more) | `014.M` #1, `268.M` #4 | コーヒー COFFEE, the upper half of a café's board (NICE below it is the original's) |
 | `crate007`, `crate244`, `rice003`, `rice106` | `007.M` #2, `244.M` #1, `003.M` #2, `106.M` #1 | みかん ORANGE on a cardboard box (in the game: map 63) |
+| `fuji`, `trailhead` | `008.M` #4, `008.M` #0 | Fuji / 富士 FUJI (split over two tiles), 万や SHOP, 登山口 TRAILHEAD (caught during phase 9 playtest of Fuji Village) |
 
 The station sign reads 守島 in letters as KAMISHIMA, so the title atlas's 守島 button is KAMISHIMA, not ISLAND as first drawn.
 The last three rows came from the visual QA and a third reading: codex looked at every atlas of all five archives at four times its size (498

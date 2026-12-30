@@ -1,0 +1,7 @@
+# Known non-displayed Japanese byte sequences in SLPS_003.46 (for jp_left.py --known).
+# BATTLE.B, A/SN.A and MOVIE.EXE have 0 Shift-JIS runs.
+0x07EB58  SLPS:0x8008E358 status name scratch buffer (data; overwritten at runtime by 0x80049FBC before display)
+0x078CD2  SLPS:0x800884D2 Shift-JIS to menu-font glyph lookup table (code data, never drawn as text)
+0x078CD4  SLPS:0x800884D4 Shift-JIS to menu-font glyph lookup table (code data, never drawn as text)
+0x078CD6  SLPS:0x800884D6 Shift-JIS to menu-font glyph lookup table (code data, never drawn as text)
+0x078CDE  SLPS:0x800884DE Shift-JIS to menu-font glyph lookup table (code data, never drawn as text)
