@@ -107,6 +107,10 @@ L.on_frame(function(n)
     L.shot(string.format("%s_p%02d.png", JOBS[at][2], page))
     L.log(string.format("SHOT %s %d at=%d of=%d wait=%d frame %d", JOBS[at][2], page, cur, total, wait, n))
     L.press("circle", 4); L.press("-", 3)
+  elseif idle > 40 and page > 0 and at == #JOBS and JOBS[at][1][1][2] == OPS - 1 then
+    -- The scene's last opcode: the interpreter has left, so the hook above will not fire again.
+    L.log("BOXES_DONE frame " .. n)
+    L.stop()
   elseif idle > 60 and idle % 20 == 0 and L.route_done() then
     L.press("circle", 4); L.press("-", 6)
   end

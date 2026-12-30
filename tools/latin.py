@@ -46,8 +46,8 @@ def font(exe):
     exe[start:start+95*24] = b"".join(bitmaps)
 
 
-def unpack(data):
-    """Decode the game's block-wise BPE into a TIM."""
+def unpack(data, limit=1 << 20):
+    """Decode the game's block-wise BPE into a TIM. RuntimeError past limit bytes: data that is no picture can expand for ever."""
     it = iter(data)
     out = bytearray()
     for first in it:
@@ -70,6 +70,8 @@ def unpack(data):
         for _ in range(next(it)*256 + next(it)):
             stack = [next(it)]
             while stack:
+                if len(stack) > 256 or len(out) > limit:
+                    raise RuntimeError("not a packed picture")
                 c = stack.pop()
                 if left[c] == c:
                     out.append(c)

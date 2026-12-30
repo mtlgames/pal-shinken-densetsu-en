@@ -45,6 +45,39 @@ SOURCES = {
     "store": ("A/MP.A", "038.M", 1),
     "hyakudachi": ("A/MP.A", "038.M", 2),
     "market2": ("A/MP.A", "268.M", 5),
+    # Signs the first survey missed (phase 8, docs/re/graphics.md).
+    "shops": ("A/MP.A", "001.M", 7),
+    "shops2": ("A/MP.A", "293.M", 3),
+    "gate": ("A/MP.A", "005.M", 5),
+    "souvenirs": ("A/MP.A", "008.M", 1),
+    "inn": ("A/MP.A", "008.M", 2),
+    "arcade": ("A/MP.A", "014.M", 1),
+    "arcade2": ("A/MP.A", "268.M", 4),
+    "arcade3": ("A/MP.A", "268.M", 1),
+    "pier": ("A/MP.A", "016.M", 0),
+    "rooftop": ("A/MP.A", "022.M", 0),
+    "sobastand": ("A/MP.A", "027.M", 1),
+    "electric": ("A/MP.A", "027.M", 2),
+    "sanatorium": ("A/MP.A", "038.M", 5),
+    "soba": ("A/MP.A", "048.M", 1),
+    "kstore": ("A/MP.A", "048.M", 2),
+    "kstore2": ("A/MP.A", "255.M", 0),
+    "inba": ("A/MP.A", "042.M", 0),
+    "sides": ("A/MP.A", "085.M", 0),
+    "wishes": ("A/MP.A", "094.M", 2),
+    "gears": ("A/MP.A", "232.M", 1),
+    # The rice shop's plate alone.
+    "rice003": ("A/MP.A", "003.M", 2),
+    "rice010": ("A/MP.A", "010.M", 2),
+    "rice022": ("A/MP.A", "022.M", 5),
+    "rice023": ("A/MP.A", "023.M", 3),
+    "rice106": ("A/MP.A", "106.M", 1),
+    "rice111": ("A/MP.A", "111.M", 1),
+    "rice131": ("A/MP.A", "131.M", 1),
+    "rice173": ("A/MP.A", "173.M", 1),
+    "rice212": ("A/MP.A", "212.M", 0),
+    "rice267": ("A/MP.A", "267.M", 2),
+    "rice268": ("A/MP.A", "268.M", 2),
 }
 
 
@@ -59,7 +92,7 @@ def tims(data):
         # Maps keep their block lengths elsewhere: go by the unpacked size of a full 4bpp or 8bpp page.
         if (framed or raw in (0x8220, 0x10220)) and 4 < comp <= len(data)-pos-4 and 64 < raw <= 0x20220 and raw % 4 == 0:
             try:
-                out = unpack(data[pos+8:pos+4+comp])
+                out = unpack(data[pos+8:pos+4+comp], raw)
             except (StopIteration, IndexError, RuntimeError):
                 out = b""
             if len(out) == raw and out[:4] == b"\x10\0\0\0":

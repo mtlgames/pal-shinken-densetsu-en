@@ -56,14 +56,20 @@ S .## #.. #.. .#. ..# ..# ##.
 T ### .#. .#. .#. .#. .#. .#.
 U #.# #.# #.# #.# #.# #.# ###
 V #.# #.# #.# #.# #.# #.# .#.
+W #.# #.# #.# #.# ### ### #.#
 Y #.# #.# #.# .#. .#. .#. .#.
+Z ### ..# ..# .#. #.. #.. ###
+: . . # . . # .
 """
 SMALL = """
 A .#. #.# ### #.# #.#
+B ##. #.# ##. #.# ##.
 C .## #.. #.. #.. .##
 D ##. #.# #.# #.# ##.
 E ### #.. ##. #.. ###
 F ### #.. ##. #.. #..
+G .## #.. #.# #.# .##
+H #.# #.# ### #.# #.#
 I # # # # #
 K #.# #.# ##. #.# #.#
 L #.. #.. #.. #.. ###
@@ -77,6 +83,9 @@ T ### .#. .#. .#. .#.
 U #.# #.# #.# #.# ###
 W #.# #.# ### ### #.#
 Y #.# #.# .#. .#. .#.
+Z ### ..# .#. #.. ###
+0 ### #.# #.# #.# ###
+1 # # # # #
 """
 PLANE = """
 ......#......
@@ -199,11 +208,11 @@ def atlas(im, name):
     title(im, box, 10 if name == "opn_shadow" else 58, 2)
     RECTS[name] = [box]
     for y in (192, 224):
-        for x, word in ((0, "BATTLE"), (48, "ISLAND")):
+        for x, word, face in ((0, "BATTLE", "big"), (48, "KAMISHIMA", "small")):  # the home town
             plate = (x+6, y+4, 34, 18)
             dark = min(set(used(im, plate)) - {0}, key=lambda i: sum(colour(im, i)))
             flat(im, plate, x+5)
-            centre(im, plate, word, dark, sy=2)
+            centre(im, plate, word, dark, sy=2, face=face)
             RECTS[name].append(plate)
 
 
@@ -396,6 +405,49 @@ def cloth(im, name, box):
     RECTS.setdefault(name, []).append(box)
 
 
+def wipe(im, name, box, ink):
+    """Take the letters (these palette indexes) off a board with a grain: refill them from the clean pixels of their row."""
+    x, y, w, h = box
+    clean = []
+    for j in range(y, y+h):
+        row = [im.getpixel((i, j)) for i in range(x, x+w)]
+        clean = [v for v in row if v not in ink] or clean
+        for i, v in enumerate(row):
+            if v in ink:
+                im.putpixel((x+i, j), clean[(7*i + 3*j) % len(clean)])
+    RECTS.setdefault(name, []).append(box)
+
+
+def stack(im, box, lines, ink, gaps=(), **kw):
+    """One short line above the other, down a tall banner. gaps: lines with a wider space before them."""
+    x, y, w, h = box
+    high = 5 + 1
+    top = y + (h - high*len(lines) + 1 - 2*len(gaps))//2
+    for n, line in enumerate(lines):
+        top += 2*(n in gaps)
+        centre(im, (x, top, w, 5), line, ink, face="small", **kw)
+        top += high
+
+
+def kamishima_store(im, name, x, y):
+    box = (x+6, y+8, 52, 11)
+    fill(im, (x+6, y+8, 52, 1), 10)
+    fill(im, (x+6, y+9, 52, 10), 11)
+    write(im, x+6, y+10, "KAMISHIMA", 6, face="slim")
+    write(im, x+39, y+10, "STORE", 6, face="slim")
+    RECTS.setdefault(name, []).append(box)
+
+
+def round_inn(im, name, x, y):
+    box = (x, y, 17, 17)
+    wipe(im, name, box, {7, 11})
+    centre(im, box, "INN", 7, sy=2, edge=11)
+
+
+def rice(im, name, x, y):
+    sign(im, name, (x, y, 16, 13), "RICE", 15, 11, face="small", sy=2)
+
+
 def town(im, name):
     sign(im, name, (73, 73, 23, 11), "TANAKA", 3, 13, face="small")
     sign(im, name, (193, 105, 21, 13), "CLINIC", 9, 13, face="small")
@@ -410,6 +462,16 @@ def town(im, name):
     cloth(im, name, (241, 78, 14, 42))
     for n, line in enumerate(("DO", "ONE", "KIND", "ACT", "A", "DAY")):
         centre(im, (241, 79+7*n, 14, 5), line, 10, face="small")
+    # Sale notices on the stalls: the two kanji of "cheap sale", one on each stall and both on a tall board.
+    for box in ((40, 80, 16, 14), (8, 128, 16, 11), (168, 162, 16, 25)):
+        wipe(im, name, box, {2, 3, 12, 13})
+        centre(im, box, "SALE", 2, face="slim", sy=2 if box[3] > 14 else 1)
+    kamishima_store(im, name, 0, 160)
+    station = (197, 156, 53, 22)
+    wipe(im, name, station, {7, 8, 9})
+    centre(im, (197, 156, 50, 14), "KAMISHIMA", 7, sy=2)
+    centre(im, (197, 172, 50, 5), "STATION", 7, face="small")
+    round_inn(im, name, 136, 230)
 
 
 def bento(im, name):
@@ -419,8 +481,7 @@ def bento(im, name):
 
 def market(im, name):
     sign(im, name, (129, 143, 30, 8), "ANTIQUES", 11, 5, face="small")
-    rice = (136, 234, 16, 13)
-    sign(im, name, rice, "RICE", 15, 11, face="small", sy=2)
+    rice(im, name, 136, 234)
 
 
 def hospital(im, name):
@@ -430,14 +491,15 @@ def hospital(im, name):
 
 def store(im, name):
     """Two freestanding rooftop kanji become one lettered board over the same two tiles."""
-    box = (0, 128, 64, 32)
+    x, y = (0, 128) if name == "store" else (64, 96)
+    box = (x, y, 64, 32)
     fill(im, box, 0)
-    fill(im, (0, 133, 64, 20), 15)
-    fill(im, (0, 134, 64, 18), 14)
-    fill(im, (0, 152, 64, 2), 12)
-    for x in (6, 24, 38, 56):
-        fill(im, (x, 154, 3, 6), 9)
-    centre(im, (0, 134, 64, 18), "FUTAKOSHI", 8, bold=1, sy=2)
+    fill(im, (x, y+5, 64, 20), 15)
+    fill(im, (x, y+6, 64, 18), 14)
+    fill(im, (x, y+24, 64, 2), 12)
+    for post in (6, 24, 38, 56):
+        fill(im, (x+post, y+26, 3, 6), 9)
+    centre(im, (x, y+6, 64, 18), "FUTAKOSHI", 8, bold=1, sy=2)
     RECTS[name] = [box]
 
 
@@ -452,10 +514,176 @@ def hyakudachi(im, name):
     RECTS[name] = [box]
 
 
+def shops(im, name):
+    """The noodle signs share their right half: Suzuki | Soba and Kamishima | Soba."""
+    sushi = (160, 144, 26, 13)
+    wipe(im, name, sushi, {7, 8})
+    centre(im, sushi, "SUSHI", 7)
+    for x, word in ((70, "SUZUKI"), (96, "SOBA")):
+        half = (x, 176, 26, 13)
+        wipe(im, name, half, {7, 8})
+        centre(im, half, word, 7, face="slim")
+    if name == "shops":
+        half = (134, 176, 26, 13)
+        wipe(im, name, half, {7, 8})
+        centre(im, (134, 176, 26, 5), "KAMI", 7, face="small")
+        centre(im, (134, 183, 26, 5), "SHIMA", 7, face="small")
+        kamishima_store(im, name, 0, 160)
+
+
+def soba(im, name):
+    """The same noodle sign on the ruined street, cut into its two halves."""
+    for box, word in (((166, 177, 24, 11), "SUZUKI"), ((160, 50, 26, 11), "SOBA")):
+        wipe(im, name, box, {8, 2})
+        centre(im, box, word, 8, face="slim")
+
+
+def gate(im, name):
+    for y, word in ((8, "OUT"), (40, "IN")):
+        box = (232, y, 16, 16)
+        wipe(im, name, box, {7})
+        centre(im, box, word, 7, sy=2)
+
+
+def souvenirs(im, name):
+    box = (171, 98, 41, 13)
+    wipe(im, name, box, {9, 10, 11, 12})
+    centre(im, box, "GIFTS", 9, bold=1)
+
+
+def inn(im, name):
+    round_inn(im, name, 72, 9)
+
+
+def arcade(im, name):
+    tenth, sale = (225, 66, 14, 57), (241, 66, 14, 48)
+    wipe(im, name, tenth, {8, 10, 11})
+    stack(im, tenth, ("10", *"YEARSALE"), 8, gaps=(1, 5), sx=2)
+    wipe(im, name, sale, {8, 10, 11})
+    stack(im, sale, tuple("BIGSALE"), 8, gaps=(3,), sx=2)
+    if name != "arcade3":
+        theatre = (165, 212, 56, 9)
+        wipe(im, name, theatre, {3, 4})
+        centre(im, theatre, "MINATO THEATER", 3, face="slim")
+
+
+def pier(im, name):
+    way = (169, 50, 14, 5)
+    wipe(im, name, way, {1})
+    centre(im, way, "IN", 1, sx=2, face="small")
+    board = (44, 231, 37, 10)
+    wipe(im, name, board, {8, 9, 10, 11, 13, 14})
+    centre(im, board, "PIER", 11, bold=1)
+    can = (171, 81, 10, 5)
+    for n, shade in enumerate((6, 6, 5, 5, 4)):
+        fill(im, (171, 81+n, 10, 1), shade)
+    centre(im, can, "BIN", 10, face="small")
+    RECTS[name].append(can)
+
+
+def sobastand(im, name):
+    board = (2, 177, 60, 14)
+    wipe(im, name, board, {8})
+    centre(im, board, "SOBA STAND", 8)
+    books = (100, 163, 18, 56)
+    wipe(im, name, (100, 163, 18, 45), {8, 10})
+    wipe(im, name, (100, 208, 18, 11), {8})
+    stack(im, books, tuple("USEDBOOKS"), 8, gaps=(4,), sx=2)
+
+
+def electric(im, name):
+    board = (106, 240, 74, 14)
+    fill(im, board, 11)
+    centre(im, (106, 241, 74, 5), "NAKAZATO", 8, sx=2, face="small")
+    centre(im, (106, 248, 74, 5), "ELECTRIC", 7, sx=2, face="small")  # the original's ink changes halfway down too
+    RECTS[name] = [board]
+    rice(im, name, 40, 234)
+    curtain = (37, 36, 17, 15)                                    # an inn's doorway
+    for n in range(15):
+        fill(im, (37, 36+n, 17, 1), 5 if n < 4 else 4 if n < 10 else 3)
+    centre(im, curtain, "INN", 8, sy=2)
+    RECTS[name].append(curtain)
+
+
+def inba(im, name):
+    """Road sign: the arrow stays, the town's name beside it becomes INBA."""
+    box = (89, 104, 21, 10)
+    wipe(im, name, box, {8, 9, 12})
+    centre(im, box, "INBA", 8)
+
+
+def sides(im, name):
+    """Lacquered door emblems of the Land of the Gods: front in one piece, back cut down the middle over two tiles."""
+    carved = {2, 8, 11, 12, 13, 14}
+    front = (173, 173, 39, 40)
+    wipe(im, name, front, carved)
+    centre(im, front, "FRONT", 12, bold=1, sy=2, edge=10)
+    halves = ((237, 13, 19, 38), (224, 77, 19, 38))
+    whole = Image.new("P", (38, 38))
+    for n, box in enumerate(halves):
+        wipe(im, name, box, carved)
+        whole.paste(im.crop((box[0], box[1], box[0]+19, box[1]+38)), (19*n, 0))
+    centre(whole, (0, 0, 38, 38), "BACK", 12, bold=1, sy=2, edge=10)
+    for n, box in enumerate(halves):
+        im.paste(whole.crop((19*n, 0, 19*n+19, 38)), box[:2])
+
+
+def sanatorium(im, name):
+    """One sign over two tiles that stand apart in the atlas."""
+    halves = ((34, 170, 30, 16), (128, 170, 30, 16))
+    whole = Image.new("P", (60, 16))
+    for n, box in enumerate(halves):
+        wipe(im, name, box, {7, 8})
+        whole.paste(im.crop((box[0], box[1], box[0]+30, box[1]+16)), (30*n, 0))
+    centre(whole, (0, 0, 60, 16), "SANATORIUM", 8, sy=2)
+    whole.paste(7, (0, 6, 60, 16), whole.crop((0, 6, 60, 16)).point([255*(v == 8) for v in range(256)], "L"))
+    for n, box in enumerate(halves):
+        im.paste(whole.crop((30*n, 0, 30*n+30, 16)), box[:2])
+
+
+def kstore(im, name):
+    for x, y in ((0, 160),) if name == "kstore" else ((96, 129), (192, 1)):
+        kamishima_store(im, name, x, y)
+
+
+def wishes(im, name):
+    """What the voice of EV_207 offers: the same words as its lines."""
+    RECTS[name] = []
+    for box, lines in (((0, 64, 32, 64), ("OFFICE", "WORKER")), ((32, 64, 32, 64), ("MONSTER",)),
+                       ((64, 64, 32, 64), ("SCHOOL", "GIRL")), ((96, 64, 32, 64), ("OLD", "MAN")),
+                       ((98, 224, 28, 28), ("BUG",))):
+        x, y, w, h = box
+        fill(im, box, 0)
+        top = y + (h - 18*len(lines) + 2)//2
+        for n, line in enumerate(lines):
+            centre(im, (x+1, top+18*n, w-2, 16), line, 15, face="slim", sy=2)
+        RECTS[name].append(box)
+
+
+def gears(im, name):
+    board = (36, 228, 56, 25)
+    wipe(im, name, board, {1, 3})
+    centre(im, (36, 229, 56, 9), "DANGER: GEARS", 1, face="slim")
+    centre(im, (36, 242, 56, 9), "FALL HAZARD", 1, face="slim")
+
+
+RICE = {"rice003": (136, 234), "rice010": (136, 74), "rice022": (104, 234), "rice023": (232, 234), "rice106": (168, 138),
+        "rice111": (136, 234), "rice131": (136, 74), "rice173": (104, 234), "rice212": (232, 202), "rice267": (136, 74),
+        "rice268": (136, 234)}
+
+
+def rice_only(im, name):
+    rice(im, name, *RICE[name])
+
+
 PICTURES = {"opn_title": atlas, "opn_shadow": atlas, "ending_title": atlas, "opn_banner": opn_banner,
             "logo_toei": logo_toei, "save": save, "mg04": mg04, "menu1": menu, "menu2": menu, "badges": badges,
             "kiba": tablet, "e095": tablet, "e051": e051, "town": town, "bento": bento, "market": market,
-            "market2": market, "hospital": hospital, "store": store, "hyakudachi": hyakudachi}
+            "market2": market, "hospital": hospital, "store": store, "hyakudachi": hyakudachi,
+            "shops": shops, "shops2": shops, "gate": gate, "souvenirs": souvenirs, "inn": inn, "arcade": arcade,
+            "arcade2": arcade, "arcade3": arcade, "pier": pier, "rooftop": store, "sobastand": sobastand,
+            "electric": electric, "sanatorium": sanatorium, "soba": soba, "kstore": kstore, "kstore2": kstore,
+            "inba": inba, "sides": sides, "wishes": wishes, "gears": gears, **dict.fromkeys(RICE, rice_only)}
 
 
 def table_file(path, head, rows):

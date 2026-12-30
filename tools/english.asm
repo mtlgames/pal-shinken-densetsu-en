@@ -17,12 +17,17 @@
 .org 0x800517b8
     nop
 
-; Centre an enemy tag using 3 px per ASCII letter instead of two per byte.
+; Centre an enemy tag. s1 is half its width.
 .org 0x8002f1f4
-    sll s1,v0,1
+.ifdef FINAL
+    j tag_width             ; the width of its letters
+    addiu a0,sp,0x11
+.else
+    sll s1,v0,1             ; 3 px per ASCII letter instead of two per byte
     addu s1,s1,v0
     j 0x8002f214
     move s0,zero
+.endif
 
 ; Keep the ASCII code in the decoded window. Map only on glyph lookup,
 ; so line wrapping still counts in half cells, including after a break.
@@ -54,6 +59,10 @@
     addu s2,s2,a1
 
 .ifdef FINAL
+; Each letter of a tag draws 8 px of the tag's ground, past the frame after a narrow letter: draw its own width.
+.org 0x80039458
+    lhu a2,0x1c(sp)
+
 ; 0x5C is the yen sign in English, and it may stand right before a $ variable: drop the loader's escape check.
 .org 0x80014b54
     nop
@@ -75,6 +84,8 @@
 ; Word sprites replace the 16x16 kanji cells (commands, tabs, badges).
 .org 0x8002d840
     jal icon_clip
+.org 0x8002d8f4             ; the "done" mark over a face in battle
+    jal icon_clip
 .org 0x80036908
     jal icon_sprite
 .org 0x80034990
@@ -86,10 +97,8 @@
 .org 0x80034b44
     jal icon_sprite
 
-; "Who it works on" badge pairs: ENEMY/ALLY is 24 wide and ALL/ONE 16. Move the pair right of the effect text
-; (ends at x 173) and put the second plate after the first, both left of the shop's money panel (x 219).
-.org 0x80034a78
-    addiu s3,v1,0xb2
+; "Who it works on" badge pairs: ENEMY/ALLY is 24 wide and ALL/ONE 16. Put the second plate after the first. In
+; shops the pair covers x 176 to 217, between the longest effect text (ends at 175) and the money purse (218).
 .org 0x80034b38
     addiu v0,s3,0x15
 .endif
@@ -198,6 +207,23 @@ item_name:
 item_done:
     j 0x8003161c
     nop
+
+; a0 = the tag's text after its colour byte.
+tag_width:
+    move s1,zero
+    lui a1,hi(widths-0x20)
+tag_next:
+    lbu v0,0(a0)
+    addiu a0,a0,1
+    beqz v0,tag_done
+    addu v0,v0,a1
+    lbu v0,lo(widths-0x20)(v0)
+    b tag_next
+    addu s1,s1,v0
+tag_done:
+    sra s1,s1,1
+    j 0x8002f214
+    move s0,zero
 
 ; a0 u, a1 v, a2 w, a3 h, x at 0x10(sp), y at 0x14(sp). A 16x16 cell listed in icons is drawn as its word
 ; instead, centred on the old cell. Then on to the routine the caller meant to call.

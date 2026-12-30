@@ -106,7 +106,21 @@ def jobs():
                 out.setdefault(scene, []).append(
                     ([(at, at+3) for at in sets] + [(end, end)], end, f"{rows[0][0]}m",
                      [i for _, i, _ in rows], [v for _, _, v in rows]))
-    return {scene: sorted(((r[0] if isinstance(r[0], list) else [(r[0], r[1])]), *r[2:]) for r in rows)
+    # Shop lists give item numbers instead of strings; the game looks the names up.
+    for scene, (ops, args, names) in program.items():
+        begin = 0
+        for end in (i for i in range(len(ops)) if ops[i] == CALL and names[args[i]][0] == "MENU"):
+            sets = [i-2 for i in range(begin, end) if ops[i] == CALL and names[args[i]][0] == "MENUSET"
+                    and ops[i-2] == ops[i-1] == 0x0F]
+            begin = end
+            key = "items", tuple(args[i] for i in sets)
+            if sets and key not in seen:
+                seen.add(key)
+                out.setdefault(scene, []).append(
+                    ([(at, at+3) for at in sets] + [(end, end)], end, f"{sets[0]}m", [], []))
+    # A box that is the scene's last opcode goes last: the interpreter leaves after it.
+    return {scene: sorted((((r[0] if isinstance(r[0], list) else [(r[0], r[1])]), *r[2:]) for r in rows),
+                          key=lambda r: (r[0][-1][1] == len(program[scene][0])-1, r[0]))
             for scene, rows in out.items()}, program
 
 
@@ -117,8 +131,12 @@ def digest(*parts):
     return h.hexdigest()
 
 
-def disc_hash(cue):
-    data = cue.with_suffix(".bin") if cue == EN else cue.with_name(cue.stem+" (Track 1).bin")
+def disc_hash(cue, graphics=True):
+    """Identity of a disc. graphics=False: only of what a box tour can show (executable, scenes, battle text)."""
+    if cue == EN and not graphics:
+        writes = json.loads((ROOT/"build/pal_en.writes.json").read_text(encoding="utf-8"))
+        return digest(json.dumps(writes["exe"]), writes["files"]["A/SN.A"], writes["files"]["BATTLE.B"])
+    data =cue.with_suffix(".bin") if cue == EN else cue.with_name(cue.stem+" (Track 1).bin")
     with open(data, "rb") as f:
         return hashlib.file_digest(f, "sha1").hexdigest()
 
@@ -188,7 +206,7 @@ def boxes(wanted):
     print(f"{len(table)} scenes, {total} boxes and lists", flush=True)
     failed = []
     cues = {"en": EN, "jp": JP}
-    disc = {lang: disc_hash(cue) for lang, cue in cues.items()}
+    disc = {lang: disc_hash(cue, False) for lang, cue in cues.items()}
 
     def run(job):
         lang, scene = job
@@ -265,7 +283,7 @@ def messages(_):
     names = {"boxes.lua", "messages.lua", "textlog.lua"}
     lua = b"".join((LUA/s).read_bytes() for s in sorted(names))
     cues = {"en": EN, "jp": JP}
-    disc = {lang: disc_hash(cue) for lang, cue in cues.items()}
+    disc = {lang: disc_hash(cue, False) for lang, cue in cues.items()}
     (ROOT/"work/qa/msgs").mkdir(parents=True, exist_ok=True)
 
     def run(job):
@@ -302,6 +320,258 @@ def messages(_):
     print(f"messages: {len(rows)} strings, {len(failed)} problems")
     if not failed:
         sheets({f"messages_{g}": [(None, safe(r[0]), None, None) for r in part] for g, part in groups.items()})
+    return bool(failed)
+
+
+SNAKE = "! " + ("down ! "*9 + "right ! " + "up ! "*9 + "right ! ")*4
+TABS = ("attack", "defend", "heal", "curios", "food")
+DETAIL = "item_"  # these screens: one tile per item detail panel, repeats dropped
+# name -> (scene of warp.lua, frame it stands at, steps of screens.lua, more variables)
+SCREENS = {
+    **{f"item_{tab}": ("menu_field_diamond", 2350, f"left circle w40 {'right w8 '*n}circle w12 {SNAKE}", {"GAP": 7})
+       for n, tab in enumerate(TABS)},
+    **{f"pages_{tab}": ("menu_field_diamond", 2350,
+                        f"left circle w40 {'right w8 '*n}! circle w12 ! " + "right*3 w10 ! "*4, {})
+       for n, tab in enumerate(TABS)},
+    "field_diamond": ("menu_field_diamond", 2350, "! left ! right ! down ! up circle w60 !", {}),
+    "status": ("menu_field_diamond", 2350, "left circle w40 left w20 circle w20 ! right w20 ! right w20 ! right w20 !", {}),
+    "status_max": ("menu_field_diamond", 2350,
+                   "@max left circle w40 left w20 circle w20 ! right w20 ! right w20 ! right w20 !", {}),
+    **{f"magic_{who}": ("menu_field_diamond", 2350, f"right circle w40 {key}circle w40 " + "! left w6 "*7, {})
+       for who, key in (("top", ""), ("left", "left w8 "), ("right", "right w8 "), ("bottom", "down w8 "))},
+    "magic_target": ("menu_field_diamond", 2350, "right circle w40 circle w40 circle w10 ! w10 ! w10 ! w20 ! w40 !", {}),
+    "magic_heal": ("menu_field_diamond", 2350, "right circle w40 circle w40 left w8 ! circle w20 ! w20 ! circle w30 !", {}),
+    "battle_diamond": ("battle_cmd", 2350, "! down ! up up ! left ! right ! down !", {}),
+    "battle_party": ("battle_party", 2230, "! left ! right ! down ! up !", {}),
+    "battle_fight": ("battle_cmd", 2350, "circle w30 ! circle w60 ! w60 ! circle w20 circle w20 circle w20 " + "w40 ! "*12, {}),
+    "battle_cook": ("battle_cmd", 2350, "right w8 ! circle " + "w30 ! "*10, {}),
+    "battle_guard": ("battle_cmd", 2350, "down w8 ! circle " + "w30 ! "*4, {}),
+    "battle_escape": ("battle_cmd", 2350, "down down w8 ! circle " + "w30 ! "*6, {}),
+    "battle_items": ("battle_items", 2420, "! circle w20 ! right ! circle w30 ! circle w30 ! " + "w40 ! "*6, {}),
+    **{f"battle_magic_{who}": ("battle_party", 2230, f"w20 {key}circle w40 right w10 circle w40 " + "! left w6 "*7, {})
+       for who, key in (("top", ""), ("left", "left w8 "), ("right", "right w8 "), ("bottom", "down w8 "))},
+    "battle_dog": ("battle_dog_skills", 2420, "! " + "circle w20 ! "*2 + "w40 ! "*6, {}),
+    "battle_win": ("battle_cmd", 2350, "@weak @level circle w20 circle w30 " + "@weak circle w30 ! "*30, {}),
+    "shop_buy": ("shop_stall", 2480, "! " + "down ! "*8 + "right w8 ! right w8 ! circle w20 ! circle w20 ! " + "circle w40 ! "*4, {}),
+    "config": ("menu_config", 2220, "! " + "down w8 ! right w8 ! right w8 ! right w8 ! "*5, {}),
+    "save": ("menu_save", 2560, "! " + "w20 ! "*12, {}),
+    "title": ("title", 1900, "! w60 ! down ! down ! w200 !", {}),
+    "game_over": ("game_over", 2250, "! " + "w30 ! "*12, {}),
+    **{f"names_{part+1}": ("battle_cmd", 2350, "@name circle w6 ! cross w6 "*48, {"NAMES": part}) for part in range(4)},
+}
+
+
+def names_table(lang, part):
+    table = jp_table()
+    rows = [e for e in entries() if e["id"].startswith("BATTLE:3")][part*48:part*48+48]
+    values = [table.encode(e["en"]) if lang == "en" else e["jp"].replace("　", "").encode("cp932") for e in rows]
+    return "{" + ",".join(f"'{(v+insert.FULL).hex()}'" for v in values) + "}"
+
+
+def small(value, image):
+    """The changed part of a screen, for the sheets that hold many small ones: item details, target plates."""
+    if value.startswith(DETAIL):
+        # The panel sits below the list, or above it while the cursor is in the lower rows.
+        # Its ATTACK, DEFEND and HEAL plates are nearly solid black.
+        return max((image.crop((20, top, 310, top+66)) for top in (146, 58)),
+                   key=lambda panel: sum(sum(p) < 120 for p in panel.crop((12, 14, 48, 62)).getdata()))
+    return image.crop((90, 0, 230, 40))
+
+
+def screens(wanted):
+    """Every menu, shop, battle and system screen by the same button route on both discs."""
+    table = {n: SCREENS[n] for n in wanted or SCREENS}
+    scripts = ("warp.lua", "textlog.lua", "patches.lua", "screens.lua")
+    lua = b"".join((LUA/s).read_bytes() for s in scripts)
+    cues = {"en": EN, "jp": JP}
+    disc = {lang: disc_hash(cue) for lang, cue in cues.items()}
+
+    def run(job):
+        lang, name = job
+        scene, start, steps, more = table[name]
+        out = RUNS/lang/f"screen_{name}"
+        clean(out)
+        variables = {"SCENE": f"'{scene}'", "START": start, "STEPS": f"'{steps}'", **more}
+        if "NAMES" in more:
+            variables["NAMES"] = names_table(lang, more["NAMES"])
+        return emu(cues[lang], out, scripts, variables, 9000)
+    result = run_pool([(lang, n) for lang in cues for n in table], run, workers=WORKERS,
+                      key=lambda j: digest(disc[j[0]], lua, table[j[1]]),
+                      marker=lambda j: RUNS/j[0]/f"screen_{j[1]}"/"done")
+    failed = [f"{lang} {n}: {r}" for (lang, n), r in result.items() if r.startswith("FAIL")]
+    print("\n".join(failed))
+    for name in table:
+        screen_sheets(name)
+    print(f"screens: {len(table)} routes, {len(failed)} problems")
+    return bool(failed)
+
+
+def paste_pairs(path, tiles, scale):
+    """tiles: [(caption, English image or None, original image or None)], one pair a row."""
+    from PIL import Image, ImageDraw
+    w, h = max((i.size for _, *pair in tiles for i in pair if i), key=lambda s: s[0]*s[1])
+    w, h = w*scale, h*scale
+    sheet = Image.new("RGB", (2*w+20, len(tiles)*(h+20)), (70, 70, 70))
+    draw = ImageDraw.Draw(sheet)
+    for n, (caption, *pair) in enumerate(tiles):
+        draw.text((4, n*(h+20)+4), f"{caption}   English | original", fill=(255, 255, 0))
+        for x, image in zip((0, w+20), pair):
+            if image:
+                sheet.paste(image.resize((image.width*scale, image.height*scale), Image.NEAREST), (x, n*(h+20)+20))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(path)
+
+
+def screen_sheets(name):
+    from PIL import Image
+    folder = TOUR/"screens"
+    for old in folder.glob(f"{name}__*.png"):
+        old.unlink()
+    shots = [sorted((RUNS/lang/f"screen_{name}").glob("s*.png")) for lang in ("en", "jp")]
+    tiny = name.startswith((DETAIL, "names_"))
+    seen, tiles = set(), []
+    for n in range(max(map(len, shots))):
+        pair = [Image.open(s[n]).convert("RGB") if n < len(s) else None for s in shots]
+        if tiny:
+            pair = [small(name, i) if i else None for i in pair]
+        mark = pair[0].tobytes() if pair[0] else b""
+        if mark in seen:
+            continue
+        seen.add(mark)
+        tiles.append((f"{name} shot {n+1}", *pair))
+    limit = 10 if name.startswith(DETAIL) else 18 if tiny else 3
+    for page in range(0, len(tiles), limit):
+        paste_pairs(folder/f"{name}__{page//limit+1:02}.png", tiles[page:page+limit], 2)
+
+
+def play(wanted):
+    """Every event scene as the game plays it, circle pressed all the way: maps, story pictures, minigames."""
+    from PIL import Image, ImageDraw
+    names = wanted or sorted(n for n in scenario_ops.load() if n.startswith("EV_") or n in ("OPN", "END", "TYOURO"))
+    scripts = "textlog.lua", "playscene.lua"
+    lua = b"".join((LUA/s).read_bytes() for s in scripts)
+    cues = {"en": EN, "jp": JP}
+    disc = {lang: disc_hash(cue) for lang, cue in cues.items()}
+    steps = {"MAXSHOTS": 6, "LENGTH": 2600}
+
+    def run(job):
+        lang, scene = job
+        out = RUNS/lang/f"play_{scene}"
+        clean(out)
+        return emu(cues[lang], out, scripts, {"SCENE": f"'{scene}'", **steps}, 9000)
+    result = run_pool([(lang, n) for lang in cues for n in names], run, workers=WORKERS,
+                      key=lambda j: digest(disc[j[0]], lua, j[1], steps),
+                      marker=lambda j: RUNS/j[0]/f"play_{j[1]}"/"done")
+    failed = [f"{lang} {n}: {r}" for (lang, n), r in result.items() if r.startswith("FAIL")]
+    print("\n".join(failed))
+    tiles, seen = [], set()
+    for name in names:
+        shots = [sorted((RUNS/lang/f"play_{name}").glob("p*.png")) for lang in ("en", "jp")]
+        for n, path in enumerate(shots[0]):
+            image = Image.open(path).convert("RGB")
+            if image.tobytes() in seen or len(image.getcolors(1000) or [0]*9) < 9:  # seen before, or a blank screen
+                continue
+            seen.add(image.tobytes())
+            other = Image.open(shots[1][n]).convert("RGB") if n < len(shots[1]) else None
+            tiles.append((f"{name} shot {n+1}", image, other))
+    folder = TOUR/"play"
+    folder.mkdir(parents=True, exist_ok=True)
+    if not wanted:
+        for old in folder.glob("*.png"):
+            old.unlink()
+    # Four pairs across a sheet of two columns, at 1.5 times the size.
+    size, per = (480, 360), 8
+    for page in range(0, len(tiles), per):
+        part = tiles[page:page+per]
+        sheet = Image.new("RGB", (4*size[0]+30, (len(part)+1)//2*(size[1]+20)), (70, 70, 70))
+        draw = ImageDraw.Draw(sheet)
+        for n, (caption, *pair) in enumerate(part):
+            x, y = n % 2*(2*size[0]+20), n//2*(size[1]+20)
+            draw.text((x+4, y+4), f"{caption}   English | original", fill=(255, 255, 0))
+            for k, image in enumerate(pair):
+                if image:
+                    sheet.paste(image.resize(size, Image.LANCZOS), (x+k*(size[0]+5), y+20))
+        sheet.save(folder/f"{part[0][0].split()[0]}__{page//per+1:03}.png")
+    print(f"play: {len(names)} scenes, {len(tiles)} pairs, {len(failed)} problems")
+    return bool(failed)
+
+
+def sign_maps():
+    """{map number: names of the redrawn tilesets it holds}, from the original disc."""
+    import gfx
+    exe, data = (ROOT/"work/disc/tree/SLPS_003.46").read_bytes(), (ROOT/"work/disc/tree/A/MP.A").read_bytes()
+    members = {}
+    for number in range(1, 294):
+        try:
+            _, sector, size = gfx.member(exe, "A/MP.A", f"{number:03}.M")
+        except (KeyError, ValueError):
+            continue
+        members[number] = sector*gfx.SECTOR, size
+    out = {}
+    for name, (path, member_name, index) in gfx.SOURCES.items():
+        if path != "A/MP.A":
+            continue
+        base, size = members[int(member_name[:3])]
+        pos, comp, _ = list(gfx.tims(data[base:base+size]))[index]
+        old = data[base+pos:base+pos+4+comp]
+        for number, (base, size) in members.items():
+            if old in data[base:base+size]:
+                out.setdefault(number, []).append(name)
+    return out
+
+
+def maps(wanted):
+    """Every map with a redrawn sign, photographed whole on both discs. The sheets show the places that differ."""
+    from PIL import Image, ImageChops
+    host = "HKD01_01"  # opens without dialogue; its own first map number is replaced
+    ops, args, names = scenario_ops.load()[host]
+    spots = [i-1 for i in range(1, len(ops)) if ops[i] == CALL and names[args[i]][0] == "MAP" and args[i-1] == 38]
+    table, held = {}, {}
+    for n, sheets in sorted(sign_maps().items()):  # the same tile looks the same everywhere: three maps a tileset
+        if str(n) in wanted if wanted else any(held.get(s, 0) < 3 for s in sheets):
+            table[n] = sheets
+            for s in sheets:
+                held[s] = held.get(s, 0) + 1
+    lua = (LUA/"mapview.lua").read_bytes()
+    cues = {"en": EN, "jp": JP}
+    disc = {lang: disc_hash(cue) for lang, cue in cues.items()}
+    size = "{8,7}"
+
+    def run(job):
+        lang, number = job
+        out = RUNS/lang/f"map_{number:03}"
+        clean(out)
+        return emu(cues[lang], out, ("mapview.lua",),
+                   {"SCENE": f"'{host}'", "OPS": len(ops), "MAPOPS": "{" + ",".join(map(str, spots)) + "}",
+                    "MAPID": number, "SIZE": size}, 9000)
+    result = run_pool([(lang, n) for lang in cues for n in table], run, workers=WORKERS,
+                      key=lambda j: digest(disc[j[0]], lua, spots, size),
+                      marker=lambda j: RUNS/j[0]/f"map_{j[1]:03}"/"done")
+    failed = [f"{lang} map {n}: {r}" for (lang, n), r in result.items() if r.startswith("FAIL")]
+    tiles, seen = [], set()
+    for number, sheets in table.items():
+        shown = 0
+        for path in sorted((RUNS/"en"/f"map_{number:03}").glob("m*.png")):
+            twin = RUNS/"jp"/f"map_{number:03}"/path.name
+            if not twin.exists():
+                continue
+            pair = [Image.open(p).convert("RGB") for p in (path, twin)]
+            box = ImageChops.difference(*pair).getbbox()
+            if not box:
+                continue
+            shown += 1
+            if (mark := pair[0].crop(box).tobytes()) not in seen:
+                seen.add(mark)
+                tiles.append((f"map {number} ({'+'.join(sheets)}) {path.stem}", *pair))
+        print(f"map {number:3} {'+'.join(sheets):28} {shown} screens with a redrawn sign")
+    print("\n".join(failed))
+    folder = TOUR/"maps"
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*.png"):
+        old.unlink()
+    for page in range(0, len(tiles), 3):
+        paste_pairs(folder/f"signs__{page//3+1:02}.png", tiles[page:page+3], 2)
+    print(f"maps: {len(table)} maps, {len(tiles)} pairs, {len(failed)} problems")
     return bool(failed)
 
 
@@ -345,10 +615,11 @@ def sheets(table, per_page=10):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("what", choices=["boxes", "messages", "strings"])
+    parser.add_argument("what", choices=["boxes", "messages", "screens", "play", "maps", "strings"])
     parser.add_argument("names", nargs="*")
     args = parser.parse_args()
     if args.what == "strings":
         print(write_strings())
     else:
-        sys.exit({"boxes": boxes, "messages": messages}[args.what](args.names))
+        tours = {"boxes": boxes, "messages": messages, "screens": screens, "play": play, "maps": maps}
+        sys.exit(tours[args.what](args.names))
