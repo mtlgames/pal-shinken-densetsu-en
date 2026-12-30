@@ -14,6 +14,8 @@ CODE = re.compile(r"\{[^}]*\}")
 # A number is up to seven full-width digits (800314C0, 80031C40), two cells each.
 SIZES = {"target": 18, "actor": 18, "item": 16, "status": 10, "element": 7, "spell": 10, "number": 14, "heart": 2}
 VAR = 10
+# The longest party name the game copies in front of a suffix string (80048e00, 80048fc0, 8003054c).
+NAME = 10
 # The window decodes one load into 512 halfwords, terminator included (english.asm drops the cut at 255).
 LOAD = 512
 
@@ -40,8 +42,14 @@ def size(word):
     return total
 
 
-def wrap(text, cols=COLS):
-    """Fewest lines, then the most even ones, so no line ends up holding a lone word."""
+def wrap(text, cols=COLS, lead=0):
+    """Fewest lines, then the most even ones, so no line ends up holding a lone word.
+
+    lead: cells the game has already written on the first row, before this text.
+    """
+    if lead:
+        first, *rest = wrap("\x01"*lead + text, cols)
+        return [first[lead:], *rest]
     out = []
     for block in text.split("{nl}"):
         words = block.split(" ")

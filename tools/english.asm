@@ -63,6 +63,11 @@
 .org 0x8008079c
     nop
 
+; An item name of odd length ends in a pad space for the menu's pair reader (insert.py): drop it when the name
+; is copied into a message, or "Got Cheese Sandwich ." shows.
+.org 0x80031550
+    j item_name
+
 ; Memory card title: the BIOS card manager reads Shift-JIS only, so format the level without the location.
 .org 0x80026830
     addiu a2,sp,0x28
@@ -178,6 +183,22 @@ advance:
     addu v0,s4,v0
 
 .ifdef FINAL
+; a0 dst, a1 the item name, s3 + s0 = a0. The copier returns the bytes it wrote; s0 counts the message.
+item_name:
+    jal 0x80031300
+    nop
+    blez v0,item_done
+    addu s0,s0,v0
+    addu v1,s3,s0
+    lbu v1,-1(v1)
+    ori v0,zero,0x20
+    bne v1,v0,item_done
+    nop
+    addiu s0,s0,-1
+item_done:
+    j 0x8003161c
+    nop
+
 ; a0 u, a1 v, a2 w, a3 h, x at 0x10(sp), y at 0x14(sp). A 16x16 cell listed in icons is drawn as its word
 ; instead, centred on the old cell. Then on to the routine the caller meant to call.
 icon_clip:

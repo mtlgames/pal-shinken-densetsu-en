@@ -17,6 +17,8 @@ import sys
 import tempfile
 from pathlib import Path
 
+from PIL import Image
+
 import build
 import gfx
 import insert
@@ -31,7 +33,7 @@ PATCHES = (  # tools/english.asm, one entry per .org in the game's code
     (0x8002f1f4, 16), (0x800811a0, 8), (0x800811bc, 4), (0x800811c8, 4), (0x80081498, 8), (0x80039180, 8),
     (0x80039284, 8), (0x80039374, 8), (0x800394a8, 8), (0x800394bc, 4), (0x80026830, 4), (0x8002d840, 4),
     (0x80036908, 4), (0x80034990, 4), (0x800349e8, 4), (0x80034b20, 4), (0x80034b44, 4), (0x80034a78, 4),
-    (0x80034b38, 4), (0x8008079c, 4),
+    (0x80034b38, 4), (0x8008079c, 4), (0x80031550, 4),
 )
 AREAS = (
     insert.FREE,  # moved strings
@@ -100,22 +102,32 @@ def battle(original, built):
     require(at_new+len(new[3]) < len(built), "BATTLE.B: truncated")
 
 
+def every_copy(name, original, built, old, new, allowed):
+    """Each place the original holds the packed picture old now holds new."""
+    require(new != old, f"{name}: still the original picture")
+    at = original.find(old)
+    require(at >= 0, f"{name}: original picture not found")
+    while at >= 0:
+        require(built[at:at+len(old)] == new, f"{name}: the copy at {at:#x} does not hold the redraw")
+        allowed[at:at+len(old)] = b"\1"*len(old)
+        at = original.find(old, at+len(old))
+
+
 def pictures(tree, rel, original, built, exe):
-    """Changes stay inside the packed pictures that were redrawn."""
+    """Every copy of a redrawn picture holds its repacked block, and nothing else changes."""
     require(len(original) == len(built), f"{rel} changed size")
     allowed = bytearray(len(original))
     for name, (path, member, index) in gfx.SOURCES.items():
         if path != rel:
             continue
         _, found = gfx.load(tree, (path, member, index))
-        pos, comp, _ = found[index]
+        pos, comp, tim = found[index]
         base = gfx.member(exe, path, member)[1]*SECTOR if member else 0
         block = original[base+pos:base+pos+4+comp]
-        at = original.find(block)
-        while at >= 0:
-            allowed[at:at+len(block)] = b"\1"*len(block)
-            at = original.find(block, at+len(block))
-        require(built[base+pos:base+pos+len(block)] != block, f"{name}: still the original picture")
+        drawn = gfx.put(tim, Image.open(gfx.EN/f"{name}.png"))
+        if name in insert.EXTRA:
+            drawn = insert.EXTRA[name](drawn)
+        every_copy(name, original, built, block, block[:8] + gfx.packed_to(drawn, comp-4), allowed)
     stray = [i for i, (a, b) in enumerate(zip(original, built)) if a != b and not allowed[i]]
     require(not stray, f"{rel}: {len(stray)} bytes changed outside the redrawn pictures")
 

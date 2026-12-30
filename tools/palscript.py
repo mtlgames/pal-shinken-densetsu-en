@@ -76,6 +76,27 @@ def rows(entry):
     return 3 if name == "card-prompt" else fit.ROWS
 
 
+def lead(entry):
+    """Cells already on the row when the game appends this string: it copies a party name, or "Team <name>",
+    and writes the string at the returned length."""
+    if entry["box"] == "ailment-message":
+        return fit.NAME
+    source, _, address = entry["id"].partition(":")
+    if source != "SLPS":
+        return 0
+    address = int(address, 16)
+    if address == 0x80012C80:  # ... was shielded by a wall of {spell}! (80051158)
+        return len("Team ") + fit.NAME
+    # 24 stat changes (table 8008AE24) and 9 battle actions (table 8008AF28).
+    return fit.NAME if 0x8008AAE8 <= address <= 0x8008AF14 else 0
+
+
+def assembled(entry, en):
+    """The string as the game appends it. An ailment record is read from byte 1, past its {nl} (80048eb4,
+    8004d164), so the space after the name has to be the next byte."""
+    return " " + en.removeprefix("{nl}") if entry["box"] == "ailment-message" else en
+
+
 def encoded(text):
     """Bytes in the build: one per ASCII character, control codes as stored."""
     sizes = {"nl": 1, "wait": 1, "reset": 1, "page": 1, "heart": 1, "callback": 3, "var": 5}
@@ -91,15 +112,18 @@ def problems(entry, en):
         if wide > fit.PIXELS[name]:
             out.append(f"{wide} px, over the {fit.PIXELS[name]} px field")
     else:
-        for page in fit.pages(en):
-            lines = fit.wrap(page, columns(entry))
+        for i, page in enumerate(fit.pages(assembled(entry, en))):
+            ahead = 0 if i else lead(entry)
+            lines = fit.wrap(page, columns(entry), ahead)
             if len(lines) > rows(entry):
                 out.append(f"{len(lines)} lines, box holds {rows(entry)}: {lines}")
-            if (longest := max(map(fit.size, lines))) > columns(entry):
+            if (longest := max(fit.size(line) + (0 if n else ahead) for n, line in enumerate(lines))) > columns(entry):
                 out.append(f"{longest} cells, over the {columns(entry)} limit")
     cap = capacity(entry)
-    if cap and encoded(en) > cap:
-        out.append(f"{encoded(en)} bytes, over the {cap} bytes it can use")
+    # An ailment record also holds the {nl} in front.
+    used = encoded(("{nl}" if entry["box"] == "ailment-message" else "") + assembled(entry, en))
+    if cap and used > cap:
+        out.append(f"{used} bytes, over the {cap} bytes it can use")
     return out
 
 

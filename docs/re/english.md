@@ -33,6 +33,9 @@ Run `python -X utf8 tools/check_phase5.py` from the repo root with the skill, or
 - **Credits:** `tools/strvideo.py` re-encodes the frames listed in `gfx/fades.tsv` (the cards cut without fades). A frame must end with the 10-bit code `0111111111`, or the console's decoder stops the movie.
 
 - **Window length:** the loader (800805F0) decodes one string into 512 halfwords but then stores zero at halfword 255 (8008079C). The Japanese never passes 213, the English does (Komainu's scroll tutorial, `SLPS:0x8008D8B8`, 361). The store is NOPped; nothing else touches halfwords 255-511. `insert.py` refuses a load that could reach 512 after wrapping and substitution (`fit.loaded`).
+- **Appended strings:** the game copies a party name (or `Team <name>`), then writes a second string at the returned length: ailments (80048e00, 8004d180), stat changes (80048fc0), battle actions (8003054c, 80039ea0), the magic wall (80051158). `palscript.lead()` reserves those cells on the first row, in lint and in the build. A new caller of this kind needs a line there.
+- **Ailment records** (30 of 31 bytes at 8008A73C) are read from byte 1, past the Japanese newline. The build keeps the newline and puts the space at byte 1.
+- **Item pad:** the space that makes an item name even is dropped when the name is copied into a message (80031550).
 - **Waits:** `{wait}` sets the window byte 800D7424 to 1 and the caller's loop acknowledges it with 2 (8008203C). The field examine box never does, so `view_strings.py --whole` writes it, to replay a string as one load.
 - **Write log:** the build saves `build/pal_en.writes.json`. The check reads every executable write back (`tools/romdiff.py`), follows each moved string's pointers, compares the other rebuilt files by hash and each credit frame with a fresh encoding.
 

@@ -40,16 +40,32 @@ def encode(table, text):
     return b"".join(parts)
 
 
-def wrapped(text, cols):
-    """Break each window page into lines that fit, keeping the breaks already there."""
+def wrapped(text, cols, lead=0):
+    """Break each window page into lines that fit, keeping the breaks already there.
+
+    lead: cells the game has already written on the first row.
+    """
     out = []
     for i, part in enumerate(re.split(BREAKS, text)):
         if i % 2 or not part:
             out.append(part)
-        else:
-            out.append("{nl}".join("{nl}".join(fit.wrap(line, cols)) if fit.size(line) > cols else line
-                                   for line in part.split("{nl}")))
+            continue
+        lines = []
+        for n, line in enumerate(part.split("{nl}")):
+            ahead = lead if i == n == 0 else 0
+            lines.append("{nl}".join(fit.wrap(line, cols, ahead)) if fit.size(line) + ahead > cols else line)
+        out.append("{nl}".join(lines))
     return "".join(out)
+
+
+def message(table, entry):
+    """The bytes of one executable string that the game shows in the dialogue window."""
+    text = palscript.assembled(entry, entry["en"])
+    ailment = entry["box"] == "ailment-message"
+    group = palscript.group_name(entry)
+    if ailment or group not in fit.PIXELS and group not in INLINE and not entry["max"]:
+        text = wrapped(text, palscript.columns(entry), palscript.lead(entry))
+    return encode(table, "{nl}" + text if ailment else text)
 
 
 def operands(unit, speaker, count):
@@ -205,10 +221,7 @@ def exe_text(exe, writes):
             continue
         ident, box, pos, size = e["id"], e["box"], e["offset"], e["size"]
         require(e["en"], f"{ident}: no English")
-        group = palscript.group_name(e)
         text = e["en"]
-        if group not in fit.PIXELS and group not in INLINE and not e["max"]:
-            text = wrapped(text, palscript.columns(e))
         if box == "card-title":
             # The BIOS card manager reads Shift-JIS only. The game rewrites the slot digit in the sixth character.
             value = "ＰＡＬ：Ｆ１　".encode("cp932").ljust(size, b"\x40")
@@ -218,7 +231,7 @@ def exe_text(exe, writes):
         elif box == "enemy-suffix":
             value = "".join(" "+c for c in text).encode("ascii")
         else:
-            value = encode(table, text)
+            value = message(table, e)
         slot = size + (-(size+1)) % 4
         if box == "item" and len(value) % 2:
             value += b" "  # the list builder pads names in pairs up to 16 bytes
@@ -362,6 +375,10 @@ def menu_font(tim):
     return bytes(out)
 
 
+# What goes on top of a redraw before it is packed: the menu glyphs live in the badge atlas.
+EXTRA = {"badges": menu_font}
+
+
 def icon_table():
     """old u, v -> u, v, w, h of each word sprite (gfx/words.tsv), for english.asm."""
     out = {}
@@ -394,7 +411,7 @@ def patch(folder):
     writes.stage(before, exe, "font")
     battle = tree/"BATTLE.B"
     battle.write_bytes(battle_text(battle.read_bytes()))
-    gfx.insert(tree, exe, {"badges": menu_font})  # reads the executable only
+    gfx.insert(tree, exe, EXTRA)  # reads the executable only
     exe_path.write_bytes(exe)
     strvideo.insert(tree/"MOV/END.STR")
     (folder/"icons.bin").write_bytes(icon_table())
