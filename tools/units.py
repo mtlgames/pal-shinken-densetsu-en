@@ -44,7 +44,18 @@ def order(names, strict=False):
     return out + [n for n in names if n not in out]
 
 
-def runs(records, ops=None, operands=None):
+def symbol(member, count, wanted):
+    """Index of a name in a scenario's symbol table (None: not there). Each scene numbers its symbols itself."""
+    total, = struct.unpack_from(">I", member, 5)
+    pos = 9 + 5*count
+    for n in range(total):
+        end = member.index(0, pos)
+        if member[pos:end] == wanted:
+            return n
+        pos = end + 6
+
+
+def runs(records, ops=None, operands=None, menuset=None):
     """(kind, [records, top line first], first operand index) per box; kind is choice or box."""
     at = {i: r for r in records for i in r["ptr"] if r["status"] != "data" or r["notes"] not in SKIP}
     todo = sorted((i for i in at), reverse=True)
@@ -53,8 +64,8 @@ def runs(records, ops=None, operands=None):
         run = [top]
         while todo and todo[0] == run[-1] - 1:
             run.append(todo.pop(0))
-        # An option is pushed on its own: string, integer, call 6.
-        choice = ops is not None and ops[top+1:top+3] == b"\x0f\x4a" and operands[top+2] == 6
+        # An option is pushed on its own: string, integer, call MENUSET.
+        choice = ops is not None and ops[top+1:top+3] == b"\x0f\x4a" and operands[top+2] == menuset
         if any(at[i]["status"] != "data" for i in run):
             yield "choice" if choice else "box", [at[i] for i in run], top
 
@@ -87,7 +98,8 @@ def build_units(archive=None, exe=None):
             name = name.partition(b"\0")[0].decode("ascii")[:-4]
             pos = sector*SECTOR
             count, = struct.unpack_from(">I", archive, pos+1)
-            code[name] = (archive[pos+9:pos+9+count], struct.unpack_from(f"<{count}I", archive, pos+9+count))
+            code[name] = (archive[pos+9:pos+9+count], struct.unpack_from(f"<{count}I", archive, pos+9+count),
+                          symbol(archive[pos:pos+size], count, b"MENUSET"))
     units, seen = {}, {}
     for scene in order(list(docs)):
         found = sorted(runs(docs[scene], *code.get(scene, ())), key=lambda r: r[2])
@@ -124,11 +136,13 @@ def write():
         for u in json.loads(path.read_text(encoding="utf-8")):
             old[key_of(u)] = u
         path.unlink()
+    by_id = {u["id"]: u for u in old.values()}  # a unit whose kind was corrected keeps its English
     OUT.mkdir(exist_ok=True)
     kept = 0
     for scene, rows in units.items():
         for u in rows:
-            if (o := old.get(key_of(u))) and o["en"]:
+            o = old.get(key_of(u)) or by_id.get(u["id"])
+            if o and o["jp"] == u["jp"] and o["en"]:
                 u["en"], u["status"] = o["en"], o["status"]
                 kept += 1
         (OUT/f"{scene}.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n",

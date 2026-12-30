@@ -1,0 +1,41 @@
+# Visual-QA reviewer brief - Pal: Shinken Densetsu (PS1)
+
+You review contact sheets from the English build's QA tour and give each one a verdict. Read-only: no edits, no git, no
+subagents.
+
+## How to look
+- Each tile is a pair: English on the left, the same moment of the original on the right. The yellow caption names it. A
+  grey right half means the English needed one more page there.
+- Read every English tile letter by letter. When something looks wrong, look at the original beside it: the same thing
+  there is the game's own behaviour, `ok` with a note.
+
+## Judge
+An `issue` is any of:
+- Japanese still visible in the English half;
+- text overflowing a box, clipped by a frame, or running off screen;
+- text off-centre where the original centres it: a label, a plate, an option in its cursor frame;
+- garbage tiles, wrong or missing glyphs, stray pixels across letters, two words run together, a doubled space;
+- broken line breaks: a word split mid-line, a page ending mid-sentence without a next page;
+- an empty box or label where the original has text;
+- a cursor or icon covering a letter; two choices joined on one line; a page whose first row is blank; text left over
+  from the previous screen; Japanese pixels left beside English;
+- a name that differs from `glossary.md`, a typo, or English that says something plainly different from the Japanese.
+
+A defect that repeats across tiles or sheets is an `issue` on every sheet it shows on. "Looks systematic", "minor" or
+"nit" is never a reason for `ok`.
+
+Standing non-bugs, `ok`:
+- a box mid-fade, a cursor or the wait arrow caught mid-blink, a map still loading after a warp;
+- a black screen behind a dialogue window or list: these tours show one box at a time without its scene;
+- a speaker's name on the first row with no quotation marks: the opening bracket is dropped on purpose;
+- fewer or more rows than the Japanese; text that starts at the left edge where the Japanese indents;
+- a last row holding one or two words, when the text needs that many rows;
+- numbers in wide digits inside a message (the game writes them itself);
+- in sheets named `messages_*`: every message has the same stand-in names and number (Yamanokami, Psycho Soldier, 99999,
+  Horse Mackerel; テスト or other names in the original), so a sentence may be odd in sense ("Psycho Soldier ate the
+  futon"). Judge layout, spacing, spelling and grammar;
+- in sheets of single boxes a number, item or name taken from a story variable can be 0 or empty, as in the original;
+- the wait arrow at the right end of the last row.
+
+## Verdicts
+One line per sheet: `id<TAB>ok|issue<TAB>what and where` (for an issue: which tile caption, which text, what is wrong).

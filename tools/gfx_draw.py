@@ -34,9 +34,29 @@ EXTRA = """
 8 .##. #..# #..# .##. #..# #..# .##.
 9 .##. #..# #..# .### ...# ...# .##.
 """
-NARROW = """
-T ### .#. .#. .#. .#. .#. .#.
+# Words on the diamond plates: neighbouring plates overlap, so only the 24 px between a plate's dots show.
+SLIM = """
+A .#. #.# #.# ### #.# #.# #.#
+B ##. #.# #.# ##. #.# #.# ##.
+C .## #.. #.. #.. #.. #.. .##
+D ##. #.# #.# #.# #.# #.# ##.
 E ### #.. #.. ##. #.. #.. ###
+F ### #.. #.. ##. #.. #.. #..
+G .## #.. #.. #.# #.# #.# .##
+H #.# #.# #.# ### #.# #.# #.#
+I # # # # # # #
+K #.# #.# #.# ##. #.# #.# #.#
+L #.. #.. #.. #.. #.. #.. ###
+M #.# ### ### #.# #.# #.# #.#
+N ##. #.# #.# #.# #.# #.# #.#
+O .#. #.# #.# #.# #.# #.# .#.
+P ##. #.# #.# ##. #.. #.. #..
+R ##. #.# #.# ##. #.# #.# #.#
+S .## #.. #.. .#. ..# ..# ##.
+T ### .#. .#. .#. .#. .#. .#.
+U #.# #.# #.# #.# #.# #.# ###
+V #.# #.# #.# #.# #.# #.# .#.
+Y #.# #.# #.# .#. .#. .#. .#.
 """
 SMALL = """
 A .#. #.# ### #.# #.#
@@ -76,7 +96,7 @@ def table(art):
 
 
 BIG = {**menufont.TABLE, **table(EXTRA)}
-FACES = {"big": BIG, "narrow": {**BIG, **table(NARROW)}, "small": table(SMALL)}
+FACES = {"big": BIG, "slim": table(SLIM), "small": table(SMALL)}
 RECTS = {}
 WORDS = []
 
@@ -237,7 +257,7 @@ def mg04(im, name):
 
 
 # ---- menu atlases ----
-def cells(im, name, words, area, width=32):
+def cells(im, name, words, area, width=32, face="slim"):
     """words: (old u, old v, text). Clears the kanji and packs the words into area, row by row."""
     ax, ay, aw, ah = area
     inks = [tone(im, (u, v, 16, 16)) for u, v, _ in words]
@@ -251,7 +271,7 @@ def cells(im, name, words, area, width=32):
         x, y = ax + n % (aw//width)*width, ay + n//(aw//width)*8
         if y + 8 > ay + ah:
             raise ValueError(f"{name}: no room for {text}")
-        centre(im, (x, y, width, 7), text, ink, face="narrow" if text == "THUNDER" else "big")
+        centre(im, (x, y, width, 7), text, ink, face=face)
         WORDS.append((name, u, v, text, x, y, width, 8))
 
 
@@ -279,15 +299,15 @@ def menu(im, name):
     cells(im, name, [(48+16*n, 0, t) for n, t in enumerate(
         ("TALK", "MAGIC", "SEARCH", "ITEMS", "FIGHT", "ESCAPE", "GUARD", "COOK", "YES", "NO"))], (48, 0, 160, 16))
     cells(im, name, [(48+16*n, 40, t) for n, t in enumerate(
-        ("ATTACK", "DEFEND", "HEAL", "CURIOS", "FOOD", "STATUS"))], (48, 40, 96, 16))
-    cells(im, name, [(96, 64, "DONE"), (112, 64, "NONE")], (96, 64, 32, 16))
+        ("ATTACK", "DEFEND", "HEAL", "CURIOS", "FOOD", "STATUS"))], (48, 40, 96, 16), face="big")
+    cells(im, name, [(96, 64, "DONE"), (112, 64, "NONE")], (96, 64, 32, 16), face="big")
     cells(im, name, [(16*n, 224, t) for n, t in enumerate(
         ("ONI", "TASUKE", "HAYATE", "MEGAMI", "USHIRO", "KUMO"))], (0, 224, 96, 16))
     cells(im, name, [(16*n, 240, t) for n, t in enumerate(
         ("LIGHT", "FIRE", "ICE", "METAL", "THUNDER", "EARTH"))], (0, 240, 96, 16))
     cells(im, name, [(176, 160+16*n, t) for n, t in enumerate(("BARK", "TAIL", "BITE", "SNIFF"))], (176, 176, 32, 32))
     if name == "menu2":
-        cells(im, name, [(192, 224, "ALL")], (192, 224, 16, 8), width=16)
+        cells(im, name, [(192, 224, "ALL")], (192, 224, 16, 8), width=16, face="big")
 
 
 def badges(im, name):

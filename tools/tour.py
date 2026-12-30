@@ -1,0 +1,354 @@
+"""Phase 8 tours: every scenario box of the built disc, shown by the game itself, with the original beside it.
+
+    python -X utf8 tools/tour.py boxes [SCENE ..]    step each scene's boxes and lists (tools/debug/boxes.lua) on
+                                                     build/pal_en.cue and on the original; one sheet per 10 stops,
+                                                     English left, Japanese right, in work/qa/tour/boxes/
+    python -X utf8 tools/tour.py strings             build/strings.tsv: one number per translated string (textcover.py)
+
+A box counts as shown when the bytes the game loaded are the ones the script gives for it: the run fails otherwise.
+Each distinct text is shown once, in the first scene that has it; boxes with a $variable in every scene.
+Runs land in work/qa/run/<en|jp>/<scene>/ and are skipped while the disc, the Lua and the scene's jobs are unchanged.
+"""
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT/"tools"))
+sys.path.append(str(ROOT/"tools/debug"))
+from skill import SCRIPTS
+sys.path.append(SCRIPTS)
+import insert
+import scenario_ops
+from pal_text import jp_table
+from pool import run_pool, run_cmd
+
+EN = ROOT/"build/pal_en.cue"
+JP = ROOT/"rom/Pal - Shinken Densetsu (Japan).cue"
+RUNS = ROOT/"work/qa/run"
+TOUR = ROOT/"work/qa/tour"
+COVER = ROOT/"work/qa/cover"
+LUA = ROOT/"tools/debug"
+PY = [sys.executable, "-X", "utf8"]
+WORKERS = 10  # about 65 MB each
+VAR = re.compile(rb"\$....", re.S)
+PRINT, CALL = 0x16, 0x4A  # opcodes: print the strings on the stack; call symbol n
+
+
+def units():
+    for path in sorted((ROOT/"messages").glob("*.json")):
+        if path.stem != "_speakers":
+            yield from json.loads(path.read_text(encoding="utf-8"))
+
+
+def entries():
+    """Every translated string outside the scenario: SLPS and BATTLE records."""
+    for path in (ROOT/"script/SLPS/SLPS.json", *sorted((ROOT/"script/BATTLE").glob("*.json"))):
+        for e in json.loads(path.read_text(encoding="utf-8")):
+            if e["status"] != "data":
+                yield e
+
+
+def numbers():
+    """id -> the number textcover.py knows it by."""
+    ids = [u["id"] for u in units()] + [e["id"] for e in entries()]
+    return {ident: 0x100000+n for n, ident in enumerate(ids)}
+
+
+def write_strings():
+    out = ROOT/"build/strings.tsv"
+    out.write_text("".join(f"{i}\t{n:X}\n" for i, n in numbers().items()), encoding="utf-8", newline="\n")
+    return out
+
+
+def jobs():
+    """{scene: [([(first op, last op), ..], name, [unit ids], [expected bytes])]}: what boxes.lua steps through."""
+    program = scenario_ops.load()
+    text = insert.scenario_text()
+    seen, out = set(), {}
+    choices = {}
+    for unit in units():
+        for ref in unit["refs"]:
+            scene, span = ref.split(":")
+            top, last = map(int, span.split("-"))
+            ops, args, names = program[scene]
+            value = b"".join(text[scene, i] for i in range(top, last-1, -1))
+            if unit["box"] == "choice":
+                choices.setdefault(scene, []).append((last, unit["id"], value))
+                continue
+            key = value if not VAR.search(value) else (scene, value)
+            if key in seen:
+                continue
+            seen.add(key)
+            end = top+1
+            if ops[end] != PRINT:
+                raise SystemExit(f"{ref}: no print opcode after the box")
+            out.setdefault(scene, []).append((last, end, str(top), [unit["id"]], [value]))
+    # A list is a run of MENUSET statements (string, integer, call, pop) and the MENU call that opens it. Options can
+    # sit behind conditions, and row 0 is often empty: step the statements alone, so every option is there.
+    for scene, items in choices.items():
+        ops, args, names = program[scene]
+        calls = {name: [i for i in range(len(ops)) if ops[i] == CALL and names[args[i]][0] == name]
+                 for name in ("MENUSET", "MENU")}
+        found = {at: (ident, value) for at, ident, value in items}
+        begin = 0
+        for end in calls["MENU"]:
+            sets = [i-2 for i in calls["MENUSET"] if begin <= i < end]
+            begin = end
+            rows = [(at, *found[at]) for at in sets if at in found]
+            key = tuple(value for _, _, value in rows)
+            if rows and key not in seen:
+                seen.add(key)
+                out.setdefault(scene, []).append(
+                    ([(at, at+3) for at in sets] + [(end, end)], end, f"{rows[0][0]}m",
+                     [i for _, i, _ in rows], [v for _, _, v in rows]))
+    return {scene: sorted(((r[0] if isinstance(r[0], list) else [(r[0], r[1])]), *r[2:]) for r in rows)
+            for scene, rows in out.items()}, program
+
+
+def digest(*parts):
+    h = hashlib.sha1()
+    for part in parts:
+        h.update(part if isinstance(part, bytes) else str(part).encode())
+    return h.hexdigest()
+
+
+def disc_hash(cue):
+    data = cue.with_suffix(".bin") if cue == EN else cue.with_name(cue.stem+" (Track 1).bin")
+    with open(data, "rb") as f:
+        return hashlib.file_digest(f, "sha1").hexdigest()
+
+
+def emu(cue, out, scripts, variables, frames, *extra):
+    cmd = [*PY, str(Path(SCRIPTS)/"emu.py"), str(cue), "--out", str(out), "--debugger", "--frames", str(frames)]
+    for s in scripts:
+        cmd += ["--script", str(LUA/s)]
+    for name, value in variables.items():
+        cmd += ["--var", f"{name}={value}"]
+    (ROOT/"work/logs").mkdir(exist_ok=True)
+    return run_cmd([*cmd, *extra], ROOT/f"work/logs/tour_{out.parent.name}_{out.name}.log", 900)
+
+
+def clean(out):
+    if out.exists():
+        for p in out.glob("*.png"):
+            p.unlink()
+
+
+def loads(log):
+    """(kind, bytes) of every T line, and the lines grouped under each BOX."""
+    box, out = None, {}
+    for line in log.read_text(encoding="utf-8", errors="replace").splitlines():
+        word = line.split(" ")
+        if word[0] == "BOX":
+            box = word[1]
+            out[box] = []
+        elif word[0] == "T" and box:
+            out[box].append(bytes.fromhex(word[3]))
+    return out
+
+
+def pattern(value):
+    """The scenario string as loaded: $variables filled in, trailing blanks as they are."""
+    return re.compile(b"".join(b".{0,24}?" if i % 2 else re.escape(p)
+                               for i, p in enumerate(re.split(rb"(\$.{4})", value, flags=re.S))), re.S)
+
+
+def check_boxes(scene, rows, out):
+    """Each job's own bytes must be in what the game loaded for it. Returns (ids shown, problems)."""
+    shown, bad = [], []
+    log = out/"log.txt"
+    got = loads(log)
+    earlier = b"\0".join(v for values in got.values() for v in values)
+    for _, name, ids, values in rows:
+        text = b"\0".join(got.get(name, []))
+        for ident, value in zip(ids, values):
+            # textlog.lua logs a text once: a box repeating an earlier load of this run is found there.
+            if pattern(value).search(text) or pattern(value).search(earlier):
+                shown.append(ident)
+            else:
+                bad.append(f"{scene}:{name} {ident}: expected text was not loaded")
+        if not list(out.glob(f"{name}_p*.png")):
+            bad.append(f"{scene}:{name}: no shot")
+    return shown, bad
+
+
+def boxes(wanted):
+    table, program = jobs()
+    if wanted:
+        table = {s: table[s] for s in wanted}
+    lua = b"".join((LUA/s).read_bytes() for s in ("textlog.lua", "boxes.lua"))
+    number = numbers()
+    strings = write_strings()
+    total = sum(len(r) for r in table.values())
+    print(f"{len(table)} scenes, {total} boxes and lists", flush=True)
+    failed = []
+    cues = {"en": EN, "jp": JP}
+    disc = {lang: disc_hash(cue) for lang, cue in cues.items()}
+
+    def run(job):
+        lang, scene = job
+        out = RUNS/lang/scene
+        clean(out)
+        spec = "{" + ",".join("{{%s},'%s'}" % (",".join(f"{{{a},{b}}}" for a, b in steps), name)
+                              for steps, name, _, _ in table[scene]) + "}"
+        return emu(cues[lang], out, ("textlog.lua", "boxes.lua"),
+                   {"SCENE": f"'{scene}'", "OPS": len(program[scene][0]), "JOBS": spec}, 60000)
+
+    def key(job):
+        return digest(disc[job[0]], lua, [r[:2] for r in table[job[1]]])
+    result = run_pool([(lang, s) for lang in cues for s in table], run, workers=WORKERS, key=key,
+                      marker=lambda j: RUNS/j[0]/j[1]/"done", cost=lambda j: len(table[j[1]]))
+    failed += [f"{lang} {s}: {r}" for (lang, s), r in result.items() if r.startswith("FAIL")]
+    print(f"{len(result)-len(failed)} of {len(result)} runs ok", flush=True)
+    for scene, rows in table.items():
+        out = RUNS/"en"/scene
+        if any(line.startswith(f"en {scene}:") for line in failed):
+            continue
+        shown, bad = check_boxes(scene, rows, out)
+        failed += bad
+        cover = COVER/"boxes"/scene
+        cover.mkdir(parents=True, exist_ok=True)
+        (cover/"log.txt").write_text("".join(f"TEXT {number[i]:X}\n" for i in shown), encoding="utf-8")
+    print("\n".join(failed))
+    if not failed:
+        sheets(table)
+    print(f"boxes: {len(failed)} problems; strings in {strings}")
+    return bool(failed)
+
+
+HOST = "KMS01_01", (97, 99)  # any scene with a box: its text is replaced
+IN_WINDOW = ("battle", "cooking", "description", "scroll", "system", "dialogue", "recipe", "ailment-message")
+ENEMY = "BATTLE:3:3"  # Psycho Soldier
+
+
+def message_bytes():
+    """[(id, English bytes, Japanese bytes)] of every message the dialogue window shows, as the game hands it over:
+    a name in front of the strings the game appends to one. The macros are still in it."""
+    table = jp_table()
+    exe = (ROOT/"work/disc/tree/SLPS_003.46").read_bytes()
+    battle = (ROOT/"work/disc/tree/BATTLE.B").read_bytes()
+    out = []
+    for e in entries():
+        if e["box"] not in IN_WINDOW or e["id"].startswith("BATTLE:3"):
+            continue
+        raw = (battle if e["id"].startswith("BATTLE") else exe)[e["offset"]:e["offset"]+e["size"]]
+        if e["id"].startswith("BATTLE"):
+            en = insert.encode(table, insert.wrapped(e["en"], insert.fit.COLS))
+        else:
+            en = insert.message(table, e)
+        front = b"", b""
+        if insert.palscript.lead(e):
+            front = b"Yamanokami", "ヤマノカミ".encode("cp932")
+            if e["box"] == "ailment-message":
+                en = en[1:]  # read from byte 1, past the newline
+        out.append((e["id"], *(f+v.replace(b"%s", "テスト".encode("cp932") if n else b"Horse Mackerel")
+                               for n, (f, v) in enumerate(zip(front, (en, raw))))))
+    return out
+
+
+def messages(_):
+    """Every battle and system message, through the game's macro expander and dialogue window."""
+    number = numbers()
+    write_strings()
+    program = scenario_ops.load()
+    rows = message_bytes()
+    size = 60
+    groups = {f"{n//size+1:02}": rows[n:n+size] for n in range(0, len(rows), size)}
+    table = jp_table()
+    enemy = next(e for e in entries() if e["id"] == ENEMY)
+    enemy = {"en": table.encode(enemy["en"]), "jp": enemy["jp"].encode("cp932")}
+    names = {"boxes.lua", "messages.lua", "textlog.lua"}
+    lua = b"".join((LUA/s).read_bytes() for s in sorted(names))
+    cues = {"en": EN, "jp": JP}
+    disc = {lang: disc_hash(cue) for lang, cue in cues.items()}
+    (ROOT/"work/qa/msgs").mkdir(parents=True, exist_ok=True)
+
+    def run(job):
+        lang, group = job
+        out = RUNS/lang/f"messages_{group}"
+        clean(out)
+        feed = ROOT/f"work/qa/msgs/{lang}_{group}.txt"
+        feed.write_text("".join(r[1 if lang == "en" else 2].hex()+"\n" for r in groups[group]), encoding="ascii")
+        spec = "{" + ",".join("{{{%d,%d}},'%s'}" % (*HOST[1], safe(r[0])) for r in groups[group]) + "}"
+        return emu(cues[lang], out, ("textlog.lua", "boxes.lua", "messages.lua"),
+                   {"SCENE": f"'{HOST[0]}'", "OPS": len(program[HOST[0]][0]), "JOBS": spec,
+                    "MSGS": f"'{feed.as_posix()}'", "ENEMY": f"'{(enemy[lang]+insert.FULL).hex()}'"}, 60000)
+
+    result = run_pool([(lang, g) for lang in cues for g in groups], run, workers=WORKERS,
+                      key=lambda j: digest(disc[j[0]], lua, groups[j[1]]),
+                      marker=lambda j: RUNS/j[0]/f"messages_{j[1]}"/"done")
+    failed = [f"{lang} {g}: {r}" for (lang, g), r in result.items() if r.startswith("FAIL")]
+    macro = re.compile(b"|".join(re.escape(c.encode("cp932")) for c in "敵味数術具状属"))
+    for group, part in groups.items():
+        out = RUNS/"en"/f"messages_{group}"
+        got = loads(out/"log.txt")
+        earlier = b"\0".join(v for values in got.values() for v in values)
+        shown = []
+        for ident, value, _ in part:
+            want = re.compile(b".{1,20}?".join(re.escape(p) for p in macro.split(value)), re.S)
+            if want.search(earlier) and list(out.glob(f"{safe(ident)}_p*.png")):
+                shown.append(ident)
+            else:
+                failed.append(f"{ident}: not shown")
+        cover = COVER/"messages"/group
+        cover.mkdir(parents=True, exist_ok=True)
+        (cover/"log.txt").write_text("".join(f"TEXT {number[i]:X}\n" for i in shown), encoding="utf-8")
+    print("\n".join(failed))
+    print(f"messages: {len(rows)} strings, {len(failed)} problems")
+    if not failed:
+        sheets({f"messages_{g}": [(None, safe(r[0]), None, None) for r in part] for g, part in groups.items()})
+    return bool(failed)
+
+
+def safe(ident):
+    return re.sub(r"[^\w-]", "_", ident)
+
+
+def sheets(table, per_page=10):
+    """English | Japanese, one row per window stop; lists as whole upper screens would not fit, so they go by crop."""
+    from PIL import Image, ImageDraw
+    folder = TOUR/"boxes"
+    folder.mkdir(parents=True, exist_ok=True)
+    count = 0
+    for scene, rows in table.items():
+        for old in folder.glob(f"{scene}__*.png"):
+            old.unlink()
+        for kind, height, top, limit in (("box", 78, 150, per_page), ("list", 240, 0, 3)):
+            tiles = []
+            for _, name, _, _ in rows:
+                if name.endswith("m") != (kind == "list"):
+                    continue
+                pair = [sorted((RUNS/lang/scene).glob(f"{name}_p*.png")) for lang in ("en", "jp")]
+                for i in range(max(map(len, pair))):
+                    tiles.append((name, i, [p[i] if i < len(p) else None for p in pair]))
+            for page in range(0, len(tiles), limit):
+                part = tiles[page:page+limit]
+                sheet = Image.new("RGB", (1300, len(part)*(height*2+20)), (70, 70, 70))
+                draw = ImageDraw.Draw(sheet)
+                for n, (name, i, pair) in enumerate(part):
+                    y = n*(height*2+20)
+                    draw.text((4, y+4), f"{scene}:{name} stop {i+1}   English | original", fill=(255, 255, 0))
+                    for x, path in zip((0, 660), pair):
+                        if path:
+                            shot = Image.open(path).convert("RGB").crop((0, top, 320, top+height))
+                            sheet.paste(shot.resize((640, height*2), Image.NEAREST), (x, y+20))
+                tag = "" if kind == "box" else "list"
+                sheet.save(folder/f"{scene}__{tag}{page//limit+1:02}.png")
+                count += 1
+    print(f"{count} sheets in {folder}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("what", choices=["boxes", "messages", "strings"])
+    parser.add_argument("names", nargs="*")
+    args = parser.parse_args()
+    if args.what == "strings":
+        print(write_strings())
+    else:
+        sys.exit({"boxes": boxes, "messages": messages}[args.what](args.names))
