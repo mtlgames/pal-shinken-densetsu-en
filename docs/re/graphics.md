@@ -61,7 +61,7 @@ Every row above is redrawn. `tools/gfx_draw.py` draws `gfx/en/<name>.png` and wr
 `tools/gfx.py export` and `tools/gfx_draw.py` first. `python -X utf8 tools/gfx.py check` proves each picture against the original:
 nothing changed outside the cleared rectangles, and no stroke of the Japanese left beside them. The skill's `rectcover.py` tests every rectangle alone and
 so reports six icon cells each in `menu1` and `menu2`, whose strokes run into the next cell: that one is cleared too.
-Nothing is in the build yet: that is phase 7. All of them pack smaller than the originals (`tools/gfx.py sizes`), so each can go back in place.
+All of them pack smaller than the originals (`tools/gfx.py sizes`), and the build puts each back in place (phase 7; how: `docs/re/english.md`, "The English build"). The badge plates are 32, 24 or 16 wide (not all 32 as first planned). The notes below are what the build was made from.
 
 | Row | Picture | English |
 |---|---|---|

@@ -32,5 +32,6 @@ local function hook(pc, quad)
   end)
 end
 hook(0x80037930, false)
+hook(0x8006DF98, false) -- the shared SPRT builder; 37930 clips and calls it
 hook(0x8006E7A4, false)
 hook(0x8006DB44, true)

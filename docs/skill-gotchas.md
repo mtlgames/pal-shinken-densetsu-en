@@ -15,3 +15,7 @@
 - `scripts/qa_gate.py` - `verdict` can turn an old report into a verdict for text the reviewer never saw. Store the hash of the reviewed file beside the report and refuse the report once the file differs (`tools/review.py`).
 - `scripts/rectcover.py` - It tests each rectangle alone, so touching icon cells fail although the neighbour is cleared too. Test the strokes against all cleared cells together (`leftovers()` in `tools/gfx.py`).
 - `references/graphics.md` - A redrawn tileset still carries the original art. Keep it out of git and commit the script that draws it.
+- `references/platform-ps1.md` - A STR video frame must end with the 10-bit code `0111111111` (and no DC may be 511). ffmpeg decodes a frame without it; the console's decoder freezes the movie.
+- `references/platform-ps1.md` - armips opens `.incbin` files even inside an `.ifdef` branch it skips, and `-equ NAME 1` does not define NAME for `.ifdef`: use `-definelabel`.
+- `references/graphics.md` - To put a redraw back at exactly its old length, pad a Gage BPE stream with empty blocks (5 or 7+ bytes); for a gap of 1-4 or 6, repack with another block size.
+- `references/platform-ps1.md` - A yen or other sign moved to byte 0x5C can hit an escape check in the script loader (Pal skips a `$` variable after 0x5C).

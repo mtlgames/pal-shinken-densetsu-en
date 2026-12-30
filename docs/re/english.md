@@ -19,6 +19,19 @@ Run `python -X utf8 tools/check_phase5.py` from the repo root with the skill, or
 - 80049AC4 copies 12 bytes from party-short to the party-long slots. 80049FBC then fills the status scratch field 8008E358. End fixed names with 8140 where the reader is 80031300 mode -1, including spells and elements. The enemy reader also stops at LF. The target box centres at three pixels per ASCII byte, with up to 16 letters plus a two-byte disambiguator. 800517B8 used to mutate a Japanese particle in the damage string. The English hook removes that write.
 - Slot metadata is formatted separately from the memory-card directory. At 80026838 the game rewrites the title at byte 14, then changes the low nibble of byte 11 to the slot number. Keep seven fullwidth characters in the prefix including a fullwidth digit at position six. Budget **24 bytes total** for location, separator and level in the directory. Validate the final card in addition to the menu.
 
+## The English build (phase 7, verified by `tools/check_phase7.py`)
+
+`tools/build.py` calls `tools/insert.py`, which holds the whole insertion. `english.asm` is assembled with `FINAL` defined for the hooks the marker disc does not have.
+
+- **Scenario:** `SN.A` is rebuilt with one pool record per distinct text, because a record shared by two boxes may need two English texts.
+- **Yen:** byte 0x5C in both fonts. The loader skips a `$` that follows 0x5C (80014B54); that check is removed.
+- **Executable strings:** written in place. The ones that outgrow their slot (pointer-table strings only, proven free of code references) move to the freed slots and the retired font at 800B5B76-800B60FF.
+- **`BATTLE.B`:** messages are found by counting NUL-terminated strings and the loader sizes its buffer from the file, so parts 0-2 grow as needed. 800308D8 expands a message into a 128-byte buffer: `insert.py` checks it.
+- **Icons:** the calls at 8002D840 (commands, faces), 80036908 (item tabs) and 80034990/349E8/34B20/34B44 (badges) go through a stub that swaps a listed 16x16 cell for its word. The badge pair (ENEMY ALL) uses narrow plates and moved x (80034A78, 80034B38) so it clears the effect text and the shop's money panel.
+- **Card title:** `ＰＡＬ：Ｆ１　Ｌｖn`. The BIOS card manager reads Shift-JIS only, so the location is left out of the directory title (80026830 passes the level to the format).
+- **Redraws** go back at the same length (`gfx.packed_to`: empty BPE blocks pad the stream), so no archive table changes and every copy of a town tileset is replaced by bytes.
+- **Credits:** `tools/strvideo.py` re-encodes the frames listed in `gfx/fades.tsv` (the cards cut without fades). A frame must end with the 10-bit code `0111111111`, or the console's decoder stops the movie.
+
 ## Limits for translation and insertion
 
 Measure every final line after expanding macros. The probe reserves 18 cells for an actor or target, 16 for a scenario variable, 14 for a number, 12 for an item, 10 for a spell and eight for status or element. These are stress values. Trace the actual substitutions and suffixes during insertion, especially mixed numeric formats and messages assembled across records. Battle message buffers can be only 128 bytes. The window loader writes a terminator at halfword 255. Keep decoded windows below that boundary despite the larger backing allocation.

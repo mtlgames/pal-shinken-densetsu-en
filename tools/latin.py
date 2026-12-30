@@ -78,14 +78,14 @@ def unpack(data):
     return out
 
 
-def pack(data):
+def pack(data, size=2048):
     out = bytearray()
-    for start in range(0, len(data), 2048):
-        block = bytes(data[start:start+2048])
+    for start in range(0, len(data), size):
+        block = bytes(data[start:start+size])
         free = sorted(set(range(256))-set(block), reverse=True)
         pairs = {}
         for symbol in free:
-            (pair, count), = Counter(zip(block, block[1:])).most_common(1)
+            (pair, count), = Counter(zip(block, block[1:])).most_common(1) or [(None, 0)]
             if count < 5:
                 break
             pairs[symbol] = pair

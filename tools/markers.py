@@ -167,6 +167,8 @@ def patch(folder):
     exe_path.write_bytes(exe)
     battle_path.write_bytes(battle)
     archive_path.write_bytes(rebuilt)
+    for name in ("widths.bin", "icons.bin"):
+        (folder/name).write_bytes(b"")  # armips opens these even though the marker build skips that block
     subprocess.run([ROOT/"tools/armips/armips.exe", ROOT/"tools/english.asm", "-erroronwarning"],
                    cwd=folder, check=True, stdin=subprocess.DEVNULL)
     print(f"{len(records)} probes, peak scenario pool {peak}/13312 bytes")

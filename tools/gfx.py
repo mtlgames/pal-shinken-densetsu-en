@@ -223,6 +223,75 @@ def check():
     return out
 
 
+def empty_block(length):
+    """A BPE block that expands to nothing, `length` bytes long (5, or 7..132)."""
+    if length == 5:
+        return b"\xff\x80\xfe\0\0"
+    # one literal entry at 128, then `m` literal entries from 129, then skip the rest
+    m = length-6
+    require(1 <= m <= 126, f"no empty block of {length} bytes")
+    return bytes([0xff, 0x80, m-1, *range(129, 129+m), 127+127-m, 0, 0])
+
+
+def padding(length):
+    out = b""
+    while length:
+        step = length if length <= 132 else 100
+        out += empty_block(step)
+        length -= step
+    return out
+
+
+def packed_to(data, length):
+    """data packed into exactly `length` bytes, so it can replace the original in place."""
+    # Empty blocks cannot make up 1-4 or 6 bytes: another block size then changes the stream's length.
+    for size in range(2048, 64, -1):
+        stream = pack(data, size)
+        gap = length-len(stream)
+        if gap == 0 or gap == 5 or gap >= 7:
+            break
+        require(size < 2048 or gap >= 0, f"redraw packs {-gap} bytes larger than the original")
+    require(gap == 0 or gap == 5 or gap >= 7, "cannot fit the redraw exactly")
+    stream = bytes(stream) + padding(gap)
+    require(len(stream) == length and unpack(stream) == data, "redraw does not round trip")
+    return stream
+
+
+def insert(tree, exe, extra):
+    """Put every gfx/en picture back, in place. extra: {name: function(tim) -> tim} applied after its redraw.
+
+    exe is the executable being built; only its archive table is read (no member moves or changes size).
+    """
+    from PIL import Image
+    missing = [name for name in SOURCES if not (EN/f"{name}.png").exists()]
+    require(not missing, f"run tools/gfx.py export and tools/gfx_draw.py: no redraw of {missing}")
+    files = {}
+    found = {}
+    for name, (path, member_name, index) in SOURCES.items():
+        if path not in files:
+            files[path] = bytearray((tree/path).read_bytes())
+        base = member(exe, path, member_name)[1]*SECTOR if member_name else 0
+        if (path, member_name) not in found:
+            size = member(exe, path, member_name)[2] if member_name else len(files[path])
+            found[path, member_name] = list(tims(bytes(files[path][base:base+size])))
+        pos, comp, tim = found[path, member_name][index]
+        new = put(tim, Image.open(EN/f"{name}.png"))
+        if name in extra:
+            new = extra[name](new)
+        old = bytes(files[path][base+pos:base+pos+4+comp])
+        block = old[:8] + packed_to(new, comp-4)
+        # The town tilesets are stored again, byte for byte, in other maps.
+        at, copies = files[path].find(old), 0
+        while at >= 0:
+            files[path][at:at+len(old)] = block
+            copies += 1
+            at = files[path].find(old, at+len(old))
+        require(copies, f"{name}: original picture not found")
+        print(f"{name}: {copies} cop{'y' if copies == 1 else 'ies'}")
+    for path, data in files.items():
+        (tree/path).write_bytes(data)
+
+
 def sizes(tree):
     """Packed bytes before and after, for the build: a longer image needs its archive member moved."""
     from PIL import Image

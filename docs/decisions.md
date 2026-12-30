@@ -32,3 +32,11 @@ this game. D6-D8 come from this run's instructions.
 | D16 | 2026-12-30 | Staff names in the credits | keep kanji; common readings | Common Hepburn readings. No source gives the staff's own spelling. **Uncertain:** Kazutoshi Fujiwatari 藤渡和聡, Yuri Hagiwara 萩原由理 (a database has Ogiwara), Hironobu Ito 伊藤央叙, Saiu Yanagi 柳済宇, Hiroshi Nakamitsu 中光洋, Joji Asahi 朝日城児 |
 | D17 | 2026-12-30 | A box whose full English needs more than four rows (the chant in EV_165) | shorten; extra pages | Extra pages, split with `{wait}{reset}`: titles stay whole (D4). `batches.py` allows it in scenario boxes only |
 | D18 | 2026-12-30 | When a review counts | once per batch; again after each change | Only for the exact text it read (`tools/review.py` keeps the hash). A changed line is read again, also when only its label or a name for certain scenes (`messages/speaker_scenes.tsv`) changed. Critical and Important findings need a fix or a written waiver in `docs/polish.md`; Minor ones may wait there until phase 8 |
+
+## Decided by the phase 7 agent (unattended run, D6). The owner can overrule any of them
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D19 | 2026-12-30 | Target badges in pairs (ENEMY ALL) overlap at 32 px each | abbreviate; stack; narrower letters | Three-pixel letters on 24 and 16 px plates, moved between the effect text and the shop's money panel: whole words (D4) |
+| D20 | 2026-12-30 | Memory card title (seen only in the BIOS card manager, Shift-JIS only) | full-width location; drop the location | `ＰＡＬ：Ｆ１　Ｌｖn`: a full-width English place name does not fit the 24 bytes the game leaves. The in-game save screen shows the place |
+| D21 | 2026-12-30 | Credits movie | runtime overlay; re-encode the text frames | Re-encode only the frames that hold text (`tools/strvideo.py`); photographs and audio stay byte for byte |

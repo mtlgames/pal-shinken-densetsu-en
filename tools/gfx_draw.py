@@ -47,6 +47,7 @@ F ### #.. ##. #.. #..
 I # # # # #
 K #.# #.# ##. #.# #.#
 L #.. #.. #.. #.. ###
+M #.# ### ### #.# #.#
 N ##. #.# #.# #.# #.#
 O ### #.# #.# #.# ###
 Q ### #.# #.# ### ..#
@@ -294,17 +295,21 @@ def badges(im, name):
     area = (0, 96, 256, 12)
     fill(im, area, 0)
     RECTS[name] = [area]
-    for n, text in enumerate(("ATTACK", "DEFEND", "HEAL", "ENEMY", "ALLY", "ALL", "ONE", "FOOD")):
+    u = 0
+    # Who an item works on comes in a pair (ENEMY ALL) that has to fit before the shop's money panel: narrow plates.
+    for n, (text, width) in enumerate((("ATTACK", 32), ("DEFEND", 32), ("HEAL", 32), ("ENEMY", 24), ("ALLY", 24),
+                                       ("ALL", 16), ("ONE", 16), ("FOOD", 32))):
         old = (96, 128+16*n, 16, 16)
-        plate = (32*n, 97, 32, 10)
+        plate = (u, 97, width, 10)
         fill(im, old, 0)
         fill(im, plate, 1)
-        for x in (32*n, 32*n+31):
+        for x in (u, u+width-1):
             for y in (97, 106):
                 im.putpixel((x, y), 0)
-        centre(im, plate, text, 0)
+        centre(im, plate, text, 0, face="big" if width == 32 else "small")
         RECTS[name].append(old)
-        WORDS.append((name, *old[:2], text, 32*n, 96, 32, 12))
+        WORDS.append((name, *old[:2], text, u, 96, width, 12))
+        u += width
 
 
 # ---- event pictures ----

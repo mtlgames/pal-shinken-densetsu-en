@@ -53,8 +53,39 @@
 .org 0x800394bc
     addu s2,s2,a1
 
+.ifdef FINAL
+; 0x5C is the yen sign in English, and it may stand right before a $ variable: drop the loader's escape check.
+.org 0x80014b54
+    nop
+
+; Memory card title: the BIOS card manager reads Shift-JIS only, so format the level without the location.
+.org 0x80026830
+    addiu a2,sp,0x28
+
+; Word sprites replace the 16x16 kanji cells (commands, tabs, badges).
+.org 0x8002d840
+    jal icon_clip
+.org 0x80036908
+    jal icon_sprite
+.org 0x80034990
+    jal icon_sprite
+.org 0x800349e8
+    jal icon_sprite
+.org 0x80034b20
+    jal icon_sprite
+.org 0x80034b44
+    jal icon_sprite
+
+; "Who it works on" badge pairs: ENEMY/ALLY is 24 wide and ALL/ONE 16. Move the pair right of the effect text
+; (ends at x 173) and put the second plate after the first, both left of the shop's money panel (x 219).
+.org 0x80034a78
+    addiu s3,v1,0xb2
+.org 0x80034b38
+    addiu v0,s3,0x15
+.endif
+
 .org 0x800b6200
-.area 0x300
+.area 0x43e
 glyph:
     sltiu v0,s3,0x7f
     beqz v0,wide
@@ -110,9 +141,18 @@ paired:
     j 0x80039294
     sll v1,v1,8
 ascii:
+.ifdef FINAL
+    ; proportional advance from the width table (tools/menufont.py)
+    lui a1,hi(widths-0x20)
+    addu a1,a1,v1
+    lbu a1,lo(widths-0x20)(a1)
+    addiu s0,s0,1
+    addiu v1,v1,-0x21
+.else
     addiu s0,s0,1
     addiu v1,v1,-0x21
     ori a1,zero,6
+.endif
     bltz v1,blank
     sh a1,0x1c(sp)
     j 0x80039384
@@ -131,5 +171,64 @@ advance:
     lhu a1,0x1c(sp)
     j 0x800394b0
     addu v0,s4,v0
+
+.ifdef FINAL
+; a0 u, a1 v, a2 w, a3 h, x at 0x10(sp), y at 0x14(sp). A 16x16 cell listed in icons is drawn as its word
+; instead, centred on the old cell. Then on to the routine the caller meant to call.
+icon_clip:
+    lui t9,hi(0x80037930)
+    j remap
+    addiu t9,t9,lo(0x80037930)
+icon_sprite:
+    lui t9,hi(0x8006df98)
+    addiu t9,t9,lo(0x8006df98)
+remap:
+    ori t0,zero,16
+    bne a2,t0,draw
+    nop
+    bne a3,t0,draw
+    nop
+    lui t1,hi(icons)
+    addiu t1,t1,lo(icons)
+    andi t3,a0,0xff
+    andi t4,a1,0xff
+seek:
+    lbu t0,0(t1)
+    lbu t2,1(t1)
+    bne t0,t3,next
+    ori t5,zero,0xff
+    beq t2,t4,found
+    nop
+next:
+    bne t0,t5,seek
+    addiu t1,t1,6
+    j draw
+    nop
+found:
+    lbu a0,2(t1)
+    lbu a1,3(t1)
+    lbu a2,4(t1)
+    lbu a3,5(t1)
+    ori t0,zero,16
+    subu t2,t0,a2
+    sra t2,t2,1
+    lhu t3,0x10(sp)
+    subu t4,t0,a3
+    sra t4,t4,1
+    addu t3,t3,t2
+    sw t3,0x10(sp)
+    lhu t3,0x14(sp)
+    nop
+    addu t3,t3,t4
+    sw t3,0x14(sp)
+draw:
+    jr t9
+    nop
+widths:
+    .incbin "widths.bin"
+.align 4
+icons:
+    .incbin "icons.bin"
+.endif
 .endarea
 .close

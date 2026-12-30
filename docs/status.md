@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert the translation and the redraws. The current disc is still the diagnostic marker build.
+- **Phase:** 8. QA in the emulator. `python -X utf8 tools/build.py` builds the English disc.
 - **Done:**
   - Phase 0 (setup): repo wired, tools fetched, original disc boots headless to the title menu (`tools/routes/boot.txt`), emulator self-check passes, guard hook verified.
   - Phase 1 (research & recon): full RE notes recorded and verified in `docs/re/` (`disc-and-compression.md`, `text.md`, `memory-and-freespace.md`, `graphics.md`, indexed in `docs/re/README.md`).
@@ -23,12 +23,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Estimate of the scenario text pool: the largest scene (SKR01_01) needs about 10,200 of 13,312 bytes. Not measured in the game.
     - 20 pictures and 23 credits cards are redrawn (`docs/re/graphics.md`, section 3). All pack smaller than the originals.
     - Decisions made on the way: D9 to D18 in `docs/decisions.md`.
-- **Next:** Phase 7. Nothing of phase 6 is in the build yet. In this order:
-  1. Insert `messages/` into `A/SN.A` (format: `docs/re/text.md`, "Where the English lives"). `tools/fit.py` must do the wrapping: the text was checked with it. Apply `messages/speaker_scenes.tsv`. EV_165:49 and KMS06_01:600 have more pages than the Japanese (`{wait}{reset}` in the English): check that each page waits for the button. Recheck the scenario pool in RAM with the final text.
-  2. Insert the SLPS and BATTLE text. `tools/batches.py check` already holds fixed fields to their byte limits.
-  3. Engine: menu font (`tools/menufont.py`), the yen sign at 0x5C in both fonts, icon words as 32x8 sprites. All three are described under "What phase 7 has to do" in `docs/re/graphics.md`.
-  4. Pictures, credits movie, every copy of the town tilesets.
-  5. Then `tools/check.py`, `romdiff.py` and the marker path kept apart from the real build.
-- **Look at in the game (phase 8):** the twins' boxes split in two halves (EV_138, COH01_03); BATTLE:1:58 says Bamboo Sword where the item is probably the Old Plate, as in the original; `Team {target}` (SLPS:0x800B7958); "Target?" and "User?" each on the right menu; Ushirogami's menu with the longest place names.
+  - Phase 7 (insert, fit, check): `python -X utf8 tools/check_phase7.py` exits 0. It runs `tools/check.py`, builds, and compares both discs: 11 files change, each only where the build may write (`docs/re/english.md`, "The English build"). Seen in the emulator on the final build: title, item and status menus, command diamonds, street stall shop, settings, save and load screens with a real save (card title `ＰＡＬ：Ｆ１　Ｌｖ１`), the widest dialogue boxes, the three-page chant, the ending movie through "The End". `tools/check_phase5.py` still exits 0.
+- **Next:** Phase 8. Write `work/qa/manifest.tsv` and tour every scene and text group (the gate is `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`). `tools/debug/built_boxes.py` turns any box id into the bytes the build gives it, for `view_strings.py --rom build/pal_en.cue --tsv`. `view_strings.py --id` still reads the original tree. `tools/check_phase5.py` leaves the marker disc in `build/`: run `tools/build.py` again after it.
+- **Look at in the game (phase 8):**
+  - Not yet seen in English: "Target?" and "User?" each on the right menu (cold boot); dog skill, god and element diamonds; `DONE`/`NONE` flags; every town sign; the Toei card; the fang tablet, VOID emblem and MG04 numerals; the other minigames.
+  - A box with `￥{var}` (AAA01_01:736) in a real scene: the yen sign must not stop the substitution.
+  - Battle messages with long names: nothing clipped. The enemy name box is centred at 3 px a letter while the letters are now proportional.
+  - The twins' boxes split in two halves (EV_138, COH01_03); BATTLE:1:58 says Bamboo Sword where the item is probably the Old Plate, as in the original; `Team {target}` (SLPS:0x800B7958); Ushirogami's menu with the longest place names.
+  - Story scene transitions: the string arena is shared with live objects (largest single scene 6,876 of 13,312 bytes).
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) six staff names in the credits have uncertain readings, listed in D16 of `docs/decisions.md`. (not blocking) physical keyboard input in the PCSX-Redux window is unconfirmed: this run was unattended and only scripted input was tested, which works. To check: open `tools/pcsx/pcsx-redux.exe`, load the disc and press Enter (Start) at the title.

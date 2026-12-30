@@ -75,9 +75,12 @@ def build(*, identity=False, marker=False):
     with tempfile.TemporaryDirectory(dir=output) as tmp:
         folder = Path(tmp)
         unpack(folder)
-        if marker and not identity:
+        if marker:
             import markers
             records = markers.patch(folder)
+        elif not identity:
+            import insert
+            insert.patch(folder)
         pack(folder)
         if identity:
             verify_identity(folder)
