@@ -26,6 +26,7 @@ def loaded(value, text):
     return len(value) + sum(VAR if name == "var" else SIZES[name] for name in macros) + 16*text.count("%s")
 # Pixels for the menu renderer: item column before the quantity, effect rows, status fields, one-line choices.
 PIXELS = {"item": 72, "effect": 100, "party": 64, "equipment": 65, "choice": 132}
+CURIO = 264  # pixels of one of the two rows in the panel under the curios, also in the menu font
 
 
 def size(word):
@@ -42,10 +43,11 @@ def size(word):
     return total
 
 
-def wrap(text, cols=COLS, lead=0):
+def wrap(text, cols=COLS, lead=0, size=size, space=1):
     """Fewest lines, then the most even ones, so no line ends up holding a lone word.
 
     lead: cells the game has already written on the first row, before this text.
+    size, space: how wide a word and the blank between words are (cells, or pixels in a menu).
     """
     if lead:
         first, *rest = wrap("\x01"*lead + text, cols)
@@ -57,9 +59,9 @@ def wrap(text, cols=COLS, lead=0):
         widths = [size(w) for w in words]
         best = [None]*n + [(0, 0, n)]
         for i in range(n-1, -1, -1):
-            used = -1
+            used = -space
             for j in range(i, n):
-                used += widths[j] + 1
+                used += widths[j] + space
                 if used > cols and j > i:
                     break
                 lines, cost, _ = best[j+1]

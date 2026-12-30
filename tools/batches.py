@@ -105,7 +105,7 @@ def lines(en):
 
 
 def width(line, entry):
-    return menufont.width(line) if entry and palscript.group_name(entry) in layout.PIXELS else layout.size(line)
+    return menufont.width(line) if entry and palscript.group_name(entry) in {*layout.PIXELS, "curio"} else layout.size(line)
 
 
 def width_problems(entry, en):
@@ -471,7 +471,8 @@ def fit(text, box=None, key=None):
     entry = index().get(key) if key else next((e for e in index().values() if e.get("box") == box), None) if box else {}
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
-    shown = lines(text) if entry and palscript.group_name(entry) in layout.PIXELS else [
+    name = entry and palscript.group_name(entry)
+    shown = lines(text) if name in layout.PIXELS else palscript.curio(text) if name == "curio" else [
         line for page in layout.pages(text) for line in layout.wrap(page, palscript.columns(entry) if entry else layout.COLS)]
     for line in shown:
         print(f"{width(line, entry):5}  {line}")

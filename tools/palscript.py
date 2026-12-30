@@ -36,7 +36,14 @@ def group_name(entry):
         return entry["box"]
     if entry["box"] == "enemy":
         return "enemy"
+    if entry["box"] == "description" and int(entry["id"][5:], 16) >= 0x8009108C:  # before it: cooking results
+        return "curio"
     return group(Box(entry))
+
+
+def curio(text):
+    """The rows of a curio's description."""
+    return fit.wrap(text, fit.CURIO, size=menufont.width, space=menufont.SPACE)
 
 
 def capacity(entry):
@@ -55,7 +62,8 @@ def capacity(entry):
 
 def label(entry):
     name = group_name(entry)
-    size = f"{fit.PIXELS[name]}px" if name in fit.PIXELS else f"{fit.COLS}x{rows(entry)}"
+    size = (f"{fit.PIXELS[name]}px" if name in fit.PIXELS else f"{fit.CURIO}px x2" if name == "curio"
+            else f"{fit.COLS}x{rows(entry)}")
     if name in ("insert", "target", "enemy", "location", "name", "config-key"):
         size = f"{columns(entry)}x1"
     cap = capacity(entry)
@@ -111,6 +119,10 @@ def problems(entry, en):
         wide = max(menufont.width(fit.CODE.sub("", line)) for line in en.split("{nl}"))
         if wide > fit.PIXELS[name]:
             out.append(f"{wide} px, over the {fit.PIXELS[name]} px field")
+    elif name == "curio":
+        lines = curio(en)
+        if len(lines) > 2 or max(map(menufont.width, lines)) > fit.CURIO:
+            out.append(f"the panel holds two rows of {fit.CURIO} px: {lines}")
     else:
         for i, page in enumerate(fit.pages(assembled(entry, en))):
             ahead = 0 if i else lead(entry)

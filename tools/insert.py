@@ -63,6 +63,8 @@ def message(table, entry):
     text = palscript.assembled(entry, entry["en"])
     ailment = entry["box"] == "ailment-message"
     group = palscript.group_name(entry)
+    if group == "curio":
+        return encode(table, "{nl}".join(palscript.curio(text)))
     if ailment or group not in fit.PIXELS and group not in INLINE and not entry["max"]:
         text = wrapped(text, palscript.columns(entry), palscript.lead(entry))
     return encode(table, "{nl}" + text if ailment else text)

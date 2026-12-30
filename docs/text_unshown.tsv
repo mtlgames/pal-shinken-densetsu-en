@@ -1,0 +1,3 @@
+SLPS:0x800106CC	Title of the save file on the card: only the console's own memory card screen shows it, not the game. It fits its 64 bytes and is written by the English build (checked with tools/debug/save.py info).
+SLPS:0x80010784	Pattern of the same save title (place and level), filled in by the game and shown only on the console's memory card screen.
+SLPS:0x8008B558	Five letters the game takes one at a time, one behind each of several equal enemies: seen as Psycho Soldier A to E (tour.py screens battle_letters).

@@ -30,6 +30,7 @@ SOURCES = {
     "opn_shadow": ("_OPN.P", None, 2),
     "ending_title": ("A/EV.A", "E338.P", 0),
     "save": ("AFTER/SAVE/SAVE.TI", None, 0),
+    "prize": ("AFTER/CONFIG/CONG0016.TI", None, 0),
     "badges": ("_BATTLE.P", None, 0),
     "menu1": ("_BATTLE.P", None, 1),
     "menu2": ("_BATTLE.P", None, 2),

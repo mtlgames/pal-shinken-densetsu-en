@@ -69,7 +69,7 @@ def jobs():
     """{scene: [([(first op, last op), ..], name, [unit ids], [expected bytes])]}: what boxes.lua steps through."""
     program = scenario_ops.load()
     text = insert.scenario_text()
-    seen, out = set(), {}
+    seen, out = {}, {}
     choices = {}
     for unit in units():
         for ref in unit["refs"]:
@@ -81,13 +81,16 @@ def jobs():
                 choices.setdefault(scene, []).append((last, unit["id"], value))
                 continue
             key = value if not VAR.search(value) else (scene, value)
-            if key in seen:
+            if key in seen:  # shown once, and that counts for every string with these bytes
+                if unit["id"] not in seen[key][0]:
+                    seen[key][0].append(unit["id"])
+                    seen[key][1].append(value)
                 continue
-            seen.add(key)
+            seen[key] = [unit["id"]], [value]
             end = top+1
             if ops[end] != PRINT:
                 raise SystemExit(f"{ref}: no print opcode after the box")
-            out.setdefault(scene, []).append((last, end, str(top), [unit["id"]], [value]))
+            out.setdefault(scene, []).append((last, end, str(top), *seen[key]))
     # A list is a run of MENUSET statements (string, integer, call, pop) and the MENU call that opens it. Options can
     # sit behind conditions, and row 0 is often empty: step the statements alone, so every option is there.
     for scene, items in choices.items():
@@ -101,11 +104,14 @@ def jobs():
             begin = end
             rows = [(at, *found[at]) for at in sets if at in found]
             key = tuple(value for _, _, value in rows)
-            if rows and key not in seen:
-                seen.add(key)
+            if rows and key in seen:
+                new = [(i, v) for _, i, v in rows if i not in seen[key][0]]
+                seen[key][0].extend(i for i, _ in new)
+                seen[key][1].extend(v for _, v in new)
+            elif rows:
+                seen[key] = [i for _, i, _ in rows], [v for _, _, v in rows]
                 out.setdefault(scene, []).append(
-                    ([(at, at+3) for at in sets] + [(end, end)], end, f"{rows[0][0]}m",
-                     [i for _, i, _ in rows], [v for _, _, v in rows]))
+                    ([(at, at+3) for at in sets] + [(end, end)], end, f"{rows[0][0]}m", *seen[key]))
     # Shop lists give item numbers instead of strings; the game looks the names up.
     for scene, (ops, args, names) in program.items():
         begin = 0
@@ -115,9 +121,9 @@ def jobs():
             begin = end
             key = "items", tuple(args[i] for i in sets)
             if sets and key not in seen:
-                seen.add(key)
+                seen[key] = [], []
                 out.setdefault(scene, []).append(
-                    ([(at, at+3) for at in sets] + [(end, end)], end, f"{sets[0]}m", [], []))
+                    ([(at, at+3) for at in sets] + [(end, end)], end, f"{sets[0]}m", *seen[key]))
     # A box that is the scene's last opcode goes last: the interpreter leaves after it.
     return {scene: sorted((((r[0] if isinstance(r[0], list) else [(r[0], r[1])]), *r[2:]) for r in rows),
                           key=lambda r: (r[0][-1][1] == len(program[scene][0])-1, r[0]))
@@ -252,7 +258,7 @@ def message_bytes(groups=IN_WINDOW):
     battle = (ROOT/"work/disc/tree/BATTLE.B").read_bytes()
     out = []
     for e in entries():
-        if e["box"] not in groups or e["id"].startswith("BATTLE:3"):
+        if e["box"] not in groups or e["id"].startswith("BATTLE:3") or insert.palscript.group_name(e) == "curio":
             continue
         raw = (battle if e["id"].startswith("BATTLE") else exe)[e["offset"]:e["offset"]+e["size"]]
         if e["id"].startswith("BATTLE"):
@@ -269,6 +275,20 @@ def message_bytes(groups=IN_WINDOW):
     return out
 
 
+def name_messages():
+    """Each spell, element and party member by name, in the message whose macro the game fills with it: [(id, English
+    message, original message, English name, original name, messages.lua's numbers for both)]."""
+    message = {r[0]: r[1:] for r in message_bytes()}
+    table, out = jp_table(), []
+    for kind, ident in ("spell", "SLPS:0x80012BF4"), ("element", "SLPS:0x80012A00"), ("party-short", "BATTLE:1:2"):
+        for n, e in enumerate(e for e in entries() if e["box"] == kind):
+            names = table.encode(e["en"]), e["jp"].replace("　", "").encode("cp932")
+            more = [f" {n}" if kind == "spell" else f" 0 {n}" if kind == "element" else f" 0 4 {(v+insert.FULL).hex()}"
+                    for v in names]
+            out.append((e["id"], *message[ident], *names, *more))
+    return out
+
+
 def messages(_):
     """Every battle and system message, through the game's macro expander and dialogue window."""
     number = numbers()
@@ -277,6 +297,7 @@ def messages(_):
     rows = message_bytes()
     size = 60
     groups = {f"{n//size+1:02}": rows[n:n+size] for n in range(0, len(rows), size)}
+    groups["names"] = name_messages()
     table = jp_table()
     enemy = next(e for e in entries() if e["id"] == ENEMY)
     enemy = {"en": table.encode(enemy["en"]), "jp": enemy["jp"].encode("cp932")}
@@ -291,7 +312,8 @@ def messages(_):
         out = RUNS/lang/f"messages_{group}"
         clean(out)
         feed = ROOT/f"work/qa/msgs/{lang}_{group}.txt"
-        feed.write_text("".join(r[1 if lang == "en" else 2].hex()+"\n" for r in groups[group]), encoding="ascii")
+        n = 1 if lang == "en" else 2
+        feed.write_text("".join(r[n].hex() + "".join(r[n+4:n+5]) + "\n" for r in groups[group]), encoding="ascii")
         spec = "{" + ",".join("{{{%d,%d}},'%s'}" % (*HOST[1], safe(r[0])) for r in groups[group]) + "}"
         return emu(cues[lang], out, ("textlog.lua", "boxes.lua", "messages.lua"),
                    {"SCENE": f"'{HOST[0]}'", "OPS": len(program[HOST[0]][0]), "JOBS": spec,
@@ -307,8 +329,8 @@ def messages(_):
         got = loads(out/"log.txt")
         earlier = b"\0".join(v for values in got.values() for v in values)
         shown = []
-        for ident, value, _ in part:
-            want = re.compile(b".{1,20}?".join(re.escape(p) for p in macro.split(value)), re.S)
+        for ident, value, _, *name in part:
+            want = re.compile(b".{1,20}?".join(re.escape(p) for p in macro.split(name[0] if name else value)), re.S)
             if want.search(earlier) and list(out.glob(f"{safe(ident)}_p*.png")):
                 shown.append(ident)
             else:
@@ -317,7 +339,7 @@ def messages(_):
         cover.mkdir(parents=True, exist_ok=True)
         (cover/"log.txt").write_text("".join(f"TEXT {number[i]:X}\n" for i in shown), encoding="utf-8")
     print("\n".join(failed))
-    print(f"messages: {len(rows)} strings, {len(failed)} problems")
+    print(f"messages: {sum(map(len, groups.values()))} strings, {len(failed)} problems")
     if not failed:
         sheets({f"messages_{g}": [(None, safe(r[0]), None, None) for r in part] for g, part in groups.items()})
     return bool(failed)
@@ -326,7 +348,8 @@ def messages(_):
 SNAKE = "! " + ("down ! "*9 + "right ! " + "up ! "*9 + "right ! ")*4
 TABS = ("attack", "defend", "heal", "curios", "food")
 SHOPPING = "circle w40 ! "*3 + "down ! "*7 + "right w8 ! circle w20 ! circle w20 ! " + "circle w40 ! "*5  # from the greeting on
-SLOT_LABEL ="SLPS:0x80010784"  # the only string of the save screens that is not a prompt
+PLACES = range(30)  # rows of the place names at 0x80088CE4
+SLOT_LABEL = "SLPS:0x80010784"  # the only string of the save screens that is not a prompt
 DETAIL = "item_"  # these screens: one tile per item detail panel, repeats dropped
 SCENES = [line.split("\t")[0] for line in (LUA/"scenes.tsv").read_text(encoding="utf-8").splitlines()
           if line and not line.startswith("#")]
@@ -356,9 +379,23 @@ SCREENS = {
     **{f"battle_magic_{who}": ("battle_party", 2230, f"w20 {key}circle w40 right w10 circle w40 " + "! left w6 "*7, {})
        for who, key in (("top", ""), ("left", "left w8 "), ("right", "right w8 "), ("bottom", "down w8 "))},
     "battle_dog": ("battle_dog_skills", 2420, "! " + "circle w20 ! "*2 + "w40 ! "*6, {}),
+    "battle_letters": ("battle_cmd", 2350, "circle w20 ! right w10 ! right w10 ! right w10 ! right w10 ! circle w60 ! w60 !", {"FIVE": 3}),
     "battle_win": ("battle_cmd", 2350, "@weak @level circle w20 circle w30 " + "@weak circle w30 ! "*30, {}),
     "shop_buy": ("shop_stall", 2480, "! " + "down ! "*8 + "right w8 ! right w8 ! circle w20 ! circle w20 ! " + "circle w40 ! "*4, {}),
     "config": ("menu_config", 2220, "! " + "down w8 ! right w8 ! right w8 ! right w8 ! "*5, {}),
+    "config_prize": ("menu_config", 2220, "@found down w8 down w8 down w8 ! circle w60 ! w60 ! circle w30 !", {}),
+    # Names of tables that no save holds, or that only an item nobody can get has (SWAPS and PARTIES: patches.lua).
+    "effects": ("menu_field_diamond", 2350, "left circle w40 right w8 right w8 circle w12 " + "@swap down w4 up w4 ! "*4,
+                {"SWAPS": "{" + ",".join(f"{{0x8008A01C,4,60,{n}}}" for n in (3, 25, 26, 58)) + "}"}),
+    "odd_items": ("menu_field_diamond", 2350, "left circle w40 right w8 right w8 " + "@swap circle w12 down w4 ! cross w12 "*3,
+                  {"SWAPS": "{" + ",".join(f"{{0x80089190,8,286,{n}}}" for n in (201, 284, 285)) + "}"}),
+    "places": ("menu_load", 2400, "w200 ! " + "cross w200 cross w90 @swap circle w30 circle w230 ! "*len(PLACES),  # the title needs a press first
+               {"CARD": "fuj_max.mcd", "MAX": 25000,"SWAPS": "{" + ",".join(f"{{0x80088CE4,12,30,{n}}}" for n in PLACES) + "}"}),
+    "status_party": ("menu_field_diamond", 2350, "@party left circle w40 left w20 circle w20 ! right w20 ! right w20 ! right w20 ! "
+                     + "cross w20 cross w20 @party left circle w40 circle w20 ! right w20 ! right w20 ! right w20 ! "
+                     + "cross w20 cross w20 @party left circle w40 circle w20 !",
+                     {"PARTIES": "{{5,6,7,8},{9,11,1,2},{10,1,2,3}}"}),
+    "god_ends": ("menu_field_diamond", 2350, "cross w20 " + "@god left w40 ! w40 ! circle w40 right w40 "*4, {}),
     "save": ("menu_save", 2560, "! " + "w20 ! "*12, {}),
     "title": ("title", 1900, "! w60 ! down ! down ! w200 !", {}),
     "game_over": ("game_over", 2250, "! " + "w30 ! "*12, {}),
@@ -389,10 +426,13 @@ def names_table(lang, part):
 def small(value, image):
     """The changed part of a screen, for the sheets that hold many small ones: item details, target plates."""
     if value.startswith(DETAIL):
-        # The panel sits below the list, or above it while the cursor is in the lower rows.
-        # Its ATTACK, DEFEND and HEAL plates are nearly solid black.
-        return max((image.crop((20, top, 310, top+66)) for top in (146, 58)),
-                   key=lambda panel: sum(sum(p) < 120 for p in panel.crop((12, 14, 48, 62)).getdata()))
+        # The panel sits below the list, or above it while the cursor is in the lower rows. Only its frame has rows of
+        # one colour.
+        def frame(panel):
+            pixels = panel.tobytes()
+            rows = [pixels[i:i+3*250] for i in range(3*10, len(pixels), 3*panel.width)]
+            return max(row.count(row[:3]) for row in rows)
+        return max((image.crop((20, top, 310, top+66)) for top in (146, 58)), key=frame)
     return image.crop((90, 0, 230, 40))
 
 
@@ -424,8 +464,32 @@ def screens(wanted):
     print("\n".join(failed))
     for name in table:
         screen_sheets(name)
-    print(f"screens: {len(table)} routes, {len(failed)} problems")
+    shown = cover_screens()
+    print(f"screens: {len(table)} routes, {len(shown)} strings outside the scenario shown, {len(failed)} problems")
     return bool(failed)
+
+
+def cover_screens():
+    """Coverage log of the menu strings the screen routes drew: a string counts when it was loaded as a whole word,
+    so Rice in "Rice Cake" does not."""
+    lines = set()
+    for log in RUNS.glob("en/screen_*/log.txt"):
+        for line in log.read_text(encoding="utf-8", errors="replace").splitlines():
+            if line.startswith("T "):
+                lines.add(bytes.fromhex(line.split(" ")[3]))
+    loaded, table, number = b"\0".join(lines).replace(b"\n", b" "), jp_table(), numbers()
+    word = rb"[A-Za-z0-9'&.,!?-]"
+    shown = []
+    for e in entries():
+        if re.search("%[sd]", e["en"]):
+            continue
+        text = table.encode(re.sub(r"\{wait\}$", "", e["en"])).replace(b"\n", b" ").rstrip(b" \x00")
+        if text and re.search(rb"(?<!%b)(?<!%b )%b(?:'s |(?! ?%b))" % (word, word, re.escape(text), word), loaded):
+            shown.append(e["id"])
+    cover = COVER/"screens"
+    cover.mkdir(parents=True, exist_ok=True)
+    (cover/"log.txt").write_text("".join(f"TEXT {number[i]:X}\n" for i in shown), encoding="utf-8")
+    return shown
 
 
 def paste_pairs(path, tiles, scale):
@@ -466,7 +530,12 @@ def screen_sheets(name):
         paste_pairs(folder/f"{name}__{page//limit+1:02}.png", tiles[page:page+limit], 2)
 
 
-# fang tablet, VOID emblem, E357, scales, opening, ending, chapter select
+# A long animation at a place of the map its caller (KKO01_01) has open: let that scene open its map, then go to its
+# call.
+CLOSER = {"EV_021B": {"SCENE": "'KKO01_01'", "OPS": 1237, "STEPS": "{{547,547}}", "AFTER": 266,
+                      "FROM": 700, "EVERY": 100, "MAXSHOTS": 27, "LENGTH": 3400}}
+# fang tablet, Pal's change, fangs, scales, opening, ending, chapter select. E338.P (title art) and _KIBA.P are on the
+# disc, but no scene names them; no animation of E051.P uses its emblem.
 PICTURES = ("EV_203", "EV_021B", "EV_188", "EV_191", "GHK01_03", "KKO01_04", "OPN", "END", "SELECT", "END01_01", "TYOURO")
 
 
@@ -485,9 +554,9 @@ def play(wanted):
         lang, scene = job
         out = RUNS/lang/f"play_{scene}"
         clean(out)
-        return emu(cues[lang], out, scripts, {"SCENE": f"'{scene}'", **steps}, 9000)
+        return emu(cues[lang], out, scripts, {"SCENE": f"'{scene}'", **steps, **CLOSER.get(scene, {})}, 9000)
     result = run_pool([(lang, n) for lang in cues for n in names], run, workers=WORKERS,
-                      key=lambda j: digest(disc[j[0]], lua, j[1], steps),
+                      key=lambda j: digest(disc[j[0]], lua, j[1], steps, CLOSER.get(j[1])),
                       marker=lambda j: RUNS/j[0]/f"play_{j[1]}"/"done")
     failed = [f"{lang} {n}: {r}" for (lang, n), r in result.items() if r.startswith("FAIL")]
     print("\n".join(failed))

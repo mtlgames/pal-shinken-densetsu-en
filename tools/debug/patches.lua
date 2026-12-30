@@ -28,7 +28,10 @@ if PROMPTS then
   end
   L.on_exec(0x800805F0, function() -- both messages of one load: the progress line and its result. Windows 1-3: the slots
     local r = PCSX.getRegisters().GPR.n
-    if swap and r.a0 == 0 then r.a2 = 0x801F7000 end
+    if swap and r.a0 == 0 then
+      r.a2 = 0x801F7000
+      L.log("T W " .. L.frame .. " " .. PROMPTS[prompt]) -- textlog.lua saw the string before the swap
+    end
   end)
 end
 
@@ -41,6 +44,59 @@ function PATCH.weigh()
   poke(0x800B6E60 + 0xB78, 0)
   poke(0x800B6E60 + 0xB79, pans[weigh][1])
   poke(0x800B6E60 + 0xB7A, pans[weigh][2])
+end
+
+-- Five enemies of one kind (FIVE = number of the kind): the game gives them letters as it writes the names of a fight
+-- (0x800320C4, kinds at 0x800B761C).
+if FIVE then
+  L.on_exec(0x800320C4, function()
+    for place = 0, 4 do poke(0x800B761C + place, FIVE) end
+  end)
+end
+
+-- Every item found once (byte 5 of each row of the item table): opens CONGRATULATION on the settings screen.
+function PATCH.found()
+  local a = 0x80089195
+  while peek(a) ~= 0xFF do
+    if peek(a) == 0 then poke(a, 1) end
+    a = a + 8
+  end
+end
+
+-- Names no save holds: every row of a table of string pointers shows the string of one row, the next SWAPS row a step.
+-- SWAPS = {{table address, bytes a row, rows, row to show}, ..}
+local swap_at, kept = 0, {}
+function PATCH.swap()
+  swap_at = swap_at + 1
+  local s = SWAPS[swap_at]
+  if not s then return end
+  local base, stride, rows, show = s[1], s[2], s[3], s[4]
+  if not kept[base] then
+    kept[base] = {}
+    for i = 0, rows - 1 do
+      kept[base][i] = {}
+      for b = 0, 3 do kept[base][i][b] = peek(base + i * stride + b) end
+    end
+  end
+  for i = 0, rows - 1 do
+    for b = 0, 3 do poke(base + i * stride + b, kept[base][show][b]) end
+  end
+end
+
+-- Who is in the party: the four bytes of the present chapter at 0x8008C43C, the next PARTIES row a step.
+local party_at = 0
+function PATCH.party()
+  party_at = party_at + 1
+  local chapter = peek(0x800B6F30)
+  for i, who in ipairs(PARTIES[party_at] or {}) do poke(0x8008C43C + chapter * 4 + i - 1, who) end
+end
+
+-- The power of a summoned god ends with the next step: its counter (halfwords at 0x800885C8) stands at one.
+local god = 0
+function PATCH.god()
+  local gods = { 0, 2, 3, 5 }
+  god = god + 1
+  if gods[god] then poke(0x800885C8 + 2 * gods[god], 1); poke(0x800885C9 + 2 * gods[god], 0) end
 end
 
 -- Four people in the party with the longest numbers the status screen has room for.

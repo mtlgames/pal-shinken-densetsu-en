@@ -15,6 +15,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+import fit
 import menufont
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -253,6 +254,40 @@ def save(im, name):
         flat(im, plate, x+6)
         centre(im, plate, word, 209)
         RECTS[name].append(plate)
+
+
+# ---- the page for whoever finds every item ----
+PRIZE = """Congratulations!!
+You have succeeded in collecting every item.
+In recognition, and with our respect, we will send you a present.
+The present keyword is:
+"Break the chains! Bare your fangs!"
+Cut the entry coupon off the label and paste it on a postcard. Write the present keyword, your address, \
+postal code, name, age and phone number, add a 50-yen stamp, and send it to:
+>PAL Present Desk
+>Digital Soft Development Dept.
+>Tohokushinsha Co., Ltd.
+>Motoakasaka Bldg., 1-7-10 Motoakasaka,
+>Minato-ku, Tokyo 107
+Please note that presents are limited to the first 1,000 people."""
+
+
+def prize(im, name):
+    """A page of black letters on paper that repeats every 32 pixels. Its heading is English already."""
+    x, y, w, h = box = (33, 25, 222, 192)
+    im.paste(Image.new("P", (w, h)), (x, y))
+    for j in range(y, y+h):
+        for i in range(x, x+w):
+            im.putpixel((i, j), im.getpixel((32 + i % 32, 224 + j % 32)))
+    at = y + 3
+    for paragraph in PRIZE.split("\n"):
+        inset = 24 if paragraph[0] == ">" else 0
+        for line in fit.wrap(paragraph.lstrip(">"), w-8-inset, size=span, space=menufont.SPACE+2):
+            write(im, x+4+inset, at, line, 14)
+            at += 11
+    if at > y + h:
+        raise ValueError(f"{name}: {at-y-h} rows too many")
+    RECTS[name] = [box]
 
 
 # ---- weighing minigame ----
@@ -678,7 +713,7 @@ def rice_only(im, name):
 
 
 PICTURES = {"opn_title": atlas, "opn_shadow": atlas, "ending_title": atlas, "opn_banner": opn_banner,
-            "logo_toei": logo_toei, "save": save, "mg04": mg04, "menu1": menu, "menu2": menu, "badges": badges,
+            "logo_toei": logo_toei, "save": save, "prize": prize, "mg04": mg04, "menu1": menu, "menu2": menu, "badges": badges,
             "kiba": tablet, "e095": tablet, "e051": e051, "town": town, "bento": bento, "market": market,
             "market2": market, "hospital": hospital, "store": store, "hyakudachi": hyakudachi,
             "shops": shops, "shops2": shops, "gate": gate, "souvenirs": souvenirs, "inn": inn, "arcade": arcade,

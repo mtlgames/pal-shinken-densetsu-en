@@ -1,6 +1,7 @@
 -- With boxes.lua: replaces the text of each box by one battle or system message, and has the game's own macro expander
 -- (0x80031300, mode -2) fill in names, numbers and items before its own print call shows it.
---   --var "MSGS='abs/path'"  one line per job of boxes.lua: hex bytes of the message
+--   --var "MSGS='abs/path'"  one line per job of boxes.lua: hex bytes of the message, then, if they matter, the number
+--                            of the spell, the number of the element and the hex name record of the actor
 --   --var "ENEMY='hex'"      name record of the target
 -- The expander's inputs are set wide: actor Yamanokami, a long enemy name, a 5-digit number.
 -- Load it after boxes.lua. Needs --debugger.
@@ -37,7 +38,7 @@ end)
 
 L.on_exec(0x8001C6C8, function()
   at = at + 1
-  local hex = lines[at] or "2e"
+  local hex, spell, element, actor = (lines[at] or "2e"):match("^(%x+) ?(%d*) ?(%d*) ?(%x*)")
   for i = 0, 1023 do poke(BUF + i, 0) end
   for i = 1, #hex, 2 do poke(SRC + (i - 1) / 2, tonumber(hex:sub(i, i + 1), 16)) end
   poke(SRC + #hex / 2, 0)
@@ -47,5 +48,6 @@ L.on_exec(0x8001C6C8, function()
   poke(GP + 0x7F1, 4)
   w32(GP + 0x7F8, 99999)
   w32(GP + 0x7FC, ITEM or 10)
-  poke(GP + 0x7F2, 0); poke(GP + 0x7F3, 1); poke(GP + 0x7F4, 4)
+  poke(GP + 0x7F2, tonumber(spell) or 0); poke(GP + 0x7F3, 1); poke(GP + 0x7F4, tonumber(element) or 4)
+  for i = 1, #actor, 2 do poke(0x8008B08D + 2 * 19 + (i - 1) / 2, tonumber(actor:sub(i, i + 1), 16)) end
 end)
