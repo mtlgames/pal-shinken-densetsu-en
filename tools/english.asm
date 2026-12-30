@@ -59,6 +59,12 @@
     addu s2,s2,a1
 
 .ifdef FINAL
+; A menu letter is drawn 11 rows high. The English descenders use the cell's twelfth row too.
+.org 0x80039400
+    ori a3,zero,12
+.org 0x80039430
+    ori a3,zero,12
+
 ; Each letter of a tag draws 8 px of the tag's ground, past the frame after a narrow letter: draw its own width.
 .org 0x80039458
     lhu a2,0x1c(sp)

@@ -106,7 +106,8 @@ def table(art):
 
 
 BIG = {**menufont.TABLE, **table(EXTRA)}
-FACES = {"big": BIG, "slim": table(SLIM), "small": table(SMALL)}
+BADGE = {**BIG, "T": "### .#. .#. .#. .#. .#. .#.".split()}  # ATTACK with its usual T's fills a badge to the edge
+FACES = {"big": BIG, "badge": BADGE, "slim": table(SLIM), "small": table(SMALL)}
 RECTS = {}
 WORDS = []
 
@@ -370,7 +371,7 @@ def badges(im, name):
         for x in (u, u+width-1):
             for y in (97, 106):
                 im.putpixel((x, y), 0)
-        centre(im, plate, text, 0, face="big" if width == 32 else "small")
+        centre(im, plate, text, 0, face="badge" if width == 32 else "small")
         RECTS[name].append(old)
         WORDS.append((name, *old[:2], text, u, 96, width, 12))
         u += width
@@ -505,8 +506,8 @@ def town(im, name):
     kamishima_store(im, name, 0, 160)
     station = (197, 156, 53, 22)
     wipe(im, name, station, {7, 8, 9})
-    centre(im, (197, 156, 50, 14), "KAMISHIMA", 7, sy=2)
-    centre(im, (197, 172, 50, 5), "STATION", 7, face="small")
+    centre(im, (197, 156, 54, 14), "KAMISHIMA", 7, sy=2)
+    centre(im, (197, 172, 54, 5), "STATION", 7, face="small")
     round_inn(im, name, 136, 230)
 
 
@@ -589,6 +590,10 @@ def souvenirs(im, name):
 
 def inn(im, name):
     round_inn(im, name, 72, 9)
+    curtain = (88, 70, 18, 12)  # the middle cloth of a bath's doorway: the folds of its left neighbour, then the word
+    im.paste(im.crop((67, 70, 85, 82)), curtain[:2])
+    centre(im, curtain, "BATH", 14, sy=2, face="small")
+    RECTS[name].append(curtain)
 
 
 def arcade(im, name):
@@ -601,6 +606,9 @@ def arcade(im, name):
         theatre = (165, 212, 56, 9)
         wipe(im, name, theatre, {3, 4})
         centre(im, theatre, "MINATO THEATER", 3, face="slim")
+        coffee = (131, 176, 25, 8)  # the upper half of the café's board; NICE below it is the original's
+        wipe(im, name, coffee, {3})
+        centre(im, coffee, "COFFEE", 3, face="small")
 
 
 def pier(im, name):
@@ -710,6 +718,19 @@ RICE = {"rice003": (136, 234), "rice010": (136, 74), "rice022": (104, 234), "ric
 
 def rice_only(im, name):
     rice(im, name, *RICE[name])
+    if name in CRATE:
+        crate(im, name)
+
+
+CRATE = {"rice003": (3, 18), "rice106": (3, 18), "crate244": (3, 18), "crate007": (99, 242)}
+
+
+def crate(im, name):
+    """A cardboard box of mandarins."""
+    x, y = CRATE[name]
+    box = (x+1, y+3, 25, 6)
+    wipe(im, name, box, {7})
+    centre(im, box, "ORANGE", 7, face="small")
 
 
 PICTURES = {"opn_title": atlas, "opn_shadow": atlas, "ending_title": atlas, "opn_banner": opn_banner,
@@ -719,7 +740,7 @@ PICTURES = {"opn_title": atlas, "opn_shadow": atlas, "ending_title": atlas, "opn
             "shops": shops, "shops2": shops, "gate": gate, "souvenirs": souvenirs, "inn": inn, "arcade": arcade,
             "arcade2": arcade, "arcade3": arcade, "pier": pier, "rooftop": store, "sobastand": sobastand,
             "electric": electric, "sanatorium": sanatorium, "soba": soba, "kstore": kstore, "kstore2": kstore,
-            "inba": inba, "sides": sides, "wishes": wishes, "gears": gears, **dict.fromkeys(RICE, rice_only)}
+            "inba": inba, "sides": sides, "wishes": wishes, "gears": gears, "crate007": crate, "crate244": crate, **dict.fromkeys(RICE, rice_only)}
 
 
 def table_file(path, head, rows):

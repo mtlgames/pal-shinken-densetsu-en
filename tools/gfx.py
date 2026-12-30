@@ -67,7 +67,10 @@ SOURCES = {
     "sides": ("A/MP.A", "085.M", 0),
     "wishes": ("A/MP.A", "094.M", 2),
     "gears": ("A/MP.A", "232.M", 1),
-    # The rice shop's plate alone.
+    # The orange box alone.
+    "crate007": ("A/MP.A", "007.M", 2),
+    "crate244": ("A/MP.A", "244.M", 1),
+    # The rice shop's plate alone (and the orange box in two of them).
     "rice003": ("A/MP.A", "003.M", 2),
     "rice010": ("A/MP.A", "010.M", 2),
     "rice022": ("A/MP.A", "022.M", 5),

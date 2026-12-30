@@ -3,6 +3,11 @@
     python -X utf8 tools/tour.py boxes [SCENE ..]    step each scene's boxes and lists (tools/debug/boxes.lua) on
                                                      build/pal_en.cue and on the original; one sheet per 10 stops,
                                                      English left, Japanese right, in work/qa/tour/boxes/
+    python -X utf8 tools/tour.py messages            every battle message and system text, and every spell, element and
+                                                     party name, in the dialogue window
+    python -X utf8 tools/tour.py screens [NAME ..]   menus, battles, title, save, credits, minigames: the routes in SCREENS
+    python -X utf8 tools/tour.py play [SCENE ..]     scenes with redrawn pictures and minigames, running by themselves
+    python -X utf8 tools/tour.py maps                the town signs, in their maps
     python -X utf8 tools/tour.py strings             build/strings.tsv: one number per translated string (textcover.py)
 
 A box counts as shown when the bytes the game loaded are the ones the script gives for it: the run fails otherwise.
@@ -626,7 +631,8 @@ def maps(wanted):
              and ops[i-2] == ops[i-1] == 0x0F]
     table, held = {}, {}
     for n, sheets in sorted(sign_maps().items()):  # the same tile looks the same everywhere: three maps a tileset
-        if str(n) in wanted if wanted else any(held.get(s, 0) < 3 for s in sheets):
+        # Map 63 is a room with the orange box, which few maps of its tileset have.
+        if str(n) in wanted if wanted else n == 63 or any(held.get(s, 0) < 3 for s in sheets):
             table[n] = sheets
             for s in sheets:
                 held[s] = held.get(s, 0) + 1

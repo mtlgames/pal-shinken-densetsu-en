@@ -40,6 +40,14 @@ Run `python -X utf8 tools/check_phase5.py` from the repo root with the skill, or
 - **Waits:** `{wait}` sets the window byte 800D7424 to 1 and the caller's loop acknowledges it with 2 (8008203C). The field examine box never does, so `view_strings.py --whole` writes it, to replay a string as one load.
 - **Write log:** the build saves `build/pal_en.writes.json`. The check reads every executable write back (`tools/romdiff.py`), follows each moved string's pointers, compares the other rebuilt files by hash and each credit frame with a fresh encoding.
 
+- **Variables in scenario text** (phase 8): the formatter 80014040 writes normal letters and digits instead of full-width ones, and the scales
+  minigame (8005A5B0) prints its weight as a number. Both are in `tools/english.asm`.
+- **Menu letters** (phase 8): capitals fill rows 3 to 9 of the 12-row cell (`insert.menu_glyph`), so they stand in the middle of bars and
+  plates like the Japanese. The game drew only 11 rows of a cell; 80039400 and 80039430 now say 12, for the descenders.
+- **Curio panel:** the 60 descriptions from 8009108C on are drawn in the menu font, two rows of 264 px. `palscript.curio` wraps them in pixels; a
+  third row would land on the frame.
+- **End of a summon:** `%s's effect wore off!` (80010500) goes into the dialogue window; the counters are halfwords at 800885C8.
+
 ## Limits for translation and insertion
 
 Measure every final line after expanding macros. The probe reserves 18 cells for an actor or target, 16 for a scenario variable, 14 for a number (seven full-width digits, 800314C0), 12 for an item, 10 for a spell and eight for status or element. These are stress values. Trace the actual substitutions and suffixes during insertion, especially mixed numeric formats and messages assembled across records. Battle message buffers can be only 128 bytes. The marker disc keeps the loader's cut at halfword 255; the English build removes it (above).

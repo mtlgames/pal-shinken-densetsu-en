@@ -34,7 +34,7 @@ Per `docs/decisions.md` D3 & D5: **all UI/title/menu/card/credits graphics text 
 - `_LOGO.P` chunk 0 (`TOHOKUSHINSHA DIGITAL SOFTWARE`)
 - `_BATTLE.P` chunk 0 `NOW LOADING` banner & top-half ASCII font (`0x20..0x7E`)
 - `AFTER/CONFIG/CONFIGX.TI` (`ONEhand`, `TWOhand`, `FAST`, `MIDDLE`, `SLOW`, `ON`, `OFF`, `CONGRATULATION`, `CONFIG MODE`)
-- `AFTER/CONFIG/CONG0016.TI` (cursor/silhouette icons only)
+- `AFTER/CONFIG/CONG0016.TI` was filed here by mistake: it is the prize page, see section 3
 - `A/EV.A` → `E1117.P` chunk 0 (`I II III IV` Roman numerals)
 - `A/EV.A` → `MG11.P` chunk 0 (digital clock times `12:00`–`6:00`)
 
@@ -81,6 +81,15 @@ All of them pack smaller than the originals (`tools/gfx.py sizes`), and the buil
 | BG-06 | `hospital` | WAJIN HOSPITAL (the script reads it ワジンびょういん) |
 | BG-07 | `store`, `hyakudachi` | FUTAKOSHI (the sign is 二越, the script's ふたこしデパート); 百館 is Hyakudachi, already in letters beside it: an aeroplane |
 
+### The prize page and unused art (phase 8)
+
+- **`prize`** = `AFTER/CONFIG/CONG0016.TI`, the page behind the CONGRATULATION button of the settings screen, which appears once every item has
+  been found. Phase 1 filed it as "icons only": its palette 0 is flat, the text shows under the others. The page is redrawn on a clean 32x32 tile
+  of its paper (`gfx_draw.prize`): keyword, address and the limit of 1,000 people as in the original. In the game: `tour.py screens config_prize`.
+- After that find all 435 distinct TIMs were looked at again, the 72 that palette 0 hides under every palette: no other Japanese was missed.
+- **Never shown by the game:** `E338.P` (title art) and `_KIBA.P` are named by no scene, and no animation frame of `E051.P` uses its 空 emblem.
+  Their redraws are harmless and stay.
+
 ### Town signs the first survey missed (phase 8)
 
 Phase 1 looked by eye only at the 7 map tilesets the OCR had flagged. The OCR misses small signs, and one palette of 16 leaves many tiles
@@ -105,9 +114,15 @@ unreadable. In phase 8 every distinct picture of `MP.A`, `EV.A`, `CH.A`, `PT.A` 
 | `gears` | `232.M` #1 | 歯車キケン！らっかちゅうい DANGER: GEARS / FALL HAZARD |
 | `rice003` to `rice268` | 11 tilesets | 米 RICE, the plate of the rice shop |
 
+| `inn` (more) | `008.M` #2 | 湯 BATH, the middle cloth of a doorway curtain |
+| `arcade`, `arcade2` (more) | `014.M` #1, `268.M` #4 | コーヒー COFFEE, the upper half of a café's board (NICE below it is the original's) |
+| `crate007`, `crate244`, `rice003`, `rice106` | `007.M` #2, `244.M` #1, `003.M` #2, `106.M` #1 | みかん ORANGE on a cardboard box (in the game: map 63) |
+
 The station sign reads 守島 in letters as KAMISHIMA, so the title atlas's 守島 button is KAMISHIMA, not ISLAND as first drawn.
-Left as they are: 〒 (the postal mark, a symbol) and lettering that is only scribble in the original (posters, vending machines, small notices).
-Everything a player can make out as writing is in the table.
+The last three rows came from the visual QA and a third reading: codex looked at every atlas of all five archives at four times its size (498
+pictures, six a call). Its other finds were checked by eye. Left as they are: 〒 (the postal mark, a symbol), 忍 on the forehead of the ninja
+enemy `P404.P` (a face mark of 9 pixels, D28), and lettering that is only scribble in the original (posters, vending machines, small notices, the
+dark blue curtain of `008.M` #0, the white board of `008.M` #4).
 
 ### What phase 7 has to do for them
 - **Icon words.** `gfx/words.tsv` maps each old 16x16 cell (picture, old_u, old_v) to its word (u, v, w, h). Same texture page and palette. The sprite

@@ -10,6 +10,10 @@ subagents.
   there is the game's own behaviour, `ok` with a note.
 
 ## Judge
+Each tile is a pair under a yellow caption: the English build on the left, the same moment of the original Japanese game
+on the right. Only the left half is judged; Japanese in the right half is normal. Read every English tile letter by
+letter, and look at the original beside it before calling something a bug: what the original does too is `ok`.
+
 An `issue` is any of:
 - Japanese still visible in the English half;
 - text overflowing a box, clipped by a frame, or running off screen;
@@ -36,6 +40,16 @@ Standing non-bugs, `ok`:
   futon"). Judge layout, spacing, spelling and grammar;
 - in sheets of single boxes a number, item or name taken from a story variable can be 0 or empty, as in the original;
 - the wait arrow at the right end of the last row.
+
+Kinds of sheets besides the single boxes:
+- `messages_names`: the same message with every spell, element or party name; only the name changes.
+- `screens` (menus, battles, title, credits, minigames), `maps` (town signs) and `play` (scenes running by themselves):
+  both discs got the same buttons at the same frames, but English text has another length, so a pair can be some moments
+  apart (another box, another pose, one side already back on the map). Judge the English half by itself then.
+- menus were filled by the test: every item at 5, all members at level 99, or one name in every row of a list. `TEST?`,
+  `123`, `???`, "Object unbound" and boxes about flags are the makers' own leftovers, shown on purpose.
+- an enemy tag cut by the left or right edge of the picture in `battle_letters` is cut in the original too.
+- English in the original art (START, CONFIG, FILE 1, GAME OVER, CONGRATULATION, HP/MP) stays as it is.
 
 ## Verdicts
 One line per sheet: `id<TAB>ok|issue<TAB>what and where` (for an issue: which tile caption, which text, what is wrong).

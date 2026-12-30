@@ -20,3 +20,12 @@
 - `references/graphics.md` - To put a redraw back at exactly its old length, pad a Gage BPE stream with empty blocks (5 or 7+ bytes); for a gap of 1-4 or 6, repack with another block size.
 - `references/platform-ps1.md` - A yen or other sign moved to byte 0x5C can hit an escape check in the script loader (Pal skips a `$` variable after 0x5C).
 - `references/emulator-qa.md` - A string viewer that splits pages before loading them hides window-length limits: also replay the longest strings as one load (Pal cut every load at 255 halfwords).
+- `references/graphics.md` - Look at survey pictures under every palette: palette 0 can be flat and hide a whole page of text (Pal's prize page was filed as "icons only"). OCR alone misses small signs: read all map tilesets by eye.
+- `references/graphics.md` - Survey sheets with four 256-pixel atlases at 2x still hid 5-pixel kana and a kanji on a curtain. One atlas per image at 4x, six images a codex call, asking for "even a single small kanji", found them; it costs about 25 minutes for 500 atlases.
+- `references/graphics.md` - Compare the height of new glyphs with the originals in their bars, not only their baseline: Pal's English menu font stood 2 px too high in every menu until the visual QA.
+- `references/graphics.md` - A redraw may use only palette indexes the original uses in that area: one picture can be shown under several palettes.
+- `references/emulator-qa.md` - `textcover.py` finds hidden screens: trace each string never shown to its caller before waiving it (Pal: the prize page, effects no item has, place names).
+- `references/emulator-qa.md` - When a tour shows each distinct text once, credit every id with that text in the cover log, or repeated lines count as never shown.
+- `references/emulator-qa.md` - Tables that need a rare state (places, effects, equipment) show fastest by pointing one visible row at each entry in turn, one shot per entry.
+- `references/emulator-qa.md` - After a RAM code patch from Lua the first call can run stale code (instruction cache): patch before the routine first runs.
+- `references/emulator-qa.md` - A menu may remember its last tab, so a route that opens it twice needs other buttons the second time: look at the tiles, not only the exit code.

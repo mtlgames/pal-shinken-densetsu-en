@@ -49,3 +49,6 @@ this game. D6-D8 come from this run's instructions.
 | D23 | 2026-12-31 | Item effect ？？？ (item with no effect) | "???"; "---" | "---": the original menu font draws that character as a dash, so the player never saw question marks |
 | D24 | 2026-12-31 | Small signs in the maps (shops, banners) that phase 1 missed | leave as scenery; redraw | Redraw all that can be read as writing (D3, D5). Scribble stays. A sign keeps its size, so long texts are worded short: 立食いソバ SOBA STAND, 10周年セール 10 YEAR SALE, 古本買い USED BOOKS |
 | D25 | 2026-12-31 | 守島 on the title atlas | ISLAND; KAMISHIMA | KAMISHIMA: the station sign in the town gives this reading |
+| D26 | 2026-12-31 | The prize page behind CONGRATULATION (send a postcard for a present) | leave it; replace it by a note that the offer is over; translate | Translate it as it is, address included (D5): it is the reward for finding every item |
+| D27 | 2026-12-31 | Texts no screen of the game shows | leave Japanese; translate and list | Translated all the same, listed with the reason in `docs/text_unshown.tsv` |
+| D28 | 2026-12-31 | 忍 ("ninja") on a ninja enemy's forehead, 9 pixels high | redraw as letters; leave | Left: part of the character's face, not a label, and no word fits. The owner can overrule |

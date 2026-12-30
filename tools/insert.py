@@ -358,12 +358,17 @@ def fonts(exe):
 
 
 def menu_glyph(code):
-    """Eight-pixel rows of one menu character, proportional letters flush left, baseline as latin.py."""
+    """Eight-pixel rows of one menu character, proportional letters flush left. The capitals fill rows 3 to 9 of the 12, so
+    they stand in the middle of bars and plates as the Japanese does; a descender takes the last two."""
     rows = MENU_YEN if code == YEN else menufont.TABLE.get(chr(code))
     if rows is None:
-        return list(latin.rows(code))
-    masks = [sum(0x80 >> x for x, ink in enumerate(row) if ink == "#") for row in rows]
-    return ([0] + masks + [0]*12)[:12]
+        masks = list(latin.rows(code))[1:]
+    else:
+        masks = [sum(0x80 >> x for x, ink in enumerate(row) if ink == "#") for row in rows]
+    while masks and not masks[-1]:
+        masks.pop()
+    require(len(masks) <= 9, f"menu glyph {code:02X} is too tall")
+    return ([0]*3 + masks + [0]*12)[:12]
 
 
 def menu_font(tim):

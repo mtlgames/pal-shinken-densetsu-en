@@ -49,6 +49,12 @@
   - Random encounter enables (`u32`): `0x800B7904`, `0x800B7908` (set both to `0` for `NOENC`)
   - Text windows (5 × `0x458`): `0x800D7420` (active `+0x03`, wait `+0x04`, typing speed `+0x08` `<0` = instant, cur/total `+0x1C/+0x20`, decoded text `+0x24`); config text speed `0x800B7891` (`0`=fastest); dialogue prep hook `0x8002D060(str_ptr)`
   - Peak minimum free heap: `0x800B7B04` (`0xCA4($gp)`)
+- **Tables the tours swap or fill (phase 8, `tools/debug/patches.lua`, `messages.lua`):**
+  - Pointer tables: items `0x80089190` (286 rows of 8 bytes; +5 = "found once"), effects `0x8008A01C` (60 of 4), places `0x80088CE4` (30 of 12), config help `0x8008E0BC` (row*3+option; row 3 = prize page)
+  - Equipment names `0x8008E0E4` (17-byte rows; row 0 is overwritten from `0x8008E3B0` +0/16/32 for member 0/9/10); party per chapter `0x8008C43C` + chapter*4, chapter `0x800B6F30`
+  - Message macros: actor 味 `gp+7F0`, enemy 敵 `gp+7F1`, spell 術 `gp+7F2` (names `0x8008AF54`), ailment 状 `gp+7F3`, element 属 `gp+7F4` (`0x8008B5CC`), number `gp+7F8`, item `gp+7FC`; battle name records `0x8008B08D` (19 bytes), filled from `0x8008B14D` (13 bytes a row) at `0x80049A50`
+  - Enemy kinds of a fight `0x800B761C` (5 bytes); `0x800320C4` writes their names and the letters A to E
+  - Camera `0x800B81D8`/`0x800B81E0`; scenario loop `0x80015164`, PC `0x800B800C`, opcode count `0x800B806C`
 - **Party, inventory, and save state (verified by `save_pack` `0x800246E8` & live saves):**
   - Money (`u32`): `0x800B7870`
   - Active party flags (`u8[4]`, stride 4): `0x800D8648`
