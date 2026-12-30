@@ -1,7 +1,7 @@
 # Voices
 
 How each speaker talks in Japanese and how to do it in English. Numbers are boxes with that speaker label (continuation boxes come on top).
-Facts, relationships and twists are in `docs/synopsis.md`. Spellings are in `glossary.md`, else `work/terms.tsv`.
+Facts, relationships and twists are in `docs/synopsis.md`. Spellings are in `glossary.md`, else `docs/terms.tsv`.
 
 General rules
 - No phonetic dialect spelling beyond what is given here (no "ze", "vat", "'ello"). Show voice with word choice, contractions and rhythm.

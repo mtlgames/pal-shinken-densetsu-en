@@ -1,0 +1,463 @@
+パル	Pal	person	Hero, male, silent. A puppy, then a human boy. Never use "pal" as a common noun anywhere in the script.
+パレ	Palle	person	Alley cat, male. One vowel away from パル. The battle data draft already says Palle. Strict Hepburn would be Pare, which reads as an English verb.
+カオル	Kaoru	person	Girl, female. The label is also used for clones and for Piko in Kaoru's place (EV_182); do not correct it.
+ユキト	Yukito	person	Boy, male, exam student.
+びんぼうがみ	Binbogami	person	貧乏神, god of poverty, male. Give the meaning once in EV_022 ("god of poverty").
+やまのかみ	Yamanokami	person	山の神, mountain goddess, female. Also slang for a nagging wife. Give the meaning once in EV_022.
+やまのかみ・びんぼうがみ	Yamanokami & Binbogami	person	Label, both speaking at once (EV_188).
+カオルのおばさん	Kaoru's Aunt	person	Female.
+キョウコ	Kyoko	person	Kaoru's friend, FEMALE in spite of her rough speech.
+スズキ	Suzuki	person	Soba shop owner, male.
+スズキそばや	Suzuki Soba	person	Speaker label for Suzuki in EV_OP02. Same as the shop name.
+シブいおとこ	Gruff Man	person	EV_161: Suzuki himself, one line before he says so.
+ユキトパパ	Yukito's Dad	person	Male.
+ユキトママ	Yukito's Mom	person	Female.
+たいいくきょうし	Gym Teacher	person	Male.
+ようむいんのおじさん	Janitor	person	School caretaker, male.
+しょうじょ	Girl	person	Kaoru before she gives her name (EV_OP02).
+クローンカオル	Clone Kaoru	person	Several exist. In EV_165 and KMS04_14 she is really Piko and says "Yukito-san".
+クローンスズキ	Clone Suzuki	person	Only in the debug room AAA04_01.
+ピーコ	Piko	person	Ghost girl, female.
+カワイイゆうれい	Cute Ghost	person	Piko before she gives her name (EV_108).
+せんちょう	Captain	person	Captain of the Senchomaru, male. His name really is Captain (EV_045). Also the name of the pirate enemy.
+ふくちょう	First Mate	person	TWO people. On the boat (SCM, SEA, EV_055 to EV_069): First Mate. On the plane (COH01_02, EV_140, ZAS01_03): Co-Pilot. If one label can hold only one form, it must be split by scene.
+せんいん	Sailor	person	Male, one-word answers.
+きちょう	Pilot	person	Captain of the Anesca Hawk. "Pilot" avoids a clash with せんちょう.
+ホッター	Hotter	person	Chimney sweep of Shiira, male. Hot + -er, he works at a chimney.
+カジ	Kaji	person	Blacksmith and gatekeeper of Shiira, male. 鍛冶 = smith.
+ちょうろう	Elder	person	Elder of Shiira, male.
+スカウトマン	Scout	person	Talent scout for heroes, sea dweller, male.
+ヘンなおとこ	Strange Man	person	The Scout before he is known (EV_071).
+かいていじん	Sea Dweller	person	Inhabitants of Shiira. Also the Scout's label in EV_096 and EV_098.
+かいていじんたち	Sea Dwellers	person	Plural label (EV_099).
+タツ	Dragon	person	Zodiac dragon, male-sounding, polite, real son of a dragon.
+モグラ	Mole	person	Male, ends in っす.
+ネズミ	Rat	person	Council chairman. Cry チュー.
+ウシ	Ox	person	Cry モウ.
+トラ	Tiger	person	Says ガーッ.
+ウサギ	Rabbit	person	Says ピョン.
+ヘビ	Snake	person	ヘビー (heavy) pun.
+ウマ	Horse	person	ヒンよく pun (品よく "with class" + ヒヒン "neigh").
+ヒツジ	Sheep	person	メェ puns (めいわく, めうえ).
+サル	Monkey	person	Says ウッキー.
+ニワトリ	Rooster	person	ケッコー pun (結構 "enough" + cock-a-doodle).
+イヌ	Dog	person	Says ワン. Label also used for ordinary town dogs.
+イノシシ	Boar	person	Says ウリウリ.
+トリ	Bird	person	In EV_EX03 the council's rooster has this label.
+キリン	Giraffe	person	Zoo animal, not a council member.
+ゾウ	Elephant	person	Pun ゾウ = だぞ.
+アップル	Apple	person	Pet of Lady Newton (Newton's apple). Male speech (おれ). Species not stated.
+ノストラダムス	Nostradamus	person	Male.
+ノストラダムスのこえ	Nostradamus's Voice	person	EV_172.
+きょうふのこえ	Voice of Terror	person	Nostradamus in EV_172 before he names himself.
+エジソンだいしょうぐん	Grand General Edison	person	Male.
+エジソン	Edison	person	Epilogue label.
+キテレツなおとこ	Oddball	person	Edison before he gives his name (EV_180).
+ガリレオたいさ	Colonel Galileo	person	Male.
+ガリレオ	Galileo	person	Epilogue label.
+ガリレオしてんのう	Galileo Four	group	His four henchmen, pun on the Four Heavenly Kings.
+コペルニクスさんとうへい	Private Third Class Copernicus	person	Male. 三等兵 is one rank below the real lowest rank. 30 letters: check the width of the label.
+コペルニクス	Copernicus	person	Label in SKR01_02, enemy name.
+へんなおとこ	Strange Man	person	Copernicus before he gives his name (EV_029).
+ダビンチばばあ	Granny da Vinci	person	FEMALE version of Leonardo.
+ろうば	Old Woman	person	Granny da Vinci in disguise (EV_024C). Do not reveal.
+なぞのろうば	Mysterious Old Woman	person	Same person, EV_037, just before the reveal.
+モナリザじじい	Grandpa Mona Lisa	person	MALE. Da Vinci's husband. Battle draft: "Grandpa Lisa" (16 bytes).
+じじいのこえ	Old Man's Voice	person	Mona Lisa before he appears (EV_043).
+マルコポーロだんしゃく	Baron Marco Polo	person	Male.
+きみょうなおとこ	Peculiar Man	person	Marco Polo before he gives his name (EV_059).
+ワットじょし	Madame Watt	person	Female.
+ワット	Watt	person	Same person.
+なぞのおんな	Mysterious Woman	person	Watt before she gives her name (EV_051).
+ワットというおんな	Woman Named Watt	person	EV_052.
+ききおぼえのあるこえ	Familiar Voice	person	Binbogami, off screen (EV_052).
+アルキメデスほうし	Friar Archimedes	person	Male. 法師 = monk.
+かんりにん	Manager	person	Manager of the health center. The first is Archimedes in disguise, the real one is in SHC01_03. NOT the same as かんり.
+なぞのおとこ	Mysterious Man	person	EV_078 and EV_079: Archimedes. Label only, no spoiler.
+ニュートンふじん	Lady Newton	person	Female. The battle draft says "Madame Newton"; "Lady" keeps her apart from Madame Watt.
+ニュートン	Newton	person	Epilogue label.
+コロンブスたいし	Ambassador Columbus	person	Male. たいし read as 大使; 大師 or 大志 would also be possible.
+ニセしょちょう	Fake Chief	person	Columbus as he is unmasked (EV_094).
+しょちょう	Police Chief	person	Columbus in disguise until EV_094, then the real one.
+けいさつしょちょう	Police Chief	person	Same office (KMS03_02).
+けいさつかん	Officer	person	Policemen of Kamishima.
+ピカールはくしゃく	Count Piccard	person	Male, after Auguste Piccard.
+ピカール	Piccard	person	Epilogue label.
+ふとったおとこ	Fat Man	person	Count Piccard in disguise in Shiira and EV_105; keep neutral.
+あやしいおとこ	Suspicious Man	person	In Shiira Count Piccard in disguise; a generic label elsewhere (DBM01_02).
+キュリーにとうへい	Private Second Class Curie	person	MALE, speaks like an elegant lady. He/him.
+ライトしまい	Wright Sisters	person	Female twins, everything said twice.
+ふたごのしまい	Twin Sisters	person	The Wright Sisters before they give their name (EV_138).
+スッチーロボ	Stewardess Robot	person	Fake stewardess.
+ダーウィンせんにん	Hermit Darwin	person	Male.
+ダーウィン	Darwin	person	Epilogue label.
+ゲルニカおとこ	Guernica Man	person	Male, ends in ゲルニカ～.
+ピタゴラスだいそうじょう	High Priest Pythagoras	person	Male.
+ガウディぎし	Engineer Gaudi	person	Male.
+スチーブンソンおやかた	Boss Stephenson	person	Male. George Stephenson, locomotives.
+スチーブンソン	Stephenson	person	Epilogue label.
+ようきなおとこ	Cheerful Man	person	Stephenson before he gives his name (EV_178).
+ロケットごう	The Rocket	person	Robot partner, named after Stephenson's locomotive.
+ロケットみたいなきかい	Rocket-Like Machine	person	The Rocket before the introduction (EV_178).
+かいじん	Mystery Man	person	One line in EV_OP01, never identified.
+でんれいへい	Messenger	person	Committee soldier.
+おおねこがみ	Onekogami	person	大猫神, Great Cat God. He is Palle; do not hint at it before he says so (EV_198). Spelling follows the other gods' names.
+ゼウス	Zeus	person	Male.
+ゼウスのこえ	Zeus's Voice	person	Label for most of his lines.
+なぞのこえ	Mysterious Voice	person	Zeus in EV_015.
+やさしいこえ	Gentle Voice	person	Ruler of time. Sex not stated.
+しちふくじん	Seven Lucky Gods	group	Seven gods of fortune. First mentors, then enemies.
+だいこくてん	Daikokuten	person	Male, leader of the Seven.
+だいこく	Daikoku	person	Same, human in the epilogue.
+えびす	Ebisu	person	Male.
+ほてい	Hotei	person	Male.
+べんざいてん	Benzaiten	person	Female.
+びしゃもんてん	Bishamonten	person	Male.
+じゅろうじん	Jurojin	person	Male.
+ふくろくじゅ	Fukurokuju	person	Male.
+ゆうたいだいこくてん	Astral Daikokuten	person	幽体 = astral body, KKO03_04.
+ゆうたいえびす	Astral Ebisu	person	KKO03_04.
+ゆうたいほてい	Astral Hotei	person	KKO03_04.
+ゆうたいべんざいてん	Astral Benzaiten	person	KKO03_04.
+ゆうたいべんさいてん	Astral Benzaiten	person	Typo of ゆうたいべんざいてん in the original. Same person.
+ゆうたいびしゃもんてん	Astral Bishamonten	person	KKO03_04.
+ゆうたいじゅろうじん	Astral Jurojin	person	KKO03_04.
+ゆうたいふくろくじゅ	Astral Fukurokuju	person	KKO03_04.
+うしろがみ	Ushirogami	person	Female. Warp goddess. Battle icon 復 "return". Pun on 後ろ髪を引かれる, to leave with a heavy heart. English: she just can't bear to leave.
+たすけがみ	Tasukegami	person	助 (icon). Helper god, ぼく.
+はやてがみ	Hayategami	person	疾 (icon). Gale god, sex unclear.
+めがみ	Megami	person	目 (icon): EYE god, not 女神. Says ボク. Pun on 女神; avoid "goddess".
+くもがみ	Kumogami	person	蜘 (icon): SPIDER god, not cloud. Male, ワシ.
+おにがみ	Onigami	person	鬼 (icon). Ogre god, male.
+とくしゅじゅつしん	special gods	group	特殊術神, the six gods who can be summoned in battle. じゅつしん alone: summoned god.
+かんり	Attendant	person	官吏, official in the Land of the Gods. NOT かんりにん.
+こまいぬ	Komainu	person	Guardian dog statue. Save point and scroll exchange.
+カミさま	God	person	Ordinary god. Kaoru's カミさま in EV_OP02 is just "God".
+めがみさま	Goddess	person	Here really 女神.
+セーブいぬ	Save Dog	person	Joke: a dog that saves the game ("セーブするワン！").
+がんそセーブいぬ	Original Save Dog	person	元祖, "the original and first", like a shop sign.
+アルマニアン	Armanian	person	Armani + -an. Men of Arman Island.
+アルマニアンリーダー	Armanian Leader	person	Male.
+シャネリアン	Chanelian	person	Chanel + -ian. Women of Arman Island.
+ルク	Roc	person	Marco Polo's giant bird. The battle draft says "Luk"; Roc is the established English name (Rukh).
+ひこうきかいじん	Airplane Fiend	person	Creature in the plane's engine, later repaired and helpful.
+かいぞくせんちょう	Pirate Captain	person	A puppet.
+かいぞくにんぎょう	Pirate Puppet	person	KZS01_03.
+ガードロボット	Guard Robot	person	Speaks in katakana.
+ガードロボ	Guard Robot	person	Short form of the same.
+ガードマン	Guard	person	Human.
+メタルソルジャー	Metal Soldier	person	Committee soldier.
+けいびいん	Security Guard	person	Human.
+みはり	Lookout	person	HKD01_01.
+レジスタンス	Resistance	group	Anti-Committee fighters. Also a speaker label: Resistance Member.
+レジスタンスＡ	Resistance Member A	person	DBM01_02.
+レジスタンスＢ	Resistance Member B	person	DBM01_02.
+レジスタンスＣ	Resistance Member C	person	DBM01_02.
+リーダー	Leader	person	Leader of the Resistance, male.
+サブリーダー	Sub-Leader	person	SNB01_01, sings and rants.
+やました　まさき	Masaki Yamashita	person	Real person who won a walk-on part. Full-width space in the label. Given name first.
+はなびしのゲンさん	Gen-san the Fireworker	person	花火師, passenger, male.
+はなやのチカコさん	Chikako-san the Florist	person	Passenger, female.
+いたまえのショウさん	Sho-san the Chef	person	Passenger, male.
+とうふやのミネさん	Mine-san the Tofu Seller	person	Passenger, elderly woman: in love again "after fifty years".
+うめさん	Ume-san	person	Rickshaw puller Binbogami knows (URA01), only mentioned.
+やじうま	Onlooker	person	AAA01_01.
+ベルボーイ	Bellboy	person	ANS01_10.
+イヤミなおんな	Snide Woman	person	ANS01_10.
+おきゃく	Guest	person	ANS01_17.
+きゃく	Passenger	person	Passengers on the plane and train. In shops and bars use "Customer".
+へんなきゃく	Strange Customer	person	MNT01_01.
+たったひとりのきゃく	Only Customer	person	MNT01_04.
+しんろう	Groom	person	ANS01_17.
+しんぷ	Bride	person	新婦. NOT a priest (神父).
+なぞのかんじゃ	Mysterious Patient	person	ANS01_21.
+おとこのかんじゃ	Male Patient	person	ANS01_21.
+おんなのかんじゃ	Female Patient	person	ANS01_21 and hospitals.
+いしゃ	Doctor	person	Sex differs by scene.
+おいしゃさん	Doctor	person	KMS02_05.
+かんごふ	Nurse	person	EV_EX02, female.
+いんちょう	Hospital Director	person	院長.
+どこかのしゃいん	Office Worker	person	ANS01_18.
+うんてんしゅ	Driver	person	Train driver, Sakuran.
+しゃしょう	Conductor	person	Urara Express.
+しゃしょうアナウンス	Conductor's Announcement	person	URA01_01.
+アナウンス	Announcement	person	Train, plane, airport.
+えきいん	Station Attendant	person	Kamishima Station.
+きっぷうり	Ticket Seller	person	KMS02_25.
+うりこ	Vendor	person	Sells food on the train.
+はんばいいん	Salesclerk	person	Ticket counters.
+かかりいん	Clerk	person	Counters and attractions.
+フロント	Front Desk	person	Hotel.
+しはいにん	Hotel Manager	person	支配人.
+てんいん	Shop Clerk	person	Generic.
+てんちょう	Store Manager	person	Kamishima Store and others.
+しゅにん	Supervisor	person	Boss at the part-time jobs.
+りんじアルバイト	Temp Worker	person	KMS06_06.
+じゅうぎょういん	Employee	person	Generic.
+しゅじん	Shopkeeper	person	KMS02_05.
+パンやしゅじん	Baker	person	KMS02_05.
+いえのあるじ	Head of the House	person	KMS02_08.
+おばちゃん	Shop Lady	person	KMS02_05, tobacco shop.
+しゅふ	Housewife	person	In MNT01_03 a MAN ("おれ しゅふ！ おとこなのに"): Househusband.
+おとこ	Man	person	Generic, a different man in each scene.
+おんな	Woman	person	Generic.
+おとこのひと	Man	person	KMS01_02.
+おんなのひと	Woman	person	KMS01_02.
+おとこのこ	Boy	person	Generic.
+おんなのこ	Girl	person	Generic. Same English as しょうじょ.
+おじいさん	Old Man	person	Generic.
+おばあさん	Old Woman	person	Generic.
+こども	Child	person	Generic.
+ママ	Mama	person	Bar owner.
+せいと	Student	person	Kamishima Middle School.
+ふりょう	Delinquent	person	Also an enemy (ふりょうがくせい).
+りょこうしゃ	Traveler	person	Generic.
+スチュワーデス	Stewardess	person	Period word, kept.
+やくにん	Bureaucrat	person	Guest House and offices.
+せいじか	Politician	person	Drugged with ice cream in GHK01.
+まし～ん	Machine	person	Talking computer, GHK01_03 and others.
+こえ	Voice	person	Generic, off screen.
+おとこのこえ	Man's Voice	person	Off screen.
+カオルのこえ	Kaoru's Voice	person	Off screen.
+なかのこえ	Voice from Inside	person	KMS03_02.
+なかのおと	Sound from Inside	person	KMS03_02.
+えらそうなこえ	Pompous Voice	person	MJT01, the hole that leads to Shiira.
+べつのおとこのこえ	Another Man's Voice	person	MJT01.
+またべつのおとこのこえ	Yet Another Man's Voice	person	MJT01, the labels get longer as a gag.
+またまたべつのおとこのこえ	Still Yet Another Man's Voice	person	MJT01, same gag.
+まえにきいたおとこのこえ	Voice Heard Earlier	person	MJT01.
+おおぜいのおとこのこえ	Many Men's Voices	person	MJT01.
+じまんげなおとこのこえ	Boastful Man's Voice	person	MJT01.
+ふなつきばのあんないじょ	Pier Information Desk	person	SHC01_01.
+あんないにん	Guide	person	SKR01_04.
+まちのひと	Townsperson	person	MNT01_01.
+ひとびと	People	group	KMS06, the people's army.
+ぐんしゅう	Crowd	group	KMS04_14.
+ほかのぐんしゅう	Rest of the Crowd	group	KMS04_14.
+いちどう	Everyone	group	EV_EX02.
+ぜんいん	All	group	EV_EX03.
+ゆうれい	Ghost	person	Anesca.
+うらないし	Fortune-Teller	person	ZAS01_11. Also what people call Nostradamus.
+ノストラダムスいいんかい	Nostradamus Committee	group	Always the full name, or "the Committee" for いいんかい.
+れんぽうせいふ	Federal Government	group	The national government.
+ピタゴラスきょうだん	Pythagoras Cult	group	Worships the number three.
+みこ	shrine maiden	term	In EV_165 the believers take the clone for theirs.
+みんしゅうパワー	people power	term	Suzuki's slogan.
+カミシマ	Kamishima	place	Home town.
+カミのクニ	Land of the Gods	place	Always this wording.
+オモテ	front side	place	Side of the Land of the Gods where high gods live.
+ウラ	back side	place	Side of the lesser gods.
+シュミセン	Mount Shumisen	place	須弥山, Mount Sumeru of Buddhist cosmology.
+サクラン	Sakuran	place	Pun: 桜 cherry + 錯乱 derangement. The people are deranged by the machine. No English pun, keep the name.
+サクランタワー	Sakuran Tower	place	Copernicus dies here.
+フジのむら	Fuji Village	place	At the foot of the mountain.
+フジのやま	Mount Fuji	place	Also フジのやまの in souvenir texts.
+フジ	Fuji	place	Warp menu entry, leads to the village.
+ドーナツじま	Doughnut Island	place	Ring-shaped, pond in the middle.
+むじんとう	Uninhabited Island	place	The shark island, MJT.
+せんちょうまる	the Senchomaru	place	The Captain's boat. せんちょう (captain) + 丸, ship suffix. Alternative: the Captain Maru, which keeps the joke.
+かいぞくせん	Pirate Ship	place	KZS.
+アルマンとう	Arman Island	place	Armani.
+アルマン	Arman	place	Warp menu entry.
+ミナトまち	Minato	place	港町 = port town.
+ミナト	Minato	place	Same.
+シラクサヘルスセンター	Syracuse Health Center	place	Archimedes' home town. A 1960s-style leisure park with baths, not a clinic.
+シラクサ	Syracuse	place	Short form.
+インバ	Inba	place	Holiday town of the gods, upside down. Pun not found.
+ピロランド	Piro Land	place	Pun not found.
+シイラ	Shiira	place	City on the sea floor. シイラ is also the dolphinfish (mahi-mahi).
+かいていトンネル	Undersea Tunnel	place	Blown up in EV_106.
+ダンジョンや	Dungeon Shop	place	Arcade-style paid dungeon in Shiira.
+アネスカ	Anesca	place	Big city.
+ザッショさばく	Zassho Desert	place	Crash site.
+どうぶつのまち	Animal Town	place	DBM.
+どうぶつこうえん	Animal Park	place	The domed zoo in the desert, same place.
+サンバレ	Sun Valley	place	サンバレー, like the Idaho ski resort: a boy there asks whether a sale is skiing (SNB01_04). The item draft has "Sanbare Bento"; one of them must change.
+ヒャクダチ	Hyakudachi	place	City with the State Guest House. Pun not found.
+げいひんかん	State Guest House	place	GHK.
+アイスこうじょう	Ice Cream Factory	place	アイス is always ice cream here.
+ハルマとう	Haruma Island	place	From ハルマゲドン, Armageddon. The headquarters is disguised as a garbage plant.
+ハルマ	Haruma	place	Short form.
+ほんぶ	headquarters	place	Committee headquarters on Haruma.
+ゴミしょりじょう	garbage plant	place	Cover story for the headquarters.
+ほくてんもん	North Heaven Gate	place	Gate between the two sides of the Land of the Gods.
+りゅうぐうどう	Dragon Palace Hall	place	Entry in the warp menu. 竜宮, the sea god's palace.
+ステータスや	Status Shop	place	Shows hidden stats, KKO.
+カミシマストア	Kamishima Store	place	Part-time jobs.
+スーパーカミシマ	Super Kamishima	place	Supermarket.
+カミシマえき	Kamishima Station	place	Urara Express.
+カミシマちゅうがく	Kamishima Middle School	place	On the school's notices.
+スズキソバや	Suzuki Soba	place	Same as the label スズキそばや.
+はなや	Flower Shop	place	Warp menu.
+ざっかや	General Store	place	Warp menu.
+だがしや	Candy Shop	place	駄菓子屋, cheap sweets.
+すしや	Sushi Shop	place	Warp menu.
+さびれたやど	Run-down Inn	place	Warp menu.
+タナカいいん	Tanaka Clinic	place	Warp menu.
+じんじゃ	Shrine	place	Warp menu.
+コンビニ	Convenience Store	place	Warp menu.
+タワー	Tower	place	Sakuran Tower.
+ポカポカべんとう	Pokapoka Bento	place	Box-lunch chain, like ほっかほっか亭. Alternative: Toasty Bento.
+きっさサクラン	Cafe Sakuran	place	Warp menu.
+よろずや	Sundries Shop	place	万屋, a shop for everything.
+りょかん	Inn	place	Warp menu.
+ブティック	Boutique	place	Warp menu.
+スーパー	Supermarket	place	Warp menu.
+やっきょく	Pharmacy	place	Warp menu.
+さびれたスナック	Run-down Bar	place	スナック = small bar with a hostess.
+ビアホール	Beer Hall	place	Also ビヤホール in KMS02.
+ホテル	Hotel	place	Warp menu.
+ふたこしデパート	Futakoshi Department Store	place	Parody of Mitsukoshi: 三越 "three" becomes 二越 "two".
+アリーナ	Arena	place	Ghost circus, Anesca.
+こっとうひんや	Antique Shop	place	Warp menu.
+ふるびたホテル	Shabby Hotel	place	Warp menu.
+ワジンびょういん	Wajin Hospital	place	Warp menu.
+くうこう	Airport	place	Anesca.
+マーケット	Market	place	Warp menu.
+みのなるき	Fruit Tree	place	Item spot in Animal Town, not えんせいじゅ.
+セーブいぬのいえ	Save Dog's House	place	Warp menu.
+サルのおんせん	Monkey Hot Spring	place	Warp menu.
+ナカザトでんき	Nakazato Electric	place	Electronics shop.
+ふるほんや	Used Book Shop	place	Warp menu.
+たちぐいソバや	Stand-Up Soba Bar	place	Warp menu.
+ドヤ	Flophouse	place	Slang, やど backwards.
+ほうせきてん	Jewelry Store	place	Warp menu.
+サナトリウム	Sanatorium	place	Hyakudachi, where the quiz boy stays.
+ウララごう	the Urara Express	place	Super-express train. うらら = bright spring weather.
+アネスカホーク	the Anesca Hawk	place	Supersonic plane.
+バチスカーフごう	the Bathyscaphe	item	Piccard's craft.
+ライトフライヤー	the Wright Flyer	item	Historic name.
+たからぶね	treasure ship	item	Ship of the Seven Lucky Gods.
+ガリレオン	Galileon	item	Galileo + -on. Combining robot.
+ガリレオン・メカ	Galileon Mecha	item	The battle draft says "Mecha Galileon".
+かんじょうマシーン	Emotion Machine	item	Edison's invention. かんじょうマシン in battle is the same.
+だいかんじょうマシーン	Grand Emotion Machine	item	Final model. Battle draft: "Grand Emotion" (16 bytes).
+ドリルマシーン	Drill Machine	item	Da Vinci's.
+たいふうマシーン	Typhoon Machine	item	Watt's, runs on love.
+ゆうれいせんこう	ghost incense	item	Edison's. Its smoke forces ghosts to scare people.
+じゃあくないし	Evil Will	term	邪悪な意思, the mind that lived in the town or a ride (EV_033, SHC01). Spelling as in the battle draft.
+うんめいのしょうじょ	Girl of Destiny	term	Kaoru.
+きょうふのだいおう	King of Terror	term	From the real Nostradamus prophecy for 1999.
+ゆうしゃ	hero	term	しんのゆうしゃ = the True Hero.
+キバ	fang	item	牙. Pal's lost wild nature.
+さいごのキバ	Last Fang	item	KKO03_04.
+やせい	wild nature	term	What Pal gave up to become human.
+えんせいじゅ	Ensei Tree	term	The tree of rebirth. Kanji not known. Say "the Ensei Tree, which governs rebirth" in EV_021 and EV_212.
+きのみ	fruit	item	The fruit of rebirth, one in a hundred years. Not "nut".
+うまれかわり	rebirth	term	What the fruit grants.
+じんつうりき	divine power	term	神通力.
+じゅつ	art	term	Spells: ひのじゅつ, ひかりのじゅつ. Keep one word with the battle text.
+まきもの	scroll	item	One per element.
+ぞくせい	element	term	Six of them.
+ひかり	Light	term	Element.
+ひ	Fire	term	Element.
+こおり	Ice	term	Element.
+きん	Metal	term	Element, 金. Not gold.
+いかずち	Thunder	term	Element.
+つち	Earth	term	Element.
+けっかい	barrier	term	Zeus's barrier, USI_MENU.
+しんけん	divine dog	term	神犬, from the title graphic. しんけんいちもんじぎり, しんけんらんぶ are Pal's battle moves; also a pun on 真剣, a real sword.
+あまたのいきものたちより	From the countless living things that filled the heavens far and wide,	term	SONG, box 1 (with あまねく てんに あふれでた). The four song rows must be identical in EV_013, EV_024C, EV_146, EV_154 and EV_172.
+このよの　ことわり　みだす	there shall rise the two-legged ones, who upset the order of this world. And when they trespass on the mystery of the gods,	term	SONG, box 2 (with ２つあしのものたち あらわれ カミのしんぴ おかすとき).
+きょうふのだいおう　そらより	the great King of Terror shall come down from the sky in wrath,	term	SONG, box 3 (with いかりとともに あらわれ).
+ヤガテ　ムニキサン	and all that lives upon that star shall be shattered with it, and at last return to nothing.	term	SONG, box 4 (with ソノホシニスマウ イキモノタチ ホシトトモニ ウチクダカレ). Katakana = flat, mechanical recital. EV_172 has チヘイニ "over the horizon" for "the heavens" and a second verse (オノレノチカラ カシンシ セイナルチ ケガサントスルトキ ココロナキモノ メザメ ... ヒカリトトモニ ウチクダカレ): overrating their own power, defiling holy ground, the heartless one awakes, the star shattered with light.
+きっぷ	Train Ticket	item	For the Urara Express.
+プレミアチケット	Premium Ticket	item	Boarding ticket for the Anesca Hawk (EV_126, EV_128). One of them is Piko in hiding and glows (EV_155). The item draft says "Plane Ticket"; the dialogue needs "Premium".
+サーカスチケット	Circus Ticket	item	Ghost circus.
+つうこうしょう	Pass	item	For the Hyakudachi bridge. Item draft: "Bridge Pass".
+ほんぶのカギ	Headquarters Key	item	Item draft: "HQ Key", an abbreviation (D4).
+ハルマもんのカギ	Haruma Gate Key	item	From Pythagoras.
+ホテルのキー	Hotel Key	item	From Galileo.
+カオルのにっき	Kaoru's Diary	item	KMS02_06.
+ユキトへのてがみ	Letter to Yukito	item	Sealed.
+あみかけのセーター	Unfinished Sweater	item	Reads ＹＵＫＩＴ so far. Item draft: "Unfinished Knit".
+エアコン	Air Conditioner	item	As in the item draft, like the rows below unless noted.
+あやしいざっし	Shady Magazine	item	Item draft.
+ものほしざお	Laundry Pole	item	Item draft.
+ぶんこぼん	Paperback	item	Item draft.
+フルフェイス	Full-Face Helmet	item	Item draft.
+ジーパン	Jeans	item	Item draft.
+コンパクト	Compact	item	Mirror. The item text parodies magical-girl shows.
+てつアレイ	Iron Dumbbell	item	Item draft.
+つりざお	Fishing Rod	item	Also Ebisu's treasure.
+ドライヤー	Hair Dryer	item	Item draft.
+ネックレス	Necklace	item	Item draft.
+ハイレグみずぎ	Racy Swimsuit	item	Item draft.
+ベビーカー	Stroller	item	Item draft.
+ミニピラミッド	Mini Pyramid	item	Item draft.
+イカ	Squid	item	Item draft.
+かけじく	Hanging Scroll	item	Not a まきもの.
+サスペンダー	Suspenders	item	Item draft.
+ひこうきふうせん	Plane Balloon	item	Item draft.
+ラジコンカー	RC Car	item	Item draft.
+オーバーオール	Overalls	item	Item draft.
+イヤリング	Earrings	item	Item draft.
+タイツ	Tights	item	Item draft.
+こうすい	Perfume	item	Item draft.
+マニキュア	Nail Polish	item	Item draft.
+ルージュ	Lipstick	item	Item draft.
+あまいこな	Sweet Powder	item	Item draft.
+にがいこな	Bitter Powder	item	Item draft.
+からいこな	Spicy Powder	item	Item draft.
+ふとん	Futon	item	Item draft.
+せんぷうき	Electric Fan	item	Item draft.
+ダンボール	Cardboard	item	Item draft.
+もうふ	Blanket	item	Pal's blanket was stolen by Palle (EV_019, EV_198). "Smells of Kaoru."
+そろばん	Abacus	item	Item draft.
+おうかん	Bottle Cap	item	王冠 also means crown. The item text says "a shiny bottle cap" (ビンのふた). The item draft says "Crown", which contradicts it.
+スニーカー	Sneakers	item	Item draft.
+ライト	Flashlight	item	Item draft.
+ラジオ	Radio	item	Item draft.
+エビ	Shrimp	item	Item draft.
+タイ	Sea Bream	item	Item draft.
+アジ	Horse Mackerel	item	Also Palle's favourite (KMS01_01).
+サメ	Shark	item	Item and enemy.
+スープ	Soup	item	Item draft.
+ニラ	Garlic Chives	item	Item draft.
+すいしょう	Crystal	item	Item draft.
+おちゃ	Tea	item	Item draft.
+きゅうきょくのみ	Ultimate Fruit	item	Item draft: "Ultimate Nut", although あかいみ is "Red Fruit". Use one word for み.
+ちょうぜつのみ	Sublime Fruit	item	Item draft: "Sublime Nut". Same remark.
+ばくちく	Firecrackers	item	Item draft.
+チョコレート	Chocolate	item	Item draft.
+ふがし	Fugashi	item	Wheat-gluten snack.
+カーネーション	Carnation	item	Mother's Day flower.
+せんたくばさみ	Clothespin	item	Item draft.
+シャンプー	Shampoo	item	Item draft.
+しんぶん	Newspaper	item	Item draft.
+じゅうたん	Carpet	item	Item draft.
+ふるいさら	Old Plate	item	Item draft.
+ガラクタ	Junk	item	Item draft.
+じんこつ	Human Bone	item	Item draft.
+おもち	Rice Cake	item	AAA01_01, money inside.
+おみやげ	souvenir	item	The taiyaki of EV_004. Do not name it before EV_199.
+タイヤキ	taiyaki	item	Fish-shaped cake. EV_199, calls back EV_004.
+うめおにぎり	Plum Onigiri	item	Yukito's cooking.
+￥	￥	term	Money, always the sign.
+もっとも	most	joke	Entrance line of every boss: "ノストラダムスいいんかいで もっとも X な Y！" = "The Nostradamus Committee's most X Y!" See docs/voices.md.
+レジとタンス	rest-a-dance	joke	SNB01_01, SNB01_02. A child mishears レジスタンス as レジ (cash register) and タンス (dresser). "Hey, did you find out what a rest-a-dance is?" "My dad's in the rest-a-dance!"
+ばあげん	sail	joke	SNB01_04. A boy hears バーゲン (bargain sale) and asks whether that is skiing (ゲレンデ). English: "They went to a sail. Are they on a boat?"
+はっこうのびしょうじょ	ill-starred young beauty	joke	MNT01_01. 薄幸 (ill-fated) misheard as 発酵 (fermented): "ひょっとして くさってるの？" English: "a beauty with a spoiled childhood": "Does that mean she's gone off?"
+こばいや	shop	joke	MNT01_02. A man puzzles over a sign and gets from こばいや to ヤバイや (risky). English: any shop sign misread as a warning, such as "'Kiosk'? Sounds like 'risk' to me!"
+ムネアゲシキ	roof-raising ceremony	joke	AAA01_01. 棟上げ式 (framework ceremony of a house) sounds like 胸上げ, lifting the bust; the child thinks of a push-up bra. English: "a raising ceremony... raising what? Like those bras?"
+いサンそうぞくの	in-THREE-ritance	joke	KMS04_01. The cult stresses サン (three) inside words: いサンそうぞくの けいサン. Do it in English with "three", in capitals where Japanese has katakana.
+カミわざ	an act of God	joke	COH01_02. 神業, a masterstroke, literally the work of a god, said in front of two gods.
+いいんじゃい	I'm not committed	joke	HKD02_01. An old man's bad pun on いいんかい. English: "The Committee? I'm not committed either way!" The narrator then says it was meant as a gag.
+おどろいたか	Surprised?	joke	Copernicus's catchphrase, returns in his last words (EV_032).
+１さい	one year old	joke	Binbogami's "human age" (EV_108); Pal's pass says five (HKD01_01).
+グウ	a fist	joke	EV_188. Rock in rock-paper-scissors: no handshake with a fist. Pal's hand is closed because he holds a fang. In SCM02 グゥ is only snoring.
+ジャンケン	rock-paper-scissors	joke	EV_019. Zeus considers settling the duel this way.
+やられるぞ	We'll be beaten!	joke	KMS06_01. The people's army chants やるぞ ("We'll beat them!") and slips. "We'll beat them! We'll beat them! We'll be beaten! Oops!"
+キセル	fare dodging	joke	AAA01_01, SKR01_01. キセル (pipe with metal only at both ends) = paying only for both ends of the trip.
+ハワイ	Hawaii	joke	The old couple think every vehicle takes them to Hawaii: URA01, COH01, ZAS01. ワイハー is showbiz slang.
+クイズ	quiz	joke	Boy on the train: "The Statue of Liberty was a gift from Britain, yes or no?" (No: France.) Returns in HKD01.
+エビで タイをつる	using a shrimp to catch a sea bream	joke	KZS01_03. Proverb for a big gain from a small stake, literally true here. "Using a shrimp to catch a sea bream, just like the saying!"
+たいりょうぶし	Pure-Hearted Big-Catch Song	joke	EV_069. The Captain's farewell song.
+トンカチプライス	Hammer Price	joke	KMS02_05. Parody of the TV auction show ハンマープライス, where Yamashita bought his part.
+はっぴょうかい	launch event	term	KMS02_05, "ＰＡＬはっぴょうかい": the game's own press event.
+ごふくじん	Five Lucky Gods	joke	EV_EX06. The Seven are down to five.
+おおちがい	quite unlike somebody I know	joke	Yamanokami praises Galileo for keeping his word, as a dig at Binbogami ("だれかとは おおちがいだね").
+カイショナシ	good-for-nothing	term	Husband who cannot provide.
+シャバ	the outside	joke	EV_104. Prison slang, said by Binbogami when the party leaves the dungeon.
+ラブラブパワー	lovey-dovey power	joke	Watt's energy source, EV_062.
+サン	three	joke	See いサンそうぞくの. The honorific -san stays where it is a person.

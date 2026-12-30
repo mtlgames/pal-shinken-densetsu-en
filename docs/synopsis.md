@@ -69,7 +69,7 @@ Each joins only when the previous one has: Tasukegami, Hayategami, Megami, Kumog
 
 Everyone here is a historic figure turned into a comic villain. Every boss introduces himself with the same sentence,
 "ノストラダムスいいんかいで もっとも X な Y！", then a threat with a pun on X. Keep one fixed English frame:
-**"The Nostradamus Committee's most X Y!"** The X and the threat are listed in `work/voices.md`.
+**"The Nostradamus Committee's most X Y!"** The X and the threat are listed in `docs/voices.md`.
 
 | JP | English | Sex | Met in | Notes |
 |---|---|---|---|---|
@@ -130,7 +130,7 @@ Everyone here is a historic figure turned into a comic villain. Every boss intro
   Anesca warehouse (AAA03_01), under the crashed plane (ZAS02). One hits Nostradamus (EV_187). The last comes from the Seven Lucky Gods (KKO03_04).
 - **かんじょうマシーン, the Emotion Machine**: controls human feelings and can give feelings to objects, even towns. One stands behind almost every incident. It works on gods too, because feelings are their weak point.
   **だいかんじょうマシーン, the Grand Emotion Machine**, is the final model.
-- **うんめいのしょうじょ, the Girl of Destiny**: Kaoru. **The song** she dreamt is a prophecy. Its wording must be identical in EV_013, EV_024C, EV_146, EV_154 and EV_172 (master text in `work/terms.tsv`).
+- **うんめいのしょうじょ, the Girl of Destiny**: Kaoru. **The song** she dreamt is a prophecy. Its wording must be identical in EV_013, EV_024C, EV_146, EV_154 and EV_172 (master text in `docs/terms.tsv`).
 - **きょうふのだいおう, the King of Terror**: from the real Nostradamus quatrain about 1999.
 - **ゆうしゃ, hero**: used by the gods for the one who eats the fruit, and by Shiira for a lost legendary hero. Two separate ideas.
 - **レジスタンス, the Resistance**: anti-Committee fighters, based in Sun Valley.
@@ -293,7 +293,7 @@ On board, fake stewardesses lure Pal onto the wing. The Wright Sisters attack wi
 scripts: ZAS01_* EV_140C EV_140D EV_140E DBM01_* EV_140F EV_140I EV_141* EV_142
 
 The desert zoo lies under a glass dome, so Ushirogami cannot warp out. Mole takes the party through his tunnel. The animals can talk, and they have caged the humans and are voting on whether to eat them.
-Twelve animals of the zodiac sit in council, each with a pun on its cry or a pet word (list in `work/voices.md`). They need all twelve votes and Dragon is hiding behind his waterfall because he is afraid of what the others are becoming.
+Twelve animals of the zodiac sit in council, each with a pun on its cry or a pet word (list in `docs/voices.md`). They need all twelve votes and Dragon is hiding behind his waterfall because he is afraid of what the others are becoming.
 Yukito insists on saving the humans: "You're human too, aren't you?" The party dams the river by growing a tree under a boulder with light magic. Dragon blames a machine brought by Hermit Darwin, who hides under the elephants' graveyard.
 Darwin loses, the animals turn friendly again (they still talk) and they see the party off to Hyakudachi.
 
