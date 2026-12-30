@@ -30,11 +30,12 @@ A defect that repeats across tiles or sheets is an `issue` on every sheet it sho
 
 Standing non-bugs, `ok`:
 - a box mid-fade, a cursor or the wait arrow caught mid-blink, a map still loading after a warp;
+- in `dog_*`: a blue "attacked!" without a name (the tour switches on an empty party place, same in the original), and other
+  damage numbers than the original;
 - a black screen behind a dialogue window or list: these tours show one box at a time without its scene;
 - a speaker's name on the first row with no quotation marks: the opening bracket is dropped on purpose;
 - fewer or more rows than the Japanese; text that starts at the left edge where the Japanese indents;
 - a last row holding one or two words, when the text needs that many rows;
-- numbers in wide digits inside a message (the game writes them itself);
 - in sheets named `messages_*`: every message has the same stand-in names and number (Yamanokami, Psycho Soldier, 99999,
   Horse Mackerel; テスト or other names in the original), so a sentence may be odd in sense ("Psycho Soldier ate the
   futon"). Judge layout, spacing, spelling and grammar;
@@ -49,6 +50,12 @@ Kinds of sheets besides the single boxes:
 - menus were filled by the test: every item at 5, all members at level 99, or one name in every row of a list. `TEST?`,
   `123`, `???`, "Object unbound" and boxes about flags are the makers' own leftovers, shown on purpose.
 - an enemy tag cut by the left or right edge of the picture in `battle_letters` is cut in the original too.
+- checked against the original and settled: 東映 inside the triangle of the company card stays (a registered mark); the middle
+  plate of the battle command diamond lies partly behind its four neighbours, and DONE lies over a face, in both; words of six
+  or seven narrow letters (THUNDER, ESCAPE) fill a diamond up to its dots; in `play`, a small blue plate at the upper left
+  with one or two odd characters is the game's own leftover when a scene runs by itself; leftover pieces of the title logo
+  in `mg15`; scribble on posters, vending machines and notices that is no writing in the original either; 忍 on a ninja's
+  forehead.
 - English in the original art (START, CONFIG, FILE 1, GAME OVER, CONGRATULATION, HP/MP) stays as it is.
 
 ## Verdicts

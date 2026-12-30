@@ -559,7 +559,7 @@ def shops(im, name):
     for x, word in ((70, "SUZUKI"), (96, "SOBA")):
         half = (x, 176, 26, 13)
         wipe(im, name, half, {7, 8})
-        centre(im, half, word, 7, face="slim")
+        write(im, x+4, 179, word, 7, face="slim")
     if name == "shops":
         half = (134, 176, 26, 13)
         wipe(im, name, half, {7, 8})
@@ -570,9 +570,9 @@ def shops(im, name):
 
 def soba(im, name):
     """The same noodle sign on the ruined street, cut into its two halves."""
-    for box, word in (((166, 177, 24, 11), "SUZUKI"), ((160, 50, 26, 11), "SOBA")):
+    for box, x, word in (((166, 177, 26, 11), 170, "SUZUKI"), ((160, 50, 26, 11), 164, "SOBA")):
         wipe(im, name, box, {8, 2})
-        centre(im, box, word, 8, face="slim")
+        write(im, x, box[1]+2, word, 8, face="slim")
 
 
 def gate(im, name):

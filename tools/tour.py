@@ -370,7 +370,7 @@ SCREENS = {
     "status": ("menu_field_diamond", 2350, "left circle w40 left w20 circle w20 ! right w20 ! right w20 ! right w20 !", {}),
     "status_max": ("menu_field_diamond", 2350,
                    "@max left circle w40 left w20 circle w20 ! right w20 ! right w20 ! right w20 !", {}),
-    **{f"magic_{who}": ("menu_field_diamond", 2350, f"right circle w40 {key}circle w40 " + "! left w6 "*7, {})
+    **{f"magic_{who}": ("menu_field_diamond", 2350, f"right circle w40 {key}circle w40 " + "! left w6 "*8, {})
        for who, key in (("top", ""), ("left", "left w8 "), ("right", "right w8 "), ("bottom", "down w8 "))},
     "magic_target": ("menu_field_diamond", 2350, "right circle w40 circle w40 circle w10 ! w10 ! w10 ! w20 ! w40 !", {}),
     "magic_heal": ("menu_field_diamond", 2350, "right circle w40 circle w40 left w8 ! circle w20 ! w20 ! circle w30 !", {}),
@@ -381,9 +381,14 @@ SCREENS = {
     "battle_guard": ("battle_cmd", 2350, "down w8 ! circle " + "w30 ! "*4, {}),
     "battle_escape": ("battle_cmd", 2350, "down down w8 ! circle " + "w30 ! "*6, {}),
     "battle_items": ("battle_items", 2420, "! circle w20 ! right ! circle w30 ! circle w30 ! " + "w40 ! "*6, {}),
-    **{f"battle_magic_{who}": ("battle_party", 2230, f"w20 {key}circle w40 right w10 circle w40 " + "! left w6 "*7, {})
+    **{f"battle_magic_{who}": ("battle_party", 2230, f"w20 {key}circle w40 right w10 circle w40 " + "! left w6 "*8, {})
        for who, key in (("top", ""), ("left", "left w8 "), ("right", "right w8 "), ("bottom", "down w8 "))},
     "battle_dog": ("battle_dog_skills", 2420, "! " + "circle w20 ! "*2 + "w40 ! "*6, {}),
+    # Pal as a dog (chapters 0, 1 and 14): the diamond holds the four dog commands.
+    "dog_field": ("menu_field_diamond", 2350, "! left ! right ! down ! up ! circle w60 !", {"CHAPTER": 1}),
+    **{f"dog_{what}": ("battle_party", 2230, f"w20 ! circle w40 {key} w10 ! circle w20 ! "
+                       + "w16 ! "*20 + "circle w60 ! w60 ! "*4, {"CHAPTER": 1})
+       for what, key in (("bark", "up"), ("tail", "left"), ("bite", "right"), ("sniff", "down"))},
     "battle_letters": ("battle_cmd", 2350, "circle w20 ! right w10 ! right w10 ! right w10 ! right w10 ! circle w60 ! w60 !", {"FIVE": 3}),
     "battle_win": ("battle_cmd", 2350, "@weak @level circle w20 circle w30 " + "@weak circle w30 ! "*30, {}),
     "shop_buy": ("shop_stall", 2480, "! " + "down ! "*8 + "right w8 ! right w8 ! circle w20 ! circle w20 ! " + "circle w40 ! "*4, {}),

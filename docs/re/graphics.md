@@ -128,8 +128,9 @@ dark blue curtain of `008.M` #0, the white board of `008.M` #4).
 - **Icon words.** `gfx/words.tsv` maps each old 16x16 cell (picture, old_u, old_v) to its word (u, v, w, h). Same texture page and palette. The sprite
   grows to 32x8 (badges 32x12): x-8, y+4 (badges y+2). Every command and face icon is drawn by one call, `0x8002D840` (`jal 0x80037930`; a2 and a3 are
   the width and height, set to 16 at `0x8002D820`/`0x8002D824`; u, v and the position come from a table through s0). A face (v=16) must keep 16x16.
-  Badges are drawn at `0x8003495C`. `ALL` in `menu2` is 16x8. The other icons (tabs, 済 無, dog skills, gods, elements) still need their call traced
-  with `tools/debug/sprites.lua`. A cell left on the old u, v shows blank.
+  Badges are drawn at `0x8003495C`. `ALL` in `menu2` is 16x8. Tabs, gods, elements and 済 (`0x8002D8F4`) go through the hooks of `tools/english.asm` too. No code draws 無.
+  The dog commands (BARK, TAIL, BITE, SNIFF) replace the usual four in the diamond's table (`0x8002D228`) when `0x800B7669` is set, which
+  `0x8004AD98` does in chapters 0, 1 and 14 (chapter: `0x800B6F30`). Tours `dog_*` show them with `CHAPTER=1`.
 - **Diamonds**, for placing: `0x8002D994` (0,32 48x32) and (208,200 48x32); selected one `0x80031994`; 誰が？ `0x8002E0BC` (168,64 48x16).
   Prove on a cold boot that both plates show: "User?" when choosing who acts, "Target?" (168,48 48x16) when choosing who receives it.
   Stat labels come through `0x8006DB44` from `0x800499FC`, `0x8004A3D4`, `0x8004A40C`.

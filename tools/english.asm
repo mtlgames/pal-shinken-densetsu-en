@@ -103,6 +103,10 @@
 .org 0x80034b44
     jal icon_sprite
 
+; Damage and other numbers in battle messages, in the same letters as the words around them.
+.org 0x800314c4
+    jal message_number
+
 ; "Who it works on" badge pairs: ENEMY/ALLY is 24 wide and ALL/ONE 16. Put the second plate after the first. In
 ; shops the pair covers x 176 to 217, between the longest effect text (ends at 175) and the money purse (218).
 .org 0x80034b38
@@ -312,6 +316,29 @@ tag_done:
     sra s1,s1,1
     j 0x8002f214
     move s0,zero
+
+; {number} in a battle message: the game writes full-width digits (82 4F to 82 58, no padding) at a0. Make each one
+; ASCII and return the new length, which the caller adds to its place in the message.
+message_number:
+    addiu sp,sp,-0x18
+    sw ra,0x10(sp)
+    jal 0x80031b70
+    sw a0,0x14(sp)
+    lw a0,0x14(sp)
+    lw ra,0x10(sp)
+    srl v0,v0,1
+    move t1,a0
+    move t2,v0
+number_next:
+    lbu t0,1(t1)
+    addiu t1,t1,2
+    addiu t0,t0,-0x1f
+    sb t0,0(a0)
+    addiu t2,t2,-1
+    bgtz t2,number_next
+    addiu a0,a0,1
+    jr ra
+    addiu sp,sp,0x18
 
 ; a0 u, a1 v, a2 w, a3 h, x at 0x10(sp), y at 0x14(sp). A 16x16 cell listed in icons is drawn as its word
 ; instead, centred on the old cell. Then on to the routine the caller meant to call.

@@ -41,7 +41,8 @@ Run `python -X utf8 tools/check_phase5.py` from the repo root with the skill, or
 - **Write log:** the build saves `build/pal_en.writes.json`. The check reads every executable write back (`tools/romdiff.py`), follows each moved string's pointers, compares the other rebuilt files by hash and each credit frame with a fresh encoding.
 
 - **Variables in scenario text** (phase 8): the formatter 80014040 writes normal letters and digits instead of full-width ones, and the scales
-  minigame (8005A5B0) prints its weight as a number. Both are in `tools/english.asm`.
+  minigame (8005A5B0) prints its weight as a number. `{number}` in a battle message (800314C4) is squeezed to normal digits after
+  the game wrote it. All in `tools/english.asm`. The money and status screens keep the menu font's own digits.
 - **Menu letters** (phase 8): capitals fill rows 3 to 9 of the 12-row cell (`insert.menu_glyph`), so they stand in the middle of bars and
   plates like the Japanese. The game drew only 11 rows of a cell; 80039400 and 80039430 now say 12, for the descenders.
 - **Curio panel:** the 60 descriptions from 8009108C on are drawn in the menu font, two rows of 264 px. `palscript.curio` wraps them in pixels; a

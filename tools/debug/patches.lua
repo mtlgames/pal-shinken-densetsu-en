@@ -91,6 +91,20 @@ function PATCH.party()
   for i, who in ipairs(PARTIES[party_at] or {}) do poke(0x8008C43C + chapter * 4 + i - 1, who) end
 end
 
+-- The chapter (CHAPTER = its number), set before the game asks whether Pal is a dog in it (0x8004AD98: chapters 0, 1, 14).
+-- Then the diamond holds the four dog commands instead of the usual ones, in the field and in battle.
+if CHAPTER then
+  L.on_exec(0x8004AD98, function() poke(0x800B6F30, CHAPTER) end)
+  -- Bark, sniff and tail have three outcomes each (strings at 0x80091C84), picked at random (a1): show them in turn,
+  -- so both discs show the same one.
+  local outcome = -1
+  L.on_exec(0x8004BC28, function()
+    local r = PCSX.getRegisters().GPR.n
+    outcome = outcome + 1
+    r.a1 = r.a1 - r.a1 % 3 + outcome % 3
+  end)
+end
+
 -- The power of a summoned god ends with the next step: its counter (halfwords at 0x800885C8) stands at one.
 local god = 0
 function PATCH.god()

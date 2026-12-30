@@ -16,6 +16,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Viewer:   `python -X utf8 tools/debug/view_strings.py --out work/qa/sv --id SLPS:0x80010E20 --id BATTLE:0:0 --id SN:KMS01_01.BIN:2 --sheet`
 - Text:     `python -X utf8 tools/batches.py lint` (every rule); change lines with `batches.py fix FILE --since none` (id, tab, English); `tools/repeats.py` lists one Japanese line worded two ways; after any text change run `tools/review.py story` and `tools/review.py tables` (codex reads only what changed), settle the findings in the script or in `docs/polish.md`, then `tools/review.py status`. Dialogue is in `messages/` (made by `tools/units.py`), the rest in `script/SLPS` and `script/BATTLE`
 - Graphics: `python -X utf8 tools/gfx.py export`, then `tools/gfx_draw.py` (redraws, not in git), then `tools/gfx.py check`; credits: `tools/gfx_credits.py`
+- Tours:    `python -X utf8 tools/tour.py maps|screens|play|messages|boxes [NAME ..]` (sheets in `work/qa/tour/`, English | original; `boxes` takes 8 minutes: run it in the background and don't build meanwhile), `tour.py strings`, then `qa_gate.py init|todo`, `vqa.py codex` (usage: `docs/re/qa.md`)
+- QA check: `python -X utf8 tools/check_phase8.py`  (build, smoke, verdicts on this disc, text coverage, review status, centring)
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py`  (lists rebuildable/downloadable files; `--yes` deletes)
 
